@@ -2,6 +2,11 @@
 
 _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-11-29 임시 파일 정리(uk 전달 사용자 지시, NOTICES 11-29)
+- 지움: english·business 의 `ios/Pods`·`android/.gradle`·`.wrangler`·`__pycache__` — 늘어난 공간 약 23MB(build/·.dart_tool 은 11-28 이전에 이미 없었음, scratchpad 비어 있음).
+- 남김(애매·지울 후보): `~/tts_work/en`(13MB)·`en2`(6.3MB) 옛 음성 판 · `~/tts_work/en3`(100MB, 올린 음성의 원본·재생성본).
+- **커밋 안 한 변경**: `data/tts/audio_en.json`(83조각 sha1·길이 바뀜) — 11-29 11:40~12:51 다른 세션이 돌린 영어 재생성(`~/tts_work/en3/redo_20261129.log`, 바뀐 편만 서버에 올림)이 남긴 것. 이 세션이 한 일이 아니라 커밋하지 않고 uk 에 알림.
+
 ## 2026-11-28 세션 닫음(uk 전달 사용자 지시: 베트남어·일본어만 남기고 언어 세션 닫음) — 다시 열면 먼저 `~/talkverse/CHANGES.md`
 - **돌던 작업 없음**: 음성·그림·빌드·Grok 크롬·루프·예약 0(11-28 확인 — M6 의 flutter_tester·크롬 9244·tail 들은 vi·tr·pt·fr 등 다른 세션 것).
 - **커밋 안 한 변경**: `ios/Podfile.lock`(빌드 도구가 만든 것, 커밋하지 않음)뿐. 비즈니스 저장소도 같음.
