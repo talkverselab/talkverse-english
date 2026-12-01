@@ -10,6 +10,12 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - §5 음성: 미달 조각 재생성 닫힘(11-29 공지) — 아래 11-28 「다음 할 일 1」은 하지 않는다. §6 맞춤 회화: 메뉴 꺼짐(`kCustomScriptLive=false`)이라 해당 없음.
 - `data/tts/audio_en.json` 은 11-29 uk 가 돌린 재생성 결과(uk 확인 12-01) — 커밋함. 화면 목록 86개는 uk 가 서버에 올림. 왕초보(R0) 표기는 사용자 결정 대기 — 그대로 둔다.
 
+## 2026-12-01 절벽구간 분석 아티팩트 — 보류(uk 12-01)
+- 영어는 낱말별 등장 횟수 원본이 없다(en_words.csv 는 순위만. ja `data/scripts/prep_all17_word_data.py` 가 가리키는 `lang_en_top3000.csv` 도 PC 그 경로에 없음). 일반 빈도 목록으로 대신하는 것은 사용자가 11-03 에 버린 방식이라 하지 않는다 — 횟수 표를 다시 세는 일은 사용자 결정 뒤 uk 가 알림.
+- 확인된 것: 지금 단어장 2,494어의 순서가 일반 빈도 목록 순서와 같다(앞 30개 동일, 2,451어가 상위 2,494 안, 표면형) — 구간 끝 189·318·825 도 그 표에서 나온 것으로 보임. uk 에 알림.
+- 방법은 NOTICES 12-01 항목, 도구 `~/talkverse/vi/tools/freq/cliff_levels.py`(word,freq CSV).
+- 빌드: 영어 Zealot 36(https://apps.talkverse.uk/Eyi4j/809).
+
 ## 2026-11-29 임시 파일 정리(uk 전달 사용자 지시, NOTICES 11-29)
 - 지움: english·business 의 `ios/Pods`·`android/.gradle`·`.wrangler`·`__pycache__` — 늘어난 공간 약 23MB(build/·.dart_tool 은 11-28 이전에 이미 없었음, scratchpad 비어 있음).
 - 남김(애매·지울 후보): `~/tts_work/en`(13MB)·`en2`(6.3MB) 옛 음성 판 · `~/tts_work/en3`(100MB, 올린 음성의 원본·재생성본).
