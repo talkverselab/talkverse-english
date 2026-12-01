@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/art_service.dart';
@@ -191,7 +192,7 @@ class _Start extends StatelessWidget {
             Wrap(spacing: 8, runSpacing: 8, children: [
               for (final lv in levels)
                 ChoiceChip(
-                  label: Text(lv == 'ALL' ? tr('전체') : lv),
+                  label: Text(lv == 'ALL' ? tr('전체') : cliffLabel(lv)),
                   selected: level == lv,
                   onSelected: (_) => onLevel(lv),
                   selectedColor: AppColors.beni.withValues(alpha: 0.18),

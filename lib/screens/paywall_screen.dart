@@ -74,9 +74,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                  _row(Icons.check_circle, tr('주제별 회화 R2~R4 전체')),
+                  _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
                   _row(Icons.check_circle, tr('언어감각 익히기 2급 이상')),
-                  _row(Icons.check_circle_outline, tr('커리큘럼 1단계·회화 R0·R1·단어·발음은 계속 무료'), muted: true),
+                  _row(Icons.check_circle_outline, tr('커리큘럼 1단계·회화 왕초보·L1·단어·발음은 계속 무료'), muted: true),
                   const SizedBox(height: 10),
                   if (load == 'fail')
                     _failBox(c)

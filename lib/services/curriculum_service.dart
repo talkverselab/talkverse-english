@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 
 import '../core/prefs.dart';
+import '../core/level_label.dart';
 import 'curriculum_plan.dart';
 import 'dialogue_service.dart';
 import 'learner_prefs.dart';
@@ -339,12 +340,13 @@ class CurriculumService {
       ? [for (final st in CurriculumPlan.instance.stages) if (levelList(st.n).isNotEmpty) st.n]
       : [for (final l in DialogueService.levels) if (DialogueService.instance.count(l) > 0) l];
 
-  /// 화면 이름 — 단계면 서버 제목(「1단계」), 회화 레벨이면 「R1 초보」.
+  /// 화면 이름 — 단계면 서버 제목(「1단계」), 회화 레벨이면 「L1 초보」.
   String levelName(String lv) {
     for (final st in CurriculumPlan.instance.stages) {
       if (st.n == lv) return st.title;
     }
-    return '$lv ${DialogueService.levelKo[lv] ?? ''}'.trim();
+    final label = convLabel(lv), ko = DialogueService.levelKo[lv] ?? '';
+    return label == ko ? ko : '$label $ko'.trim(); // 왕초보는 번호 없이
   }
 
   CurStage? get _stage => CurriculumPlan.instance.stages.where((s) => s.n == state.level).firstOrNull;

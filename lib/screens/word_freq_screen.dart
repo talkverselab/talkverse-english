@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
 import '../services/tts_service.dart';
@@ -144,7 +145,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     });
   }
 
-  String _label(String lv) => switch (lv) { 'ALL' => tr('전체'), 'C' => tr('회화'), _ => lv };
+  String _label(String lv) => switch (lv) { 'ALL' => tr('전체'), 'C' => tr('회화'), _ => cliffLabel(lv) };
 
   @override
   Widget build(BuildContext context) {
@@ -303,7 +304,7 @@ class UnitBlock extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(4)),
-              child: Text(conv ? tr('회화') : (labels[first.level] ?? first.level), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+              child: Text(conv ? tr('회화') : (labels[first.level] ?? cliffLabel(first.level)), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
             ),
           ]),
         ),

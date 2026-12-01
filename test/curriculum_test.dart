@@ -225,7 +225,8 @@ void main() {
       expect(CurriculumPlan.instance.stages.length, greaterThanOrEqualTo(4));
       CurriculumPlan.instance.stages = const [];
       expect(CurriculumService.instance.levels.first, startsWith('R'));
-      expect(CurriculumService.instance.levelName('R1'), contains('R1'));
+      expect(CurriculumService.instance.levelName('R1'), 'L1 초보');
+      expect(CurriculumService.instance.levelName('R0'), '왕초보');
     });
   });
 

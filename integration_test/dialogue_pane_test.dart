@@ -79,7 +79,7 @@ void main() {
     await wait(t, 2000);
     await shot(t, '11_dialogue_home_empty');
 
-    await t.tap(find.text('절벽 단어 R1~R4').first);
+    await t.tap(find.text('절벽 단어 L0A~L2').first);
     await wait(t, 4000);
     await shot(t, '11b_words_r1');
     await t.tap(find.text('그림 단어만'));

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 import '../core/theme.dart';
 import '../widgets/english_decor.dart';
 import 'word_freq_screen.dart' show kWordCap;
@@ -22,7 +23,7 @@ class AboutScreen extends StatelessWidget {
     final ends = [...cliffs, kWordCap];
     return [
       for (var i = 0; i < ends.length; i++)
-        ('R${i + 1}', '${_n(i == 0 ? 1 : ends[i - 1] + 1)}-${_n(ends[i])}', _n(ends[i] - (i == 0 ? 0 : ends[i - 1])), _pct[i]),
+        (cliffLabel('R${i + 1}'), '${_n(i == 0 ? 1 : ends[i - 1] + 1)}-${_n(ends[i])}', _n(ends[i] - (i == 0 ? 0 : ends[i - 1])), _pct[i]),
     ];
   }
 
@@ -56,10 +57,10 @@ class AboutScreen extends StatelessWidget {
           const SizedBox(height: 10),
           _H(tr('2. 산출 방식')),
           _Para(tr('빈도 — 각 단어의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.')),
-          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 R1·R2·R3·R4 의 끝입니다. 이 네 비율은 Talkverse 언어앱 공통 기준입니다.')),
+          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝입니다. 이 네 비율은 Talkverse 언어앱 공통 기준입니다.')),
           const SizedBox(height: 10),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — R1→R4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — L0A→L2 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장의 밑줄 친 낱말을 누르면 단어 시트가 열립니다.')),
           _Para(tr('그림 단어 퀴즈 — 구간별로 그림을 보고 낱말을 고릅니다.')),
           const SizedBox(height: 24),

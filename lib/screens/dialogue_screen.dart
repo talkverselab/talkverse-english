@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 import '../services/entitlement.dart';
 import '../services/purchase.dart';
 import 'paywall_screen.dart';
@@ -91,7 +92,7 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
           const SizedBox(height: 8),
           Text(tr('회화가 곧 들어옵니다'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const SizedBox(height: 4),
-          Text(tr('들어오면 레벨(R1~R4) · 주제별로 여기에 보이고, 맨 위에 「오늘의 컷」이 열려요.'),
+          Text(tr('들어오면 레벨(L1~L4) · 주제별로 여기에 보이고, 맨 위에 「오늘의 컷」이 열려요.'),
               textAlign: TextAlign.center, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
         ]),
       );
@@ -115,7 +116,7 @@ class _TodayCut extends StatelessWidget {
       const SizedBox(height: 4),
       Text('${d.emoji} ${d.title}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
       const SizedBox(height: 2),
-      Text('${d.region} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+      Text('${tr(convLabel(d.region))} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
       const SizedBox(height: 6),
       Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
       const SizedBox(height: 10),
@@ -190,7 +191,7 @@ class DialogueListScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · $region',
+        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · ${tr(convLabel(region))}',
             style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
       ),
       body: ListView.separated(
@@ -259,7 +260,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
             child: Column(mainAxisSize: MainAxisSize.min, children: [
               const Icon(Icons.lock_outline, size: 40, color: AppColors.beni),
               const SizedBox(height: 10),
-              Text(trf('{0} 회화는 이용권으로 열려요', [d.region]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+              Text(trf('{0} 회화는 이용권으로 열려요', [tr(convLabel(d.region))]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
               const SizedBox(height: 4),
               Text(d.sceneShown, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight)),
               const SizedBox(height: 14),
@@ -277,7 +278,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
-          Text('${d.region} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}',
+          Text('${tr(convLabel(d.region))} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [

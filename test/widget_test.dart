@@ -213,6 +213,7 @@ void main() {
 
   test('앱 소개 구간표: 영어 값, R4 는 2,000위 끝', () {
     final r = AboutScreen.rows();
+    expect(r.map((x) => x.$1).toList(), ['L0A', 'L0B', 'L1', 'L2']);
     expect(r.map((x) => x.$2).toList(), ['1-189', '190-318', '319-825', '826-2,000']);
     expect(r.map((x) => x.$3).toList(), ['189', '129', '507', '1,175']);
   });
