@@ -3,8 +3,8 @@ import 'curriculum_plan.dart';
 import 'purchase.dart';
 
 /// 무료/유료 구분(PAYWALL_SPEC §2, 2026-11-23). 잠금 값은 서버 커리큘럼 JSON(단계 free·freeSenseLevels)이 정한다.
-/// - 무료: 커리큘럼 1단계, 회화 R0·R1, 단어·발음 기본, 언어감각 1급.
-/// - 유료: 커리큘럼 2단계 이상, 회화 R2 이상, 언어감각 2급 이상.
+/// - 무료: 커리큘럼 1단계, 회화 R0·R1, 단어·발음 기본, 언어감각 S1~S5.
+/// - 유료: 커리큘럼 2단계 이상, 회화 R2 이상, 언어감각 S6 이상.
 /// 이용권 상품은 영어(english)만 판다 — 토익·토익스피킹·OPIc 앱은 잠그지 않는다.
 class Entitlement {
   Entitlement._();

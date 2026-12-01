@@ -29,9 +29,9 @@ class CurriculumPlan {
   static const url = 'https://talkverse.uk/api/curriculum/en';
 
   int rev = 0;
-  /// 무료 한도(서버 최상위 값, 없으면 문법 2스텝·언어감각 1급 — PAYWALL_SPEC §2).
+  /// 무료 한도(서버 최상위 값, 없으면 문법 2스텝·언어감각 S5 까지 — PAYWALL_SPEC §2).
   int freeSteps = 2;
-  int freeSenseLevels = 1;
+  int freeSenseLevels = 5;
   List<CurStage> stages = const [];
   bool _loaded = false;
 
@@ -65,7 +65,7 @@ class CurriculumPlan {
     rev = (d['rev'] as num?)?.toInt() ?? 0;
     stages = parse(d);
     freeSteps = (d['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (d['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (d['freeSenseLevels'] as num?)?.toInt() ?? 5;
   }
 
   /// 묶음 → 기기에 받아 둔 더 새 판 순으로 읽고, 뒤에서 서버를 한 번 본다(바뀌면 [changed] 를 부름).

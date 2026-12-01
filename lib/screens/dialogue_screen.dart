@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../services/usage.dart';
 import '../core/level_label.dart';
 import '../services/entitlement.dart';
 import '../services/purchase.dart';
@@ -230,6 +231,7 @@ class DialogueScreen extends StatefulWidget {
 
 class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
+  bool _logged = false;
 
   @override
   void initState() {
@@ -271,6 +273,11 @@ class _DialogueScreenState extends State<DialogueScreen> {
       );
 
   Widget _open(BuildContext context) {
+    // 열람 기록 — 잠긴 편은 여기 오지 않고, 이용권을 사서 그 자리에서 열리면 그때 남는다
+    if (!_logged) {
+      _logged = true;
+      Usage.dialogue(d.id);
+    }
     final wide = isWide(context);
     return Scaffold(
       backgroundColor: AppColors.washi,

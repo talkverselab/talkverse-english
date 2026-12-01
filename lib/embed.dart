@@ -15,6 +15,7 @@ import 'services/tts_service.dart';
 import 'services/curriculum_plan.dart';
 import 'services/entitlement.dart';
 import 'services/purchase.dart';
+import 'services/usage.dart';
 import 'toeic/toeic_home.dart';
 import 'widgets/stress_text.dart';
 
@@ -44,6 +45,7 @@ Future<void> embedInit({bool standalone = false}) async {
   if (Entitlement.sells) {
     Purchase.ownStream = standalone;
     Purchase.configure();
+    Usage.init().ignore(); // 화면 열람 기록(USAGE_LOG) — 실패해도 앱에는 영향 없음
     CurriculumPlan.instance.ensureLoaded(); // 잠금 값(단계 free·freeSenseLevels)
   }
   await DataVersion.applyIfChanged(); // 데이터 업데이트 번호(version.json db)가 바뀌면 기기 캐시 갱신

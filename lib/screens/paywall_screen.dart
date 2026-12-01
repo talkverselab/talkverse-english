@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/l10n.dart';
+import '../services/usage.dart';
 import '../core/theme.dart';
 import '../services/purchase.dart';
 
@@ -75,7 +76,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
-                  _row(Icons.check_circle, tr('언어감각 익히기 2급 이상')),
+                  _row(Icons.check_circle, tr('언어감각 익히기 S6 이상')),
                   _row(Icons.check_circle_outline, tr('커리큘럼 1단계·회화 왕초보·L1·단어·발음은 계속 무료'), muted: true),
                   const SizedBox(height: 10),
                   if (load == 'fail')
@@ -135,6 +136,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4),
                   ),
+                  Text(Usage.storeRefundLine, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4)),
                   Wrap(alignment: WrapAlignment.center, children: [
                     TextButton(onPressed: () => _open(PaywallScreen.terms), child: Text(tr('이용약관'), style: const TextStyle(fontSize: 12, color: AppColors.ai))),
                     TextButton(onPressed: () => _open(PaywallScreen.privacy), child: Text(tr('개인정보처리방침'), style: const TextStyle(fontSize: 12, color: AppColors.ai))),
