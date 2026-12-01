@@ -8,7 +8,7 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - §3 무료 S5 까지: 앱 기본값 5, `assets/curriculum_en.json` rev 4(서버 3), 결제·프로필 문구 「S6 이상」.
 - §4 열람 기록: `lib/usage_log.dart`(uk 원본 복사)·`lib/services/usage.dart`, 화면 목록 `tool/usage_catalog.json` 86개(무료 45·유료 41, `python3 tools/usage_catalog_en.py`) — 올리기는 uk. 결제 화면에 스토어 제공 한 줄. **로그인이 없어** 기록은 기기에만 쌓이고(최대 2,000건) 전송·「내 정보」 열람률은 로그인을 붙일 때(`Usage.token` 에 토큰 함수). 비즈니스는 이용권이 없어 §3·§4 해당 없음.
 - §5 음성: 미달 조각 재생성 닫힘(11-29 공지) — 아래 11-28 「다음 할 일 1」은 하지 않는다. §6 맞춤 회화: 메뉴 꺼짐(`kCustomScriptLive=false`)이라 해당 없음.
-- 커밋 안 한 변경: `data/tts/audio_en.json` 은 그대로(11-29 uk 재생성분, 누가 커밋할지 uk 답 없음).
+- `data/tts/audio_en.json` 은 11-29 uk 가 돌린 재생성 결과(uk 확인 12-01) — 커밋함. 화면 목록 86개는 uk 가 서버에 올림. 왕초보(R0) 표기는 사용자 결정 대기 — 그대로 둔다.
 
 ## 2026-11-29 임시 파일 정리(uk 전달 사용자 지시, NOTICES 11-29)
 - 지움: english·business 의 `ios/Pods`·`android/.gradle`·`.wrangler`·`__pycache__` — 늘어난 공간 약 23MB(build/·.dart_tool 은 11-28 이전에 이미 없었음, scratchpad 비어 있음).
