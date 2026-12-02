@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:english_universe/screens/l0_course_screen.dart';
+import 'package:english_universe/services/l0_audio.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -34,6 +35,12 @@ void main() {
     expect(await L0Cheer.record(10, now: d), hasLength(2));
     expect((await L0Cheer.record(12, now: d.add(const Duration(days: 1)))).single, contains('2일째 매일'));
     expect(await L0Cheer.streak(), 2);
+  });
+
+  test('녹음 찾기 — 음성 목록에서 l0_ 줄만, 문장 글자로(따옴표·공백·대소문자 무시)', () {
+    final m = L0Audio.parse('{"base":"https://x/art/","items":[{"episode":"l0_day1","turn":1,"voice":"f","key":"audio/en/l0_day1/01_f.mp4?v=1","text":"I’m good,  thanks."},{"episode":"r0_a","turn":1,"key":"k","text":"How are you?"}]}');
+    expect(m[L0Audio.norm("I'm good, thanks.")], 'https://x/art/audio/en/l0_day1/01_f.mp4?v=1');
+    expect(m.containsKey(L0Audio.norm('How are you?')), isFalse);
   });
 
   testWidgets('누적 복습 — 플래시카드에서 아는 문장만 체크하고 달성률 보기', (t) async {

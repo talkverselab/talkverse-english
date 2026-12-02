@@ -8,13 +8,13 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
-import '../services/tts_service.dart';
+import '../services/l0_audio.dart';
 import '../services/usage.dart';
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장, 하루 20문장(베트남어앱 l0_course_screen 을 옮김, 2026-12-02).
 /// 2일차부터 **맨 위에 누적 복습(필수)**, 달성률은 낮아도 그대로 보여 준다. 꾸짖는 말은 없다 — 칭찬만.
 /// 누적 복습 = 플래시카드. 한국어 뜻을 보고 말해 본 뒤 카드를 뒤집고, **아는 문장만 체크**한다.
-/// 달성률 = 복습한 문장 묶음 가운데 체크한(아는) 문장의 비율. 소리는 기기 TTS(녹음이 오면 녹음 먼저로 바꿈). 그림은 아직 없다.
+/// 달성률 = 복습한 문장 묶음 가운데 체크한(아는) 문장의 비율. 소리는 서버 녹음 먼저, 없으면 기기 TTS(L0Audio). 그림은 아직 없다.
 class L0Item {
   final String id, en, ko;
   const L0Item(this.id, this.en, this.ko);
@@ -116,7 +116,7 @@ class L0Progress {
 const _green = AppColors.matcha;
 const _greenBg = Color(0xFFE2F5EC);
 
-void _say(String en) => TtsService.instance.speak(en);
+void _say(String en) => L0Audio.speak(en);
 
 /// 달성률 막대 — 왼쪽 「달성률」, 가운데 막대, 오른쪽 %.
 class L0Meter extends StatelessWidget {
@@ -281,7 +281,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    L0Audio.stop();
     super.dispose();
   }
 
@@ -416,7 +416,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    L0Audio.stop();
     super.dispose();
   }
 
