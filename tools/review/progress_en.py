@@ -175,7 +175,8 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:8px">L0 · L1을 빼고 남은 몫을 100%로 놓았습니다. 그 60 · 70 · 80%에 닿는 {l2:,} · {l3:,} · {l4:,}위가 L2 · L3 · L4의 끝입니다.</p></section>
 <section><h2>낱말 목록 — {l4:,}위가 기준</h2>{lists}</section>
 <section><h2>빈도표 출처</h2>
-<p class="mut">순위와 빈도는 공개 낱말 목록 New General Service List 1.2(Browne, C., Culligan, B., Phillips, J., 2013, newgeneralservicelist.com)에서 가져왔고, 수를 세는 낱말은 New General Service List - Spoken 1.2(Browne, C., Culligan, B., 2013)를 봤습니다. 두 목록은 Creative Commons Attribution-ShareAlike 4.0 International License로 공개돼 있고, 이 페이지의 구간 표와 낱말 목록도 같은 조건을 따릅니다. 구간 나누기와 한국어 뜻은 이 앱에서 붙인 것입니다.</p></section>
+<p class="mut">순위와 빈도는 공개 낱말 목록 <a href="http://www.newgeneralservicelist.com">New General Service List 1.2</a>(Browne, C., Culligan, B., Phillips, J., 2013)에서 가져왔고, 수를 세는 낱말은 같은 곳의 New General Service List - Spoken 1.2(Browne, C., Culligan, B., 2013)를 봤습니다. 두 목록은 <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>로 공개돼 있습니다.</p>
+<p class="mut" style="margin-top:6px">고친 곳: 빈도 높은 2,500개만 골라 빈도순으로 다시 세우고, 구간(L0A~L4)을 나누고, 한국어 뜻을 붙였습니다. 이렇게 고친 이 페이지의 구간 표와 낱말 목록도 같은 조건(CC BY-SA 4.0)으로 공개합니다. 목록은 보증 없이 제공된 것입니다.</p></section>
 </main>
 '''
 open('data/review/cliff/cliff_progress_en.html', 'w', encoding='utf-8').write(page)
