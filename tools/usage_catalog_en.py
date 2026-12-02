@@ -3,6 +3,7 @@
   python3 tools/usage_catalog_en.py [빌드 번호]
 화면 ID 와 tier 는 앱과 같은 기준 — lib/services/usage.dart(ID) · entitlement.dart(잠금).
   회화: 편 id. 무료 = R0·R1(화면 이름 왕초보·L1). 나머지 pro.
+  자주 쓰는 문장: l0/day<일차>(20문장씩). 무료.
   언어감각: sense/<회 id>. 무료 = 앞에서 freeSenseLevels 급(외울 대화가 없는 급 제외).
 회화·언어감각이 늘거나 잠금 범위가 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
 import glob, json, os, re, sys
@@ -21,6 +22,10 @@ levels = [l for l in J(f'{R}/assets/data/grammar/sense_course.json')['levels'] i
 for i, lv in enumerate(levels):
     for ls in filter(has, lv['lessons']):
         add(f"sense/{ls['id']}", 'free' if i < free_sense else 'pro', f"S{lv['id'][1:]} {ls.get('title', '')}".strip())
+
+n = sum(len(s['sentences']) for s in J(f'{R}/assets/data/sentences/en_l0_sentences.json')['sets'])
+for d in range(1, (n + 19) // 20 + 1):
+    add(f'l0/day{d}', 'free', f'자주 쓰는 문장 {d}일차')
 
 bad = [p['page'] for p in pages if not re.match(r'^[\w./:#-]{1,120}$', p['page'], re.A)]
 assert not bad, bad

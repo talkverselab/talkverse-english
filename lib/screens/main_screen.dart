@@ -13,6 +13,7 @@ import 'custom_script_screen.dart';
 import 'dialogue_screen.dart';
 import 'profile_screen.dart';
 import 'roots_screen.dart';
+import 'l0_course_screen.dart';
 import 'sense_course_screen.dart';
 import 'sound_chart_screen.dart';
 import 'word_freq_screen.dart';
@@ -406,6 +407,13 @@ class _LearnTabState extends State<LearnTab> {
               ),
             sectionTitle(tr('토크버스 커리큘럼')),
             const CurriculumHomeCard(),
+            NavRow(
+              seal: 'L0',
+              sealColor: AppColors.matcha,
+              title: tr('L0 자주 쓰는 문장'),
+              subtitle: tr('하루 20문장 · 2일차부터 누적 복습 · 달성률'),
+              onTap: () => openPane(context, (_) => const L0CourseScreen()),
+            ),
             sectionTitle(tr('기초')),
             const SoundChartNavRow(),
             NavRow(

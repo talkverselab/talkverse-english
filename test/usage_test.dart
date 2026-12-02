@@ -26,6 +26,11 @@ void main() {
         n++;
       }
     }
+    final l0 = ((jsonDecode(File('assets/data/sentences/en_l0_sentences.json').readAsStringSync())['sets'] as List).first['sentences'] as List).length;
+    for (var d = 1; d <= (l0 / 20).ceil(); d++) {
+      expect(pages['l0/day$d'], 'free');
+      n++;
+    }
     expect(pages.length, n);
     CurriculumPlan.instance.debugReset();
   });
