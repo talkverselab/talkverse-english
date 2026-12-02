@@ -1,0 +1,2501 @@
+rank,word,freq,level,ko
+1,the,60910,L0A,그(정관사)
+2,be,48575,L0A,~이다/있다
+3,and,30789,L0A,그리고
+4,of,30126,L0A,~의
+5,to,29272,L0A,~로/~하기 위해
+6,a,27872,L0A,하나의(부정관사)
+7,in,21142,L0A,~안에
+8,have,14210,L0A,가지다/먹다
+9,it,13772,L0A,그것
+10,you,12810,L0A,너/당신
+11,he,11017,L0A,그(남자)
+12,for,10025,L0A,~을 위해
+13,they,9764,L0A,그들
+14,not,9494,L0A,~않다
+15,that,8653,L0A,그것/저
+16,we,8401,L0A,우리
+17,on,7763,L0A,~위에
+18,with,7381,L0A,~와 함께
+19,this,7003,L0A,이것/이
+20,i,6820,L0A,나
+21,do,6802,L0A,하다
+22,as,6747,L0A,~처럼/~로서
+23,at,5570,L0A,~에서
+24,she,5195,L0A,그녀
+25,but,5087,L0A,그러나
+26,from,4598,L0A,~로부터
+27,by,4323,L0A,~옆에/~에 의해
+28,will,4195,L0A,~할 것이다
+29,or,4060,L0A,또는
+30,say,3425,L0A,말하다
+31,go,3260,L0A,가다
+32,so,3227,L0A,그래서/매우
+33,all,3175,L0A,모든
+34,if,3009,L0A,만약 ~라면
+35,one,2997,L0A,하나
+36,would,2997,L0A,~할 것이다/~하곤 했다
+37,about,2967,L0A,~에 대해/약
+38,can,2890,L0A,~할 수 있다
+39,which,2886,L0A,어느/어떤
+40,there,2820,L0A,거기에
+41,know,2634,L0A,알다
+42,more,2631,L0A,더 많은
+43,get,2573,L0A,얻다/되다
+44,who,2534,L0B,누구
+45,like,2465,L0B,좋아하다/~처럼
+46,when,2435,L0B,언제
+47,think,2433,L0B,생각하다
+48,make,2359,L0B,만들다
+49,time,2302,L0B,시간/때
+50,see,2226,L0B,보다
+51,what,2204,L0B,무엇
+52,up,2150,L0B,위로
+53,some,2130,L0B,약간의
+54,other,2100,L0B,다른
+55,out,2064,L0B,밖으로
+56,good,2038,L0B,좋은
+57,people,2019,L0B,사람들
+58,year,1949,L0B,해/년
+59,take,1873,L0B,가져가다/타다
+60,no,1854,L0B,아니오/없는
+61,well,1835,L0B,잘/우물
+62,because,1824,L0B,왜냐하면
+63,very,1792,L0B,매우
+64,just,1751,L0B,단지/방금
+65,come,1694,L1,오다
+66,could,1688,L1,~할 수 있었다
+67,work,1674,L1,일하다/일
+68,use,1657,L1,사용하다
+69,than,1591,L1,~보다
+70,now,1563,L1,지금
+71,then,1554,L1,그때/그러면
+72,also,1552,L1,또한
+73,into,1477,L1,~안으로
+74,only,1475,L1,오직
+75,look,1370,L1,보다/모습
+76,want,1354,L1,원하다
+77,give,1332,L1,주다
+78,first,1321,L1,첫 번째
+79,new,1290,L1,새로운
+80,way,1279,L1,길/방법
+81,find,1236,L1,찾다
+82,over,1235,L1,~위로/~너머
+83,any,1224,L1,어떤/아무
+84,after,1210,L1,~후에
+85,day,1187,L1,날/낮
+86,where,1187,L1,어디
+87,thing,1161,L1,것/물건
+88,most,1146,L1,가장 많은
+89,should,1132,L1,~해야 한다
+90,need,1129,L1,필요하다
+91,much,1125,L1,많은
+92,right,1113,L1,옳은/오른쪽
+93,how,1093,L1,어떻게
+94,back,1051,L1,뒤/돌아오다
+95,mean,1021,L1,의미하다/못된
+96,even,988,L1,심지어
+97,may,959,L1,~일지도 모른다
+98,here,947,L1,여기
+99,many,945,L1,많은
+100,such,936,L1,그런
+101,last,917,L1,마지막의/지난
+102,child,910,L1,아이
+103,tell,901,L1,말하다
+104,really,870,L1,정말
+105,call,869,L1,부르다/전화하다
+106,before,849,L1,~전에
+107,company,842,L1,회사
+108,through,838,L1,~을 통해
+109,down,833,L1,아래로
+110,show,827,L1,보여주다/쇼
+111,life,812,L1,삶/생명
+112,man,807,L1,남자
+113,change,799,L1,바꾸다/변화
+114,place,795,L1,장소
+115,long,791,L1,긴
+116,between,784,L1,~사이에
+117,feel,780,L1,느끼다
+118,too,763,L1,너무/또한
+119,still,752,L1,여전히
+120,problem,733,L1,문제
+121,write,732,L1,쓰다
+122,same,721,L1,같은
+123,lot,715,L1,많음/구역
+124,great,710,L1,훌륭한/큰
+125,try,699,L1,시도하다
+126,leave,699,L1,떠나다
+127,number,698,L1,숫자
+128,both,695,L1,둘 다
+129,own,693,L1,자신의/소유하다
+130,part,692,L1,부분
+131,point,684,L1,가리키다/점
+132,little,681,L1,작은/조금
+133,help,680,L1,돕다/도움
+134,ask,675,L1,묻다
+135,meet,671,L1,만나다
+136,start,669,L1,시작하다
+137,talk,665,L1,말하다
+138,something,665,L1,무언가
+139,put,655,L1,놓다
+140,another,655,L1,또 다른
+141,become,654,L1,~이 되다
+142,interest,653,L1,관심/이자
+143,country,653,L1,나라
+144,old,647,L1,늙은/오래된
+145,each,646,L1,각각의
+146,school,638,L1,학교
+147,late,638,L1,늦은
+148,high,637,L1,높은
+149,different,636,L1,다른
+150,off,630,L1,떨어져/꺼진
+151,next,620,L1,다음의
+152,end,619,L1,끝
+153,live,608,L1,살다
+154,why,607,L1,왜
+155,while,598,L1,~하는 동안
+156,world,597,L1,세계
+157,week,596,L1,주
+158,play,593,L1,놀다/연주하다
+159,might,587,L1,~일지도 모른다
+160,must,586,L1,~해야 한다
+161,home,585,L1,집/가정
+162,never,580,L1,결코 ~않다
+163,include,575,L1,포함하다
+164,course,575,L1,과정/코스
+165,house,572,L1,집
+166,report,570,L1,보고서/보고하다
+167,group,569,L1,그룹
+168,case,569,L1,경우/상자
+169,woman,568,L1,여자
+170,around,568,L1,주위에
+171,book,566,L1,책
+172,family,565,L1,가족
+173,seem,562,L1,~처럼 보이다
+174,let,555,L1,~하게 하다
+175,again,554,L1,다시
+176,kind,554,L1,종류/친절한
+177,keep,551,L1,유지하다/지키다
+178,hear,546,L1,듣다
+179,system,545,L1,체계
+180,every,545,L1,모든/매~
+181,question,542,L1,질문
+182,during,540,L1,~동안
+183,always,531,L1,항상
+184,big,527,L1,큰
+185,set,526,L1,놓다/세트
+186,small,525,L1,작은
+187,study,524,L1,공부하다
+188,follow,521,L1,따라가다
+189,begin,518,L1,시작하다
+190,important,518,L1,중요한
+191,since,515,L1,~이래로/~때문에
+192,run,510,L1,달리다
+193,under,509,L1,~아래
+194,turn,509,L1,돌다/차례
+195,few,509,L1,적은
+196,bring,502,L1,가져오다
+197,early,499,L1,이른
+198,hand,497,L1,손
+199,state,494,L1,상태/주
+200,move,493,L1,움직이다
+201,money,492,L1,돈
+202,fact,486,L1,사실
+203,however,479,L1,하지만
+204,area,477,L1,지역
+205,provide,476,L1,제공하다
+206,name,472,L1,이름
+207,read,471,L1,읽다
+208,friend,468,L1,친구
+209,month,468,L1,달
+210,large,464,L1,큰
+211,business,464,L1,사업/장사
+212,without,461,L1,~없이
+213,information,459,L1,정보
+214,open,459,L1,열다/열린
+215,order,456,L1,주문/순서
+216,government,455,L1,정부
+217,word,455,L1,단어
+218,issue,453,L1,쟁점/문제
+219,market,450,L1,시장
+220,pay,447,L1,지불하다
+221,build,446,L1,짓다/만들다
+222,hold,442,L1,잡다
+223,service,440,L1,서비스
+224,against,436,L1,~에 반대하여
+225,believe,435,L1,믿다
+226,second,433,L1,두 번째/초
+227,though,430,L1,비록 ~지만
+228,yes,430,L1,네
+229,love,427,L1,사랑하다/사랑
+230,increase,425,L1,늘다/증가
+231,job,425,L1,직업
+232,plan,425,L1,계획
+233,result,424,L1,결과
+234,away,424,L1,멀리
+235,example,420,L1,예
+236,happen,420,L1,일어나다
+237,offer,418,L1,제안하다
+238,young,417,L1,젊은
+239,close,416,L1,닫다/가까운
+240,program,414,L1,프로그램
+241,lead,410,L1,이끌다
+242,buy,405,L1,사다
+243,understand,403,L1,이해하다
+244,thank,399,L1,감사하다
+245,far,398,L1,먼
+246,today,392,L1,오늘
+247,hour,391,L1,시간(60분)
+248,student,391,L1,학생
+249,face,390,L1,얼굴
+250,hope,388,L1,바라다/희망
+251,idea,387,L1,생각/아이디어
+252,cost,386,L1,비용/들다
+253,less,385,L1,더 적은
+254,room,385,L1,방
+255,until,383,L1,~까지
+256,reason,383,L1,이유
+257,form,379,L1,형태/양식
+258,spend,378,L1,쓰다/보내다
+259,head,378,L1,머리
+260,car,377,L1,자동차
+261,learn,375,L1,배우다
+262,level,373,L1,수준/층
+263,person,368,L1,사람
+264,experience,365,L1,경험
+265,once,365,L1,한 번
+266,member,364,L1,구성원
+267,enough,363,L1,충분한
+268,bad,363,L1,나쁜
+269,city,362,L1,도시
+270,night,361,L1,밤
+271,able,361,L1,~할 수 있는
+272,support,359,L1,지지하다/지원
+273,whether,359,L1,~인지 아닌지
+274,line,358,L1,선/줄
+275,present,358,L1,선물/현재
+276,side,356,L1,옆/쪽
+277,quite,354,L1,꽤
+278,although,351,L1,비록 ~지만
+279,sure,351,L1,확실한
+280,term,350,L1,용어/학기
+281,least,350,L1,가장 적은
+282,age,349,L1,나이
+283,low,349,L1,낮은
+284,speak,348,L1,말하다
+285,within,347,L1,~이내에
+286,process,346,L1,과정
+287,public,343,L1,공공의
+288,often,341,L1,자주
+289,train,338,L1,기차
+290,possible,337,L1,가능한
+291,actually,337,L1,사실은
+292,rather,336,L1,오히려
+293,view,336,L1,전망/견해
+294,together,334,L1,함께
+295,consider,334,L1,고려하다
+296,price,327,L1,가격
+297,parent,326,L1,
+298,hard,325,L1,딱딱한/어려운
+299,party,322,L1,파티/정당
+300,local,321,L1,지역의
+301,control,320,L1,통제하다
+302,already,318,L1,이미
+303,concern,317,L1,걱정/관심사
+304,product,317,L1,제품
+305,lose,316,L1,잃다/지다
+306,story,315,L1,이야기
+307,almost,315,L1,거의
+308,continue,314,L1,계속하다
+309,stand,313,L1,서다
+310,whole,313,L1,전체의
+311,yet,313,L1,아직
+312,rate,312,L1,비율
+313,care,311,L1,돌보다/관심
+314,expect,311,L1,기대하다
+315,effect,311,L1,효과
+316,sort,311,L1,종류/분류하다
+317,ever,311,L1,언젠가/지금까지
+318,anything,310,L1,무엇이든
+319,cause,309,L1,원인/일으키다
+320,fall,309,L1,떨어지다/가을
+321,deal,309,L1,거래/다루다
+322,water,307,L1,물
+323,send,306,L1,보내다
+324,allow,305,L1,허락하다
+325,soon,304,L1,곧
+326,watch,302,L1,보다/손목시계
+327,base,300,L1,기초/기지
+328,probably,299,L1,아마도
+329,suggest,298,L1,제안하다
+330,past,297,L1,과거/지난
+331,power,296,L1,힘/전력
+332,test,296,L1,시험
+333,visit,295,L1,방문하다
+334,center,295,L1,중심
+335,grow,294,L1,자라다
+336,nothing,294,L1,아무것도 ~않다
+337,return,294,L1,돌아오다
+338,mother,293,L1,어머니
+339,walk,291,L1,걷다
+340,matter,290,L1,문제/중요하다
+341,mind,290,L1,마음
+342,value,289,L1,가치
+343,office,288,L1,사무실
+344,record,287,L1,기록하다/기록
+345,stay,286,L1,머무르다
+346,force,286,L1,힘/강요하다
+347,stop,285,L1,멈추다
+348,several,285,L1,여러 개의
+349,light,284,L1,빛/가벼운
+350,develop,282,L1,개발하다/발전시키다
+351,remember,282,L1,기억하다
+352,bit,281,L1,조금
+353,share,281,L1,나누다
+354,real,280,L1,진짜의
+355,answer,279,L1,대답/답하다
+356,sit,278,L1,앉다
+357,figure,278,L1,숫자/모양/알아내다
+358,letter,277,L1,편지/글자
+359,decide,276,L1,결정하다
+360,language,275,L1,언어
+361,subject,273,L1,주제/과목
+362,class,272,L1,수업
+363,development,270,L1,개발/발달
+364,town,269,L1,마을
+365,half,269,L1,절반
+366,minute,268,L1,분
+367,food,268,L1,음식
+368,break,268,L1,깨다/휴식
+369,clear,266,L1,맑은/분명한
+370,future,266,L1,미래
+371,either,266,L1,둘 중 하나
+372,ago,265,L1,~전에
+373,per,265,L1,~당
+374,remain,265,L1,남아 있다
+375,top,265,L1,꼭대기
+376,among,265,L1,~사이에
+377,win,264,L1,이기다
+378,color,263,L1,색깔
+379,involve,260,L1,
+380,reach,260,L1,닿다/도달하다
+381,social,260,L1,사회의
+382,period,259,L1,기간
+383,across,258,L1,~을 가로질러
+384,note,258,L1,메모/기록하다
+385,history,258,L1,역사
+386,create,258,L1,만들다
+387,drive,258,L1,운전하다
+388,along,257,L1,~을 따라
+389,type,257,L1,종류
+390,sound,256,L1,소리
+391,eye,256,L1,눈
+392,music,255,L1,음악
+393,game,255,L1,게임/경기
+394,political,255,L1,정치의
+395,free,255,L1,자유로운/무료의
+396,receive,254,L1,받다
+397,moment,254,L1,순간
+398,sale,254,L1,판매/할인
+399,policy,253,L1,정책
+400,further,251,L1,더 멀리/더 나아가
+401,body,250,L1,몸
+402,require,249,L1,필요로 하다/요구하다
+403,wait,249,L1,기다리다
+404,general,248,L1,일반적인/장군
+405,appear,248,L1,나타나다
+406,toward,248,L1,~쪽으로
+407,team,248,L1,팀
+408,easy,248,L1,쉬운
+409,individual,248,L1,개인/개개의
+410,full,248,L1,가득 찬
+411,black,248,L1,검은색의
+412,sense,247,L1,감각/의미
+413,perhaps,246,L1,아마
+414,add,245,L1,더하다
+415,rule,245,L1,규칙
+416,pass,243,L1,지나가다/통과하다
+417,produce,243,L1,생산하다/농산물
+418,sell,243,L1,팔다
+419,short,241,L1,짧은
+420,agree,240,L1,동의하다
+421,law,239,L1,법
+422,everything,238,L1,모든 것
+423,research,237,L1,연구
+424,cover,236,L1,덮다/표지
+425,paper,236,L1,종이
+426,position,236,L1,위치/자세
+427,near,236,L1,가까운
+428,human,235,L1,인간
+429,computer,235,L1,컴퓨터
+430,situation,235,L1,상황
+431,staff,234,L1,직원
+432,activity,234,L1,활동
+433,film,232,L1,영화/필름
+434,morning,232,L1,아침
+435,war,231,L1,전쟁
+436,account,231,L2,계좌/설명
+437,shop,230,L2,가게
+438,major,229,L2,주요한/전공
+439,someone,228,L2,누군가
+440,above,228,L2,~위에
+441,design,228,L2,디자인
+442,event,228,L2,행사
+443,special,228,L2,특별한
+444,sometimes,227,L2,가끔
+445,condition,226,L2,조건/상태
+446,carry,226,L2,나르다
+447,choose,225,L2,고르다
+448,father,225,L2,아버지
+449,decision,224,L2,결정
+450,table,224,L2,탁자/표
+451,certain,223,L2,확실한
+452,forward,223,L2,앞으로
+453,main,223,L2,주요한
+454,die,222,L2,죽다
+455,bear,222,L2,곰/참다
+456,cut,221,L2,자르다
+457,describe,220,L2,
+458,himself,220,L2,그 자신
+459,available,220,L2,이용 가능한
+460,especially,220,L2,특히
+461,strong,218,L2,강한
+462,rise,218,L2,오르다
+463,girl,217,L2,소녀
+464,maybe,217,L2,아마
+465,community,217,L2,공동체
+466,else,216,L2,그 밖의
+467,particular,215,L2,특정한
+468,role,215,L2,역할
+469,join,215,L2,가입하다/합류하다
+470,difficult,215,L2,어려운
+471,please,213,L2,제발/부디
+472,detail,213,L2,
+473,difference,212,L2,차이
+474,action,210,L2,행동
+475,health,209,L2,건강
+476,eat,209,L2,먹다
+477,step,208,L2,걸음
+478,true,208,L2,사실인
+479,phone,207,L2,전화기
+480,themselves,207,L2,그들 자신
+481,draw,207,L2,그리다
+482,white,206,L2,흰색의
+483,date,205,L2,날짜/데이트
+484,practice,205,L2,연습하다/연습
+485,model,205,L2,모형/모델
+486,raise,205,L2,올리다/기르다
+487,customer,205,L2,손님/고객
+488,front,203,L2,앞
+489,explain,202,L2,설명하다
+490,door,202,L2,문
+491,outside,200,L2,바깥
+492,behind,200,L2,~뒤에
+493,economic,199,L2,경제의
+494,site,199,L2,장소/사이트
+495,approach,199,L2,접근하다/접근법
+496,teacher,199,L2,선생님
+497,land,197,L2,땅
+498,charge,197,L2,요금/청구하다
+499,finally,197,L2,마침내
+500,sign,197,L2,표지판/서명하다
+501,claim,196,L2,주장하다
+502,relationship,196,L2,관계
+503,travel,195,L2,여행하다
+504,enjoy,195,L2,즐기다
+505,death,194,L2,죽음
+506,nice,193,L2,좋은/멋진
+507,amount,193,L2,양
+508,improve,192,L2,개선하다
+509,picture,192,L2,그림/사진
+510,boy,192,L2,소년
+511,regard,191,L2,
+512,organization,191,L2,조직
+513,happy,191,L2,행복한
+514,couple,191,L2,부부/두 개
+515,act,190,L2,행동하다/행위
+516,range,190,L2,범위
+517,quality,190,L2,품질
+518,project,190,L2,프로젝트
+519,round,189,L2,둥근
+520,opportunity,189,L2,기회
+521,road,189,L2,길
+522,accord,188,L2,
+523,list,187,L2,목록
+524,wish,187,L2,소원/바라다
+525,therefore,187,L2,그러므로
+526,wear,187,L2,입다
+527,fund,187,L2,기금
+528,rest,186,L2,쉬다/나머지
+529,kid,186,L2,아이
+530,industry,185,L2,산업
+531,education,185,L2,교육
+532,measure,185,L2,재다/조치
+533,kill,184,L2,죽이다
+534,serve,184,L2,제공하다/섬기다
+535,likely,183,L2,~할 것 같은
+536,certainly,182,L2,확실히
+537,national,181,L2,국가의
+538,itself,181,L2,그것 자체
+539,teach,181,L2,가르치다
+540,field,181,L2,들판/분야
+541,security,180,L2,보안/안전
+542,air,179,L2,공기
+543,benefit,179,L2,이익
+544,trade,179,L2,무역
+545,risk,179,L2,위험
+546,news,178,L2,뉴스
+547,standard,178,L2,표준
+548,vote,177,L2,투표하다
+549,percent,177,L2,퍼센트
+550,focus,177,L2,초점/집중하다
+551,stage,177,L2,무대
+552,space,176,L2,공간/우주
+553,instead,176,L2,대신에
+554,realize,176,L2,깨닫다
+555,usually,175,L2,보통
+556,data,174,L2,자료
+557,single,174,L2,하나의/독신의
+558,address,173,L2,주소
+559,performance,172,L2,공연/성과
+560,chance,172,L2,기회
+561,accept,172,L2,받아들이다
+562,society,172,L2,사회
+563,technology,172,L2,기술
+564,mention,172,L2,언급하다
+565,choice,171,L2,선택
+566,save,171,L2,저장하다/구하다
+567,common,170,L2,흔한
+568,culture,170,L2,문화
+569,total,169,L2,합계/전체의
+570,demand,169,L2,요구/수요
+571,material,168,L2,재료/자료
+572,limit,168,L2,한계/제한하다
+573,listen,168,L2,듣다
+574,due,167,L2,~할 예정인
+575,wrong,167,L2,틀린
+576,foot,167,L2,발
+577,effort,167,L2,노력
+578,attention,166,L2,주의
+579,upon,166,L2,~위에
+580,check,166,L2,확인하다
+581,complete,166,L2,완전한/끝내다
+582,lie,166,L2,거짓말/눕다
+583,pick,166,L2,고르다/따다
+584,reduce,165,L2,줄이다
+585,personal,165,L2,개인의
+586,ground,165,L2,땅바닥
+587,animal,165,L2,동물
+588,arrive,165,L2,
+589,patient,165,L2,환자/참을성 있는
+590,current,164,L2,현재의
+591,century,163,L2,세기
+592,evidence,163,L2,증거
+593,exist,163,L2,존재하다
+594,similar,163,L2,비슷한
+595,fight,163,L2,싸우다
+596,leader,163,L2,지도자
+597,fine,162,L2,좋은/괜찮은
+598,street,162,L2,거리
+599,former,162,L2,이전의
+600,contact,162,L2,연락
+601,particularly,162,L2,특히
+602,wife,161,L2,아내
+603,sport,161,L2,스포츠
+604,prepare,160,L2,
+605,discuss,160,L2,논의하다
+606,response,159,L2,응답/반응
+607,voice,159,L2,목소리
+608,piece,159,L2,조각/한 개
+609,finish,158,L2,끝내다
+610,suppose,157,L2,
+611,apply,157,L2,지원하다/적용하다
+612,president,157,L2,대통령
+613,fire,157,L2,불
+614,compare,157,L2,
+615,court,156,L2,법원/코트
+616,police,156,L2,경찰
+617,store,156,L2,가게/저장하다
+618,poor,156,L2,가난한
+619,knowledge,155,L2,지식
+620,laugh,155,L2,웃다
+621,arm,155,L2,팔
+622,heart,155,L2,심장/마음
+623,source,155,L2,출처
+624,employee,154,L2,
+625,manage,154,L2,
+626,simply,153,L2,단순히
+627,bank,153,L2,은행
+628,firm,153,L2,회사/단단한
+629,cell,153,L2,세포/감방
+630,article,152,L2,기사
+631,fast,151,L2,빠른
+632,attack,151,L2,공격하다
+633,foreign,151,L2,외국의
+634,surprise,151,L2,놀라움/놀라게 하다
+635,feature,150,L2,특징
+636,factor,150,L2,요인
+637,pretty,150,L2,예쁜/꽤
+638,recently,150,L2,최근에
+639,affect,150,L2,영향을 미치다
+640,drop,150,L2,떨어뜨리다/방울
+641,recent,149,L2,최근의
+642,relate,149,L2,
+643,official,149,L2,공식적인
+644,financial,149,L2,금융의
+645,miss,149,L2,그리워하다/놓치다
+646,art,149,L2,미술
+647,campaign,148,L2,캠페인
+648,private,148,L2,사적인
+649,pause,148,L2,
+650,everyone,148,L2,모든 사람
+651,forget,147,L2,잊다
+652,page,147,L2,쪽
+653,worry,147,L2,걱정하다
+654,summer,147,L2,여름
+655,drink,147,L2,마시다/음료
+656,opinion,147,L2,의견
+657,park,146,L2,공원
+658,represent,146,L2,
+659,key,146,L2,열쇠
+660,inside,145,L2,안쪽
+661,manager,145,L2,관리자
+662,international,144,L2,국제적인
+663,contain,144,L2,
+664,notice,143,L2,알아차리다/공지
+665,wonder,143,L2,궁금하다
+666,nature,143,L2,자연
+667,structure,143,L2,구조
+668,section,142,L2,구역/부분
+669,myself,142,L2,나 자신
+670,exactly,142,L2,정확히
+671,plant,142,L2,식물
+672,paint,142,L2,
+673,worker,141,L2,
+674,press,141,L2,누르다/언론
+675,whatever,141,L2,무엇이든
+676,necessary,141,L2,필요한
+677,region,141,L2,지역
+678,growth,140,L2,성장
+679,evening,140,L2,저녁
+680,influence,140,L2,영향(을 주다)
+681,respect,140,L2,존경/존중하다
+682,various,140,L2,다양한
+683,catch,140,L2,잡다
+684,thus,139,L2,따라서
+685,skill,139,L2,
+686,attempt,139,L2,시도
+687,son,139,L2,아들
+688,simple,138,L2,간단한
+689,medium,138,L2,중간의/매체
+690,average,138,L2,평균
+691,stock,138,L2,주식/재고
+692,management,138,L2,관리
+693,character,138,L2,성격/등장인물
+694,bed,137,L2,침대
+695,hit,137,L2,치다
+696,establish,137,L2,
+697,indeed,137,L2,정말로
+698,final,137,L2,마지막의
+699,economy,137,L2,경제
+700,fit,137,L2,맞다/건강한
+701,guy,136,L2,녀석/남자
+702,function,135,L2,기능/작용
+703,yesterday,135,L2,어제
+704,image,135,L2,이미지
+705,size,135,L2,크기
+706,behavior,135,L2,행동
+707,addition,135,L2,추가
+708,determine,134,L2,결정하다/알아내다
+709,station,134,L2,역/방송국
+710,population,134,L2,인구
+711,fail,134,L2,실패하다
+712,environment,134,L2,환경
+713,production,133,L2,생산
+714,contract,133,L2,계약
+715,player,132,L2,선수
+716,comment,132,L2,댓글/의견
+717,enter,132,L2,들어가다
+718,occur,132,L2,
+719,alone,132,L2,혼자
+720,significant,131,L2,중요한
+721,drug,131,L2,약/마약
+722,wall,131,L2,벽
+723,series,131,L2,연속/시리즈
+724,direct,131,L2,직접적인
+725,success,130,L2,성공
+726,tomorrow,130,L2,내일
+727,director,130,L2,감독
+728,clearly,130,L2,분명히
+729,lack,129,L2,부족
+730,review,129,L2,검토/후기
+731,depend,129,L2,
+732,race,129,L2,경주/인종
+733,recognize,129,L2,
+734,window,129,L2,창문
+735,purpose,128,L2,목적
+736,department,128,L2,부서
+737,gain,128,L2,얻다
+738,tree,128,L2,나무
+739,college,128,L2,대학
+740,argue,128,L2,
+741,board,128,L2,판/탑승하다
+742,holiday,127,L2,휴일/휴가
+743,mark,127,L2,표시/점수
+744,church,127,L2,교회
+745,machine,126,L2,기계
+746,achieve,126,L2,
+747,item,126,L2,
+748,prove,126,L2,증명하다
+749,cent,126,L2,센트
+750,season,126,L2,계절
+751,floor,126,L2,바닥/층
+752,stuff,126,L2,물건
+753,wide,126,L2,넓은
+754,anyone,126,L2,누구든
+755,method,126,L2,방법
+756,analysis,126,L2,분석
+757,election,126,L2,선거
+758,military,126,L2,군대의
+759,hotel,126,L2,호텔
+760,club,126,L2,클럽
+761,below,126,L2,아래에
+762,movie,126,L2,영화
+763,doctor,125,L2,의사
+764,discussion,125,L2,토론
+765,sorry,125,L2,미안한
+766,challenge,125,L2,도전
+767,nation,125,L2,국가
+768,nearly,125,L2,거의
+769,statement,125,L2,진술/성명
+770,link,124,L2,연결/링크
+771,despite,124,L2,~에도 불구하고
+772,introduce,124,L2,
+773,advantage,124,L2,이점
+774,ready,124,L2,준비된
+775,marry,124,L2,
+776,strike,124,L2,치다/파업
+777,mile,124,L2,
+778,seek,123,L2,찾다/추구하다
+779,ability,123,L2,능력
+780,unit,123,L2,단위
+781,card,123,L2,카드
+782,hospital,123,L2,병원
+783,quickly,122,L2,빨리
+784,interview,122,L2,면접/인터뷰
+785,agreement,122,L2,합의
+786,release,122,L2,풀어주다/출시
+787,tax,122,L2,세금
+788,solution,122,L2,해결책
+789,capital,121,L2,수도/자본
+790,popular,121,L2,인기 있는
+791,specific,121,L2,구체적인
+792,beautiful,121,L2,아름다운
+793,fear,121,L2,두려움
+794,aim,121,L2,
+795,television,120,L2,텔레비전
+796,serious,120,L2,심각한
+797,target,120,L2,목표물
+798,degree,120,L2,도/학위
+799,pull,120,L2,당기다
+800,red,119,L2,빨간색의
+801,husband,119,L2,남편
+802,access,119,L2,접근/접속
+803,movement,119,L2,움직임
+804,treat,119,L2,대하다/치료하다/간식
+805,identify,118,L2,
+806,loss,118,L2,손실/상실
+807,shall,118,L2,~할 것이다/~할까요
+808,modern,117,L2,현대의
+809,pressure,117,L2,압력
+810,bus,117,L2,버스
+811,treatment,117,L2,치료/대우
+812,conference,117,L2,회의
+813,yourself,117,L2,너 자신
+814,supply,116,L2,공급
+815,village,116,L2,마을
+816,worth,116,L2,가치 있는
+817,natural,116,L2,자연의
+818,express,116,L2,표현하다/급행의
+819,indicate,116,L2,
+820,attend,116,L2,
+821,brother,116,L2,형제
+822,investment,116,L2,투자
+823,score,115,L2,점수
+824,organize,115,L2,
+825,trip,115,L2,여행
+826,beyond,115,L2,~너머
+827,sleep,115,L2,자다/잠
+828,fish,115,L2,물고기
+829,promise,115,L2,약속(하다)
+830,potential,115,L2,잠재력
+831,energy,115,L2,에너지
+832,trouble,115,L2,문제/곤란
+833,relation,114,L2,
+834,touch,114,L2,만지다
+835,file,114,L2,파일/서류철
+836,middle,114,L2,가운데
+837,bar,114,L2,술집/막대
+838,suffer,113,L2,
+839,strategy,113,L2,전략
+840,deep,113,L2,깊은
+841,except,113,L2,~을 제외하고
+842,clean,113,L2,깨끗한/청소하다
+843,tend,113,L2,
+844,advance,113,L2,전진/앞서다
+845,fill,113,L2,채우다
+846,star,113,L2,별
+847,network,112,L2,네트워크
+848,generally,112,L2,일반적으로
+849,operation,112,L2,수술/작동
+850,match,111,L2,경기/어울리다
+851,avoid,111,L2,피하다
+852,seat,111,L2,좌석
+853,throw,111,L2,던지다
+854,task,111,L2,과제/임무
+855,normal,110,L2,보통의
+856,goal,110,L2,목표/골
+857,associate,110,L2,
+858,blue,110,L2,파란색의
+859,positive,110,L2,긍정적인
+860,option,110,L2,선택지
+861,box,109,L2,상자
+862,huge,109,L2,거대한
+863,message,109,L2,메시지
+864,instance,109,L2,
+865,style,109,L2,스타일
+866,refer,109,L2,
+867,cold,109,L2,추운/감기
+868,push,109,L2,밀다
+869,quarter,109,L2,4분의 1/분기
+870,assume,108,L2,
+871,baby,108,L2,아기
+872,successful,108,L2,성공한
+873,sing,108,L2,
+874,doubt,108,L2,의심
+875,competition,108,L2,경쟁/대회
+876,theory,108,L2,이론
+877,propose,107,L2,
+878,reference,107,L2,참조/언급
+879,argument,107,L2,논쟁/주장
+880,adult,107,L2,어른
+881,fly,107,L2,날다/파리
+882,document,107,L2,
+883,pattern,107,L2,
+884,application,107,L2,신청/응용
+885,hot,107,L2,뜨거운
+886,obviously,107,L2,분명히
+887,unclear,106,L2,
+888,bill,106,L2,청구서
+889,search,106,L2,찾다/검색
+890,separate,106,L2,분리된
+891,central,106,L2,중앙의
+892,career,106,L2,경력/직업
+893,anyway,106,L2,어쨌든
+894,speech,106,L2,연설
+895,dog,106,L2,개
+896,officer,106,L2,경찰관/장교
+897,throughout,106,L2,도처에
+898,oil,105,L2,기름
+899,dress,105,L2,드레스/옷을 입다
+900,profit,105,L2,이익
+901,guess,105,L2,추측하다
+902,fun,105,L2,재미있는/재미
+903,protect,105,L2,보호하다
+904,resource,105,L2,
+905,science,104,L2,과학
+906,disease,104,L2,질병
+907,balance,104,L2,균형/잔액
+908,damage,104,L2,손상
+909,basis,104,L2,기초
+910,author,104,L2,작가
+911,basic,104,L2,기본적인
+912,encourage,104,L2,
+913,hair,104,L2,머리카락
+914,male,103,L2,남성(의)
+915,operate,103,L2,
+916,reflect,103,L2,
+917,exercise,103,L2,운동(하다)
+918,useful,103,L2,유용한
+919,restaurant,103,L2,식당
+920,income,103,L2,소득
+921,property,103,L2,재산
+922,previous,103,L2,이전의
+923,dark,103,L2,어두운
+924,imagine,102,L2,상상하다
+925,okay,102,L2,괜찮은/좋아
+926,earn,102,L2,
+927,daughter,102,L2,딸
+928,post,102,L2,게시하다/우편
+929,newspaper,102,L2,신문
+930,define,101,L2,
+931,conclusion,101,L2,
+932,clock,101,L2,
+933,everybody,101,L2,모두
+934,weekend,101,L2,주말
+935,perform,101,L2,공연하다/수행하다
+936,professional,101,L2,전문적인/전문가
+937,mine,101,L2,나의 것/광산
+938,debate,101,L2,토론
+939,memory,101,L2,기억
+940,green,101,L2,초록색의
+941,song,101,L2,노래
+942,object,100,L2,
+943,maintain,100,L2,유지하다
+944,credit,100,L2,신용/공로
+945,ring,100,L2,반지/울리다
+946,discover,99,L2,
+947,dead,99,L2,죽은
+948,afternoon,99,L2,오후
+949,prefer,99,L2,
+950,extend,99,L2,
+951,possibility,99,L2,
+952,direction,99,L2,방향
+953,facility,99,L2,시설
+954,variety,98,L2,다양성/종류
+955,daily,98,L2,매일의
+956,clothes,98,L2,옷
+957,screen,98,L2,화면
+958,track,98,L2,길/추적하다
+959,dance,97,L2,춤추다
+960,completely,97,L2,완전히
+961,female,97,L2,여성(의)
+962,responsibility,97,L2,책임
+963,original,96,L2,원래의
+964,sister,96,L2,언니/누나/여동생
+965,rock,96,L2,바위/록 음악
+966,dream,96,L2,꿈
+967,nor,96,L2,~도 아니다
+968,university,96,L2,대학
+969,easily,96,L2,쉽게
+970,agency,96,L2,기관
+971,dollar,96,L2,달러
+972,garden,95,L2,정원
+973,fix,95,L2,고치다
+974,ahead,95,L2,앞에
+975,cross,95,L2,십자가/건너다
+976,yeah,95,L2,응
+977,candidate,94,L2,후보
+978,weight,94,L2,무게
+979,legal,94,L2,합법적인/법률의
+980,proposal,94,L2,
+981,version,94,L2,버전/판
+982,conversation,93,L2,대화
+983,somebody,93,L2,누군가
+984,pound,93,L2,
+985,magazine,93,L2,잡지
+986,shape,93,L2,모양
+987,sea,93,L2,바다
+988,immediately,93,L2,즉시
+989,welcome,93,L2,환영하다
+990,smile,93,L2,미소(짓다)
+991,communication,93,L2,의사소통
+992,agent,92,L2,요원/대리인
+993,traditional,92,L2,전통적인
+994,replace,92,L2,
+995,judge,92,L2,판사/판단하다
+996,herself,92,L2,그녀 자신
+997,suddenly,92,L2,갑자기
+998,generation,92,L2,세대
+999,estimate,92,L2,
+1000,favorite,92,L2,가장 좋아하는
+1001,difficulty,92,L2,
+1002,purchase,91,L2,구매(하다)
+1003,shoot,91,L2,쏘다/촬영하다
+1004,announce,91,L2,
+1005,unless,91,L2,~하지 않는 한
+1006,independent,91,L2,독립적인
+1007,recommend,91,L2,추천하다
+1008,survey,91,L2,조사
+1009,majority,91,L2,대다수
+1010,stick,91,L2,막대기/붙이다
+1011,request,90,L2,요청(하다)
+1012,rich,90,L2,부유한
+1013,wind,90,L2,바람
+1014,none,90,L2,아무것도 ~없다
+1015,exchange,90,L2,교환
+1016,budget,89,L2,예산
+1017,famous,89,L2,유명한
+1018,blood,89,L2,피
+1019,appropriate,89,L2,적절한
+1020,block,89,L2,블록/막다
+1021,warm,89,L2,따뜻한
+1022,count,89,L2,세다
+1023,scene,89,L2,장면
+1024,writer,89,L2,작가
+1025,content,89,L2,내용
+1026,prevent,89,L2,막다
+1027,safe,89,L2,안전한
+1028,invite,88,L2,
+1029,mix,88,L2,섞다
+1030,element,88,L2,
+1031,effective,88,L2,효과적인
+1032,correct,88,L2,맞는
+1033,medical,88,L2,의학의
+1034,admit,88,L2,
+1035,beat,87,L2,이기다/치다
+1036,telephone,87,L2,
+1037,copy,87,L2,복사(하다)
+1038,committee,87,L2,위원회
+1039,aware,87,L2,알고 있는
+1040,advice,87,L2,조언
+1041,handle,87,L2,손잡이/다루다
+1042,glass,87,L2,유리/잔
+1043,trial,87,L2,재판/시험
+1044,stress,87,L2,스트레스
+1045,radio,86,L2,라디오
+1046,administration,86,L2,행정/정부
+1047,complex,86,L2,복잡한
+1048,text,86,L2,글/문자
+1049,context,86,L2,맥락
+1050,ride,86,L2,타다
+1051,directly,86,L2,직접
+1052,heavy,86,L2,무거운
+1053,remove,86,L2,제거하다
+1054,conduct,86,L2,
+1055,equipment,86,L2,장비
+1056,otherwise,86,L2,그렇지 않으면
+1057,title,86,L2,제목
+1058,extra,85,L2,추가의
+1059,executive,85,L2,임원
+1060,chair,85,L2,의자
+1061,expensive,85,L2,비싼
+1062,sample,85,L2,
+1063,sex,85,L2,성별/성관계
+1064,deliver,85,L2,
+1065,video,85,L2,영상
+1066,connection,85,L2,연결
+1067,primary,85,L2,주된
+1068,weather,85,L2,날씨
+1069,collect,84,L2,
+1070,inform,84,L2,
+1071,principle,84,L2,
+1072,straight,84,L2,곧은/똑바로
+1073,appeal,84,L2,호소/매력
+1074,highly,84,L2,매우
+1075,trust,84,L2,믿다/신뢰
+1076,wonderful,84,L2,멋진
+1077,flat,84,L2,평평한/아파트
+1078,absolutely,84,L2,전적으로
+1079,flow,84,L2,흐름/흐르다
+1080,fair,84,L2,공정한/박람회
+1081,additional,83,L2,추가의
+1082,responsible,83,L2,책임 있는
+1083,farm,83,L2,농장
+1084,collection,83,L2,수집품
+1085,hang,83,L2,걸다/매달리다
+1086,negative,83,L2,부정적인
+1087,band,83,L2,밴드/띠
+1088,relative,83,L2,
+1089,tour,83,L2,여행/관광
+1090,alternative,83,L2,대안
+1091,software,83,L2,소프트웨어
+1092,pair,82,L2,한 쌍
+1093,ship,82,L2,배
+1094,attitude,82,L2,
+1095,cheap,82,L2,싼
+1096,double,82,L2,두 배의
+1097,leg,82,L2,다리
+1098,observe,82,L2,
+1099,sentence,82,L2,
+1100,print,82,L2,
+1101,progress,82,L2,진전/진행
+1102,truth,82,L2,진실
+1103,nobody,82,L2,아무도 ~않다
+1104,examine,81,L2,
+1105,lay,81,L2,놓다/눕혔다(lie 과거)
+1106,speed,81,L2,속도
+1107,politics,81,L2,정치
+1108,reply,81,L2,
+1109,display,81,L2,전시(하다)/화면
+1110,transfer,81,L2,이동/이체
+1111,perfect,81,L2,완벽한
+1112,slightly,81,L2,약간
+1113,overall,81,L2,전반적인
+1114,intend,80,L2,
+1115,user,80,L2,사용자
+1116,respond,80,L2,
+1117,dinner,80,L2,저녁식사
+1118,slow,80,L2,느린
+1119,regular,80,L2,규칙적인
+1120,physical,80,L2,신체의
+1121,apart,80,L2,떨어져
+1122,suit,80,L2,정장/어울리다
+1123,federal,80,L2,연방의
+1124,reveal,80,L2,
+1125,percentage,79,L2,
+1126,peace,79,L2,평화
+1127,status,79,L2,지위/상태
+1128,crime,79,L2,범죄
+1129,decline,79,L2,
+1130,decade,79,L2,
+1131,launch,79,L2,발사하다/출시
+1132,warn,79,L2,
+1133,consumer,79,L2,
+1134,favor,79,L2,
+1135,dry,78,L2,마른/말리다
+1136,partner,78,L2,동반자
+1137,institution,78,L3,
+1138,spot,78,L3,점/장소
+1139,horse,78,L3,말
+1140,eventually,78,L3,결국
+1141,heat,78,L3,열/더위
+1142,excite,78,L3,
+1143,reader,78,L3,
+1144,importance,78,L3,
+1145,distance,78,L3,거리
+1146,guide,78,L3,안내(하다)/안내원
+1147,grant,78,L3,허락하다/보조금
+1148,taxi,77,L3,
+1149,feed,77,L3,먹이를 주다
+1150,pain,77,L3,통증
+1151,sector,77,L3,부문
+1152,mistake,77,L3,실수
+1153,ensure,77,L3,보장하다
+1154,satisfy,77,L3,
+1155,chief,77,L3,우두머리
+1156,cool,77,L3,시원한/멋진
+1157,expert,77,L3,
+1158,wave,77,L3,파도/흔들다
+1159,south,77,L3,남쪽
+1160,labor,76,L3,노동
+1161,surface,76,L3,표면
+1162,library,76,L3,도서관
+1163,excellent,76,L3,훌륭한
+1164,edge,76,L3,가장자리
+1165,camp,76,L3,캠프/야영
+1166,audience,76,L3,관객
+1167,lift,76,L3,
+1168,procedure,76,L3,
+1169,email,76,L3,이메일
+1170,global,76,L3,세계적인
+1171,struggle,76,L3,애쓰다/투쟁
+1172,advertise,75,L3,
+1173,select,75,L3,
+1174,surround,75,L3,
+1175,extent,75,L3,
+1176,river,75,L3,강
+1177,annual,75,L3,매년의
+1178,fully,75,L3,완전히
+1179,contrast,75,L3,
+1180,roll,74,L3,구르다/두루마리
+1181,reality,74,L3,현실
+1182,photograph,74,L3,
+1183,artist,74,L3,예술가
+1184,conflict,74,L3,갈등
+1185,entire,74,L3,전체의
+1186,presence,74,L3,존재/참석
+1187,crowd,74,L3,군중
+1188,corner,74,L3,모퉁이
+1189,gas,74,L3,가스/휘발유
+1190,shift,74,L3,
+1191,net,74,L3,그물/순수한
+1192,category,74,L3,
+1193,secretary,74,L3,비서
+1194,defense,74,L3,방어
+1195,quick,74,L3,빠른
+1196,cook,74,L3,요리하다/요리사
+1197,spread,73,L3,퍼지다/펼치다
+1198,nuclear,73,L3,핵의
+1199,scale,73,L3,규모/저울
+1200,driver,73,L3,운전자
+1201,ball,73,L3,공
+1202,cry,73,L3,울다/외치다
+1203,introduction,73,L3,
+1204,requirement,73,L3,
+1205,north,73,L3,북쪽
+1206,confirm,73,L3,
+1207,senior,72,L3,선배의/노인
+1208,photo,72,L3,사진
+1209,refuse,72,L3,
+1210,transport,72,L3,수송/교통
+1211,emerge,72,L3,
+1212,map,72,L3,지도
+1213,concept,72,L3,개념
+1214,island,72,L3,섬
+1215,reform,72,L3,
+1216,neither,72,L3,어느 쪽도 ~않다
+1217,football,72,L3,축구
+1218,survive,72,L3,
+1219,flight,72,L3,비행
+1220,left,72,L3,왼쪽/떠났다
+1221,solve,72,L3,
+1222,neighbor,72,L3,
+1223,background,71,L3,배경
+1224,technique,71,L3,
+1225,traffic,71,L3,교통
+1226,improvement,71,L3,
+1227,tool,71,L3,
+1228,consequence,71,L3,
+1229,circumstance,71,L3,
+1230,smoke,71,L3,연기/담배 피우다
+1231,reaction,71,L3,반응
+1232,rain,71,L3,비
+1233,busy,71,L3,바쁜
+1234,lesson,71,L3,
+1235,brain,71,L3,뇌
+1236,mass,71,L3,덩어리/대중
+1237,funny,71,L3,웃긴
+1238,contribute,71,L3,
+1239,failure,71,L3,실패
+1240,schedule,71,L3,일정
+1241,speaker,70,L3,
+1242,bottom,70,L3,바닥/맨 아래
+1243,adopt,70,L3,
+1244,combine,70,L3,
+1245,mountain,70,L3,산
+1246,waste,70,L3,낭비/쓰레기
+1247,hide,70,L3,
+1248,marriage,70,L3,결혼
+1249,ticket,70,L3,표
+1250,meal,70,L3,
+1251,colleague,70,L3,
+1252,bag,70,L3,가방
+1253,repeat,70,L3,
+1254,equal,70,L3,같은/동등한
+1255,expression,70,L3,
+1256,plus,70,L3,더하기
+1257,extremely,70,L3,극도로
+1258,owner,70,L3,주인
+1259,plane,69,L3,비행기
+1260,commercial,69,L3,상업의/광고
+1261,lady,69,L3,숙녀
+1262,duty,69,L3,의무
+1263,strength,69,L3,힘
+1264,connect,69,L3,
+1265,cultural,69,L3,문화의
+1266,arrange,68,L3,
+1267,scheme,68,L3,
+1268,payment,68,L3,지불
+1269,unfortunately,68,L3,불행히도
+1270,brief,68,L3,
+1271,bird,68,L3,새
+1272,demonstrate,68,L3,
+1273,contribution,68,L3,
+1274,appreciate,68,L3,감사하다/진가를 알아보다
+1275,chapter,68,L3,장(章)
+1276,secret,68,L3,비밀
+1277,apparently,68,L3,듣자 하니
+1278,novel,68,L3,소설/새로운
+1279,union,68,L3,연합/조합
+1280,burn,68,L3,
+1281,trend,68,L3,
+1282,initial,68,L3,처음의
+1283,pleasure,68,L3,
+1284,suggestion,68,L3,
+1285,critical,67,L3,비판적인/중요한
+1286,gather,67,L3,
+1287,mostly,67,L3,대부분
+1288,earth,67,L3,지구/땅
+1289,pop,67,L3,팝/펑 터지다
+1290,essential,67,L3,필수적인
+1291,desire,67,L3,욕망/바라다
+1292,promote,67,L3,
+1293,currently,67,L3,현재
+1294,employ,67,L3,
+1295,path,67,L3,길
+1296,topic,67,L3,
+1297,beach,67,L3,해변
+1298,attract,67,L3,
+1299,engage,67,L3,
+1300,powerful,67,L3,강력한
+1301,flower,67,L3,
+1302,crisis,67,L3,위기
+1303,settle,67,L3,
+1304,boat,66,L3,배
+1305,aid,66,L3,도움/지원
+1306,fan,66,L3,팬/선풍기
+1307,kitchen,66,L3,부엌
+1308,twice,66,L3,두 번
+1309,fresh,66,L3,신선한
+1310,delay,66,L3,
+1311,safety,66,L3,안전
+1312,engineer,66,L3,
+1313,quiet,66,L3,조용한
+1314,insurance,66,L3,보험
+1315,nurse,66,L3,
+1316,divide,66,L3,
+1317,length,66,L3,길이
+1318,investigation,66,L3,조사/수사
+1319,package,66,L3,
+1320,somewhere,66,L3,어딘가
+1321,expand,66,L3,
+1322,commit,66,L3,
+1323,obvious,66,L3,분명한
+1324,jump,65,L3,뛰다
+1325,weapon,65,L3,
+1326,relatively,65,L3,비교적
+1327,host,65,L3,주인/진행자
+1328,winter,65,L3,겨울
+1329,district,65,L3,지역/구역
+1330,broad,65,L3,
+1331,tire,65,L3,
+1332,spring,65,L3,봄/용수철
+1333,spirit,64,L3,정신/영혼
+1334,lunch,64,L3,점심
+1335,actual,64,L3,실제의
+1336,pool,64,L3,수영장/웅덩이
+1337,battle,64,L3,전투
+1338,tradition,64,L3,
+1339,cash,64,L3,현금
+1340,hardly,64,L3,
+1341,award,64,L3,상
+1342,coach,64,L3,코치
+1343,experiment,64,L3,
+1344,consideration,64,L3,
+1345,strange,64,L3,이상한
+1346,code,64,L3,암호/코드
+1347,possibly,64,L3,아마도/가능한 한
+1348,threat,64,L3,위협
+1349,accident,64,L3,사고
+1350,impossible,64,L3,불가능한
+1351,revenue,64,L3,수익
+1352,enable,64,L3,
+1353,afraid,63,L3,두려운
+1354,active,63,L4,활동적인
+1355,conclude,63,L4,
+1356,religious,63,L4,종교적인
+1357,cancer,63,L4,암
+1358,convince,63,L4,
+1359,vary,63,L4,
+1360,environmental,63,L4,환경의
+1361,sun,63,L4,해/태양
+1362,healthy,63,L4,건강한
+1363,blow,63,L4,불다/타격
+1364,volume,63,L4,음량/부피
+1365,location,63,L4,위치
+1366,invest,63,L4,
+1367,proceed,63,L4,
+1368,wash,63,L4,
+1369,actor,63,L4,배우
+1370,glad,63,L4,기쁜
+1371,tape,62,L4,
+1372,whereas,62,L4,
+1373,opposite,62,L4,반대의
+1374,stone,62,L4,돌
+1375,sum,62,L4,
+1376,murder,62,L4,살인
+1377,monitor,62,L4,
+1378,soldier,62,L4,
+1379,finance,62,L4,금융/재정
+1380,hate,62,L4,미워하다
+1381,egg,62,L4,
+1382,concert,62,L4,
+1383,shock,62,L4,
+1384,comfortable,62,L4,편안한
+1385,usual,62,L4,평소의
+1386,carefully,62,L4,
+1387,pack,62,L4,짐을 싸다/꾸러미
+1388,recall,62,L4,
+1389,wine,62,L4,포도주
+1390,camera,62,L4,카메라
+1391,swim,62,L4,
+1392,manufacture,62,L4,
+1393,theater,61,L4,
+1394,cycle,61,L4,순환/자전거
+1395,coffee,61,L4,커피
+1396,totally,61,L4,완전히
+1397,museum,61,L4,박물관
+1398,visitor,61,L4,
+1399,freedom,61,L4,자유
+1400,construction,61,L4,건설
+1401,dear,61,L4,사랑하는/소중한
+1402,objective,61,L4,
+1403,moreover,61,L4,
+1404,onto,61,L4,~위로
+1405,historical,61,L4,역사적인
+1406,oppose,61,L4,
+1407,branch,61,L4,
+1408,vehicle,61,L4,차량
+1409,scientist,60,L4,
+1410,route,60,L4,경로
+1411,bind,60,L4,
+1412,belong,60,L4,
+1413,taste,60,L4,맛/맛보다
+1414,tonight,60,L4,오늘 밤
+1415,fashion,60,L4,패션
+1416,danger,60,L4,위험
+1417,bomb,60,L4,폭탄
+1418,army,60,L4,군대
+1419,dangerous,60,L4,위험한
+1420,decrease,60,L4,
+1421,hurt,60,L4,다치게 하다/아프다
+1422,council,60,L4,위원회
+1423,editor,59,L4,편집자
+1424,normally,59,L4,
+1425,sight,59,L4,
+1426,generate,59,L4,
+1427,gift,59,L4,선물
+1428,delivery,59,L4,배달
+1429,deny,59,L4,
+1430,guest,59,L4,
+1431,anybody,59,L4,
+1432,bedroom,59,L4,
+1433,quote,59,L4,
+1434,climb,59,L4,
+1435,basically,59,L4,기본적으로
+1436,violence,59,L4,폭력
+1437,minister,59,L4,장관/목사
+1438,mainly,59,L4,주로
+1439,mouth,59,L4,입
+1440,noise,59,L4,
+1441,manner,59,L4,
+1442,gun,58,L4,총
+1443,square,58,L4,정사각형
+1444,occasion,58,L4,
+1445,familiar,58,L4,익숙한
+1446,ignore,58,L4,
+1447,destroy,58,L4,
+1448,affair,58,L4,
+1449,civil,58,L4,시민의
+1450,locate,58,L4,
+1451,citizen,58,L4,
+1452,temperature,58,L4,온도/체온
+1453,gold,58,L4,금
+1454,domestic,57,L4,국내의/가정의
+1455,load,57,L4,
+1456,belief,57,L4,
+1457,troop,57,L4,
+1458,technical,57,L4,기술적인
+1459,remind,57,L4,
+1460,arrangement,57,L4,
+1461,skin,57,L4,피부
+1462,prison,57,L4,감옥
+1463,switch,57,L4,스위치/바꾸다
+1464,acquire,57,L4,
+1465,corporate,57,L4,기업의
+1466,fairly,57,L4,
+1467,wood,57,L4,나무/목재
+1468,participate,57,L4,
+1469,tough,57,L4,힘든/질긴
+1470,tear,57,L4,
+1471,representative,57,L4,
+1472,capacity,57,L4,용량/능력
+1473,border,56,L4,국경/경계
+1474,shake,56,L4,
+1475,assessment,56,L4,
+1476,shoe,56,L4,
+1477,ought,56,L4,
+1478,ad,56,L4,광고
+1479,fee,56,L4,
+1480,hall,56,L4,복도/회관
+1481,regulation,56,L4,
+1482,escape,56,L4,탈출하다
+1483,studio,56,L4,스튜디오
+1484,proper,56,L4,적절한
+1485,relax,56,L4,
+1486,tourist,56,L4,
+1487,component,56,L4,
+1488,afford,56,L4,
+1489,lawyer,56,L4,변호사
+1490,suspect,56,L4,
+1491,cup,56,L4,컵
+1492,description,56,L4,설명/묘사
+1493,confidence,55,L4,자신감
+1494,industrial,55,L4,산업의
+1495,complain,55,L4,
+1496,perspective,55,L4,
+1497,error,55,L4,
+1498,arrest,55,L4,
+1499,assess,55,L4,
+1500,register,55,L4,
+1501,asset,55,L4,
+1502,signal,55,L4,신호
+1503,finger,55,L4,
+1504,relevant,55,L4,관련 있는
+1505,explore,55,L4,
+1506,leadership,55,L4,리더십/지도력
+1507,commitment,54,L4,
+1508,wake,54,L4,깨다/깨우다
+1509,necessarily,54,L4,
+1510,bright,54,L4,밝은
+1511,frame,54,L4,
+1512,slowly,54,L4,천천히
+1513,bond,54,L4,유대/채권
+1514,hire,54,L4,
+1515,hole,54,L4,구멍
+1516,tie,54,L4,
+1517,internal,54,L4,내부의
+1518,chain,54,L4,사슬/체인
+1519,literature,54,L4,문학
+1520,victim,54,L4,
+1521,threaten,53,L4,
+1522,division,53,L4,나눗셈/부서
+1523,secure,53,L4,안전한/확보하다
+1524,amaze,53,L4,
+1525,device,53,L4,기기
+1526,birth,53,L4,출생
+1527,forest,53,L4,숲
+1528,label,53,L4,
+1529,root,53,L4,
+1530,factory,53,L4,
+1531,expense,53,L4,
+1532,channel,53,L4,채널
+1533,investigate,53,L4,
+1534,recommendation,53,L4,
+1535,rank,53,L4,
+1536,typical,53,L4,
+1537,west,53,L4,서쪽
+1538,friendly,53,L4,친절한/다정한
+1539,resident,53,L4,
+1540,provision,53,L4,
+1541,concentrate,53,L4,
+1542,plenty,53,L4,충분한 양
+1543,export,53,L4,
+1544,entirely,53,L4,완전히
+1545,strongly,53,L4,
+1546,bridge,53,L4,다리
+1547,consist,52,L4,
+1548,graduate,52,L4,
+1549,brand,52,L4,상표
+1550,moral,52,L4,
+1551,insist,52,L4,
+1552,combination,52,L4,조합
+1553,abuse,52,L4,학대/남용
+1554,ice,52,L4,얼음
+1555,principal,52,L4,
+1556,master,52,L4,주인/숙달하다
+1557,definitely,52,L4,분명히
+1558,session,52,L4,회기/시간
+1559,grade,52,L4,등급/학년
+1560,nevertheless,52,L4,
+1561,predict,52,L4,
+1562,previously,52,L4,이전에
+1563,protection,52,L4,보호
+1564,largely,52,L4,대체로
+1565,wed,52,L4,
+1566,rent,52,L4,
+1567,shot,52,L4,쏘았다(shoot 과거)/한 방
+1568,appearance,52,L4,외모/등장
+1569,reasonable,52,L4,
+1570,guarantee,52,L4,
+1571,till,52,L4,~까지
+1572,theme,51,L4,주제
+1573,judgment,51,L4,
+1574,odd,51,L4,
+1575,approve,51,L4,
+1576,loan,51,L4,대출
+1577,definition,51,L4,
+1578,elect,51,L4,
+1579,atmosphere,51,L4,
+1580,farmer,51,L4,
+1581,comparison,51,L4,
+1582,characteristic,51,L4,
+1583,license,51,L4,
+1584,rely,51,L4,
+1585,narrow,51,L4,
+1586,succeed,51,L4,
+1587,identity,51,L4,정체성
+1588,desk,51,L4,
+1589,permit,51,L4,
+1590,seriously,51,L4,진지하게
+1591,wild,51,L4,야생의
+1592,empty,50,L4,빈
+1593,commission,50,L4,위원회/수수료
+1594,unique,50,L4,독특한
+1595,association,50,L4,협회
+1596,instrument,50,L4,
+1597,investor,50,L4,
+1598,practical,50,L4,
+1599,tea,50,L4,차
+1600,lovely,50,L4,사랑스러운/멋진
+1601,soft,50,L4,부드러운
+1602,row,50,L4,줄/노 젓다
+1603,youth,50,L4,젊음/청소년
+1604,lock,50,L4,
+1605,fuel,50,L4,연료
+1606,expectation,50,L4,
+1607,employment,50,L4,
+1608,celebrate,50,L4,
+1609,sexual,50,L4,성적인
+1610,shoulder,50,L4,
+1611,breath,50,L4,
+1612,increasingly,50,L4,
+1613,import,50,L4,
+1614,bottle,50,L4,
+1615,ourselves,49,L4,우리 자신
+1616,sheet,49,L4,
+1617,engine,49,L4,엔진
+1618,cast,49,L4,출연진/던지다
+1619,notion,49,L4,
+1620,conservative,49,L4,보수적인
+1621,journey,49,L4,여행/여정
+1622,opposition,49,L4,
+1623,relief,49,L4,
+1624,debt,49,L4,빚
+1625,honor,49,L4,영예/존경하다
+1626,outcome,49,L4,
+1627,blame,49,학습범위 밖,탓하다
+1628,explanation,49,학습범위 밖,
+1629,arise,49,학습범위 밖,
+1630,musical,49,학습범위 밖,
+1631,recover,49,학습범위 밖,
+1632,dad,49,학습범위 밖,아빠
+1633,stretch,49,학습범위 밖,
+1634,declare,49,학습범위 밖,
+1635,retire,48,학습범위 밖,
+1636,tiny,48,학습범위 밖,아주 작은
+1637,careful,48,학습범위 밖,조심스러운
+1638,suitable,48,학습범위 밖,
+1639,native,48,학습범위 밖,토박이의/원주민
+1640,fruit,48,학습범위 밖,
+1641,analyze,48,학습범위 밖,
+1642,witness,48,학습범위 밖,
+1643,mail,48,학습범위 밖,우편/메일
+1644,terrible,48,학습범위 밖,끔찍한
+1645,researcher,48,학습범위 밖,
+1646,ordinary,48,학습범위 밖,
+1647,selection,48,학습범위 밖,선택/선정
+1648,anywhere,48,학습범위 밖,어디든/어디에도
+1649,mental,48,학습범위 밖,정신의
+1650,participant,48,학습범위 밖,
+1651,vision,47,학습범위 밖,시력/비전
+1652,personality,47,학습범위 밖,
+1653,specifically,47,학습범위 밖,구체적으로
+1654,fat,47,학습범위 밖,뚱뚱한/지방
+1655,entry,47,학습범위 밖,입장/항목
+1656,fellow,47,학습범위 밖,동료/친구
+1657,chemical,47,학습범위 밖,
+1658,capture,47,학습범위 밖,
+1659,tip,47,학습범위 밖,
+1660,discount,47,학습범위 밖,
+1661,peak,47,학습범위 밖,
+1662,chairman,47,학습범위 밖,의장
+1663,proportion,47,학습범위 밖,
+1664,ear,47,학습범위 밖,
+1665,disappear,47,학습범위 밖,
+1666,shout,47,학습범위 밖,
+1667,yard,47,학습범위 밖,
+1668,constant,47,학습범위 밖,
+1669,significantly,47,학습범위 밖,
+1670,hill,46,학습범위 밖,언덕
+1671,considerable,46,학습범위 밖,
+1672,instruction,46,학습범위 밖,
+1673,intelligence,46,학습범위 밖,지능/정보
+1674,ideal,46,학습범위 밖,
+1675,folk,46,학습범위 밖,
+1676,surely,46,학습범위 밖,
+1677,guard,46,학습범위 밖,경비원/지키다
+1678,cat,46,학습범위 밖,고양이
+1679,somewhat,46,학습범위 밖,
+1680,kiss,46,학습범위 밖,
+1681,presentation,46,학습범위 밖,
+1682,joint,46,학습범위 밖,관절/공동의
+1683,compete,46,학습범위 밖,
+1684,poll,46,학습범위 밖,
+1685,weak,46,학습범위 밖,약한
+1686,faith,46,학습범위 밖,믿음
+1687,reduction,46,학습범위 밖,
+1688,reserve,46,학습범위 밖,예약하다/비축
+1689,complaint,46,학습범위 밖,
+1690,bore,46,학습범위 밖,
+1691,mission,46,학습범위 밖,임무
+1692,somehow,46,학습범위 밖,
+1693,tone,46,학습범위 밖,
+1694,neighborhood,46,학습범위 밖,
+1695,passenger,46,학습범위 밖,
+1696,justice,46,학습범위 밖,정의
+1697,phase,46,학습범위 밖,단계
+1698,thin,46,학습범위 밖,
+1699,rush,45,학습범위 밖,
+1700,formal,45,학습범위 밖,
+1701,religion,45,학습범위 밖,종교
+1702,employer,45,학습범위 밖,
+1703,reject,45,학습범위 밖,
+1704,latter,45,학습범위 밖,
+1705,plate,45,학습범위 밖,
+1706,ban,45,학습범위 밖,
+1707,steal,45,학습범위 밖,
+1708,protest,45,학습범위 밖,
+1709,index,45,학습범위 밖,
+1710,sad,45,학습범위 밖,슬픈
+1711,frequently,45,학습범위 밖,
+1712,circle,45,학습범위 밖,
+1713,helpful,45,학습범위 밖,
+1714,command,45,학습범위 밖,명령(하다)
+1715,attractive,45,학습범위 밖,
+1716,sick,45,학습범위 밖,아픈
+1717,impression,45,학습범위 밖,
+1718,unable,45,학습범위 밖,~할 수 없는
+1719,joke,45,학습범위 밖,농담
+1720,sky,45,학습범위 밖,하늘
+1721,column,45,학습범위 밖,
+1722,electronic,45,학습범위 밖,
+1723,impose,45,학습범위 밖,
+1724,criminal,45,학습범위 밖,범죄자/범죄의
+1725,besides,44,학습범위 밖,게다가/~외에
+1726,properly,44,학습범위 밖,제대로
+1727,ancient,44,학습범위 밖,고대의
+1728,coast,44,학습범위 밖,해안
+1729,ill,44,학습범위 밖,아픈
+1730,kick,44,학습범위 밖,차다
+1731,closely,44,학습범위 밖,
+1732,multiple,44,학습범위 밖,여러 개의
+1733,yield,44,학습범위 밖,
+1734,via,44,학습범위 밖,~을 통해
+1735,legislation,44,학습범위 밖,
+1736,county,44,학습범위 밖,군/카운티
+1737,unlike,44,학습범위 밖,
+1738,mobile,44,학습범위 밖,이동식의/휴대폰
+1739,assistant,44,학습범위 밖,조수/보조
+1740,implement,44,학습범위 밖,
+1741,chart,44,학습범위 밖,
+1742,attach,44,학습범위 밖,
+1743,hell,44,학습범위 밖,지옥
+1744,everywhere,44,학습범위 밖,어디에나
+1745,advise,44,학습범위 밖,
+1746,household,44,학습범위 밖,
+1747,acknowledge,44,학습범위 밖,
+1748,reward,43,학습범위 밖,
+1749,east,43,학습범위 밖,동쪽
+1750,hat,43,학습범위 밖,
+1751,academic,43,학습범위 밖,
+1752,voter,43,학습범위 밖,
+1753,meanwhile,43,학습범위 밖,
+1754,furthermore,43,학습범위 밖,
+1755,accuse,43,학습범위 밖,
+1756,scientific,43,학습범위 밖,과학적인
+1757,wage,43,학습범위 밖,
+1758,absence,43,학습범위 밖,
+1759,construct,43,학습범위 밖,
+1760,remark,43,학습범위 밖,
+1761,medicine,43,학습범위 밖,약/의학
+1762,professor,43,학습범위 밖,교수
+1763,rare,43,학습범위 밖,드문
+1764,intention,43,학습범위 밖,
+1765,dozen,43,학습범위 밖,
+1766,settlement,43,학습범위 밖,
+1767,gap,43,학습범위 밖,
+1768,widely,43,학습범위 밖,
+1769,minimum,43,학습범위 밖,최소
+1770,northern,43,학습범위 밖,북쪽의
+1771,estate,43,학습범위 밖,부동산/재산
+1772,equally,43,학습범위 밖,
+1773,expose,43,학습범위 밖,
+1774,alive,43,학습범위 밖,살아 있는
+1775,shut,42,학습범위 밖,닫다
+1776,victory,42,학습범위 밖,승리
+1777,resolve,42,학습범위 밖,
+1778,critic,42,학습범위 밖,
+1779,variable,42,학습범위 밖,
+1780,enormous,42,학습범위 밖,
+1781,sweet,42,학습범위 밖,달콤한
+1782,permanent,42,학습범위 밖,
+1783,emotion,42,학습범위 밖,
+1784,pursue,42,학습범위 밖,
+1785,tall,42,학습범위 밖,
+1786,urge,42,학습범위 밖,
+1787,enemy,42,학습범위 밖,적
+1788,appoint,42,학습범위 밖,
+1789,milk,42,학습범위 밖,우유
+1790,talent,42,학습범위 밖,재능
+1791,smell,42,학습범위 밖,
+1792,prior,42,학습범위 밖,이전의
+1793,priority,42,학습범위 밖,
+1794,online,42,학습범위 밖,온라인의
+1795,phrase,42,학습범위 밖,
+1796,pilot,42,학습범위 밖,
+1797,stable,42,학습범위 밖,
+1798,merely,42,학습범위 밖,
+1799,resolution,42,학습범위 밖,
+1800,communicate,42,학습범위 밖,
+1801,injury,41,학습범위 밖,부상
+1802,vast,41,학습범위 밖,
+1803,exhibition,41,학습범위 밖,
+1804,producer,41,학습범위 밖,
+1805,regional,41,학습범위 밖,지역의
+1806,immediate,41,학습범위 밖,
+1807,incident,41,학습범위 밖,
+1808,childhood,41,학습범위 밖,
+1809,draft,41,학습범위 밖,초안
+1810,slip,41,학습범위 밖,
+1811,accompany,41,학습범위 밖,
+1812,politician,41,학습범위 밖,
+1813,angry,41,학습범위 밖,화난
+1814,knock,41,학습범위 밖,
+1815,seed,41,학습범위 밖,
+1816,salary,41,학습범위 밖,
+1817,illustrate,41,학습범위 밖,
+1818,imply,41,학습범위 밖,
+1819,breakfast,41,학습범위 밖,아침식사
+1820,temporary,41,학습범위 밖,
+1821,liberal,41,학습범위 밖,자유로운/진보적인
+1822,lake,41,학습범위 밖,호수
+1823,qualify,41,학습범위 밖,
+1824,competitive,41,학습범위 밖,
+1825,truly,41,학습범위 밖,진정으로
+1826,hi,41,학습범위 밖,안녕
+1827,yellow,41,학습범위 밖,노란색(의)
+1828,habit,41,학습범위 밖,
+1829,disk,41,학습범위 밖,
+1830,core,41,학습범위 밖,핵심/중심부
+1831,emotional,41,학습범위 밖,감정적인
+1832,aircraft,40,학습범위 밖,항공기
+1833,self,40,학습범위 밖,자신
+1834,metal,40,학습범위 밖,금속
+1835,existence,40,학습범위 밖,
+1836,bone,40,학습범위 밖,
+1837,panel,40,학습범위 밖,
+1838,prime,40,학습범위 밖,주요한
+1839,appointment,40,학습범위 밖,
+1840,emphasize,40,학습범위 밖,
+1841,maximum,40,학습범위 밖,최대
+1842,effectively,40,학습범위 밖,
+1843,elsewhere,40,학습범위 밖,
+1844,bother,40,학습범위 밖,
+1845,initiative,40,학습범위 밖,
+1846,sharp,40,학습범위 밖,
+1847,diet,40,학습범위 밖,
+1848,motion,40,학습범위 밖,
+1849,gray,40,학습범위 밖,
+1850,plastic,40,학습범위 밖,
+1851,complicate,40,학습범위 밖,
+1852,discipline,40,학습범위 밖,
+1853,disappoint,40,학습범위 밖,
+1854,boss,40,학습범위 밖,상사/사장
+1855,assumption,40,학습범위 밖,
+1856,freeze,40,학습범위 밖,
+1857,extreme,40,학습범위 밖,극단적인
+1858,passage,40,학습범위 밖,
+1859,reputation,40,학습범위 밖,
+1860,forth,40,학습범위 밖,
+1861,negotiation,40,학습범위 밖,
+1862,mechanism,39,학습범위 밖,
+1863,coat,39,학습범위 밖,
+1864,democracy,39,학습범위 밖,
+1865,pocket,39,학습범위 밖,
+1866,lucky,39,학습범위 밖,운이 좋은
+1867,crash,39,학습범위 밖,
+1868,observation,39,학습범위 밖,
+1869,meat,39,학습범위 밖,고기
+1870,concentration,39,학습범위 밖,
+1871,implication,39,학습범위 밖,
+1872,deserve,39,학습범위 밖,~할 자격이 있다
+1873,unusual,39,학습범위 밖,
+1874,defend,39,학습범위 밖,
+1875,classic,39,학습범위 밖,고전적인/명작
+1876,king,39,학습범위 밖,왕
+1877,interaction,39,학습범위 밖,
+1878,repair,39,학습범위 밖,
+1879,collapse,39,학습범위 밖,
+1880,borrow,39,학습범위 밖,
+1881,fundamental,39,학습범위 밖,
+1882,dish,39,학습범위 밖,
+1883,abroad,39,학습범위 밖,
+1884,soul,39,학습범위 밖,영혼
+1885,capable,39,학습범위 밖,능력 있는
+1886,defeat,39,학습범위 밖,
+1887,presidential,39,학습범위 밖,
+1888,perfectly,39,학습범위 밖,완벽하게
+1889,enhance,39,학습범위 밖,
+1890,proud,39,학습범위 밖,자랑스러운
+1891,emergency,39,학습범위 밖,비상(사태)
+1892,educational,39,학습범위 밖,교육의
+1893,distinguish,39,학습범위 밖,
+1894,substantial,39,학습범위 밖,
+1895,nearby,38,학습범위 밖,
+1896,manufacturer,38,학습범위 밖,
+1897,slide,38,학습범위 밖,
+1898,valuable,38,학습범위 밖,
+1899,personally,38,학습범위 밖,
+1900,breast,38,학습범위 밖,
+1901,cope,38,학습범위 밖,
+1902,approximately,38,학습범위 밖,대략
+1903,accommodation,38,학습범위 밖,
+1904,highlight,38,학습범위 밖,
+1905,reporter,38,학습범위 밖,
+1906,climate,38,학습범위 밖,기후
+1907,shirt,38,학습범위 밖,셔츠
+1908,exception,38,학습범위 밖,
+1909,corporation,38,학습범위 밖,기업
+1910,chip,38,학습범위 밖,
+1911,winner,38,학습범위 밖,우승자
+1912,encounter,38,학습범위 밖,
+1913,brown,38,학습범위 밖,갈색(의)
+1914,breathe,38,학습범위 밖,
+1915,excuse,38,학습범위 밖,
+1916,partly,38,학습범위 밖,
+1917,tennis,38,학습범위 밖,
+1918,urban,38,학습범위 밖,도시의
+1919,confuse,38,학습범위 밖,
+1920,southern,38,학습범위 밖,남쪽의
+1921,output,38,학습범위 밖,
+1922,beauty,38,학습범위 밖,아름다움
+1923,massive,38,학습범위 밖,거대한
+1924,install,38,학습범위 밖,
+1925,calculate,38,학습범위 밖,
+1926,mouse,38,학습범위 밖,
+1927,mathematics,38,학습범위 밖,
+1928,upper,38,학습범위 밖,위쪽의
+1929,creation,38,학습범위 밖,
+1930,occupy,38,학습범위 밖,
+1931,outline,38,학습범위 밖,
+1932,sufficient,38,학습범위 밖,
+1933,update,38,학습범위 밖,업데이트(하다)
+1934,luck,38,학습범위 밖,행운
+1935,preserve,38,학습범위 밖,
+1936,split,38,학습범위 밖,나누다/갈라지다
+1937,swing,38,학습범위 밖,
+1938,illness,38,학습범위 밖,
+1939,journalist,38,학습범위 밖,
+1940,sudden,38,학습범위 밖,
+1941,advertisement,38,학습범위 밖,
+1942,consistent,38,학습범위 밖,
+1943,originally,37,학습범위 밖,원래
+1944,aside,37,학습범위 밖,옆으로
+1945,comfort,37,학습범위 밖,
+1946,secondly,37,학습범위 밖,
+1947,severe,37,학습범위 밖,
+1948,gene,37,학습범위 밖,
+1949,prospect,37,학습범위 밖,
+1950,snow,37,학습범위 밖,눈
+1951,plot,37,학습범위 밖,
+1952,neck,37,학습범위 밖,목
+1953,criteria,37,학습범위 밖,
+1954,primarily,37,학습범위 밖,
+1955,integrate,37,학습범위 밖,
+1956,criticism,37,학습범위 밖,
+1957,convention,37,학습범위 밖,
+1958,bet,37,학습범위 밖,내기하다
+1959,retain,37,학습범위 밖,
+1960,sequence,37,학습범위 밖,
+1961,plain,37,학습범위 밖,
+1962,volunteer,37,학습범위 밖,
+1963,rural,37,학습범위 밖,
+1964,calm,37,학습범위 밖,
+1965,abandon,37,학습범위 밖,
+1966,examination,37,학습범위 밖,
+1967,silence,37,학습범위 밖,
+1968,rapidly,37,학습범위 밖,
+1969,efficient,37,학습범위 밖,
+1970,revolution,36,학습범위 밖,
+1971,delight,36,학습범위 밖,
+1972,spell,36,학습범위 밖,
+1973,premise,36,학습범위 밖,
+1974,lean,36,학습범위 밖,
+1975,dramatic,36,학습범위 밖,
+1976,differ,36,학습범위 밖,
+1977,grateful,36,학습범위 밖,
+1978,protein,36,학습범위 밖,
+1979,bike,36,학습범위 밖,
+1980,distribute,36,학습범위 밖,
+1981,intellectual,36,학습범위 밖,
+1982,derive,36,학습범위 밖,
+1983,crucial,36,학습범위 밖,
+1984,unemployment,36,학습범위 밖,
+1985,wheel,36,학습범위 밖,
+1986,crop,36,학습범위 밖,
+1987,minority,36,학습범위 밖,
+1988,origin,36,학습범위 밖,
+1989,interpretation,36,학습범위 밖,
+1990,gentleman,36,학습범위 밖,
+1991,drama,36,학습범위 밖,드라마/연극
+1992,landscape,36,학습범위 밖,
+1993,educate,36,학습범위 밖,
+1994,toy,36,학습범위 밖,
+1995,fault,36,학습범위 밖,잘못/결함
+1996,exhibit,36,학습범위 밖,
+1997,minor,36,학습범위 밖,작은/미성년자
+1998,hunt,36,학습범위 밖,
+1999,storm,36,학습범위 밖,폭풍
+2000,thick,36,학습범위 밖,
+2001,achievement,36,학습범위 밖,
+2002,negotiate,36,학습범위 밖,
+2003,dominate,36,학습범위 밖,
+2004,supplier,36,학습범위 밖,
+2005,prize,36,학습범위 밖,
+2006,typically,36,학습범위 밖,전형적으로
+2007,peer,36,학습범위 밖,
+2008,pension,36,학습범위 밖,
+2009,wing,36,학습범위 밖,날개
+2010,acquisition,36,학습범위 밖,
+2011,laughter,36,학습범위 밖,
+2012,deeply,36,학습범위 밖,
+2013,recognition,35,학습범위 밖,
+2014,electricity,35,학습범위 밖,
+2015,assistance,35,학습범위 밖,도움
+2016,roof,35,학습범위 밖,
+2017,retirement,35,학습범위 밖,
+2018,respectively,35,학습범위 밖,
+2019,variation,35,학습범위 밖,
+2020,ultimately,35,학습범위 밖,
+2021,proof,35,학습범위 밖,증거
+2022,soil,35,학습범위 밖,
+2023,smart,35,학습범위 밖,똑똑한
+2024,layer,35,학습범위 밖,
+2025,upset,35,학습범위 밖,속상한
+2026,tooth,35,학습범위 밖,
+2027,representation,35,학습범위 밖,
+2028,preparation,35,학습범위 밖,
+2029,dispute,35,학습범위 밖,
+2030,agenda,35,학습범위 밖,
+2031,emphasis,35,학습범위 밖,
+2032,edition,35,학습범위 밖,판
+2033,silver,35,학습범위 밖,은/은색
+2034,entertainment,35,학습범위 밖,오락
+2035,honest,35,학습범위 밖,정직한
+2036,undertake,35,학습범위 밖,
+2037,retail,35,학습범위 밖,
+2038,wire,35,학습범위 밖,
+2039,unlikely,35,학습범위 밖,
+2040,gay,35,학습범위 밖,동성애의
+2041,publication,35,학습범위 밖,
+2042,slight,35,학습범위 밖,
+2043,unknown,35,학습범위 밖,
+2044,framework,35,학습범위 밖,
+2045,zone,35,학습범위 밖,구역
+2046,restrict,35,학습범위 밖,
+2047,trace,35,학습범위 밖,
+2048,inch,35,학습범위 밖,
+2049,equivalent,35,학습범위 밖,
+2050,solid,35,학습범위 밖,단단한/고체
+2051,enterprise,35,학습범위 밖,
+2052,elderly,35,학습범위 밖,
+2053,owe,35,학습범위 밖,
+2054,governor,35,학습범위 밖,주지사
+2055,uniform,35,학습범위 밖,
+2056,port,34,학습범위 밖,항구
+2057,pitch,34,학습범위 밖,
+2058,arrival,34,학습범위 밖,
+2059,contemporary,34,학습범위 밖,
+2060,gate,34,학습범위 밖,
+2061,ease,34,학습범위 밖,
+2062,beer,34,학습범위 밖,맥주
+2063,specialist,34,학습범위 밖,
+2064,assure,34,학습범위 밖,
+2065,profile,34,학습범위 밖,프로필
+2066,mood,34,학습범위 밖,
+2067,episode,34,학습범위 밖,에피소드
+2068,crack,34,학습범위 밖,
+2069,numerous,34,학습범위 밖,수많은
+2070,submit,34,학습범위 밖,
+2071,symptom,34,학습범위 밖,
+2072,virtually,34,학습범위 밖,
+2073,era,34,학습범위 밖,시대
+2074,coverage,34,학습범위 밖,보도/적용 범위
+2075,tension,34,학습범위 밖,
+2076,cable,34,학습범위 밖,
+2077,sensitive,34,학습범위 밖,
+2078,nervous,34,학습범위 밖,
+2079,input,34,학습범위 밖,
+2080,isolate,34,학습범위 밖,
+2081,prisoner,34,학습범위 밖,
+2082,eliminate,34,학습범위 밖,
+2083,tight,34,학습범위 밖,
+2084,wet,34,학습범위 밖,
+2085,secondary,34,학습범위 밖,
+2086,welfare,34,학습범위 밖,
+2087,recruit,34,학습범위 밖,
+2088,exclude,34,학습범위 밖,
+2089,string,33,학습범위 밖,
+2090,cloud,33,학습범위 밖,
+2091,persuade,33,학습범위 밖,
+2092,inspire,33,학습범위 밖,
+2093,grand,33,학습범위 밖,웅장한
+2094,hence,33,학습범위 밖,
+2095,crew,33,학습범위 밖,승무원/팀
+2096,phenomenon,33,학습범위 밖,
+2097,pupil,33,학습범위 밖,
+2098,false,33,학습범위 밖,거짓의
+2099,assist,33,학습범위 밖,
+2100,restore,33,학습범위 밖,
+2101,formula,33,학습범위 밖,
+2102,alter,33,학습범위 밖,
+2103,perceive,33,학습범위 밖,
+2104,routine,33,학습범위 밖,
+2105,sink,33,학습범위 밖,
+2106,stare,33,학습범위 밖,
+2107,anymore,33,학습범위 밖,더 이상
+2108,hero,33,학습범위 밖,영웅
+2109,supporter,33,학습범위 밖,
+2110,convert,33,학습범위 밖,
+2111,steady,33,학습범위 밖,
+2112,meter,33,학습범위 밖,
+2113,truck,33,학습범위 밖,트럭
+2114,nose,33,학습범위 밖,
+2115,beside,33,학습범위 밖,
+2116,sail,33,학습범위 밖,
+2117,disaster,33,학습범위 밖,
+2118,pace,33,학습범위 밖,
+2119,heavily,33,학습범위 밖,
+2120,devote,33,학습범위 밖,
+2121,terrorist,33,학습범위 밖,
+2122,justify,33,학습범위 밖,
+2123,vital,33,학습범위 밖,
+2124,fascinate,33,학습범위 밖,
+2125,external,33,학습범위 밖,
+2126,spare,33,학습범위 밖,
+2127,whenever,33,학습범위 밖,~할 때마다
+2128,depression,33,학습범위 밖,
+2129,guilty,33,학습범위 밖,유죄의/죄책감 드는
+2130,underlie,33,학습범위 밖,
+2131,mom,33,학습범위 밖,엄마
+2132,distinction,33,학습범위 밖,
+2133,satisfaction,33,학습범위 밖,
+2134,incorporate,33,학습범위 밖,
+2135,pour,33,학습범위 밖,
+2136,sweep,33,학습범위 밖,
+2137,obligation,33,학습범위 밖,
+2138,sir,33,학습범위 밖,선생님/님
+2139,evaluate,32,학습범위 밖,
+2140,anger,32,학습범위 밖,
+2141,pub,32,학습범위 밖,
+2142,perception,32,학습범위 밖,
+2143,naturally,32,학습범위 밖,
+2144,currency,32,학습범위 밖,
+2145,database,32,학습범위 밖,
+2146,initially,32,학습범위 밖,
+2147,territory,32,학습범위 밖,영토
+2148,stream,32,학습범위 밖,시내/스트림
+2149,rarely,32,학습범위 밖,
+2150,height,32,학습범위 밖,
+2151,apparent,32,학습범위 밖,
+2152,western,32,학습범위 밖,서쪽의
+2153,expansion,32,학습범위 밖,
+2154,constantly,32,학습범위 밖,
+2155,muscle,32,학습범위 밖,
+2156,scare,32,학습범위 밖,
+2157,badly,32,학습범위 밖,
+2158,everyday,32,학습범위 밖,
+2159,boundary,32,학습범위 밖,
+2160,ratio,32,학습범위 밖,
+2161,essay,32,학습범위 밖,
+2162,scream,32,학습범위 밖,
+2163,withdraw,32,학습범위 밖,
+2164,pollution,32,학습범위 밖,
+2165,disorder,32,학습범위 밖,
+2166,furniture,32,학습범위 밖,
+2167,symbol,32,학습범위 밖,
+2168,apartment,32,학습범위 밖,아파트
+2169,demonstration,32,학습범위 밖,
+2170,analyst,32,학습범위 밖,
+2171,platform,32,학습범위 밖,승강장/플랫폼
+2172,steel,32,학습범위 밖,강철
+2173,cake,32,학습범위 밖,
+2174,transform,32,학습범위 밖,
+2175,wound,31,학습범위 밖,
+2176,restriction,31,학습범위 밖,
+2177,foundation,31,학습범위 밖,기초/재단
+2178,designer,31,학습범위 밖,
+2179,strain,31,학습범위 밖,
+2180,innovation,31,학습범위 밖,
+2181,album,31,학습범위 밖,앨범
+2182,singer,31,학습범위 밖,
+2183,trail,31,학습범위 밖,
+2184,trap,31,학습범위 밖,
+2185,loose,31,학습범위 밖,
+2186,extension,31,학습범위 밖,
+2187,wealth,31,학습범위 밖,
+2188,gradually,31,학습범위 밖,
+2189,tank,31,학습범위 밖,
+2190,evil,31,학습범위 밖,사악한/악
+2191,remarkable,31,학습범위 밖,
+2192,tune,31,학습범위 밖,
+2193,grass,31,학습범위 밖,
+2194,invitation,31,학습범위 밖,
+2195,transition,31,학습범위 밖,
+2196,frighten,31,학습범위 밖,
+2197,bid,31,학습범위 밖,
+2198,breed,31,학습범위 밖,
+2199,extraordinary,31,학습범위 밖,
+2200,brilliant,31,학습범위 밖,
+2201,adviser,31,학습범위 밖,
+2202,stem,31,학습범위 밖,
+2203,reverse,31,학습범위 밖,
+2204,mode,31,학습범위 밖,방식/모드
+2205,mirror,31,학습범위 밖,
+2206,awful,31,학습범위 밖,
+2207,pose,31,학습범위 밖,
+2208,adjust,31,학습범위 밖,
+2209,creative,31,학습범위 밖,창의적인
+2210,nowadays,31,학습범위 밖,
+2211,poem,31,학습범위 밖,
+2212,agricultural,31,학습범위 밖,
+2213,competitor,31,학습범위 밖,
+2214,alcohol,31,학습범위 밖,술/알코올
+2215,festival,31,학습범위 밖,축제
+2216,vegetable,31,학습범위 밖,
+2217,van,31,학습범위 밖,승합차
+2218,confident,31,학습범위 밖,
+2219,planet,31,학습범위 밖,행성
+2220,curve,31,학습범위 밖,
+2221,knee,31,학습범위 밖,
+2222,overcome,31,학습범위 밖,
+2223,web,31,학습범위 밖,거미줄/웹
+2224,depth,31,학습범위 밖,
+2225,entrance,31,학습범위 밖,
+2226,log,31,학습범위 밖,
+2227,giant,31,학습범위 밖,거인/거대한
+2228,god,31,학습범위 밖,신
+2229,portion,31,학습범위 밖,
+2230,substance,31,학습범위 밖,
+2231,extensive,31,학습범위 밖,
+2232,interpret,30,학습범위 밖,
+2233,independence,30,학습범위 밖,
+2234,sugar,30,학습범위 밖,설탕
+2235,inner,30,학습범위 밖,
+2236,harm,30,학습범위 밖,
+2237,consult,30,학습범위 밖,
+2238,pink,30,학습범위 밖,
+2239,shadow,30,학습범위 밖,
+2240,strip,30,학습범위 밖,
+2241,smooth,30,학습범위 밖,
+2242,intervention,30,학습범위 밖,
+2243,impress,30,학습범위 밖,
+2244,exam,30,학습범위 밖,
+2245,vice,30,학습범위 밖,부(副)~/악덕
+2246,radical,30,학습범위 밖,
+2247,similarly,30,학습범위 밖,
+2248,behave,30,학습범위 밖,
+2249,loud,30,학습범위 밖,
+2250,dimension,30,학습범위 밖,
+2251,subsequent,30,학습범위 밖,
+2252,infection,30,학습범위 밖,
+2253,jacket,30,학습범위 밖,
+2254,efficiency,30,학습범위 밖,
+2255,dirty,30,학습범위 밖,
+2256,statistic,30,학습범위 밖,
+2257,regularly,30,학습범위 밖,
+2258,resort,30,학습범위 밖,
+2259,iron,30,학습범위 밖,철/다리미
+2260,broadcast,30,학습범위 밖,
+2261,membership,30,학습범위 밖,
+2262,bread,30,학습범위 밖,
+2263,blind,30,학습범위 밖,
+2264,pure,30,학습범위 밖,순수한
+2265,bloody,30,학습범위 밖,
+2266,ally,30,학습범위 밖,
+2267,quantity,30,학습범위 밖,
+2268,bend,30,학습범위 밖,
+2269,mature,30,학습범위 밖,
+2270,briefly,30,학습범위 밖,
+2271,alarm,30,학습범위 밖,
+2272,disturb,30,학습범위 밖,
+2273,sustain,30,학습범위 밖,
+2274,flood,30,학습범위 밖,
+2275,poverty,30,학습범위 밖,
+2276,crazy,30,학습범위 밖,미친/정신 나간
+2277,cite,30,학습범위 밖,
+2278,newly,30,학습범위 밖,
+2279,parallel,30,학습범위 밖,
+2280,gender,30,학습범위 밖,
+2281,sponsor,30,학습범위 밖,
+2282,boot,30,학습범위 밖,
+2283,accurate,30,학습범위 밖,
+2284,dealer,29,학습범위 밖,
+2285,button,29,학습범위 밖,
+2286,burden,29,학습범위 밖,
+2287,desert,29,학습범위 밖,
+2288,mate,29,학습범위 밖,
+2289,occasionally,29,학습범위 밖,
+2290,shareholder,29,학습범위 밖,
+2291,bowl,29,학습범위 밖,그릇
+2292,discovery,29,학습범위 밖,
+2293,resistance,29,학습범위 밖,
+2294,bath,29,학습범위 밖,
+2295,frequency,29,학습범위 밖,
+2296,criticize,29,학습범위 밖,
+2297,tap,29,학습범위 밖,
+2298,philosophy,29,학습범위 밖,
+2299,lip,29,학습범위 밖,
+2300,attribute,29,학습범위 밖,
+2301,apologize,29,학습범위 밖,
+2302,approval,29,학습범위 밖,
+2303,grab,29,학습범위 밖,
+2304,entitle,29,학습범위 밖,
+2305,lend,29,학습범위 밖,
+2306,involvement,29,학습범위 밖,
+2307,exposure,29,학습범위 밖,
+2308,conventional,29,학습범위 밖,
+2309,digital,29,학습범위 밖,디지털의
+2310,translate,29,학습범위 밖,
+2311,edit,29,학습범위 밖,
+2312,formation,29,학습범위 밖,
+2313,deposit,29,학습범위 밖,
+2314,pleasant,29,학습범위 밖,
+2315,overseas,29,학습범위 밖,
+2316,advocate,29,학습범위 밖,
+2317,establishment,29,학습범위 밖,
+2318,summary,29,학습범위 밖,
+2319,rough,29,학습범위 밖,
+2320,pen,29,학습범위 밖,
+2321,recovery,28,학습범위 밖,
+2322,seal,28,학습범위 밖,
+2323,tube,28,학습범위 밖,
+2324,tower,28,학습범위 밖,
+2325,characterize,28,학습범위 밖,
+2326,specify,28,학습범위 밖,
+2327,exact,28,학습범위 밖,
+2328,spin,28,학습범위 밖,
+2329,operator,28,학습범위 밖,
+2330,infant,28,학습범위 밖,
+2331,dig,28,학습범위 밖,
+2332,drag,28,학습범위 밖,
+2333,mount,28,학습범위 밖,
+2334,wrap,28,학습범위 밖,
+2335,anticipate,28,학습범위 밖,
+2336,dependent,28,학습범위 밖,
+2337,specialize,28,학습범위 밖,
+2338,angle,28,학습범위 밖,
+2339,chicken,28,학습범위 밖,닭/닭고기
+2340,anxiety,28,학습범위 밖,
+2341,virus,28,학습범위 밖,
+2342,precisely,28,학습범위 밖,
+2343,rival,28,학습범위 밖,
+2344,offense,28,학습범위 밖,
+2345,detect,28,학습범위 밖,
+2346,teenager,28,학습범위 밖,
+2347,admire,28,학습범위 밖,
+2348,moderate,28,학습범위 밖,
+2349,surgery,28,학습범위 밖,수술
+2350,musician,28,학습범위 밖,
+2351,significance,28,학습범위 밖,
+2352,shower,28,학습범위 밖,
+2353,illegal,28,학습범위 밖,불법의
+2354,charity,28,학습범위 밖,
+2355,universal,28,학습범위 밖,
+2356,cigarette,28,학습범위 밖,
+2357,constitute,28,학습범위 밖,
+2358,adequate,28,학습범위 밖,
+2359,consultant,28,학습범위 밖,
+2360,historian,28,학습범위 밖,
+2361,cousin,28,학습범위 밖,
+2362,visual,28,학습범위 밖,
+2363,stupid,28,학습범위 밖,어리석은
+2364,keen,28,학습범위 밖,
+2365,ethnic,28,학습범위 밖,
+2366,twin,28,학습범위 밖,
+2367,clinical,28,학습범위 밖,
+2368,eastern,28,학습범위 밖,동쪽의
+2369,forecast,28,학습범위 밖,
+2370,segment,28,학습범위 밖,
+2371,custom,28,학습범위 밖,
+2372,adapt,28,학습범위 밖,
+2373,sand,28,학습범위 밖,
+2374,cap,27,학습범위 밖,
+2375,prompt,27,학습범위 밖,
+2376,charm,27,학습범위 밖,
+2377,react,27,학습범위 밖,
+2378,lecture,27,학습범위 밖,
+2379,venture,27,학습범위 밖,
+2380,compound,27,학습범위 밖,
+2381,rescue,27,학습범위 밖,
+2382,mess,27,학습범위 밖,
+2383,preference,27,학습범위 밖,
+2384,comprehensive,27,학습범위 밖,
+2385,incentive,27,학습범위 밖,
+2386,league,27,학습범위 밖,리그
+2387,dialog,27,학습범위 밖,
+2388,cream,27,학습범위 밖,크림
+2389,rapid,27,학습범위 밖,
+2390,cancel,27,학습범위 밖,
+2391,regret,27,학습범위 밖,
+2392,dismiss,27,학습범위 밖,
+2393,margin,27,학습범위 밖,
+2394,beneath,27,학습범위 밖,
+2395,opponent,27,학습범위 밖,
+2396,resist,27,학습범위 밖,
+2397,capability,27,학습범위 밖,
+2398,absolute,27,학습범위 밖,
+2399,correspond,27,학습범위 밖,
+2400,stroke,27,학습범위 밖,
+2401,dare,27,학습범위 밖,
+2402,barrier,27,학습범위 밖,
+2403,rid,27,학습범위 밖,
+2404,divorce,27,학습범위 밖,
+2405,ruin,27,학습범위 밖,
+2406,bury,27,학습범위 밖,
+2407,counsel,27,학습범위 밖,
+2408,tendency,27,학습범위 밖,
+2409,frequent,27,학습범위 밖,
+2410,motor,27,학습범위 밖,
+2411,survival,27,학습범위 밖,
+2412,counter,27,학습범위 밖,
+2413,possess,27,학습범위 밖,
+2414,permission,27,학습범위 밖,
+2415,valley,27,학습범위 밖,계곡
+2416,float,27,학습범위 밖,
+2417,mad,27,학습범위 밖,화난/미친
+2418,greatly,27,학습범위 밖,
+2419,visible,26,학습범위 밖,
+2420,electric,26,학습범위 밖,전기의
+2421,impressive,26,학습범위 밖,
+2422,evolution,26,학습범위 밖,
+2423,awareness,26,학습범위 밖,
+2424,violent,26,학습범위 밖,
+2425,slave,26,학습범위 밖,
+2426,wealthy,26,학습범위 밖,
+2427,architecture,26,학습범위 밖,
+2428,acceptable,26,학습범위 밖,
+2429,journal,26,학습범위 밖,저널/일기
+2430,coal,26,학습범위 밖,
+2431,measurement,26,학습범위 밖,
+2432,random,26,학습범위 밖,
+2433,successfully,26,학습범위 밖,
+2434,depress,26,학습범위 밖,
+2435,illustration,26,학습범위 밖,
+2436,burst,26,학습범위 밖,
+2437,privilege,26,학습범위 밖,
+2438,buyer,26,학습범위 밖,
+2439,mutual,26,학습범위 밖,
+2440,rail,26,학습범위 밖,
+2441,motivate,26,학습범위 밖,
+2442,laboratory,26,학습범위 밖,
+2443,mortgage,26,학습범위 밖,
+2444,promotion,26,학습범위 밖,
+2445,passion,26,학습범위 밖,
+2446,champion,26,학습범위 밖,챔피언
+2447,fulfill,26,학습범위 밖,
+2448,dust,26,학습범위 밖,
+2449,dedicate,26,학습범위 밖,
+2450,roughly,26,학습범위 밖,
+2451,skirt,26,학습범위 밖,
+2452,province,26,학습범위 밖,
+2453,march,26,학습범위 밖,3월/행진
+2454,evaluation,26,학습범위 밖,
+2455,compromise,26,학습범위 밖,
+2456,accomplish,26,학습범위 밖,
+2457,weakness,26,학습범위 밖,
+2458,announcement,26,학습범위 밖,
+2459,salt,26,학습범위 밖,소금
+2460,glance,26,학습범위 밖,
+2461,opera,26,학습범위 밖,
+2462,contest,26,학습범위 밖,
+2463,brush,26,학습범위 밖,
+2464,embarrass,26,학습범위 밖,
+2465,gallery,26,학습범위 밖,
+2466,genetic,26,학습범위 밖,
+2467,aggressive,26,학습범위 밖,
+2468,chest,26,학습범위 밖,
+2469,format,26,학습범위 밖,
+2470,literary,26,학습범위 밖,
+2471,govern,26,학습범위 밖,
+2472,embrace,25,학습범위 밖,
+2473,praise,25,학습범위 밖,
+2474,silent,25,학습범위 밖,
+2475,pump,25,학습범위 밖,
+2476,publisher,25,학습범위 밖,
+2477,celebration,25,학습범위 밖,
+2478,golf,25,학습범위 밖,
+2479,compensation,25,학습범위 밖,
+2480,classical,25,학습범위 밖,
+2481,weigh,25,학습범위 밖,
+2482,versus,25,학습범위 밖,
+2483,deficit,25,학습범위 밖,
+2484,modify,25,학습범위 밖,
+2485,flash,25,학습범위 밖,
+2486,friendship,25,학습범위 밖,
+2487,profession,25,학습범위 밖,
+2488,literally,25,학습범위 밖,문자 그대로
+2489,equation,25,학습범위 밖,
+2490,gesture,25,학습범위 밖,
+2491,entertain,25,학습범위 밖,
+2492,fantastic,25,학습범위 밖,환상적인
+2493,assign,25,학습범위 밖,
+2494,inflation,25,학습범위 밖,
+2495,historic,25,학습범위 밖,
+2496,injure,25,학습범위 밖,
+2497,remote,25,학습범위 밖,
+2498,therapy,25,학습범위 밖,
+2499,orange,25,학습범위 밖,오렌지/주황색
+2500,twist,25,학습범위 밖,
