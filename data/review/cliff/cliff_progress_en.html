@@ -1,0 +1,64 @@
+<title>영어 절벽구간과 진행률</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 배치: 위에 「낱말 수 대 커버율」 두 줄 막대로 절벽을 보여 주고, 구간 표, 그 아래 구간별 낱말 타일 */
+:root{--bg:#f6f8f7;--card:#fff;--fg:#17211e;--mut:#5d6b66;--line:#dbe3df;
+--c0:#d9363e;--c1:#e07a1c;--c2:#b58a00;--c3:#1f8a6b;--c4:#7d8a94;--c5:#2f6fb5;--c6:#7a55b8;--rest:#cfd6d3;
+--kr:"Noto Sans KR",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--rest:#3a4541;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--rest:#3a4541;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--kr);font-size:15px;line-height:1.65;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-size:28px;font-weight:900;margin:0;text-wrap:balance}
+h2{font-size:18px;font-weight:700;margin:0 0 10px}
+p{margin:0;max-width:62ch} .mut{color:var(--mut)}
+.c0{background:var(--c0)}.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}.c5{background:var(--c5)}.c6{background:var(--c6)}.rest{background:var(--rest)}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center}
+.bars .lab{font-size:13px;color:var(--mut);white-space:nowrap}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;min-width:0}
+.bar span{display:flex;align-items:center;justify-content:center;min-width:3px}
+.bar b{color:#fff;font-size:12px;font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+thead th{font-size:12px;color:var(--mut);font-weight:500;vertical-align:bottom;white-space:normal}
+tbody th,th:first-child{text-align:left} tbody th{font-weight:700}
+.grp{border-left:1px solid var(--line)}
+.lv{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:16px}
+summary:focus-visible{outline:2px solid var(--c3);outline-offset:3px}
+.sm{font-size:13px;color:var(--mut)}
+.tiles{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.tiles li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 8px;display:flex;flex-direction:column;min-width:0}
+.rk{font-size:10px;color:var(--mut);font-variant-numeric:tabular-nums}
+.vi{font-family:var(--vi);font-weight:600;font-size:17px;line-height:1.3}
+.rd{font-size:12px;color:var(--mut)} .ko{font-size:12px;overflow-wrap:anywhere}
+svg{width:100%;height:auto;display:block}.g{stroke:var(--line);stroke-width:1}.cut{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}.ax{fill:var(--mut);font-size:11px;font-family:var(--kr)}.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}.fig{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.tiles li.x{opacity:.55;border-style:dashed}.tiles li.x .vi{text-decoration:line-through;text-decoration-thickness:1px}</style>
+<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
+.sb{display:flex;height:12px;border-radius:3px;overflow:hidden;min-width:160px}.sb span{display:block;height:100%}td.bw{width:38%;min-width:170px}table.ep th{font-weight:500;white-space:normal;min-width:150px}.sub{display:block;font-size:11px;color:var(--mut);font-weight:400}table.ep td{font-size:12px;color:var(--mut)}td.tx{text-align:left;white-space:normal;min-width:120px}td .sub{display:block;font-size:11px;color:var(--mut)}</style><main>
+<header><h1>영어 절벽구간과 진행률</h1>
+<p class="mut">2026년 12월 2일 기준입니다. 영어는 낱말별 등장 횟수 표가 없어 절벽구간을 아직 끊지 못했습니다. 그래서 지금은 레벨의 뜻과 회화 목표만 채웠고, 낱말 목표·구간 표·그래프·낱말 목록은 횟수 표를 다시 센 뒤에 채웁니다. 회화는 66편입니다.</p></header>
+<section><h2>레벨의 뜻과 회화 목표</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>
+<tr><th><span class="dot c0"></span>L0</th><td class="tx">화자들이 가장 많이 쓰는 문장</td><td class="tx">자주 쓰는 문장</td><td>문장 220개</td><td class="m">—</td><td class="tx">녹음 만드는 중(그때까지 기기 음성)</td></tr>
+<tr><th><span class="dot c2"></span>L1</th><td class="tx">챗으로 갈 수 있는 교두보</td><td class="tx">짧은 채팅(8줄)</td><td>21편<span class="sub">옛 21 · 새 0</span></td><td class="m"><div class="mt"><span class="c2" style="width:0%"></span></div><span class="mv">0/40 · 0%</span></td><td class="tx">21편 녹음 있음</td></tr>
+<tr><th><span class="dot c3"></span>L2</th><td class="tx">친구를 만들 수 있는 교두보</td><td class="tx">연애 위주의 긴 채팅·대화(8~12줄)</td><td>17편<span class="sub">옛 17 · 새 0</span></td><td class="m"><div class="mt"><span class="c3" style="width:0%"></span></div><span class="mv">0/30 · 0%</span></td><td class="tx">17편 녹음 있음</td></tr>
+<tr><th><span class="dot c5"></span>L3</th><td class="tx">일상 회화 가능</td><td class="tx">장면 회화(12~16줄)</td><td>13편<span class="sub">옛 13 · 새 0</span></td><td class="m"><div class="mt"><span class="c5" style="width:0%"></span></div><span class="mv">0/40 · 0%</span></td><td class="tx">13편 녹음 있음</td></tr>
+<tr><th><span class="dot c6"></span>L4</th><td class="tx">원하는 분야의 이야기 가능</td><td class="tx">다섯 주제로 나눔</td><td>1편<span class="sub">옛 1 · 새 0</span></td><td class="m">—</td><td class="tx">1편 녹음 있음</td></tr>
+</tbody></table></div>
+<p class="mut" style="margin-top:10px">L0 「자주 쓰는 문장」 220개는 12월 2일에 앱에 넣었습니다. 하루 20문장씩 11일이고, 2일차부터 누적 복습이 맨 위에 옵니다.</p>
+<p class="mut" style="margin-top:6px">회화 66편은 모두 옛 방식(장면을 먼저 정하고 쓴 것)이고, 위 표에는 지금 앱에 보이는 단계 그대로 적었습니다. 표에 없는 「왕초보」 14편이 따로 있습니다. 어느 편을 L1~L3에 남기고 어느 편을 L4로 넘길지는 절벽구간이 정해져야 가릴 수 있어 아직 나누지 않았습니다. 절벽구간 낱말에 맞춰 새로 쓴 회화는 아직 없습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다.</p>
+<p class="mut" style="margin-top:6px">음성 칸의 녹음은 서버에 올라가 있다는 뜻입니다. 영어앱의 회화 화면은 아직 이 녹음을 틀지 않고 기기 음성으로 읽습니다.</p></section>
+<section><h2>레벨별 낱말 목표</h2>
+<p class="mut">횟수 표가 없어 레벨별 학습 낱말 수와 목표(95%)를 아직 낼 수 없습니다. 절벽구간이 정해지면 이 표를 채웁니다.</p></section>
+<h1 style="margin-top:14px">절벽구간</h1>
+<section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
+<div class="fig"><p><b>횟수 표 없음 — 다시 세기 사용자 결정 대기</b></p>
+<p class="mut" style="margin-top:6px">구간을 끊으려면 낱말마다 몇 번 나왔는지 센 표가 필요한데, 영어는 순위만 있고 횟수가 없습니다. 지금 앱의 단어장 2,494개는 순위가 일반 빈도 목록의 순서와 같아서, 회화 말뭉치에서 다시 세어야 합니다.</p></div>
+<p class="mut" style="margin-top:10px">끊는 법(횟수 표가 생기면 이대로): L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개.</p>
+<p class="mut" style="margin-top:6px">참고로 지금 앱 화면의 구간은 옛 기준입니다: L0A 1~189위 · L0B 190~318위 · L1 319~825위 · L2 826~2,000위.</p></section>
+<section><h2>그래프</h2><p class="mut">횟수 표가 생기면 세 개를 그립니다: L0 포함 전체 · L0 제외 · L0 · L1 제외(가로축 3,000 낱말까지).</p></section>
+<section><h2>낱말 목록</h2><p class="mut">구간이 정해지면 구간별 낱말 목록을 붙입니다.</p></section>
+</main>

@@ -10,6 +10,10 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - §5 음성: 미달 조각 재생성 닫힘(11-29 공지) — 아래 11-28 「다음 할 일 1」은 하지 않는다. §6 맞춤 회화: 메뉴 꺼짐(`kCustomScriptLive=false`)이라 해당 없음.
 - `data/tts/audio_en.json` 은 11-29 uk 가 돌린 재생성 결과(uk 확인 12-01) — 커밋함. 화면 목록 86개는 uk 가 서버에 올림. 왕초보(R0) 표기는 사용자 결정 대기 — 그대로 둔다.
 
+## 2026-12-02 「영어 절벽구간과 진행률」 페이지(uk 전달 사용자 지시 — vi 와 같은 형식)
+- 주소 https://claude.ai/artifact/M98LTcDrx4f9srLAK2di1L · 파일 `data/review/cliff/cliff_progress_en.html`(모양은 `~/talkverse/_shared/cliff_progress_sample_vi.html` 의 스타일 그대로). 고칠 때는 이 파일을 고쳐 **같은 주소로** 다시 게시(다른 대화에서는 Artifact 에 url 을 넘김).
+- 지금은 ① 레벨의 뜻과 회화 목표만 채움. ②~⑤ 는 「횟수 표 없음 — 다시 세기 사용자 결정 대기」. 횟수 표가 생기면 vi `tools/review/progress_vi.py` 를 읽어 영어판으로 옮겨 채운다.
+
 ## 2026-12-02 L0 「자주 쓰는 문장」 초안(uk 전달 사용자 지시 「L0를 지금 바로 생성」)
 - **게시함(사용자 12-02 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)**: 앱 `lib/screens/l0_course_screen.dart`(vi 판을 옮김 — 하루 20문장, 2일차부터 누적 복습, 달성률·칭찬), 자료 `assets/data/sentences/en_l0_sentences.json` 220문장(id s001~s220 고정), 배우기 탭 「토크버스 커리큘럼」 아래 「L0 자주 쓰는 문장」. 무료, 열람 기록 `l0/day<일차>`, 화면 목록 97개.
 - 원본 `data/review/l0/l0_sentences_draft_v1.tsv`(영어⇥뜻) → 고치면 json 두 개를 다시 만든다. 소리 = `lib/services/l0_audio.dart`: 서버 음성 목록(`…/art/en/audio/manifest`)의 episode `l0_…` 줄을 문장 글자로 찾아 있으면 녹음(video_player), 없으면 기기 TTS. 녹음은 uk 가 12-02 밤 묶음에 넣음(기본 여성 화자 한 명). **문장 글자를 고치면 그 문장은 녹음을 다시 만들 때까지 TTS 로 읽힌다.** **그림은 그리지 않는다 — 사용자가 영어 창에서 직접 말할 때.**
