@@ -10,6 +10,9 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - §5 음성: 미달 조각 재생성 닫힘(11-29 공지) — 아래 11-28 「다음 할 일 1」은 하지 않는다. §6 맞춤 회화: 메뉴 꺼짐(`kCustomScriptLive=false`)이라 해당 없음.
 - `data/tts/audio_en.json` 은 11-29 uk 가 돌린 재생성 결과(uk 확인 12-01) — 커밋함. 화면 목록 86개는 uk 가 서버에 올림. 왕초보(R0) 표기는 사용자 결정 대기 — 그대로 둔다.
 
+## 2026-12-02 영어판 약관(uk 공지) — 지금 바꿀 것 없음
+- https://talkverse.uk/en/terms/ · /en/privacy/ · /en/refund/ 가 생김. 한국어판만 내는 지금은 그대로. 글로벌판(영어 화면)을 만들 때: 약관·방침·환불 링크와 스토어 영어 로캘 방침 URL 을 영어 주소로, 환불 숫자(7일·10%·30%)는 앱에 적지 않고 링크로.
+
 ## 2026-12-02 「영어 절벽구간과 진행률」 페이지(uk 전달 사용자 지시 — vi 와 같은 형식)
 - 주소 https://claude.ai/artifact/M98LTcDrx4f9srLAK2di1L · 파일 `data/review/cliff/cliff_progress_en.html`(모양은 `~/talkverse/_shared/cliff_progress_sample_vi.html` 의 스타일 그대로). 고칠 때는 이 파일을 고쳐 **같은 주소로** 다시 게시(다른 대화에서는 Artifact 에 url 을 넘김).
 - 지금은 ① 레벨의 뜻과 회화 목표만 채움. ②~⑤ 는 「횟수 표 없음 — 다시 세기 사용자 결정 대기」. 횟수 표가 생기면 vi `tools/review/progress_vi.py` 를 읽어 영어판으로 옮겨 채운다.
