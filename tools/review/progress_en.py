@@ -3,7 +3,7 @@
   ~/.venvs/en/bin/python tools/review/progress_en.py   → data/review/cliff/cliff_progress_en.html · cliff_words_en.csv
 빈도표 = data/freq_src/ngsl/NGSL_12_stats.csv(공개 목록, CC BY-SA 4.0 — 사용자 12-02 출처 표기 허용). 모집단 = 상위 2,500 원형.
 끊는 법(it·es·pt·ru 와 같음): 전체의 55·60% = L0A·L0B / L0 를 뺀 나머지의 55% = L1 / L0·L1 을 뺀 나머지의 60·70·80% = L2·L3·L4. 끝 = 문턱 직전 순위.
-앱의 구간·단원·기록 키는 이 스크립트가 바꾸지 않는다."""
+앱 단어장은 tools/cliff_words_en.py 가 이 스크립트가 낸 cliff_words_en.csv 로 만든다."""
 import csv, glob, json, os, re, sys, html, datetime
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(R); sys.argv = sys.argv[:1]; sys.path.insert(0, 'tools'); sys.dont_write_bytecode = True
@@ -147,7 +147,7 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {css}<main>
 <header><h1>영어 절벽구간과 진행률</h1>
-<p class="mut">{datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{b}위 · L1 ~{l1} · L2 ~{l2:,} · L3 ~{l3:,} · L4 ~{l4:,}위, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {NEP}편입니다. 앱 화면의 구간과 단어장은 아직 옛 기준 그대로입니다.</p></header>
+<p class="mut">{datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{b}위 · L1 ~{l1} · L2 ~{l2:,} · L3 ~{l3:,} · L4 ~{l4:,}위, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {NEP}편입니다. 앱의 절벽 단어 화면과 단어장도 12월 2일에 이 구간으로 바꿨습니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{dr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">회화 {NEP}편은 모두 옛 방식(장면을 먼저 정하고 쓴 것)이고, 위 표에는 지금 앱에 보이는 단계 그대로 적었습니다. L1 줄에는 「왕초보」 {len(DLG.get('R0', []))}편이 들어 있습니다. 어느 편을 L1~L3에 남기고 어느 편을 L4로 넘길지는 아직 나누지 않았습니다. 절벽구간 낱말에 맞춰 새로 쓴 회화는 아직 없습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다.</p>
@@ -158,7 +158,7 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:6px">새 회화를 쓰기 시작하면 10편마다 리뷰 페이지(편마다 판정·메모 칸)를 만들어 여기에 링크로 답니다. L0 「자주 쓰는 문장」은 사용자 지시로 검수 없이 12월 2일에 앱에 넣었습니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
-<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {l1 - b}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장이나 앱의 어느 회화에든 나오는 낱말 수입니다. 회화의 낱말은 규칙으로 원형을 찾아 맞춘 것이라 몇 개는 어긋날 수 있습니다. 가르치지 않을 낱말(제외)은 아직 고르지 않았습니다. 뜻풀이는 L4까지 {l4:,}개 가운데 {l4 - noko:,}개에 붙어 있습니다.</p></section>
+<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {l1 - b}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장이나 앱의 어느 회화에든 나오는 낱말 수입니다. 회화의 낱말은 규칙으로 원형을 찾아 맞춘 것이라 몇 개는 어긋날 수 있습니다. 가르치지 않을 낱말(제외)은 아직 고르지 않았습니다. 뜻풀이는 L4까지 {l4:,}개 모두에 붙어 있고, 그중 304개는 새로 쓴 것이라 검수 전입니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars}
@@ -166,7 +166,7 @@ page = f'''<!DOCTYPE html>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{l4:,}위이고, 그 뒤는 학습범위 밖입니다.</p>
 <p class="mut" style="margin-top:6px">끊는 법: 빈도 높은 원형 {POP:,}개를 전체로 놓습니다. L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 문턱을 넘기 직전 순위입니다.</p>
-<p class="mut" style="margin-top:6px">수를 세는 낱말(two · ten · hundred 등)은 이 빈도표에 없어서 구간 밖에 따로 둡니다. 지금 앱 화면의 구간은 옛 기준(L0A 1~189위 · L0B ~318 · L1 ~825 · L2 ~2,000)입니다.</p></section>
+<p class="mut" style="margin-top:6px">수를 세는 낱말(two · ten · hundred 등)은 이 빈도표에 없어서 구간 밖에 따로 둡니다. 앱에서는 「수」 묶음 24개로 보입니다.</p></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}</div>
 <p class="mut" style="margin-top:8px">세로는 낱말 {POP:,}개가 덮는 말 가운데 차지하는 누적 몫입니다. 낱말 {b}개가 60%를 덮습니다.</p></section>
 <section><h2>그래프 2 — L0 제외, {b + 1}위부터 남은 낱말로</h2><div class="fig">{g2}</div>
