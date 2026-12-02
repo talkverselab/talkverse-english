@@ -295,7 +295,7 @@ rank,word,freq,level,ko
 294,together,334,L1,함께
 295,consider,334,L1,고려하다
 296,price,327,L1,가격
-297,parent,326,L1,
+297,parent,326,L1,부모
 298,hard,325,L1,딱딱한/어려운
 299,party,322,L1,파티/정당
 300,local,321,L1,지역의
@@ -377,7 +377,7 @@ rank,word,freq,level,ko
 376,among,265,L1,~사이에
 377,win,264,L1,이기다
 378,color,263,L1,색깔
-379,involve,260,L1,
+379,involve,260,L1,"포함하다, 관련시키다"
 380,reach,260,L1,닿다/도달하다
 381,social,260,L1,사회의
 382,period,259,L1,기간
@@ -455,7 +455,7 @@ rank,word,freq,level,ko
 454,die,222,L2,죽다
 455,bear,222,L2,곰/참다
 456,cut,221,L2,자르다
-457,describe,220,L2,
+457,describe,220,L2,"묘사하다, 설명하다"
 458,himself,220,L2,그 자신
 459,available,220,L2,이용 가능한
 460,especially,220,L2,특히
@@ -470,7 +470,7 @@ rank,word,freq,level,ko
 469,join,215,L2,가입하다/합류하다
 470,difficult,215,L2,어려운
 471,please,213,L2,제발/부디
-472,detail,213,L2,
+472,detail,213,L2,세부 사항
 473,difference,212,L2,차이
 474,action,210,L2,행동
 475,health,209,L2,건강
@@ -509,7 +509,7 @@ rank,word,freq,level,ko
 508,improve,192,L2,개선하다
 509,picture,192,L2,그림/사진
 510,boy,192,L2,소년
-511,regard,191,L2,
+511,regard,191,L2,~로 여기다
 512,organization,191,L2,조직
 513,happy,191,L2,행복한
 514,couple,191,L2,부부/두 개
@@ -520,7 +520,7 @@ rank,word,freq,level,ko
 519,round,189,L2,둥근
 520,opportunity,189,L2,기회
 521,road,189,L2,길
-522,accord,188,L2,
+522,accord,188,L2,일치하다; 합의
 523,list,187,L2,목록
 524,wish,187,L2,소원/바라다
 525,therefore,187,L2,그러므로
@@ -586,7 +586,7 @@ rank,word,freq,level,ko
 585,personal,165,L2,개인의
 586,ground,165,L2,땅바닥
 587,animal,165,L2,동물
-588,arrive,165,L2,
+588,arrive,165,L2,도착하다
 589,patient,165,L2,환자/참을성 있는
 590,current,164,L2,현재의
 591,century,163,L2,세기
@@ -602,17 +602,17 @@ rank,word,freq,level,ko
 601,particularly,162,L2,특히
 602,wife,161,L2,아내
 603,sport,161,L2,스포츠
-604,prepare,160,L2,
+604,prepare,160,L2,준비하다
 605,discuss,160,L2,논의하다
 606,response,159,L2,응답/반응
 607,voice,159,L2,목소리
 608,piece,159,L2,조각/한 개
 609,finish,158,L2,끝내다
-610,suppose,157,L2,
+610,suppose,157,L2,"~라고 생각하다, 가정하다"
 611,apply,157,L2,지원하다/적용하다
 612,president,157,L2,대통령
 613,fire,157,L2,불
-614,compare,157,L2,
+614,compare,157,L2,비교하다
 615,court,156,L2,법원/코트
 616,police,156,L2,경찰
 617,store,156,L2,가게/저장하다
@@ -622,8 +622,8 @@ rank,word,freq,level,ko
 621,arm,155,L2,팔
 622,heart,155,L2,심장/마음
 623,source,155,L2,출처
-624,employee,154,L2,
-625,manage,154,L2,
+624,employee,154,L2,직원
+625,manage,154,L2,"해내다, 관리하다"
 626,simply,153,L2,단순히
 627,bank,153,L2,은행
 628,firm,153,L2,회사/단단한
@@ -640,14 +640,14 @@ rank,word,freq,level,ko
 639,affect,150,L2,영향을 미치다
 640,drop,150,L2,떨어뜨리다/방울
 641,recent,149,L2,최근의
-642,relate,149,L2,
+642,relate,149,L2,관련짓다
 643,official,149,L2,공식적인
 644,financial,149,L2,금융의
 645,miss,149,L2,그리워하다/놓치다
 646,art,149,L2,미술
 647,campaign,148,L2,캠페인
 648,private,148,L2,사적인
-649,pause,148,L2,
+649,pause,148,L2,잠시 멈추다; 멈춤
 650,everyone,148,L2,모든 사람
 651,forget,147,L2,잊다
 652,page,147,L2,쪽
@@ -656,12 +656,12 @@ rank,word,freq,level,ko
 655,drink,147,L2,마시다/음료
 656,opinion,147,L2,의견
 657,park,146,L2,공원
-658,represent,146,L2,
+658,represent,146,L2,"대표하다, 나타내다"
 659,key,146,L2,열쇠
 660,inside,145,L2,안쪽
 661,manager,145,L2,관리자
 662,international,144,L2,국제적인
-663,contain,144,L2,
+663,contain,144,L2,담고 있다
 664,notice,143,L2,알아차리다/공지
 665,wonder,143,L2,궁금하다
 666,nature,143,L2,자연
@@ -670,8 +670,8 @@ rank,word,freq,level,ko
 669,myself,142,L2,나 자신
 670,exactly,142,L2,정확히
 671,plant,142,L2,식물
-672,paint,142,L2,
-673,worker,141,L2,
+672,paint,142,L2,"칠하다, 그리다; 페인트"
+673,worker,141,L2,"일하는 사람, 노동자"
 674,press,141,L2,누르다/언론
 675,whatever,141,L2,무엇이든
 676,necessary,141,L2,필요한
@@ -683,7 +683,7 @@ rank,word,freq,level,ko
 682,various,140,L2,다양한
 683,catch,140,L2,잡다
 684,thus,139,L2,따라서
-685,skill,139,L2,
+685,skill,139,L2,"기술, 솜씨"
 686,attempt,139,L2,시도
 687,son,139,L2,아들
 688,simple,138,L2,간단한
@@ -694,7 +694,7 @@ rank,word,freq,level,ko
 693,character,138,L2,성격/등장인물
 694,bed,137,L2,침대
 695,hit,137,L2,치다
-696,establish,137,L2,
+696,establish,137,L2,"세우다, 확립하다"
 697,indeed,137,L2,정말로
 698,final,137,L2,마지막의
 699,economy,137,L2,경제
@@ -716,7 +716,7 @@ rank,word,freq,level,ko
 715,player,132,L2,선수
 716,comment,132,L2,댓글/의견
 717,enter,132,L2,들어가다
-718,occur,132,L2,
+718,occur,132,L2,"일어나다, 생기다"
 719,alone,132,L2,혼자
 720,significant,131,L2,중요한
 721,drug,131,L2,약/마약
@@ -729,23 +729,23 @@ rank,word,freq,level,ko
 728,clearly,130,L2,분명히
 729,lack,129,L2,부족
 730,review,129,L2,검토/후기
-731,depend,129,L2,
+731,depend,129,L2,"~에 달려 있다, 의지하다"
 732,race,129,L2,경주/인종
-733,recognize,129,L2,
+733,recognize,129,L2,"알아보다, 인정하다"
 734,window,129,L2,창문
 735,purpose,128,L2,목적
 736,department,128,L2,부서
 737,gain,128,L2,얻다
 738,tree,128,L2,나무
 739,college,128,L2,대학
-740,argue,128,L2,
+740,argue,128,L2,"다투다, 주장하다"
 741,board,128,L2,판/탑승하다
 742,holiday,127,L2,휴일/휴가
 743,mark,127,L2,표시/점수
 744,church,127,L2,교회
 745,machine,126,L2,기계
-746,achieve,126,L2,
-747,item,126,L2,
+746,achieve,126,L2,이루다
+747,item,126,L2,"물건, 항목"
 748,prove,126,L2,증명하다
 749,cent,126,L2,센트
 750,season,126,L2,계절
@@ -770,12 +770,12 @@ rank,word,freq,level,ko
 769,statement,125,L2,진술/성명
 770,link,124,L2,연결/링크
 771,despite,124,L2,~에도 불구하고
-772,introduce,124,L2,
+772,introduce,124,L2,소개하다
 773,advantage,124,L2,이점
 774,ready,124,L2,준비된
-775,marry,124,L2,
+775,marry,124,L2,결혼하다
 776,strike,124,L2,치다/파업
-777,mile,124,L2,
+777,mile,124,L2,마일(약 1.6km)
 778,seek,123,L2,찾다/추구하다
 779,ability,123,L2,능력
 780,unit,123,L2,단위
@@ -792,7 +792,7 @@ rank,word,freq,level,ko
 791,specific,121,L2,구체적인
 792,beautiful,121,L2,아름다운
 793,fear,121,L2,두려움
-794,aim,121,L2,
+794,aim,121,L2,목표; 겨누다
 795,television,120,L2,텔레비전
 796,serious,120,L2,심각한
 797,target,120,L2,목표물
@@ -803,7 +803,7 @@ rank,word,freq,level,ko
 802,access,119,L2,접근/접속
 803,movement,119,L2,움직임
 804,treat,119,L2,대하다/치료하다/간식
-805,identify,118,L2,
+805,identify,118,L2,"알아내다, 확인하다"
 806,loss,118,L2,손실/상실
 807,shall,118,L2,~할 것이다/~할까요
 808,modern,117,L2,현대의
@@ -817,12 +817,12 @@ rank,word,freq,level,ko
 816,worth,116,L2,가치 있는
 817,natural,116,L2,자연의
 818,express,116,L2,표현하다/급행의
-819,indicate,116,L2,
-820,attend,116,L2,
+819,indicate,116,L2,"가리키다, 나타내다"
+820,attend,116,L2,"참석하다, 다니다"
 821,brother,116,L2,형제
 822,investment,116,L2,투자
 823,score,115,L2,점수
-824,organize,115,L2,
+824,organize,115,L2,"정리하다, 준비하다"
 825,trip,115,L2,여행
 826,beyond,115,L2,~너머
 827,sleep,115,L2,자다/잠
@@ -831,17 +831,17 @@ rank,word,freq,level,ko
 830,potential,115,L2,잠재력
 831,energy,115,L2,에너지
 832,trouble,115,L2,문제/곤란
-833,relation,114,L2,
+833,relation,114,L2,관계
 834,touch,114,L2,만지다
 835,file,114,L2,파일/서류철
 836,middle,114,L2,가운데
 837,bar,114,L2,술집/막대
-838,suffer,113,L2,
+838,suffer,113,L2,"고통받다, 겪다"
 839,strategy,113,L2,전략
 840,deep,113,L2,깊은
 841,except,113,L2,~을 제외하고
 842,clean,113,L2,깨끗한/청소하다
-843,tend,113,L2,
+843,tend,113,L2,~하는 편이다
 844,advance,113,L2,전진/앞서다
 845,fill,113,L2,채우다
 846,star,113,L2,별
@@ -855,37 +855,37 @@ rank,word,freq,level,ko
 854,task,111,L2,과제/임무
 855,normal,110,L2,보통의
 856,goal,110,L2,목표/골
-857,associate,110,L2,
+857,associate,110,L2,연관 짓다
 858,blue,110,L2,파란색의
 859,positive,110,L2,긍정적인
 860,option,110,L2,선택지
 861,box,109,L2,상자
 862,huge,109,L2,거대한
 863,message,109,L2,메시지
-864,instance,109,L2,
+864,instance,109,L2,"경우, 예"
 865,style,109,L2,스타일
-866,refer,109,L2,
+866,refer,109,L2,"가리키다, 언급하다"
 867,cold,109,L2,추운/감기
 868,push,109,L2,밀다
 869,quarter,109,L2,4분의 1/분기
-870,assume,108,L2,
+870,assume,108,L2,당연히 그렇다고 생각하다
 871,baby,108,L2,아기
 872,successful,108,L2,성공한
-873,sing,108,L2,
+873,sing,108,L2,노래하다
 874,doubt,108,L2,의심
 875,competition,108,L2,경쟁/대회
 876,theory,108,L2,이론
-877,propose,107,L2,
+877,propose,107,L2,"제안하다, 청혼하다"
 878,reference,107,L2,참조/언급
 879,argument,107,L2,논쟁/주장
 880,adult,107,L2,어른
 881,fly,107,L2,날다/파리
-882,document,107,L2,
-883,pattern,107,L2,
+882,document,107,L2,문서
+883,pattern,107,L2,"무늬, 양식"
 884,application,107,L2,신청/응용
 885,hot,107,L2,뜨거운
 886,obviously,107,L2,분명히
-887,unclear,106,L2,
+887,unclear,106,L2,분명하지 않은
 888,bill,106,L2,청구서
 889,search,106,L2,찾다/검색
 890,separate,106,L2,분리된
@@ -902,7 +902,7 @@ rank,word,freq,level,ko
 901,guess,105,L2,추측하다
 902,fun,105,L2,재미있는/재미
 903,protect,105,L2,보호하다
-904,resource,105,L2,
+904,resource,105,L2,"자원, 자료"
 905,science,104,L2,과학
 906,disease,104,L2,질병
 907,balance,104,L2,균형/잔액
@@ -910,11 +910,11 @@ rank,word,freq,level,ko
 909,basis,104,L2,기초
 910,author,104,L2,작가
 911,basic,104,L2,기본적인
-912,encourage,104,L2,
+912,encourage,104,L2,"격려하다, 권하다"
 913,hair,104,L2,머리카락
 914,male,103,L2,남성(의)
-915,operate,103,L2,
-916,reflect,103,L2,
+915,operate,103,L2,"작동하다, 운영하다, 수술하다"
+916,reflect,103,L2,"비추다, 반영하다"
 917,exercise,103,L2,운동(하다)
 918,useful,103,L2,유용한
 919,restaurant,103,L2,식당
@@ -924,13 +924,13 @@ rank,word,freq,level,ko
 923,dark,103,L2,어두운
 924,imagine,102,L2,상상하다
 925,okay,102,L2,괜찮은/좋아
-926,earn,102,L2,
+926,earn,102,L2,(돈을) 벌다
 927,daughter,102,L2,딸
 928,post,102,L2,게시하다/우편
 929,newspaper,102,L2,신문
-930,define,101,L2,
-931,conclusion,101,L2,
-932,clock,101,L2,
+930,define,101,L2,정의하다
+931,conclusion,101,L2,결론
+932,clock,101,L2,시계
 933,everybody,101,L2,모두
 934,weekend,101,L2,주말
 935,perform,101,L2,공연하다/수행하다
@@ -940,16 +940,16 @@ rank,word,freq,level,ko
 939,memory,101,L2,기억
 940,green,101,L2,초록색의
 941,song,101,L2,노래
-942,object,100,L2,
+942,object,100,L2,물건; 반대하다
 943,maintain,100,L2,유지하다
 944,credit,100,L2,신용/공로
 945,ring,100,L2,반지/울리다
-946,discover,99,L2,
+946,discover,99,L2,발견하다
 947,dead,99,L2,죽은
 948,afternoon,99,L2,오후
-949,prefer,99,L2,
-950,extend,99,L2,
-951,possibility,99,L2,
+949,prefer,99,L2,더 좋아하다
+950,extend,99,L2,"늘리다, 연장하다"
+951,possibility,99,L2,가능성
 952,direction,99,L2,방향
 953,facility,99,L2,시설
 954,variety,98,L2,다양성/종류
@@ -978,11 +978,11 @@ rank,word,freq,level,ko
 977,candidate,94,L2,후보
 978,weight,94,L2,무게
 979,legal,94,L2,합법적인/법률의
-980,proposal,94,L2,
+980,proposal,94,L2,제안
 981,version,94,L2,버전/판
 982,conversation,93,L2,대화
 983,somebody,93,L2,누군가
-984,pound,93,L2,
+984,pound,93,L2,파운드(무게·돈)
 985,magazine,93,L2,잡지
 986,shape,93,L2,모양
 987,sea,93,L2,바다
@@ -992,17 +992,17 @@ rank,word,freq,level,ko
 991,communication,93,L2,의사소통
 992,agent,92,L2,요원/대리인
 993,traditional,92,L2,전통적인
-994,replace,92,L2,
+994,replace,92,L2,"바꾸다, 대신하다"
 995,judge,92,L2,판사/판단하다
 996,herself,92,L2,그녀 자신
 997,suddenly,92,L2,갑자기
 998,generation,92,L2,세대
-999,estimate,92,L2,
+999,estimate,92,L2,어림잡다; 견적
 1000,favorite,92,L2,가장 좋아하는
-1001,difficulty,92,L2,
+1001,difficulty,92,L2,어려움
 1002,purchase,91,L2,구매(하다)
 1003,shoot,91,L2,쏘다/촬영하다
-1004,announce,91,L2,
+1004,announce,91,L2,발표하다
 1005,unless,91,L2,~하지 않는 한
 1006,independent,91,L2,독립적인
 1007,recommend,91,L2,추천하다
@@ -1026,15 +1026,15 @@ rank,word,freq,level,ko
 1025,content,89,L2,내용
 1026,prevent,89,L2,막다
 1027,safe,89,L2,안전한
-1028,invite,88,L2,
+1028,invite,88,L2,초대하다
 1029,mix,88,L2,섞다
-1030,element,88,L2,
+1030,element,88,L2,요소
 1031,effective,88,L2,효과적인
 1032,correct,88,L2,맞는
 1033,medical,88,L2,의학의
-1034,admit,88,L2,
+1034,admit,88,L2,인정하다
 1035,beat,87,L2,이기다/치다
-1036,telephone,87,L2,
+1036,telephone,87,L2,전화
 1037,copy,87,L2,복사(하다)
 1038,committee,87,L2,위원회
 1039,aware,87,L2,알고 있는
@@ -1052,7 +1052,7 @@ rank,word,freq,level,ko
 1051,directly,86,L2,직접
 1052,heavy,86,L2,무거운
 1053,remove,86,L2,제거하다
-1054,conduct,86,L2,
+1054,conduct,86,L2,"실시하다, 지휘하다"
 1055,equipment,86,L2,장비
 1056,otherwise,86,L2,그렇지 않으면
 1057,title,86,L2,제목
@@ -1060,16 +1060,16 @@ rank,word,freq,level,ko
 1059,executive,85,L2,임원
 1060,chair,85,L2,의자
 1061,expensive,85,L2,비싼
-1062,sample,85,L2,
+1062,sample,85,L2,"견본, 표본"
 1063,sex,85,L2,성별/성관계
-1064,deliver,85,L2,
+1064,deliver,85,L2,"배달하다, 전하다"
 1065,video,85,L2,영상
 1066,connection,85,L2,연결
 1067,primary,85,L2,주된
 1068,weather,85,L2,날씨
-1069,collect,84,L2,
-1070,inform,84,L2,
-1071,principle,84,L2,
+1069,collect,84,L2,모으다
+1070,inform,84,L2,알리다
+1071,principle,84,L2,원칙
 1072,straight,84,L2,곧은/똑바로
 1073,appeal,84,L2,호소/매력
 1074,highly,84,L2,매우
@@ -1086,35 +1086,35 @@ rank,word,freq,level,ko
 1085,hang,83,L2,걸다/매달리다
 1086,negative,83,L2,부정적인
 1087,band,83,L2,밴드/띠
-1088,relative,83,L2,
+1088,relative,83,L2,친척; 상대적인
 1089,tour,83,L2,여행/관광
 1090,alternative,83,L2,대안
 1091,software,83,L2,소프트웨어
 1092,pair,82,L2,한 쌍
 1093,ship,82,L2,배
-1094,attitude,82,L2,
+1094,attitude,82,L2,태도
 1095,cheap,82,L2,싼
 1096,double,82,L2,두 배의
 1097,leg,82,L2,다리
-1098,observe,82,L2,
-1099,sentence,82,L2,
-1100,print,82,L2,
+1098,observe,82,L2,"관찰하다, 지키다"
+1099,sentence,82,L2,문장; 판결
+1100,print,82,L2,인쇄하다
 1101,progress,82,L2,진전/진행
 1102,truth,82,L2,진실
 1103,nobody,82,L2,아무도 ~않다
-1104,examine,81,L2,
+1104,examine,81,L2,"살펴보다, 검사하다"
 1105,lay,81,L2,놓다/눕혔다(lie 과거)
 1106,speed,81,L2,속도
 1107,politics,81,L2,정치
-1108,reply,81,L2,
+1108,reply,81,L2,대답하다; 답장
 1109,display,81,L2,전시(하다)/화면
 1110,transfer,81,L2,이동/이체
 1111,perfect,81,L2,완벽한
 1112,slightly,81,L2,약간
 1113,overall,81,L2,전반적인
-1114,intend,80,L2,
+1114,intend,80,L2,~할 생각이다
 1115,user,80,L2,사용자
-1116,respond,80,L2,
+1116,respond,80,L2,"답하다, 반응하다"
 1117,dinner,80,L2,저녁식사
 1118,slow,80,L2,느린
 1119,regular,80,L2,규칙적인
@@ -1122,40 +1122,40 @@ rank,word,freq,level,ko
 1121,apart,80,L2,떨어져
 1122,suit,80,L2,정장/어울리다
 1123,federal,80,L2,연방의
-1124,reveal,80,L2,
-1125,percentage,79,L2,
+1124,reveal,80,L2,"드러내다, 밝히다"
+1125,percentage,79,L2,비율
 1126,peace,79,L2,평화
 1127,status,79,L2,지위/상태
 1128,crime,79,L2,범죄
-1129,decline,79,L2,
-1130,decade,79,L2,
+1129,decline,79,L2,"줄어들다, 거절하다"
+1130,decade,79,L2,10년
 1131,launch,79,L2,발사하다/출시
-1132,warn,79,L2,
-1133,consumer,79,L2,
-1134,favor,79,L2,
+1132,warn,79,L2,경고하다
+1133,consumer,79,L2,소비자
+1134,favor,79,L2,"부탁, 호의"
 1135,dry,78,L2,마른/말리다
 1136,partner,78,L2,동반자
-1137,institution,78,L3,
+1137,institution,78,L3,"기관, 제도"
 1138,spot,78,L3,점/장소
 1139,horse,78,L3,말
 1140,eventually,78,L3,결국
 1141,heat,78,L3,열/더위
-1142,excite,78,L3,
-1143,reader,78,L3,
-1144,importance,78,L3,
+1142,excite,78,L3,신나게 하다
+1143,reader,78,L3,"읽는 사람, 독자"
+1144,importance,78,L3,중요함
 1145,distance,78,L3,거리
 1146,guide,78,L3,안내(하다)/안내원
 1147,grant,78,L3,허락하다/보조금
-1148,taxi,77,L3,
+1148,taxi,77,L3,택시
 1149,feed,77,L3,먹이를 주다
 1150,pain,77,L3,통증
 1151,sector,77,L3,부문
 1152,mistake,77,L3,실수
 1153,ensure,77,L3,보장하다
-1154,satisfy,77,L3,
+1154,satisfy,77,L3,만족시키다
 1155,chief,77,L3,우두머리
 1156,cool,77,L3,시원한/멋진
-1157,expert,77,L3,
+1157,expert,77,L3,전문가
 1158,wave,77,L3,파도/흔들다
 1159,south,77,L3,남쪽
 1160,labor,76,L3,노동
@@ -1165,22 +1165,22 @@ rank,word,freq,level,ko
 1164,edge,76,L3,가장자리
 1165,camp,76,L3,캠프/야영
 1166,audience,76,L3,관객
-1167,lift,76,L3,
-1168,procedure,76,L3,
+1167,lift,76,L3,들어 올리다; 태워 주기
+1168,procedure,76,L3,절차
 1169,email,76,L3,이메일
 1170,global,76,L3,세계적인
 1171,struggle,76,L3,애쓰다/투쟁
-1172,advertise,75,L3,
-1173,select,75,L3,
-1174,surround,75,L3,
-1175,extent,75,L3,
+1172,advertise,75,L3,광고하다
+1173,select,75,L3,고르다
+1174,surround,75,L3,둘러싸다
+1175,extent,75,L3,"정도, 범위"
 1176,river,75,L3,강
 1177,annual,75,L3,매년의
 1178,fully,75,L3,완전히
-1179,contrast,75,L3,
+1179,contrast,75,L3,"차이, 대조"
 1180,roll,74,L3,구르다/두루마리
 1181,reality,74,L3,현실
-1182,photograph,74,L3,
+1182,photograph,74,L3,사진
 1183,artist,74,L3,예술가
 1184,conflict,74,L3,갈등
 1185,entire,74,L3,전체의
@@ -1188,9 +1188,9 @@ rank,word,freq,level,ko
 1187,crowd,74,L3,군중
 1188,corner,74,L3,모퉁이
 1189,gas,74,L3,가스/휘발유
-1190,shift,74,L3,
+1190,shift,74,L3,옮기다; 근무 시간대
 1191,net,74,L3,그물/순수한
-1192,category,74,L3,
+1192,category,74,L3,"범주, 종류"
 1193,secretary,74,L3,비서
 1194,defense,74,L3,방어
 1195,quick,74,L3,빠른
@@ -1201,59 +1201,59 @@ rank,word,freq,level,ko
 1200,driver,73,L3,운전자
 1201,ball,73,L3,공
 1202,cry,73,L3,울다/외치다
-1203,introduction,73,L3,
-1204,requirement,73,L3,
+1203,introduction,73,L3,"소개, 도입"
+1204,requirement,73,L3,필요한 조건
 1205,north,73,L3,북쪽
-1206,confirm,73,L3,
+1206,confirm,73,L3,확인하다
 1207,senior,72,L3,선배의/노인
 1208,photo,72,L3,사진
-1209,refuse,72,L3,
+1209,refuse,72,L3,거절하다
 1210,transport,72,L3,수송/교통
-1211,emerge,72,L3,
+1211,emerge,72,L3,"나타나다, 드러나다"
 1212,map,72,L3,지도
 1213,concept,72,L3,개념
 1214,island,72,L3,섬
-1215,reform,72,L3,
+1215,reform,72,L3,개혁; 고치다
 1216,neither,72,L3,어느 쪽도 ~않다
 1217,football,72,L3,축구
-1218,survive,72,L3,
+1218,survive,72,L3,살아남다
 1219,flight,72,L3,비행
 1220,left,72,L3,왼쪽/떠났다
-1221,solve,72,L3,
-1222,neighbor,72,L3,
+1221,solve,72,L3,"풀다, 해결하다"
+1222,neighbor,72,L3,이웃
 1223,background,71,L3,배경
-1224,technique,71,L3,
+1224,technique,71,L3,"기법, 기술"
 1225,traffic,71,L3,교통
-1226,improvement,71,L3,
-1227,tool,71,L3,
-1228,consequence,71,L3,
-1229,circumstance,71,L3,
+1226,improvement,71,L3,"나아짐, 개선"
+1227,tool,71,L3,도구
+1228,consequence,71,L3,결과
+1229,circumstance,71,L3,"상황, 형편"
 1230,smoke,71,L3,연기/담배 피우다
 1231,reaction,71,L3,반응
 1232,rain,71,L3,비
 1233,busy,71,L3,바쁜
-1234,lesson,71,L3,
+1234,lesson,71,L3,"수업, 교훈"
 1235,brain,71,L3,뇌
 1236,mass,71,L3,덩어리/대중
 1237,funny,71,L3,웃긴
-1238,contribute,71,L3,
+1238,contribute,71,L3,"기여하다, 보태다"
 1239,failure,71,L3,실패
 1240,schedule,71,L3,일정
-1241,speaker,70,L3,
+1241,speaker,70,L3,말하는 사람; 스피커
 1242,bottom,70,L3,바닥/맨 아래
-1243,adopt,70,L3,
-1244,combine,70,L3,
+1243,adopt,70,L3,"입양하다, 받아들이다"
+1244,combine,70,L3,합치다
 1245,mountain,70,L3,산
 1246,waste,70,L3,낭비/쓰레기
-1247,hide,70,L3,
+1247,hide,70,L3,"숨다, 숨기다"
 1248,marriage,70,L3,결혼
 1249,ticket,70,L3,표
-1250,meal,70,L3,
-1251,colleague,70,L3,
+1250,meal,70,L3,식사
+1251,colleague,70,L3,직장 동료
 1252,bag,70,L3,가방
-1253,repeat,70,L3,
+1253,repeat,70,L3,되풀이하다
 1254,equal,70,L3,같은/동등한
-1255,expression,70,L3,
+1255,expression,70,L3,"표현, 표정"
 1256,plus,70,L3,더하기
 1257,extremely,70,L3,극도로
 1258,owner,70,L3,주인
@@ -1262,87 +1262,87 @@ rank,word,freq,level,ko
 1261,lady,69,L3,숙녀
 1262,duty,69,L3,의무
 1263,strength,69,L3,힘
-1264,connect,69,L3,
+1264,connect,69,L3,"잇다, 연결하다"
 1265,cultural,69,L3,문화의
-1266,arrange,68,L3,
-1267,scheme,68,L3,
+1266,arrange,68,L3,"정하다, 마련하다, 배열하다"
+1267,scheme,68,L3,"계획, 제도"
 1268,payment,68,L3,지불
 1269,unfortunately,68,L3,불행히도
-1270,brief,68,L3,
+1270,brief,68,L3,"짧은, 간단한"
 1271,bird,68,L3,새
-1272,demonstrate,68,L3,
-1273,contribution,68,L3,
+1272,demonstrate,68,L3,"보여 주다, 시위하다"
+1273,contribution,68,L3,"기여, 기부"
 1274,appreciate,68,L3,감사하다/진가를 알아보다
 1275,chapter,68,L3,장(章)
 1276,secret,68,L3,비밀
 1277,apparently,68,L3,듣자 하니
 1278,novel,68,L3,소설/새로운
 1279,union,68,L3,연합/조합
-1280,burn,68,L3,
-1281,trend,68,L3,
+1280,burn,68,L3,"타다, 태우다, 데다"
+1281,trend,68,L3,"흐름, 유행"
 1282,initial,68,L3,처음의
-1283,pleasure,68,L3,
-1284,suggestion,68,L3,
+1283,pleasure,68,L3,"기쁨, 즐거움"
+1284,suggestion,68,L3,제안
 1285,critical,67,L3,비판적인/중요한
-1286,gather,67,L3,
+1286,gather,67,L3,"모이다, 모으다"
 1287,mostly,67,L3,대부분
 1288,earth,67,L3,지구/땅
 1289,pop,67,L3,팝/펑 터지다
 1290,essential,67,L3,필수적인
 1291,desire,67,L3,욕망/바라다
-1292,promote,67,L3,
+1292,promote,67,L3,"승진시키다, 홍보하다"
 1293,currently,67,L3,현재
-1294,employ,67,L3,
+1294,employ,67,L3,고용하다
 1295,path,67,L3,길
-1296,topic,67,L3,
+1296,topic,67,L3,"주제, 화제"
 1297,beach,67,L3,해변
-1298,attract,67,L3,
-1299,engage,67,L3,
+1298,attract,67,L3,"끌다, 끌어들이다"
+1299,engage,67,L3,"참여하다, 관심을 끌다"
 1300,powerful,67,L3,강력한
-1301,flower,67,L3,
+1301,flower,67,L3,꽃
 1302,crisis,67,L3,위기
-1303,settle,67,L3,
+1303,settle,67,L3,"자리 잡다, 해결하다"
 1304,boat,66,L3,배
 1305,aid,66,L3,도움/지원
 1306,fan,66,L3,팬/선풍기
 1307,kitchen,66,L3,부엌
 1308,twice,66,L3,두 번
 1309,fresh,66,L3,신선한
-1310,delay,66,L3,
+1310,delay,66,L3,늦추다; 지연
 1311,safety,66,L3,안전
-1312,engineer,66,L3,
+1312,engineer,66,L3,"기술자, 엔지니어"
 1313,quiet,66,L3,조용한
 1314,insurance,66,L3,보험
-1315,nurse,66,L3,
-1316,divide,66,L3,
+1315,nurse,66,L3,간호사
+1316,divide,66,L3,나누다
 1317,length,66,L3,길이
 1318,investigation,66,L3,조사/수사
-1319,package,66,L3,
+1319,package,66,L3,"소포, 꾸러미"
 1320,somewhere,66,L3,어딘가
-1321,expand,66,L3,
-1322,commit,66,L3,
+1321,expand,66,L3,"넓히다, 커지다"
+1322,commit,66,L3,"저지르다, 약속하다"
 1323,obvious,66,L3,분명한
 1324,jump,65,L3,뛰다
-1325,weapon,65,L3,
+1325,weapon,65,L3,무기
 1326,relatively,65,L3,비교적
 1327,host,65,L3,주인/진행자
 1328,winter,65,L3,겨울
 1329,district,65,L3,지역/구역
-1330,broad,65,L3,
-1331,tire,65,L3,
+1330,broad,65,L3,넓은
+1331,tire,65,L3,타이어; 지치게 하다
 1332,spring,65,L3,봄/용수철
 1333,spirit,64,L3,정신/영혼
 1334,lunch,64,L3,점심
 1335,actual,64,L3,실제의
 1336,pool,64,L3,수영장/웅덩이
 1337,battle,64,L3,전투
-1338,tradition,64,L3,
+1338,tradition,64,L3,전통
 1339,cash,64,L3,현금
-1340,hardly,64,L3,
+1340,hardly,64,L3,거의 ~않다
 1341,award,64,L3,상
 1342,coach,64,L3,코치
-1343,experiment,64,L3,
-1344,consideration,64,L3,
+1343,experiment,64,L3,실험
+1344,consideration,64,L3,"고려, 배려"
 1345,strange,64,L3,이상한
 1346,code,64,L3,암호/코드
 1347,possibly,64,L3,아마도/가능한 한
@@ -1350,67 +1350,67 @@ rank,word,freq,level,ko
 1349,accident,64,L3,사고
 1350,impossible,64,L3,불가능한
 1351,revenue,64,L3,수익
-1352,enable,64,L3,
+1352,enable,64,L3,할 수 있게 하다
 1353,afraid,63,L3,두려운
 1354,active,63,L4,활동적인
-1355,conclude,63,L4,
+1355,conclude,63,L4,"결론을 내리다, 끝내다"
 1356,religious,63,L4,종교적인
 1357,cancer,63,L4,암
-1358,convince,63,L4,
-1359,vary,63,L4,
+1358,convince,63,L4,납득시키다
+1359,vary,63,L4,"서로 다르다, 달라지다"
 1360,environmental,63,L4,환경의
 1361,sun,63,L4,해/태양
 1362,healthy,63,L4,건강한
 1363,blow,63,L4,불다/타격
 1364,volume,63,L4,음량/부피
 1365,location,63,L4,위치
-1366,invest,63,L4,
-1367,proceed,63,L4,
-1368,wash,63,L4,
+1366,invest,63,L4,투자하다
+1367,proceed,63,L4,"나아가다, 계속하다"
+1368,wash,63,L4,"씻다, 빨다"
 1369,actor,63,L4,배우
 1370,glad,63,L4,기쁜
-1371,tape,62,L4,
-1372,whereas,62,L4,
+1371,tape,62,L4,테이프
+1372,whereas,62,L4,~인 반면에
 1373,opposite,62,L4,반대의
 1374,stone,62,L4,돌
-1375,sum,62,L4,
+1375,sum,62,L4,"금액, 합계"
 1376,murder,62,L4,살인
-1377,monitor,62,L4,
-1378,soldier,62,L4,
+1377,monitor,62,L4,화면; 지켜보다
+1378,soldier,62,L4,군인
 1379,finance,62,L4,금융/재정
 1380,hate,62,L4,미워하다
-1381,egg,62,L4,
-1382,concert,62,L4,
-1383,shock,62,L4,
+1381,egg,62,L4,"달걀, 알"
+1382,concert,62,L4,"공연, 콘서트"
+1383,shock,62,L4,충격; 놀라게 하다
 1384,comfortable,62,L4,편안한
 1385,usual,62,L4,평소의
-1386,carefully,62,L4,
+1386,carefully,62,L4,"조심스럽게, 꼼꼼히"
 1387,pack,62,L4,짐을 싸다/꾸러미
-1388,recall,62,L4,
+1388,recall,62,L4,기억해 내다
 1389,wine,62,L4,포도주
 1390,camera,62,L4,카메라
-1391,swim,62,L4,
-1392,manufacture,62,L4,
-1393,theater,61,L4,
+1391,swim,62,L4,헤엄치다
+1392,manufacture,62,L4,"만들다, 제조하다"
+1393,theater,61,L4,극장
 1394,cycle,61,L4,순환/자전거
 1395,coffee,61,L4,커피
 1396,totally,61,L4,완전히
 1397,museum,61,L4,박물관
-1398,visitor,61,L4,
+1398,visitor,61,L4,방문객
 1399,freedom,61,L4,자유
 1400,construction,61,L4,건설
 1401,dear,61,L4,사랑하는/소중한
-1402,objective,61,L4,
-1403,moreover,61,L4,
+1402,objective,61,L4,목표
+1403,moreover,61,L4,게다가
 1404,onto,61,L4,~위로
 1405,historical,61,L4,역사적인
-1406,oppose,61,L4,
-1407,branch,61,L4,
+1406,oppose,61,L4,반대하다
+1407,branch,61,L4,나뭇가지; 지점
 1408,vehicle,61,L4,차량
-1409,scientist,60,L4,
+1409,scientist,60,L4,과학자
 1410,route,60,L4,경로
-1411,bind,60,L4,
-1412,belong,60,L4,
+1411,bind,60,L4,묶다
+1412,belong,60,L4,"~의 것이다, 속하다"
 1413,taste,60,L4,맛/맛보다
 1414,tonight,60,L4,오늘 밤
 1415,fashion,60,L4,패션
@@ -1418,213 +1418,213 @@ rank,word,freq,level,ko
 1417,bomb,60,L4,폭탄
 1418,army,60,L4,군대
 1419,dangerous,60,L4,위험한
-1420,decrease,60,L4,
+1420,decrease,60,L4,"줄다, 줄이다"
 1421,hurt,60,L4,다치게 하다/아프다
 1422,council,60,L4,위원회
 1423,editor,59,L4,편집자
-1424,normally,59,L4,
-1425,sight,59,L4,
-1426,generate,59,L4,
+1424,normally,59,L4,보통은
+1425,sight,59,L4,"보는 것, 시야, 광경"
+1426,generate,59,L4,만들어 내다
 1427,gift,59,L4,선물
 1428,delivery,59,L4,배달
-1429,deny,59,L4,
-1430,guest,59,L4,
-1431,anybody,59,L4,
-1432,bedroom,59,L4,
-1433,quote,59,L4,
-1434,climb,59,L4,
+1429,deny,59,L4,"아니라고 하다, 부인하다"
+1430,guest,59,L4,손님
+1431,anybody,59,L4,"누구든, 아무나"
+1432,bedroom,59,L4,침실
+1433,quote,59,L4,인용하다; 견적
+1434,climb,59,L4,오르다
 1435,basically,59,L4,기본적으로
 1436,violence,59,L4,폭력
 1437,minister,59,L4,장관/목사
 1438,mainly,59,L4,주로
 1439,mouth,59,L4,입
-1440,noise,59,L4,
-1441,manner,59,L4,
+1440,noise,59,L4,시끄러운 소리
+1441,manner,59,L4,"방식, 태도"
 1442,gun,58,L4,총
 1443,square,58,L4,정사각형
-1444,occasion,58,L4,
+1444,occasion,58,L4,"때, 특별한 날"
 1445,familiar,58,L4,익숙한
-1446,ignore,58,L4,
-1447,destroy,58,L4,
-1448,affair,58,L4,
+1446,ignore,58,L4,"못 본 척하다, 무시하다"
+1447,destroy,58,L4,"부수다, 망치다"
+1448,affair,58,L4,"일, 사건"
 1449,civil,58,L4,시민의
-1450,locate,58,L4,
-1451,citizen,58,L4,
+1450,locate,58,L4,"위치를 찾다, ~에 두다"
+1451,citizen,58,L4,"시민, 국민"
 1452,temperature,58,L4,온도/체온
 1453,gold,58,L4,금
 1454,domestic,57,L4,국내의/가정의
-1455,load,57,L4,
-1456,belief,57,L4,
-1457,troop,57,L4,
+1455,load,57,L4,짐; 싣다
+1456,belief,57,L4,믿음
+1457,troop,57,L4,"부대, 무리"
 1458,technical,57,L4,기술적인
-1459,remind,57,L4,
-1460,arrangement,57,L4,
+1459,remind,57,L4,"떠올리게 하다, 알려 주다"
+1460,arrangement,57,L4,"준비, 정해 둔 것"
 1461,skin,57,L4,피부
 1462,prison,57,L4,감옥
 1463,switch,57,L4,스위치/바꾸다
-1464,acquire,57,L4,
+1464,acquire,57,L4,"얻다, 사들이다"
 1465,corporate,57,L4,기업의
-1466,fairly,57,L4,
+1466,fairly,57,L4,"꽤, 공정하게"
 1467,wood,57,L4,나무/목재
-1468,participate,57,L4,
+1468,participate,57,L4,참여하다
 1469,tough,57,L4,힘든/질긴
-1470,tear,57,L4,
-1471,representative,57,L4,
+1470,tear,57,L4,눈물; 찢다
+1471,representative,57,L4,"대표, 담당자"
 1472,capacity,57,L4,용량/능력
 1473,border,56,L4,국경/경계
-1474,shake,56,L4,
-1475,assessment,56,L4,
-1476,shoe,56,L4,
-1477,ought,56,L4,
+1474,shake,56,L4,"흔들다, 떨다"
+1475,assessment,56,L4,평가
+1476,shoe,56,L4,신발
+1477,ought,56,L4,~해야 한다(ought to)
 1478,ad,56,L4,광고
-1479,fee,56,L4,
+1479,fee,56,L4,"요금, 수수료"
 1480,hall,56,L4,복도/회관
-1481,regulation,56,L4,
+1481,regulation,56,L4,"규정, 규제"
 1482,escape,56,L4,탈출하다
 1483,studio,56,L4,스튜디오
 1484,proper,56,L4,적절한
-1485,relax,56,L4,
-1486,tourist,56,L4,
-1487,component,56,L4,
-1488,afford,56,L4,
+1485,relax,56,L4,"쉬다, 긴장을 풀다"
+1486,tourist,56,L4,관광객
+1487,component,56,L4,"부품, 구성 요소"
+1488,afford,56,L4,(~할) 여유가 되다
 1489,lawyer,56,L4,변호사
-1490,suspect,56,L4,
+1490,suspect,56,L4,의심하다; 용의자
 1491,cup,56,L4,컵
 1492,description,56,L4,설명/묘사
 1493,confidence,55,L4,자신감
 1494,industrial,55,L4,산업의
-1495,complain,55,L4,
-1496,perspective,55,L4,
-1497,error,55,L4,
-1498,arrest,55,L4,
-1499,assess,55,L4,
-1500,register,55,L4,
-1501,asset,55,L4,
+1495,complain,55,L4,불평하다
+1496,perspective,55,L4,"보는 눈, 관점"
+1497,error,55,L4,"오류, 잘못"
+1498,arrest,55,L4,체포하다
+1499,assess,55,L4,평가하다
+1500,register,55,L4,등록하다
+1501,asset,55,L4,자산
 1502,signal,55,L4,신호
-1503,finger,55,L4,
+1503,finger,55,L4,손가락
 1504,relevant,55,L4,관련 있는
-1505,explore,55,L4,
+1505,explore,55,L4,"둘러보다, 탐험하다"
 1506,leadership,55,L4,리더십/지도력
-1507,commitment,54,L4,
+1507,commitment,54,L4,"약속, 헌신"
 1508,wake,54,L4,깨다/깨우다
-1509,necessarily,54,L4,
+1509,necessarily,54,L4,반드시
 1510,bright,54,L4,밝은
-1511,frame,54,L4,
+1511,frame,54,L4,"틀, 액자"
 1512,slowly,54,L4,천천히
 1513,bond,54,L4,유대/채권
-1514,hire,54,L4,
+1514,hire,54,L4,"고용하다, 빌리다"
 1515,hole,54,L4,구멍
-1516,tie,54,L4,
+1516,tie,54,L4,묶다; 넥타이
 1517,internal,54,L4,내부의
 1518,chain,54,L4,사슬/체인
 1519,literature,54,L4,문학
-1520,victim,54,L4,
-1521,threaten,53,L4,
+1520,victim,54,L4,피해자
+1521,threaten,53,L4,위협하다
 1522,division,53,L4,나눗셈/부서
 1523,secure,53,L4,안전한/확보하다
-1524,amaze,53,L4,
+1524,amaze,53,L4,깜짝 놀라게 하다
 1525,device,53,L4,기기
 1526,birth,53,L4,출생
 1527,forest,53,L4,숲
-1528,label,53,L4,
-1529,root,53,L4,
-1530,factory,53,L4,
-1531,expense,53,L4,
+1528,label,53,L4,"상표, 이름표"
+1529,root,53,L4,뿌리
+1530,factory,53,L4,공장
+1531,expense,53,L4,"비용, 지출"
 1532,channel,53,L4,채널
-1533,investigate,53,L4,
-1534,recommendation,53,L4,
-1535,rank,53,L4,
-1536,typical,53,L4,
+1533,investigate,53,L4,조사하다
+1534,recommendation,53,L4,"추천, 권고"
+1535,rank,53,L4,"순위, 계급"
+1536,typical,53,L4,"전형적인, 흔히 있는"
 1537,west,53,L4,서쪽
 1538,friendly,53,L4,친절한/다정한
-1539,resident,53,L4,
-1540,provision,53,L4,
-1541,concentrate,53,L4,
+1539,resident,53,L4,주민
+1540,provision,53,L4,"제공, 조항"
+1541,concentrate,53,L4,집중하다
 1542,plenty,53,L4,충분한 양
-1543,export,53,L4,
+1543,export,53,L4,수출하다; 수출
 1544,entirely,53,L4,완전히
-1545,strongly,53,L4,
+1545,strongly,53,L4,강하게
 1546,bridge,53,L4,다리
-1547,consist,52,L4,
-1548,graduate,52,L4,
+1547,consist,52,L4,~로 이루어지다
+1548,graduate,52,L4,졸업하다; 졸업생
 1549,brand,52,L4,상표
-1550,moral,52,L4,
-1551,insist,52,L4,
+1550,moral,52,L4,도덕적인; 교훈
+1551,insist,52,L4,"우기다, 꼭 ~하겠다고 하다"
 1552,combination,52,L4,조합
 1553,abuse,52,L4,학대/남용
 1554,ice,52,L4,얼음
-1555,principal,52,L4,
+1555,principal,52,L4,교장; 주된
 1556,master,52,L4,주인/숙달하다
 1557,definitely,52,L4,분명히
 1558,session,52,L4,회기/시간
 1559,grade,52,L4,등급/학년
-1560,nevertheless,52,L4,
-1561,predict,52,L4,
+1560,nevertheless,52,L4,그럼에도
+1561,predict,52,L4,예측하다
 1562,previously,52,L4,이전에
 1563,protection,52,L4,보호
 1564,largely,52,L4,대체로
-1565,wed,52,L4,
-1566,rent,52,L4,
+1565,wed,52,L4,결혼하다
+1566,rent,52,L4,집세; 빌리다
 1567,shot,52,L4,쏘았다(shoot 과거)/한 방
 1568,appearance,52,L4,외모/등장
-1569,reasonable,52,L4,
-1570,guarantee,52,L4,
+1569,reasonable,52,L4,"합리적인, 적당한"
+1570,guarantee,52,L4,보장하다; 보증
 1571,till,52,L4,~까지
 1572,theme,51,L4,주제
-1573,judgment,51,L4,
-1574,odd,51,L4,
-1575,approve,51,L4,
+1573,judgment,51,L4,"판단, 판결"
+1574,odd,51,L4,이상한; 홀수의
+1575,approve,51,L4,"승인하다, 좋게 보다"
 1576,loan,51,L4,대출
-1577,definition,51,L4,
-1578,elect,51,L4,
-1579,atmosphere,51,L4,
-1580,farmer,51,L4,
-1581,comparison,51,L4,
-1582,characteristic,51,L4,
-1583,license,51,L4,
-1584,rely,51,L4,
-1585,narrow,51,L4,
-1586,succeed,51,L4,
+1577,definition,51,L4,"정의, 뜻풀이"
+1578,elect,51,L4,(투표로) 뽑다
+1579,atmosphere,51,L4,"분위기, 대기"
+1580,farmer,51,L4,농부
+1581,comparison,51,L4,비교
+1582,characteristic,51,L4,특징
+1583,license,51,L4,"면허, 허가"
+1584,rely,51,L4,"의지하다, 믿다"
+1585,narrow,51,L4,좁은
+1586,succeed,51,L4,성공하다
 1587,identity,51,L4,정체성
-1588,desk,51,L4,
-1589,permit,51,L4,
+1588,desk,51,L4,책상
+1589,permit,51,L4,허락하다; 허가증
 1590,seriously,51,L4,진지하게
 1591,wild,51,L4,야생의
 1592,empty,50,L4,빈
 1593,commission,50,L4,위원회/수수료
 1594,unique,50,L4,독특한
 1595,association,50,L4,협회
-1596,instrument,50,L4,
-1597,investor,50,L4,
-1598,practical,50,L4,
+1596,instrument,50,L4,"악기, 기구"
+1597,investor,50,L4,투자자
+1598,practical,50,L4,"실용적인, 현실적인"
 1599,tea,50,L4,차
 1600,lovely,50,L4,사랑스러운/멋진
 1601,soft,50,L4,부드러운
 1602,row,50,L4,줄/노 젓다
 1603,youth,50,L4,젊음/청소년
-1604,lock,50,L4,
+1604,lock,50,L4,잠그다; 자물쇠
 1605,fuel,50,L4,연료
-1606,expectation,50,L4,
-1607,employment,50,L4,
-1608,celebrate,50,L4,
+1606,expectation,50,L4,기대
+1607,employment,50,L4,"고용, 일자리"
+1608,celebrate,50,L4,축하하다
 1609,sexual,50,L4,성적인
-1610,shoulder,50,L4,
-1611,breath,50,L4,
-1612,increasingly,50,L4,
-1613,import,50,L4,
-1614,bottle,50,L4,
+1610,shoulder,50,L4,어깨
+1611,breath,50,L4,숨
+1612,increasingly,50,L4,갈수록 더
+1613,import,50,L4,수입하다; 수입
+1614,bottle,50,L4,병
 1615,ourselves,49,L4,우리 자신
-1616,sheet,49,L4,
+1616,sheet,49,L4,(종이) 한 장; 침대 시트
 1617,engine,49,L4,엔진
 1618,cast,49,L4,출연진/던지다
-1619,notion,49,L4,
+1619,notion,49,L4,"생각, 개념"
 1620,conservative,49,L4,보수적인
 1621,journey,49,L4,여행/여정
-1622,opposition,49,L4,
-1623,relief,49,L4,
+1622,opposition,49,L4,반대
+1623,relief,49,L4,"안도, 구호"
 1624,debt,49,L4,빚
 1625,honor,49,L4,영예/존경하다
-1626,outcome,49,L4,
+1626,outcome,49,L4,결과
 1627,blame,49,학습범위 밖,탓하다
 1628,explanation,49,학습범위 밖,
 1629,arise,49,학습범위 밖,

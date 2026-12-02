@@ -18,10 +18,10 @@ import 'word_freq_screen.dart';
 /// 맞으면 그 낱말을 고른 발음으로 읽어 주고, 틀리면 정답과 뜻을 보여 준다. 끝나면 성과(단어 그림 맞음)에 기록하고
 /// 틀린 낱말은 복습 탭 「틀린 단어 다시」에 쌓인다.
 class WordQuizScreen extends StatefulWidget {
-  /// 처음 고른 구간(R1~R4·ALL). [words] 가 있으면 그 낱말만으로 바로 시작(복습 「틀린 단어 다시」).
+  /// 처음 고른 구간(R1~R6·ALL — L0A·L0B 는 그림 낱말이 거의 없어 기본은 전체). [words] 가 있으면 그 낱말만으로 바로 시작(복습 「틀린 단어 다시」).
   final String level;
   final List<String>? words;
-  const WordQuizScreen({super.key, this.level = 'R1', this.words});
+  const WordQuizScreen({super.key, this.level = 'ALL', this.words});
 
   static const roundSize = 10;
   static const choices = 4;
@@ -60,7 +60,7 @@ List<QuizQuestion> buildRound(List<EnWord> pool, {List<EnWord>? all, int size = 
 }
 
 class _WordQuizScreenState extends State<WordQuizScreen> {
-  static const _levels = ['R1', 'R2', 'R3', 'R4', 'ALL'];
+  static const _levels = ['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'ALL'];
   List<EnWord> _all = const []; // 그림 있는 낱말 전부
   bool _loading = true;
   late String _level = widget.level;
@@ -81,7 +81,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
   Future<void> _load() async {
     final words = await WordList.load();
     await ArtService.instance.ensureLoaded();
-    final withArt = words.where((w) => w.picturable && ArtService.instance.hasArt(w.word, rank: w.rank)).toList();
+    final withArt = words.where((w) => w.picturable && ArtService.instance.hasArt(w.word)).toList();
     if (!mounted) return;
     setState(() {
       _all = withArt;

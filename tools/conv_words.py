@@ -6,7 +6,7 @@ import collections, csv, glob, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CAP = 2000
+CAP = 1650
 SKIP = set()  # 등장 인물 이름·연출 지시어가 레마로 섞이면 여기에
 
 words = {}

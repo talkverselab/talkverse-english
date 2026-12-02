@@ -1,4 +1,201 @@
 {
 "_meta": "회화 레마 중 2,000위 밖이면서 단어장에 있는 것 · tools/conv_words.py",
-"words": []
+"words": [
+{
+"word": "better",
+"n": 17
+},
+{
+"word": "friday",
+"n": 7
+},
+{
+"word": "honest",
+"n": 7
+},
+{
+"word": "going",
+"n": 6
+},
+{
+"word": "worse",
+"n": 5
+},
+{
+"word": "bowl",
+"n": 5
+},
+{
+"word": "god",
+"n": 3
+},
+{
+"word": "crazy",
+"n": 3
+},
+{
+"word": "doing",
+"n": 3
+},
+{
+"word": "mom",
+"n": 3
+},
+{
+"word": "cat",
+"n": 2
+},
+{
+"word": "shirt",
+"n": 2
+},
+{
+"word": "cute",
+"n": 2
+},
+{
+"word": "terrible",
+"n": 2
+},
+{
+"word": "chicago",
+"n": 2
+},
+{
+"word": "boston",
+"n": 2
+},
+{
+"word": "shoes",
+"n": 2
+},
+{
+"word": "tom",
+"n": 2
+},
+{
+"word": "medicine",
+"n": 2
+},
+{
+"word": "breakfast",
+"n": 2
+},
+{
+"word": "milk",
+"n": 1
+},
+{
+"word": "bigger",
+"n": 1
+},
+{
+"word": "alex",
+"n": 1
+},
+{
+"word": "fifth",
+"n": 1
+},
+{
+"word": "sad",
+"n": 1
+},
+{
+"word": "illegal",
+"n": 1
+},
+{
+"word": "washington",
+"n": 1
+},
+{
+"word": "sunday",
+"n": 1
+},
+{
+"word": "lucky",
+"n": 1
+},
+{
+"word": "classic",
+"n": 1
+},
+{
+"word": "dying",
+"n": 1
+},
+{
+"word": "pro",
+"n": 1
+},
+{
+"word": "residents",
+"n": 1
+},
+{
+"word": "super",
+"n": 1
+},
+{
+"word": "luck",
+"n": 1
+},
+{
+"word": "lake",
+"n": 1
+},
+{
+"word": "literally",
+"n": 1
+},
+{
+"word": "whenever",
+"n": 1
+},
+{
+"word": "careful",
+"n": 1
+},
+{
+"word": "guard",
+"n": 1
+},
+{
+"word": "flowers",
+"n": 1
+},
+{
+"word": "cream",
+"n": 1
+},
+{
+"word": "hell",
+"n": 1
+},
+{
+"word": "weird",
+"n": 1
+},
+{
+"word": "thursday",
+"n": 1
+},
+{
+"word": "split",
+"n": 1
+},
+{
+"word": "brown",
+"n": 1
+},
+{
+"word": "mr",
+"n": 1
+},
+{
+"word": "update",
+"n": 1
+}
+]
 }

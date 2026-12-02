@@ -17,7 +17,7 @@ class WordArtThumb extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FutureBuilder<String?>(
-      future: ArtService.instance.urlFor(word, rank: rank),
+      future: ArtService.instance.urlFor(word), // 순위로는 찾지 않는다 — 단어장 순위가 그림 목록의 순위와 다르다(2026-12-02)
       builder: (context, snap) {
         final url = snap.data;
         if (url == null) return fallback ?? SizedBox(width: size, height: size);

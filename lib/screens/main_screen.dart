@@ -444,15 +444,15 @@ class _LearnTabState extends State<LearnTab> {
             NavRow(
               seal: 'Word',
               sealColor: AppColors.kinDeep,
-              title: tr('절벽 단어 L0A~L2'),
-              subtitle: tr('빈도 2,000위 · 20어 단원 · 그림 · 미국/영국/호주 발음'),
+              title: tr('절벽 단어 L0A~L4'),
+              subtitle: tr('빈도 1,626위 · 20어 단원 · 그림 · 미국/영국/호주 발음'),
               onTap: () => openPane(context, (_) => const WordFreqScreen()),
             ),
             NavRow(
               seal: 'Card',
               sealColor: AppColors.kinDeep,
               title: tr('단어 플래시카드'),
-              subtitle: tr('절벽 단어 2,000위 · 알아요 / 몰라요 · 한 판 20장'),
+              subtitle: tr('절벽 단어 1,626위 · 알아요 / 몰라요 · 한 판 20장'),
               onTap: () => openFull(context, (_) => FlashcardDeck(title: tr('단어 플래시카드'), deckId: 'cliff', loader: () async => (await WordList.load()).where((w) => w.rank <= kWordCap).toList())),
             ),
             const RootsNavRow(),
@@ -528,7 +528,7 @@ class ReviewTab extends StatelessWidget {
               seal: 'Pic',
               sealColor: AppColors.beni,
               title: tr('그림 단어 퀴즈'),
-              subtitle: tr('그림 보고 낱말 고르기 · L0A~L2'),
+              subtitle: tr('그림 보고 낱말 고르기 · L0A~L4'),
               onTap: () => openFull(context, (_) => const WordQuizScreen()),
             ),
             // 「문장 플래시카드」(읽은 회화에서 랜덤 20)는 기능이 생기면 여기에 NavRow 로 넣는다 — 빈 「준비 중」 줄은 두지 않는다(2026-11-22 심사 정리)
@@ -562,7 +562,7 @@ class ExploreTab extends StatelessWidget {
         NavRow(
           seal: 'Word',
           title: tr('단어 빈도'),
-          subtitle: 'Vocabulary · L0A~L2',
+          subtitle: 'Vocabulary · L0A~L4',
           onTap: () => openPane(context, (_) => const WordFreqScreen()),
         ),
         NavRow(

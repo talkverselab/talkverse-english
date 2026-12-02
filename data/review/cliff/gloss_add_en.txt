@@ -1,0 +1,304 @@
+parent|부모|noun|Y
+involve|포함하다, 관련시키다|verb|N
+describe|묘사하다, 설명하다|verb|N
+detail|세부 사항|noun|N
+regard|~로 여기다|verb|N
+accord|일치하다; 합의|verb|N
+arrive|도착하다|verb|N
+prepare|준비하다|verb|N
+suppose|~라고 생각하다, 가정하다|verb|N
+compare|비교하다|verb|N
+employee|직원|noun|N
+manage|해내다, 관리하다|verb|N
+relate|관련짓다|verb|N
+pause|잠시 멈추다; 멈춤|verb|N
+represent|대표하다, 나타내다|verb|N
+contain|담고 있다|verb|N
+paint|칠하다, 그리다; 페인트|verb|Y
+worker|일하는 사람, 노동자|noun|Y
+skill|기술, 솜씨|noun|N
+establish|세우다, 확립하다|verb|N
+occur|일어나다, 생기다|verb|N
+depend|~에 달려 있다, 의지하다|verb|N
+recognize|알아보다, 인정하다|verb|N
+argue|다투다, 주장하다|verb|N
+achieve|이루다|verb|N
+item|물건, 항목|noun|N
+introduce|소개하다|verb|N
+marry|결혼하다|verb|N
+mile|마일(약 1.6km)|noun|N
+aim|목표; 겨누다|noun|N
+identify|알아내다, 확인하다|verb|N
+indicate|가리키다, 나타내다|verb|N
+attend|참석하다, 다니다|verb|N
+organize|정리하다, 준비하다|verb|N
+relation|관계|noun|N
+suffer|고통받다, 겪다|verb|N
+tend|~하는 편이다|verb|N
+associate|연관 짓다|verb|N
+instance|경우, 예|noun|N
+refer|가리키다, 언급하다|verb|N
+assume|당연히 그렇다고 생각하다|verb|N
+sing|노래하다|verb|Y
+propose|제안하다, 청혼하다|verb|N
+document|문서|noun|Y
+pattern|무늬, 양식|noun|N
+unclear|분명하지 않은|adj|N
+resource|자원, 자료|noun|N
+encourage|격려하다, 권하다|verb|N
+operate|작동하다, 운영하다, 수술하다|verb|N
+reflect|비추다, 반영하다|verb|N
+earn|(돈을) 벌다|verb|N
+define|정의하다|verb|N
+conclusion|결론|noun|N
+clock|시계|noun|Y
+object|물건; 반대하다|noun|N
+discover|발견하다|verb|N
+prefer|더 좋아하다|verb|N
+extend|늘리다, 연장하다|verb|N
+possibility|가능성|noun|N
+proposal|제안|noun|N
+pound|파운드(무게·돈)|noun|N
+replace|바꾸다, 대신하다|verb|N
+estimate|어림잡다; 견적|verb|N
+difficulty|어려움|noun|N
+announce|발표하다|verb|N
+invite|초대하다|verb|N
+element|요소|noun|N
+admit|인정하다|verb|N
+telephone|전화|noun|Y
+conduct|실시하다, 지휘하다|verb|N
+sample|견본, 표본|noun|N
+deliver|배달하다, 전하다|verb|N
+collect|모으다|verb|N
+inform|알리다|verb|N
+principle|원칙|noun|N
+relative|친척; 상대적인|noun|N
+attitude|태도|noun|N
+observe|관찰하다, 지키다|verb|N
+sentence|문장; 판결|noun|N
+print|인쇄하다|verb|N
+examine|살펴보다, 검사하다|verb|N
+reply|대답하다; 답장|verb|N
+intend|~할 생각이다|verb|N
+respond|답하다, 반응하다|verb|N
+reveal|드러내다, 밝히다|verb|N
+percentage|비율|noun|N
+decline|줄어들다, 거절하다|verb|N
+decade|10년|noun|N
+warn|경고하다|verb|N
+consumer|소비자|noun|N
+favor|부탁, 호의|noun|N
+institution|기관, 제도|noun|N
+excite|신나게 하다|verb|N
+reader|읽는 사람, 독자|noun|N
+importance|중요함|noun|N
+taxi|택시|noun|Y
+satisfy|만족시키다|verb|N
+expert|전문가|noun|N
+lift|들어 올리다; 태워 주기|verb|N
+procedure|절차|noun|N
+advertise|광고하다|verb|N
+select|고르다|verb|N
+surround|둘러싸다|verb|N
+extent|정도, 범위|noun|N
+contrast|차이, 대조|noun|N
+photograph|사진|noun|Y
+shift|옮기다; 근무 시간대|verb|N
+category|범주, 종류|noun|N
+introduction|소개, 도입|noun|N
+requirement|필요한 조건|noun|N
+confirm|확인하다|verb|N
+refuse|거절하다|verb|N
+emerge|나타나다, 드러나다|verb|N
+reform|개혁; 고치다|noun|N
+survive|살아남다|verb|N
+solve|풀다, 해결하다|verb|N
+neighbor|이웃|noun|Y
+technique|기법, 기술|noun|N
+improvement|나아짐, 개선|noun|N
+tool|도구|noun|Y
+consequence|결과|noun|N
+circumstance|상황, 형편|noun|N
+lesson|수업, 교훈|noun|N
+contribute|기여하다, 보태다|verb|N
+speaker|말하는 사람; 스피커|noun|N
+adopt|입양하다, 받아들이다|verb|N
+combine|합치다|verb|N
+hide|숨다, 숨기다|verb|N
+meal|식사|noun|Y
+colleague|직장 동료|noun|N
+repeat|되풀이하다|verb|N
+expression|표현, 표정|noun|N
+connect|잇다, 연결하다|verb|N
+arrange|정하다, 마련하다, 배열하다|verb|N
+scheme|계획, 제도|noun|N
+brief|짧은, 간단한|adj|N
+demonstrate|보여 주다, 시위하다|verb|N
+contribution|기여, 기부|noun|N
+burn|타다, 태우다, 데다|verb|N
+trend|흐름, 유행|noun|N
+pleasure|기쁨, 즐거움|noun|N
+suggestion|제안|noun|N
+gather|모이다, 모으다|verb|N
+promote|승진시키다, 홍보하다|verb|N
+employ|고용하다|verb|N
+topic|주제, 화제|noun|N
+attract|끌다, 끌어들이다|verb|N
+engage|참여하다, 관심을 끌다|verb|N
+flower|꽃|noun|Y
+settle|자리 잡다, 해결하다|verb|N
+delay|늦추다; 지연|verb|N
+engineer|기술자, 엔지니어|noun|Y
+nurse|간호사|noun|Y
+divide|나누다|verb|N
+package|소포, 꾸러미|noun|Y
+expand|넓히다, 커지다|verb|N
+commit|저지르다, 약속하다|verb|N
+weapon|무기|noun|N
+broad|넓은|adj|N
+tire|타이어; 지치게 하다|noun|Y
+tradition|전통|noun|N
+hardly|거의 ~않다|adv|N
+experiment|실험|noun|N
+consideration|고려, 배려|noun|N
+enable|할 수 있게 하다|verb|N
+conclude|결론을 내리다, 끝내다|verb|N
+convince|납득시키다|verb|N
+vary|서로 다르다, 달라지다|verb|N
+invest|투자하다|verb|N
+proceed|나아가다, 계속하다|verb|N
+wash|씻다, 빨다|verb|Y
+tape|테이프|noun|Y
+whereas|~인 반면에|conj|N
+sum|금액, 합계|noun|N
+monitor|화면; 지켜보다|noun|Y
+soldier|군인|noun|Y
+egg|달걀, 알|noun|Y
+concert|공연, 콘서트|noun|Y
+shock|충격; 놀라게 하다|noun|N
+carefully|조심스럽게, 꼼꼼히|adv|N
+recall|기억해 내다|verb|N
+swim|헤엄치다|verb|Y
+manufacture|만들다, 제조하다|verb|N
+theater|극장|noun|Y
+visitor|방문객|noun|N
+objective|목표|noun|N
+moreover|게다가|adv|N
+oppose|반대하다|verb|N
+branch|나뭇가지; 지점|noun|Y
+scientist|과학자|noun|Y
+bind|묶다|verb|N
+belong|~의 것이다, 속하다|verb|N
+decrease|줄다, 줄이다|verb|N
+normally|보통은|adv|N
+sight|보는 것, 시야, 광경|noun|N
+generate|만들어 내다|verb|N
+deny|아니라고 하다, 부인하다|verb|N
+guest|손님|noun|N
+anybody|누구든, 아무나|pron|N
+bedroom|침실|noun|Y
+quote|인용하다; 견적|verb|N
+climb|오르다|verb|Y
+noise|시끄러운 소리|noun|N
+manner|방식, 태도|noun|N
+occasion|때, 특별한 날|noun|N
+ignore|못 본 척하다, 무시하다|verb|N
+destroy|부수다, 망치다|verb|N
+affair|일, 사건|noun|N
+locate|위치를 찾다, ~에 두다|verb|N
+citizen|시민, 국민|noun|N
+load|짐; 싣다|noun|N
+belief|믿음|noun|N
+troop|부대, 무리|noun|N
+remind|떠올리게 하다, 알려 주다|verb|N
+arrangement|준비, 정해 둔 것|noun|N
+acquire|얻다, 사들이다|verb|N
+fairly|꽤, 공정하게|adv|N
+participate|참여하다|verb|N
+tear|눈물; 찢다|noun|N
+representative|대표, 담당자|noun|N
+shake|흔들다, 떨다|verb|N
+assessment|평가|noun|N
+shoe|신발|noun|Y
+ought|~해야 한다(ought to)|aux|N
+fee|요금, 수수료|noun|N
+regulation|규정, 규제|noun|N
+relax|쉬다, 긴장을 풀다|verb|N
+tourist|관광객|noun|Y
+component|부품, 구성 요소|noun|N
+afford|(~할) 여유가 되다|verb|N
+suspect|의심하다; 용의자|verb|N
+complain|불평하다|verb|N
+perspective|보는 눈, 관점|noun|N
+error|오류, 잘못|noun|N
+arrest|체포하다|verb|N
+assess|평가하다|verb|N
+register|등록하다|verb|N
+asset|자산|noun|N
+finger|손가락|noun|Y
+explore|둘러보다, 탐험하다|verb|N
+commitment|약속, 헌신|noun|N
+necessarily|반드시|adv|N
+frame|틀, 액자|noun|Y
+hire|고용하다, 빌리다|verb|N
+tie|묶다; 넥타이|verb|Y
+victim|피해자|noun|N
+threaten|위협하다|verb|N
+amaze|깜짝 놀라게 하다|verb|N
+label|상표, 이름표|noun|Y
+root|뿌리|noun|Y
+factory|공장|noun|Y
+expense|비용, 지출|noun|N
+investigate|조사하다|verb|N
+recommendation|추천, 권고|noun|N
+rank|순위, 계급|noun|N
+typical|전형적인, 흔히 있는|adj|N
+resident|주민|noun|N
+provision|제공, 조항|noun|N
+concentrate|집중하다|verb|N
+export|수출하다; 수출|verb|N
+strongly|강하게|adv|N
+consist|~로 이루어지다|verb|N
+graduate|졸업하다; 졸업생|verb|N
+moral|도덕적인; 교훈|adj|N
+insist|우기다, 꼭 ~하겠다고 하다|verb|N
+principal|교장; 주된|noun|N
+nevertheless|그럼에도|adv|N
+predict|예측하다|verb|N
+wed|결혼하다|verb|N
+rent|집세; 빌리다|noun|N
+reasonable|합리적인, 적당한|adj|N
+guarantee|보장하다; 보증|verb|N
+judgment|판단, 판결|noun|N
+odd|이상한; 홀수의|adj|N
+approve|승인하다, 좋게 보다|verb|N
+definition|정의, 뜻풀이|noun|N
+elect|(투표로) 뽑다|verb|N
+atmosphere|분위기, 대기|noun|N
+farmer|농부|noun|Y
+comparison|비교|noun|N
+characteristic|특징|noun|N
+license|면허, 허가|noun|N
+rely|의지하다, 믿다|verb|N
+narrow|좁은|adj|N
+succeed|성공하다|verb|N
+desk|책상|noun|Y
+permit|허락하다; 허가증|verb|N
+instrument|악기, 기구|noun|Y
+investor|투자자|noun|N
+practical|실용적인, 현실적인|adj|N
+lock|잠그다; 자물쇠|verb|Y
+expectation|기대|noun|N
+employment|고용, 일자리|noun|N
+celebrate|축하하다|verb|N
+shoulder|어깨|noun|Y
+breath|숨|noun|N
+increasingly|갈수록 더|adv|N
+import|수입하다; 수입|verb|N
+bottle|병|noun|Y
+sheet|(종이) 한 장; 침대 시트|noun|Y
+notion|생각, 개념|noun|N
+opposition|반대|noun|N
+relief|안도, 구호|noun|N
+outcome|결과|noun|N

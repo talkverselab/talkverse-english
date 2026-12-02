@@ -104,10 +104,13 @@ void main() {
     expect(parseCsvLine('5,a,,"하나의, 어떤",a,det,R1,N'), ['5', 'a', '', '하나의, 어떤', 'a', 'det', 'R1', 'N']);
   });
 
-  testWidgets('절벽 단어: 2,494어 읽고 R1 은 189개', (t) async {
+  testWidgets('절벽 단어: 단어장 2,809줄, L0A 43 · 학습 범위 1,626 · 수 24', (t) async {
     final words = await t.runAsync(WordList.load);
-    expect(words!.length, 2494);
-    expect(words.where((w) => w.level == 'R1').length, 189);
+    expect(words!.length, 2809);
+    expect(words.where((w) => w.level == 'R1').length, 43);
+    expect(words.where((w) => w.level.startsWith('R')).length, 1626);
+    expect(words.where((w) => w.level == 'N').length, 24);
+    expect(words.every((w) => w.ko.isNotEmpty), isTrue);
     expect(words.first.word, 'the');
   });
 
@@ -141,7 +144,9 @@ void main() {
 
   testWidgets('그림 단어 퀴즈 화면: 시작 → 문제 → 보기 고르면 정답 표시·다음', (t) async {
     // 그림 매니페스트를 기기 캐시에 넣어 둔 것처럼(네트워크 없이)
-    final items = [for (var i = 0; i < 189; i++) {'rank': i + 1, 'word': 'pic$i', 'key_512': 'k/$i.webp'}];
+    // 그림은 낱말로만 맞춘다(단어장 순위가 그림 목록 순위와 달라서) — 그림 그릴 수 있는 L1 낱말 모두에 그림이 있는 것처럼
+    final pics = (await t.runAsync(WordList.load))!.where((w) => w.picturable && w.level == 'R3').toList();
+    final items = [for (var i = 0; i < pics.length; i++) {'rank': 9000 + i, 'word': pics[i].word, 'key_512': 'k/$i.webp'}];
     SharedPreferences.setMockInitialValues({
       'art_manifest_en_v1': json.encode({'base': 'https://example.invalid/', 'items': items}),
       'art_manifest_en_at': DateTime.now().millisecondsSinceEpoch,
@@ -149,11 +154,11 @@ void main() {
     t.view.physicalSize = const Size(1024 * 2, 768 * 2);
     t.view.devicePixelRatio = 2;
     addTearDown(t.view.reset);
-    await t.pumpWidget(MaterialApp(theme: AppTheme.light(), home: const WordQuizScreen()));
+    await t.pumpWidget(MaterialApp(theme: AppTheme.light(), home: const WordQuizScreen(level: 'R3')));
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump();
     expect(find.text('시작'), findsOneWidget);
-    expect(find.text('그림 단어 31개'), findsOneWidget); // R1 picturable=Y 31개(매니페스트는 순위로도 맞춘다)
+    expect(find.text('그림 단어 ${pics.length}개'), findsOneWidget);
     await t.tap(find.text('시작'));
     await t.pump();
     expect(find.text('1 / 10'), findsOneWidget);
@@ -211,11 +216,11 @@ void main() {
     expect(conv.map((w) => (w.word, w.level, w.rank)).toList(), [('w3', 'C', 3)]);
   });
 
-  test('앱 소개 구간표: 영어 값, R4 는 2,000위 끝', () {
+  test('앱 소개 구간표: 확정 구간, L4 는 1,626위 끝', () {
     final r = AboutScreen.rows();
-    expect(r.map((x) => x.$1).toList(), ['L0A', 'L0B', 'L1', 'L2']);
-    expect(r.map((x) => x.$2).toList(), ['1-189', '190-318', '319-825', '826-2,000']);
-    expect(r.map((x) => x.$3).toList(), ['189', '129', '507', '1,175']);
+    expect(r.map((x) => x.$1).toList(), ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']);
+    expect(r.map((x) => x.$2).toList(), ['1-43', '44-64', '65-435', '436-1,136', '1,137-1,353', '1,354-1,626']);
+    expect(r.map((x) => x.$3).toList(), ['43', '21', '371', '701', '217', '273']);
   });
 
   test('강세 표시는 기본 미표시, 저장값을 따른다', () async {

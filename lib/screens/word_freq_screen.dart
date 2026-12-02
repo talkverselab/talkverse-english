@@ -13,14 +13,15 @@ import '../widgets/word_art_thumb.dart';
 import 'word_quiz_screen.dart';
 import '../core/embed_env.dart';
 
-/// 화면에 보이는 빈도 순위 끝(사용자 지시 2026-11-07 — 2,000위에서 끊는다). 단어장 자체는 2,494어 그대로.
-const kWordCap = 2000;
+/// 화면에 보이는 낱말 끝 — 학습 범위 1~1,626위(L4 끝) + 수 낱말 24개. 그 뒤(X)는 회화 낱말 칩·그림·뿌리 가족용이라 목록에 안 보인다.
+const kCliffEnd = 1626;
+const kWordCap = 1650;
 
 /// 한 단원 = 20어.
 const kUnit = 20;
 
 /// 절벽 단어 — 일본어앱 `word_freq_screen.dart` 구조(2026-11-07 개편): 20어 단원 + 네모 타일 + 회화 단어 포함 버튼.
-/// 데이터 = `assets/data/words/en_words.csv`. R1 ≤189 · R2 ≤318 · R3 ≤825 · R4 ≤2,000(영어 목록에는 R5 가 없다).
+/// 데이터 = `assets/data/words/en_words.csv`. `tools/cliff_words_en.py` 가 만든다. 내부 키 R1~R6 = 화면 L0A ≤43 · L0B ≤64 · L1 ≤435 · L2 ≤1,136 · L3 ≤1,353 · L4 ≤1,626, N = 수.
 /// 타일을 누르면 고른 발음(미국·영국·호주)으로 읽는다.
 class WordFreqScreen extends StatefulWidget {
   const WordFreqScreen({super.key});
@@ -125,6 +126,9 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     'R2': AppColors.ai,
     'R3': AppColors.kinDeep,
     'R4': AppColors.matcha,
+    'R5': AppColors.aiDeep,
+    'R6': AppColors.kinDeep,
+    'N': AppColors.sumiLight,
     'C': AppColors.sakuraDeep,
   };
 
@@ -153,20 +157,20 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final list = pool.where((w) => (_filter == 'ALL' || w.level == _filter) && (!_pictureOnly || w.picturable)).toList();
     final units = wordUnits(list);
     final convFrom = list.where((w) => w.level != 'C').length; // 회화 구간이 시작하는 자리
-    final levels = ['ALL', 'R1', 'R2', 'R3', 'R4', if (_withConv) 'C'];
+    final levels = ['ALL', 'R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'N', if (_withConv) 'C'];
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('절벽 단어'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 2),
-          Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['2,000', kUnit]), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
+          Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['1,626', kUnit]), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [
           IconButton(
             tooltip: tr('그림 단어 퀴즈'),
             icon: const Icon(Icons.quiz_outlined, color: AppColors.beni),
-            onPressed: () => openFull(context, (_) => WordQuizScreen(level: _filter == 'ALL' || _filter == 'C' ? 'R1' : _filter)),
+            onPressed: () => openFull(context, (_) => WordQuizScreen(level: _filter == 'C' || _filter == 'N' ? 'ALL' : _filter)),
           ),
         ],
       ),
