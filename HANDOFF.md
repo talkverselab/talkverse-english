@@ -33,7 +33,7 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 
 ## 2026-12-02 L0 「자주 쓰는 문장」 초안(uk 전달 사용자 지시 「L0를 지금 바로 생성」)
 - **게시함(사용자 12-02 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)**: 앱 `lib/screens/l0_course_screen.dart`(vi 판을 옮김 — 하루 20문장, 2일차부터 누적 복습, 달성률·칭찬), 자료 `assets/data/sentences/en_l0_sentences.json` 220문장(id s001~s220 고정), 배우기 탭 「토크버스 커리큘럼」 아래 「L0 자주 쓰는 문장」. 무료, 열람 기록 `l0/day<일차>`, 화면 목록 97개.
-- 원본 `data/review/l0/l0_sentences_draft_v1.tsv`(영어⇥뜻) → 고치면 json 두 개를 다시 만든다. 소리 = `lib/services/l0_audio.dart`: 서버 음성 목록(`…/art/en/audio/manifest`)의 episode `l0_…` 줄을 문장 글자로 찾아 있으면 녹음(video_player), 없으면 기기 TTS. 녹음은 uk 가 12-02 밤 묶음에 넣음(기본 여성 화자 한 명). **문장 글자를 고치면 그 문장은 녹음을 다시 만들 때까지 TTS 로 읽힌다.** **그림은 그리지 않는다 — 사용자가 영어 창에서 직접 말할 때.**
+- 원본 `data/review/l0/l0_sentences_draft_v1.tsv`(영어⇥뜻) → 고치면 json 두 개를 다시 만든다. 소리 = `lib/services/l0_audio.dart`: 서버 음성 목록(`…/art/en/audio/manifest`)의 episode `l0_…` 줄을 문장 글자로 찾아 있으면 녹음(video_player), 없으면 기기 TTS. **녹음 12-03 09:10~09:50 끝**: 화자 `af` 한 명·감정 neutral, 편 `l0_day01`~`l0_day11`(20문장씩, 원본 `data/tts/episodes/`, 키 `audio/en/l0_dayNN/<턴 2자리>_<m|f>.mp4`, 작업 `~/tts_work/en_l0`, PC `out/en_l0`, 참고 음성 `ref_en3`, `TTS_PASS=0.85 TTS_TRIES=2`). 220조각 중 211 통과, 미달 9 가운데 6은 글자대로 읽혀 그대로 올림, 군말이 붙은 3문장(What's up? · Good night. · What happened?)은 서버 줄을 지워 기기 TTS 로 읽힘 → 다음 영어 음성 차례에 이 3개만 다시 만든다. 폰에서 들어 본 것은 없음. **문장 글자를 고치면 그 문장은 녹음을 다시 만들 때까지 TTS 로 읽힌다.** **그림은 그리지 않는다 — 사용자가 영어 창에서 직접 말할 때.**
 - 원칙(사용자): 화자가 정말 많이 쓰는 문장, 길어도 됨, L0 낱말이 여러 문장에 겹쳐도 됨(낱말마다 1문장·짧게 X).
 - 낱말 기준은 임시(단어장 1~318위). 구간이 정해지면 빠진 낱말 보충.
 
