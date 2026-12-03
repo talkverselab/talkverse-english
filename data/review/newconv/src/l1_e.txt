@@ -1,0 +1,222 @@
+=== l1_chat_41 | 차 샀어 | 🚗 | 친구가 첫 차를 샀다 | 새로 산 것 이야기 | Maya
+B | Guess what. I got a car! | 있잖아. 나 차 샀어! | excited dict
+A | No way! What color is it? | 말도 안 돼! 무슨 색이야? | surprised
+B | Black. It's small, but it's my own. | 검은색. 작지만 내 차야. | cheerful key
+A | Did it cost a lot? | 돈 많이 들었어? | neutral dict
+B | Half of my money. Maybe more. | 내 돈의 절반. 아니면 더. | amused
+A | Can you even drive? | 운전은 할 줄 알아? | teasing key
+B | I'm learning. Stay off the road. | 배우는 중이야. 길에 나오지 마. | amused
+A | Thanks. I'll walk this week. | 고마워. 이번 주는 걸어 다닐게. | teasing
+key: my own | it is mine, not another person's | 내 것
+key: Can you even …? | you are not sure the person can do it | …은 할 줄 알아?
+=== l1_chat_42 | 수업 어땠어? | 🏫 | 같은 수업을 듣는 친구와 문자 | 수업 이야기와 숙제 묻기 | Jake
+A | How was class today? | 오늘 수업 어땠어? | neutral dict
+B | Long. We had to write a letter. | 길었어. 편지를 써야 했어. | neutral
+A | A letter? On paper? | 편지? 종이에? | surprised
+B | Yes. By hand. No computer. | 응. 손으로. 컴퓨터 없이. | neutral key
+A | Was it hard? | 어려웠어? | neutral
+B | The first line took half an hour. | 첫 줄에 삼십 분 걸렸어. | amused dict
+A | What was the subject? | 주제가 뭐였는데? | neutral
+B | "My future." I had no answer. | "나의 미래." 답이 없더라. | amused key
+key: by hand | with a pen, not a machine | 손으로
+key: I had no answer. | I did not know what to say | 답이 없었어
+=== l1_chat_43 | 회사 어때? | 🏬 | 일 이야기를 나눈다 | 직장 이야기 | Emma
+B | How's business these days? | 요즘 일은 어때? | neutral key dict
+A | Not bad. We have a new product. | 나쁘지 않아. 새 제품이 나왔어. | neutral
+B | Does it sell well? | 잘 팔려? | neutral
+A | Too early to tell. Ask me next month. | 아직 몰라. 다음 달에 물어봐. | neutral key dict
+B | And the staff? Still small? | 직원은? 아직 적어? | neutral
+A | We grow a little every year. | 매년 조금씩 늘어. | neutral
+B | Then you must be doing something right. | 그럼 뭔가 잘하고 있는 거네. | cheerful key
+A | Or we are just lucky so far. | 아니면 지금까진 운이 좋았거나. | amused
+key: How's business? | you ask how someone's work or company is going | 일은 어때?
+key: too early to tell | we can't know yet | 아직은 알 수 없는
+key: doing something right | the good result shows your way is good | 뭔가 잘하고 있는
+=== l1_chat_44 | 엄마가 오셔 | 👩 | 어머니가 주말에 집에 오신다 | 가족 방문 이야기 | Daniel
+A | My mother will visit this weekend. | 어머니가 이번 주말에 오셔. | neutral dict
+B | Nice! Does she come often? | 좋겠다! 자주 오셔? | cheerful
+A | Once a year. She lives far away. | 일 년에 한 번. 멀리 사시거든. | neutral key
+B | So your house is clean now? | 그럼 지금 집은 깨끗해? | teasing
+A | Not even close. I need help. | 턱도 없어. 도움이 필요해. | flustered key dict
+B | I can come after work. | 퇴근하고 갈 수 있어. | gentle
+A | Really? You would do that? | 진짜? 그렇게 해 줄 거야? | surprised
+B | Sure. But you pay for dinner. | 그럼. 대신 저녁은 네가 사. | teasing
+key: once a year | one time every year | 일 년에 한 번
+key: Not even close. | very far from it | 턱도 없어
+=== l1_chat_45 | 기차 놓쳤어 | 🚆 | 기차를 놓쳐서 늦는다고 알린다 | 늦는 까닭 말하기 | Lily
+A | Bad news. I just missed my train. | 안 좋은 소식. 방금 기차 놓쳤어. | flustered dict
+B | Oh no. When is the next one? | 저런. 다음 건 언제야? | worried
+A | In half an hour. | 삼십 분 뒤. | neutral
+B | Should I move the meeting? | 회의를 옮길까? | neutral dict
+A | No. Start without me. | 아니. 나 없이 시작해. | neutral key
+B | Are you sure? It's your report. | 정말? 네 보고서잖아. | worried
+A | Just read the first page for me. | 나 대신 첫 쪽만 읽어 줘. | polite
+B | Okay. Run when you get here. | 알았어. 도착하면 뛰어와. | amused key
+key: Start without me. | don't wait for me | 나 없이 시작해
+key: when you get here | at the time you come to this place | 여기 도착하면
+=== l1_chat_46 | 뉴스 봤어? | 📰 | 친구와 아침 뉴스 이야기를 한다 | 소식 묻고 생각 말하기 | Sam
+B | Did you see the news this morning? | 오늘 아침 뉴스 봤어? | neutral dict
+A | About the new law? Yes. | 새 법 얘기? 응. | neutral
+B | What do you think about it? | 그거 어떻게 생각해? | neutral dict
+A | I don't know. Both sides have a point. | 모르겠어. 양쪽 다 일리가 있어. | neutral key
+B | The government says it will help. | 정부는 도움이 될 거래. | neutral
+A | They always say that. | 그 사람들은 늘 그렇게 말하지. | amused
+B | True. Let's see the result first. | 맞아. 결과부터 보자. | neutral key
+A | Then we can talk again. | 그때 다시 얘기하자. | neutral
+key: have a point | to say something that is right and fair | 일리가 있다
+key: Let's see the result first. | we should wait before we decide what we think | 결과부터 보자
+=== l1_chat_47 | 이야기 하나 해 줘 | 📖 | 잠이 안 오는 밤, 친구와 문자 | 이야기 들려 달라고 하기 | Chloe
+A | I can't sleep. Tell me a story. | 잠이 안 와. 이야기 하나 해 줘. | neutral dict
+B | A true one or not? | 진짜 얘기, 아니면 지어낸 거? | amused
+A | A true one. From when you were small. | 진짜 얘기. 너 어렸을 때 걸로. | gentle
+B | Okay. Once, I ran away from home. | 좋아. 한번은 내가 집을 나갔어. | amused key
+A | What? How far did you go? | 뭐? 어디까지 갔는데? | surprised dict
+B | To the end of the road. | 길 끝까지. | neutral
+A | And then? | 그다음엔? | neutral key
+B | I got hungry and walked back. | 배고파서 걸어 돌아왔지. | amused
+key: run away from home | to leave your house because you are angry or sad | 집을 나가다
+key: And then? | you ask what happened next | 그래서 그다음엔?
+=== l1_chat_48 | 값이 올랐어 | 💰 | 물가가 올랐다는 이야기 | 값 이야기와 놀람 말하기 | Ryan
+B | Did you see the price of coffee? | 커피값 봤어? | surprised dict
+A | No. Did it change again? | 아니. 또 바뀌었어? | neutral
+B | Yes. Another increase. | 응. 또 올랐어. | annoyed
+A | That's the third time this year. | 올해만 세 번째잖아. | surprised key
+B | I may have to stop. | 끊어야 할지도 몰라. | sad
+A | You? Stop coffee? Not possible. | 네가? 커피를 끊어? 불가능해. | teasing dict
+B | You're right. I'll pay anything. | 네 말이 맞아. 얼마든 낼 거야. | amused key
+A | And they know it. | 그 사람들도 그걸 아는 거지. | amused
+key: the third time this year | it happened three times in this year | 올해 들어 세 번째
+key: I'll pay anything. | the price does not matter to me | 얼마든 낼 거야
+=== l1_chat_49 | 팀이 이겼어 | 🏆 | 응원하는 팀이 이긴 날 | 기쁨 나누기 | Zoe
+A | Did you watch the game? | 경기 봤어? | excited dict
+B | Of course! What a win! | 당연하지! 대단한 승리였어! | excited key
+A | I almost lost hope near the end. | 끝날 때쯤엔 거의 포기했었어. | flustered
+B | Me too. Then that last play! | 나도. 근데 그 마지막 플레이! | excited
+A | The whole town is out tonight. | 오늘 밤 온 동네가 다 나왔어. | cheerful dict
+B | Are you out too? | 너도 나왔어? | neutral
+A | No. I'm at home, but I'm happy. | 아니. 집이야, 그래도 행복해. | amused
+B | Same. Happy and on the sofa. | 나도. 행복하게 소파에 있어. | amused key
+key: What a win! | you say this about a great win | 대단한 승리야!
+key: Same. | it is the same for me | 나도 그래
+=== l1_chat_50 | 문 열었어? | 🏪 | 가게가 열었는지 친구에게 묻는다 | 여는 시간 묻기 | Noah
+A | Is the store still open? | 그 가게 아직 열었어? | neutral dict
+B | I think it's open until nine. | 아홉 시까지 여는 것 같아. | neutral key
+A | Good. I need paper for my report. | 다행이다. 보고서에 쓸 종이가 필요해. | neutral
+B | At this hour? When is it due? | 이 시간에? 언제까지인데? | surprised key
+A | Tomorrow morning. Don't say anything. | 내일 아침. 아무 말도 하지 마. | flustered dict
+B | I didn't say a word. | 한마디도 안 했어. | amused
+A | I can hear you think. | 네 생각하는 소리가 들려. | amused
+B | Just go. It will close soon. | 그냥 가. 곧 닫을 거야. | gentle
+key: open until nine | it does not close before nine | 아홉 시까지 여는
+key: When is it due? | you ask the last day or time to finish it | 언제까지야?
+=== l1_chat_51 | 새 학생 | 🎒 | 반에 새로 온 학생 이야기 | 사람 이야기 | Maya
+B | There's a new student in my class. | 우리 반에 새 학생이 왔어. | neutral dict
+A | Oh? What are they like? | 그래? 어떤 사람이야? | neutral key
+B | Quite shy. From another country. | 꽤 수줍어해. 다른 나라에서 왔대. | neutral
+A | Did you speak to them? | 말 걸어 봤어? | neutral dict
+B | A little. We share a table now. | 조금. 이제 같은 책상을 써. | neutral
+A | That must be hard, to be new. | 새로 오면 힘들겠다. | gentle key
+B | Yes. So I showed them around. | 응. 그래서 여기저기 안내해 줬어. | gentle
+A | See? You are a good person. | 봐. 넌 좋은 사람이야. | gentle
+key: What are they like? | you ask about someone's character | 어떤 사람이야?
+key: That must be hard. | I think it is surely difficult | 힘들겠다
+=== l1_chat_52 | 영화 어땠어? | 🎥 | 어제 본 영화 이야기를 한다 | 본 것에 대한 느낌 말하기 | Jake
+A | How was the film last night? | 어젯밤 영화 어땠어? | neutral dict
+B | The first half was great. | 앞 절반은 훌륭했어. | neutral
+A | And the second half? | 뒤 절반은? | neutral
+B | I don't know. I fell asleep. | 몰라. 잠들었어. | flustered key dict
+A | You always do that. | 넌 맨날 그러더라. | amused
+B | It was a war film. Very long. | 전쟁 영화였어. 엄청 길어. | neutral
+A | So how does it end? | 그래서 끝은 어떻게 돼? | neutral
+B | I'll let you know next time. | 다음에 알려 줄게. | amused key
+key: fall asleep | to start to sleep | 잠들다
+key: I'll let you know. | I will tell you when I know | 알게 되면 말해 줄게
+=== l1_chat_53 | 돈을 너무 썼어 | 🧾 | 이번 달에 돈을 많이 쓴 친구 | 쓴 돈 이야기 | Emma
+B | I spent too much this month. | 이번 달에 돈을 너무 많이 썼어. | sad dict
+A | On what? | 어디에? | neutral
+B | Food, mostly. And one large TV. | 주로 먹는 데. 그리고 큰 티브이 하나. | flustered
+A | A large TV is not food. | 큰 티브이는 음식이 아닌데. | teasing
+B | It was on sale. Half price! | 할인 중이었어. 반값! | excited key
+A | Then you saved money. Kind of. | 그럼 돈을 아낀 거네. 어느 정도는. | amused key dict
+B | See? You understand me. | 봐. 넌 날 이해하네. | cheerful
+A | No. But I want to watch it. | 아니. 근데 그거 보고 싶긴 해. | amused
+key: on sale | sold at a lower price for a short time | 할인 중인
+key: Kind of. | a little; not really | 어느 정도는
+=== l1_chat_54 | 책 이야기 | 📕 | 읽은 책을 권한다 | 권하기와 까닭 말하기 | Daniel
+A | Did you read the book I gave you? | 내가 준 책 읽었어? | neutral dict
+B | I read the first part. It's about history, right? | 앞부분은 읽었어. 역사 얘기지? | neutral
+A | Yes, but it reads like a story. | 응, 근데 이야기처럼 읽혀. | cheerful key
+B | That's true. It's quite easy to follow. | 맞아. 따라가기 꽤 쉬워. | neutral dict
+A | Wait until the end. | 끝까지 가 봐. | cheerful key
+B | Why? What happens? | 왜? 무슨 일이 생겨? | neutral
+A | I can't say. Just keep reading. | 말 못 해. 그냥 계속 읽어. | teasing
+B | Now I have to. Thanks a lot. | 이제 읽을 수밖에 없네. 참 고맙다. | amused
+key: It reads like a story. | it is easy and fun to read | 이야기처럼 읽혀
+key: Wait until the end. | the best part comes last | 끝까지 기다려 봐
+=== l1_chat_55 | 발표 준비 | 🗣️ | 내일 발표를 앞둔 친구 | 긴장하는 친구 응원하기 | Lily
+B | I have to speak to the whole group tomorrow. | 내일 모두 앞에서 말해야 해. | worried dict
+A | About what? | 뭐에 대해서? | neutral
+B | Our research. Ten minutes, no notes. | 우리 연구. 십 분, 메모 없이. | worried
+A | You know the subject well. | 넌 그 주제를 잘 알잖아. | gentle dict
+B | Yes, but my mind goes blank. | 응, 근데 머릿속이 하얘져. | worried key
+A | Then look at one face. | 그럼 한 사람 얼굴만 봐. | gentle
+B | Whose face? | 누구 얼굴? | neutral
+A | Mine. I'll sit in the front. | 내 얼굴. 내가 앞줄에 앉을게. | gentle heart key
+key: My mind goes blank. | I can't think or remember | 머릿속이 하얘져
+key: sit in the front | to take a seat close to the speaker | 앞쪽에 앉다
+=== l1_chat_56 | 이 근처야? | 🏘️ | 같은 동네에 사는 걸 알게 된다 | 사는 곳 이야기 | Sam
+A | Wait. You live in this area too? | 잠깐. 너도 이 동네 살아? | surprised dict
+B | Yes. Just across the road from the school. | 응. 학교 바로 길 건너. | neutral key
+A | I'm on the other side of the park! | 난 공원 반대편이야! | excited key
+B | That's a five minute walk. | 걸어서 오 분이네. | surprised dict
+A | How did we not know this? | 우리가 어떻게 이걸 몰랐지? | amused
+B | We only talk about work. | 우린 일 얘기만 하니까. | amused
+A | Then let's change that. Coffee? | 그럼 그걸 바꾸자. 커피? | cheerful
+B | Now? Sure. Meet you half way. | 지금? 좋아. 중간에서 만나. | cheerful key
+key: across the road | on the other side of the road | 길 건너에
+key: the other side of … | the far side, not this side | …의 반대편
+key: meet you half way | each person walks half of the way | 중간에서 만나다
+=== l1_chat_57 | 긴 줄 | 🧍 | 가게 앞 줄에 서서 친구에게 문자 | 기다리는 중이라고 말하기 | Chloe
+B | Where are you now? | 지금 어디야? | neutral
+A | In line. A very long line. | 줄 서 있어. 아주 긴 줄. | neutral key dict
+B | For what? | 뭐 때문에? | neutral
+A | The new food place. It opened today. | 새 음식점. 오늘 열었어. | cheerful
+B | Is it worth the wait? | 기다릴 만해? | neutral key dict
+A | People say so. I'll find out. | 사람들은 그렇대. 곧 알게 되겠지. | neutral
+B | How many people are in front of you? | 네 앞에 몇 명 있어? | neutral
+A | About forty. Send help. | 사십 명쯤. 구해 줘. | amused
+key: in line | standing and waiting one after another | 줄 서 있는
+key: worth the wait | so good that waiting is okay | 기다릴 만한
+=== l1_chat_58 | 아직 결정 못 했어 | 🤔 | 이사를 갈지 고민하는 친구 | 고민을 짧게 말하기 | Ryan
+A | Did you decide? Stay or go? | 정했어? 남을 거야, 갈 거야? | neutral dict
+B | Not yet. I need more information. | 아직. 정보가 더 필요해. | neutral
+A | What's the problem? | 문제가 뭔데? | neutral
+B | The cost. And I don't know the area. | 비용. 그리고 그 동네를 몰라. | worried
+A | You could visit it first. | 먼저 가 볼 수도 있잖아. | gentle key dict
+B | Good idea. Maybe next week. | 좋은 생각이야. 다음 주쯤. | neutral
+A | Do you want me to come along? | 내가 같이 가 줄까? | gentle key
+B | Would you? That would help a lot. | 그래 줄래? 큰 도움이 될 거야. | cheerful
+key: You could visit it first. | a soft way to give an idea | 먼저 가 볼 수도 있잖아
+key: come along | to go together with someone | 같이 가다
+=== l1_chat_59 | 놀러 와 | 🏡 | 다른 도시에 사는 친구를 초대한다 | 초대하기 | Zoe
+B | You should visit my town some time. | 언제 우리 동네에 놀러 와. | cheerful dict
+A | I'd love to. What is it like? | 가고 싶다. 어떤 곳이야? | cheerful key
+B | Small. Everyone knows everyone. | 작아. 다들 서로 알아. | neutral key
+A | That sounds nice. And safe. | 좋겠다. 안전하기도 하고. | neutral
+B | Too safe. Nothing ever happens. | 너무 안전해. 아무 일도 안 일어나. | amused dict
+A | I like that. My city never sleeps. | 난 그게 좋은데. 우리 도시는 잠을 안 자. | neutral
+B | Then come and rest here. | 그럼 여기 와서 쉬어. | gentle
+A | I will. Keep a room open. | 그럴게. 방 하나 비워 둬. | cheerful
+key: What is it like? | you ask someone to describe a place or thing | 어떤 곳이야?
+key: Everyone knows everyone. | it is a small place where all people know each other | 다들 서로 아는 사이야
+=== l1_chat_60 | 비밀번호 | 🔐 | 컴퓨터가 안 켜져서 친구에게 묻는다 | 문제 생겼을 때 도움 구하기 | Noah
+A | Help. My computer won't start. | 도와줘. 컴퓨터가 안 켜져. | flustered dict
+B | Did you turn it off and on? | 껐다 켜 봤어? | neutral key
+A | Three times. Same result. | 세 번. 결과는 같아. | flustered
+B | Is the power on? | 전원은 들어와 있어? | neutral dict
+A | Of course the power is… oh. | 당연히 전원은… 아. | flustered
+B | Oh? | 아? | amused
+A | It works now. Forget I asked. | 이제 돼. 물어본 건 잊어 줘. | flustered key
+B | Never. This is a great story. | 절대. 이거 정말 좋은 얘깃거리야. | teasing
+key: turn it off and on | to stop the machine and start it again | 껐다 켜다
+key: Forget I asked. | please act like I did not ask | 물어본 건 잊어 줘
