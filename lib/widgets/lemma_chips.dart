@@ -88,7 +88,7 @@ class _Chip extends StatelessWidget {
               if (gloss != null && gloss!.isNotEmpty) ...[
                 const SizedBox(width: 5),
                 Text(
-                  tr(gloss!).split(RegExp(r'[,;·/]')).first.trim(),
+                  tr(gloss!).split(RegExp(r'[,;·/，、；・]')).first.trim(),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight),

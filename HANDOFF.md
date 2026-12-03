@@ -251,3 +251,8 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 미달: 「It says Stella there.」는 It 이 빠져 읽힌 판을 올림. L0 3문장(What's up? · Good night. · What happened?)은 다시 만들어도 군말이 붙어 안 올림(기기 음성). PC 작업은 같은 글이면 같은 소리가 나와 되풀이해도 소용없다 — 다음에는 참고 음성이나 글(쉼표·마침표)을 바꿔 볼 것.
 - 눈에 띈 대사 문제: `r0_friends_a1` 3번 「Cool, {name}... wait, Alex?」 — 남자 학습자 기본 이름이 Alex 라 「Alex... wait, Alex?」가 된다. 새 회화로 바꿀 때 고칠 것.
 - 토익 앱 회화 144줄은 녹음 없음(목소리 배정 사용자 결정 대기).
+
+### 12-03 뜻풀이 번역(학습 자료) — 문장 220 + 낱말 뜻 1,584 × ja·zh-Hant·es·vi·th·id
+- 원본 `tools/i18n/extract_content.py` → `data/i18n/content_src/` · 원고 `data/i18n/content_tr/<코드>/` · 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md` · `tools/i18n/pack_content.py --upload` 가 서버 `script/en/i18n_content/<코드>.json` 에 올림(올렸음, 6개 언어). 앱(fc9d4c3 부터)은 고른 언어 것만 받아 문장 뜻·낱말 뜻에 쓴다. 싼 모델 번역, 원어민 검수 없음.
+- 뜻이 같은 한국어 풀이는 번역 하나를 같이 쓴다(키가 한국어 문장). 회화의 한국어 뜻·뿌리 단어 풀이·언어감각 과정은 아직 한국어 — 회화는 새 회화가 앱에 들어온 뒤에.
+- 남은 언어 14개는 uk 차례·한도를 보고(에이전트 동시 2개까지).

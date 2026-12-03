@@ -1,0 +1,6338 @@
+[
+{
+"ko": "그(정관사)",
+"en": "the"
+},
+{
+"ko": "~이다/있다",
+"en": "be"
+},
+{
+"ko": "그리고",
+"en": "and"
+},
+{
+"ko": "~의",
+"en": "of"
+},
+{
+"ko": "~로/~하기 위해",
+"en": "to"
+},
+{
+"ko": "하나의(부정관사)",
+"en": "a"
+},
+{
+"ko": "~안에",
+"en": "in"
+},
+{
+"ko": "가지다/먹다",
+"en": "have"
+},
+{
+"ko": "그것",
+"en": "it"
+},
+{
+"ko": "너/당신",
+"en": "you"
+},
+{
+"ko": "그(남자)",
+"en": "he"
+},
+{
+"ko": "~을 위해",
+"en": "for"
+},
+{
+"ko": "그들",
+"en": "they"
+},
+{
+"ko": "~않다",
+"en": "not"
+},
+{
+"ko": "그것/저",
+"en": "that"
+},
+{
+"ko": "우리",
+"en": "we"
+},
+{
+"ko": "~위에",
+"en": "on"
+},
+{
+"ko": "~와 함께",
+"en": "with"
+},
+{
+"ko": "이것/이",
+"en": "this"
+},
+{
+"ko": "나",
+"en": "i"
+},
+{
+"ko": "하다",
+"en": "do"
+},
+{
+"ko": "~처럼/~로서",
+"en": "as"
+},
+{
+"ko": "~에서",
+"en": "at"
+},
+{
+"ko": "그녀",
+"en": "she"
+},
+{
+"ko": "그러나",
+"en": "but"
+},
+{
+"ko": "~로부터",
+"en": "from"
+},
+{
+"ko": "~옆에/~에 의해",
+"en": "by"
+},
+{
+"ko": "~할 것이다",
+"en": "will"
+},
+{
+"ko": "또는",
+"en": "or"
+},
+{
+"ko": "말하다",
+"en": "say"
+},
+{
+"ko": "가다",
+"en": "go"
+},
+{
+"ko": "그래서/매우",
+"en": "so"
+},
+{
+"ko": "모든",
+"en": "all"
+},
+{
+"ko": "만약 ~라면",
+"en": "if"
+},
+{
+"ko": "하나",
+"en": "one"
+},
+{
+"ko": "~할 것이다/~하곤 했다",
+"en": "would"
+},
+{
+"ko": "~에 대해/약",
+"en": "about"
+},
+{
+"ko": "~할 수 있다",
+"en": "can"
+},
+{
+"ko": "어느/어떤",
+"en": "which"
+},
+{
+"ko": "거기에",
+"en": "there"
+},
+{
+"ko": "알다",
+"en": "know"
+},
+{
+"ko": "더 많은",
+"en": "more"
+},
+{
+"ko": "얻다/되다",
+"en": "get"
+},
+{
+"ko": "누구",
+"en": "who"
+},
+{
+"ko": "좋아하다/~처럼",
+"en": "like"
+},
+{
+"ko": "언제",
+"en": "when"
+},
+{
+"ko": "생각하다",
+"en": "think"
+},
+{
+"ko": "만들다",
+"en": "make"
+},
+{
+"ko": "시간/때",
+"en": "time"
+},
+{
+"ko": "보다",
+"en": "see"
+},
+{
+"ko": "무엇",
+"en": "what"
+},
+{
+"ko": "위로",
+"en": "up"
+},
+{
+"ko": "약간의",
+"en": "some"
+},
+{
+"ko": "다른",
+"en": "other"
+},
+{
+"ko": "밖으로",
+"en": "out"
+},
+{
+"ko": "좋은",
+"en": "good"
+},
+{
+"ko": "사람들",
+"en": "people"
+},
+{
+"ko": "해/년",
+"en": "year"
+},
+{
+"ko": "가져가다/타다",
+"en": "take"
+},
+{
+"ko": "아니오/없는",
+"en": "no"
+},
+{
+"ko": "잘/우물",
+"en": "well"
+},
+{
+"ko": "왜냐하면",
+"en": "because"
+},
+{
+"ko": "매우",
+"en": "very"
+},
+{
+"ko": "단지/방금",
+"en": "just"
+},
+{
+"ko": "오다",
+"en": "come"
+},
+{
+"ko": "~할 수 있었다",
+"en": "could"
+},
+{
+"ko": "일하다/일",
+"en": "work"
+},
+{
+"ko": "사용하다",
+"en": "use"
+},
+{
+"ko": "~보다",
+"en": "than"
+},
+{
+"ko": "지금",
+"en": "now"
+},
+{
+"ko": "그때/그러면",
+"en": "then"
+},
+{
+"ko": "또한",
+"en": "also"
+},
+{
+"ko": "~안으로",
+"en": "into"
+},
+{
+"ko": "오직",
+"en": "only"
+},
+{
+"ko": "보다/모습",
+"en": "look"
+},
+{
+"ko": "원하다",
+"en": "want"
+},
+{
+"ko": "주다",
+"en": "give"
+},
+{
+"ko": "첫 번째",
+"en": "first"
+},
+{
+"ko": "새로운",
+"en": "new"
+},
+{
+"ko": "길/방법",
+"en": "way"
+},
+{
+"ko": "찾다",
+"en": "find"
+},
+{
+"ko": "~위로/~너머",
+"en": "over"
+},
+{
+"ko": "어떤/아무",
+"en": "any"
+},
+{
+"ko": "~후에",
+"en": "after"
+},
+{
+"ko": "날/낮",
+"en": "day"
+},
+{
+"ko": "어디",
+"en": "where"
+},
+{
+"ko": "것/물건",
+"en": "thing"
+},
+{
+"ko": "가장 많은",
+"en": "most"
+},
+{
+"ko": "~해야 한다",
+"en": "should"
+},
+{
+"ko": "필요하다",
+"en": "need"
+},
+{
+"ko": "많은",
+"en": "much"
+},
+{
+"ko": "옳은/오른쪽",
+"en": "right"
+},
+{
+"ko": "어떻게",
+"en": "how"
+},
+{
+"ko": "뒤/돌아오다",
+"en": "back"
+},
+{
+"ko": "의미하다/못된",
+"en": "mean"
+},
+{
+"ko": "심지어",
+"en": "even"
+},
+{
+"ko": "~일지도 모른다",
+"en": "may"
+},
+{
+"ko": "여기",
+"en": "here"
+},
+{
+"ko": "그런",
+"en": "such"
+},
+{
+"ko": "마지막의/지난",
+"en": "last"
+},
+{
+"ko": "아이",
+"en": "child"
+},
+{
+"ko": "정말",
+"en": "really"
+},
+{
+"ko": "부르다/전화하다",
+"en": "call"
+},
+{
+"ko": "~전에",
+"en": "before"
+},
+{
+"ko": "회사",
+"en": "company"
+},
+{
+"ko": "~을 통해",
+"en": "through"
+},
+{
+"ko": "아래로",
+"en": "down"
+},
+{
+"ko": "보여주다/쇼",
+"en": "show"
+},
+{
+"ko": "삶/생명",
+"en": "life"
+},
+{
+"ko": "남자",
+"en": "man"
+},
+{
+"ko": "바꾸다/변화",
+"en": "change"
+},
+{
+"ko": "장소",
+"en": "place"
+},
+{
+"ko": "긴",
+"en": "long"
+},
+{
+"ko": "~사이에",
+"en": "between"
+},
+{
+"ko": "느끼다",
+"en": "feel"
+},
+{
+"ko": "너무/또한",
+"en": "too"
+},
+{
+"ko": "여전히",
+"en": "still"
+},
+{
+"ko": "문제",
+"en": "problem"
+},
+{
+"ko": "쓰다",
+"en": "write"
+},
+{
+"ko": "같은",
+"en": "same"
+},
+{
+"ko": "많음/구역",
+"en": "lot"
+},
+{
+"ko": "훌륭한/큰",
+"en": "great"
+},
+{
+"ko": "시도하다",
+"en": "try"
+},
+{
+"ko": "떠나다",
+"en": "leave"
+},
+{
+"ko": "숫자",
+"en": "number"
+},
+{
+"ko": "둘 다",
+"en": "both"
+},
+{
+"ko": "자신의/소유하다",
+"en": "own"
+},
+{
+"ko": "부분",
+"en": "part"
+},
+{
+"ko": "가리키다/점",
+"en": "point"
+},
+{
+"ko": "작은/조금",
+"en": "little"
+},
+{
+"ko": "돕다/도움",
+"en": "help"
+},
+{
+"ko": "묻다",
+"en": "ask"
+},
+{
+"ko": "만나다",
+"en": "meet"
+},
+{
+"ko": "시작하다",
+"en": "start"
+},
+{
+"ko": "무언가",
+"en": "something"
+},
+{
+"ko": "놓다",
+"en": "put"
+},
+{
+"ko": "또 다른",
+"en": "another"
+},
+{
+"ko": "~이 되다",
+"en": "become"
+},
+{
+"ko": "관심/이자",
+"en": "interest"
+},
+{
+"ko": "나라",
+"en": "country"
+},
+{
+"ko": "늙은/오래된",
+"en": "old"
+},
+{
+"ko": "각각의",
+"en": "each"
+},
+{
+"ko": "학교",
+"en": "school"
+},
+{
+"ko": "늦은",
+"en": "late"
+},
+{
+"ko": "높은",
+"en": "high"
+},
+{
+"ko": "떨어져/꺼진",
+"en": "off"
+},
+{
+"ko": "다음의",
+"en": "next"
+},
+{
+"ko": "끝",
+"en": "end"
+},
+{
+"ko": "살다",
+"en": "live"
+},
+{
+"ko": "왜",
+"en": "why"
+},
+{
+"ko": "~하는 동안",
+"en": "while"
+},
+{
+"ko": "세계",
+"en": "world"
+},
+{
+"ko": "주",
+"en": "week"
+},
+{
+"ko": "놀다/연주하다",
+"en": "play"
+},
+{
+"ko": "집/가정",
+"en": "home"
+},
+{
+"ko": "결코 ~않다",
+"en": "never"
+},
+{
+"ko": "포함하다",
+"en": "include"
+},
+{
+"ko": "과정/코스",
+"en": "course"
+},
+{
+"ko": "집",
+"en": "house"
+},
+{
+"ko": "보고서/보고하다",
+"en": "report"
+},
+{
+"ko": "그룹",
+"en": "group"
+},
+{
+"ko": "경우/상자",
+"en": "case"
+},
+{
+"ko": "여자",
+"en": "woman"
+},
+{
+"ko": "주위에",
+"en": "around"
+},
+{
+"ko": "책",
+"en": "book"
+},
+{
+"ko": "가족",
+"en": "family"
+},
+{
+"ko": "~처럼 보이다",
+"en": "seem"
+},
+{
+"ko": "~하게 하다",
+"en": "let"
+},
+{
+"ko": "다시",
+"en": "again"
+},
+{
+"ko": "종류/친절한",
+"en": "kind"
+},
+{
+"ko": "유지하다/지키다",
+"en": "keep"
+},
+{
+"ko": "듣다",
+"en": "hear"
+},
+{
+"ko": "체계",
+"en": "system"
+},
+{
+"ko": "모든/매~",
+"en": "every"
+},
+{
+"ko": "질문",
+"en": "question"
+},
+{
+"ko": "~동안",
+"en": "during"
+},
+{
+"ko": "항상",
+"en": "always"
+},
+{
+"ko": "큰",
+"en": "big"
+},
+{
+"ko": "놓다/세트",
+"en": "set"
+},
+{
+"ko": "작은",
+"en": "small"
+},
+{
+"ko": "공부하다",
+"en": "study"
+},
+{
+"ko": "따라가다",
+"en": "follow"
+},
+{
+"ko": "중요한",
+"en": "important"
+},
+{
+"ko": "~이래로/~때문에",
+"en": "since"
+},
+{
+"ko": "달리다",
+"en": "run"
+},
+{
+"ko": "~아래",
+"en": "under"
+},
+{
+"ko": "돌다/차례",
+"en": "turn"
+},
+{
+"ko": "적은",
+"en": "few"
+},
+{
+"ko": "가져오다",
+"en": "bring"
+},
+{
+"ko": "이른",
+"en": "early"
+},
+{
+"ko": "손",
+"en": "hand"
+},
+{
+"ko": "상태/주",
+"en": "state"
+},
+{
+"ko": "움직이다",
+"en": "move"
+},
+{
+"ko": "돈",
+"en": "money"
+},
+{
+"ko": "사실",
+"en": "fact"
+},
+{
+"ko": "하지만",
+"en": "however"
+},
+{
+"ko": "지역",
+"en": "area"
+},
+{
+"ko": "제공하다",
+"en": "provide"
+},
+{
+"ko": "이름",
+"en": "name"
+},
+{
+"ko": "읽다",
+"en": "read"
+},
+{
+"ko": "친구",
+"en": "friend"
+},
+{
+"ko": "달",
+"en": "month"
+},
+{
+"ko": "사업/장사",
+"en": "business"
+},
+{
+"ko": "~없이",
+"en": "without"
+},
+{
+"ko": "정보",
+"en": "information"
+},
+{
+"ko": "열다/열린",
+"en": "open"
+},
+{
+"ko": "주문/순서",
+"en": "order"
+},
+{
+"ko": "정부",
+"en": "government"
+},
+{
+"ko": "단어",
+"en": "word"
+},
+{
+"ko": "쟁점/문제",
+"en": "issue"
+},
+{
+"ko": "시장",
+"en": "market"
+},
+{
+"ko": "지불하다",
+"en": "pay"
+},
+{
+"ko": "짓다/만들다",
+"en": "build"
+},
+{
+"ko": "잡다",
+"en": "hold"
+},
+{
+"ko": "서비스",
+"en": "service"
+},
+{
+"ko": "~에 반대하여",
+"en": "against"
+},
+{
+"ko": "믿다",
+"en": "believe"
+},
+{
+"ko": "두 번째/초",
+"en": "second"
+},
+{
+"ko": "비록 ~지만",
+"en": "though"
+},
+{
+"ko": "네",
+"en": "yes"
+},
+{
+"ko": "사랑하다/사랑",
+"en": "love"
+},
+{
+"ko": "늘다/증가",
+"en": "increase"
+},
+{
+"ko": "직업",
+"en": "job"
+},
+{
+"ko": "계획",
+"en": "plan"
+},
+{
+"ko": "결과",
+"en": "result"
+},
+{
+"ko": "멀리",
+"en": "away"
+},
+{
+"ko": "예",
+"en": "example"
+},
+{
+"ko": "일어나다",
+"en": "happen"
+},
+{
+"ko": "제안하다",
+"en": "offer"
+},
+{
+"ko": "젊은",
+"en": "young"
+},
+{
+"ko": "닫다/가까운",
+"en": "close"
+},
+{
+"ko": "프로그램",
+"en": "program"
+},
+{
+"ko": "이끌다",
+"en": "lead"
+},
+{
+"ko": "사다",
+"en": "buy"
+},
+{
+"ko": "이해하다",
+"en": "understand"
+},
+{
+"ko": "감사하다",
+"en": "thank"
+},
+{
+"ko": "먼",
+"en": "far"
+},
+{
+"ko": "오늘",
+"en": "today"
+},
+{
+"ko": "시간(60분)",
+"en": "hour"
+},
+{
+"ko": "학생",
+"en": "student"
+},
+{
+"ko": "얼굴",
+"en": "face"
+},
+{
+"ko": "바라다/희망",
+"en": "hope"
+},
+{
+"ko": "생각/아이디어",
+"en": "idea"
+},
+{
+"ko": "비용/들다",
+"en": "cost"
+},
+{
+"ko": "더 적은",
+"en": "less"
+},
+{
+"ko": "방",
+"en": "room"
+},
+{
+"ko": "~까지",
+"en": "until"
+},
+{
+"ko": "이유",
+"en": "reason"
+},
+{
+"ko": "형태/양식",
+"en": "form"
+},
+{
+"ko": "쓰다/보내다",
+"en": "spend"
+},
+{
+"ko": "머리",
+"en": "head"
+},
+{
+"ko": "자동차",
+"en": "car"
+},
+{
+"ko": "배우다",
+"en": "learn"
+},
+{
+"ko": "수준/층",
+"en": "level"
+},
+{
+"ko": "사람",
+"en": "person"
+},
+{
+"ko": "경험",
+"en": "experience"
+},
+{
+"ko": "한 번",
+"en": "once"
+},
+{
+"ko": "구성원",
+"en": "member"
+},
+{
+"ko": "충분한",
+"en": "enough"
+},
+{
+"ko": "나쁜",
+"en": "bad"
+},
+{
+"ko": "도시",
+"en": "city"
+},
+{
+"ko": "밤",
+"en": "night"
+},
+{
+"ko": "~할 수 있는",
+"en": "able"
+},
+{
+"ko": "지지하다/지원",
+"en": "support"
+},
+{
+"ko": "~인지 아닌지",
+"en": "whether"
+},
+{
+"ko": "선/줄",
+"en": "line"
+},
+{
+"ko": "선물/현재",
+"en": "present"
+},
+{
+"ko": "옆/쪽",
+"en": "side"
+},
+{
+"ko": "꽤",
+"en": "quite"
+},
+{
+"ko": "확실한",
+"en": "sure"
+},
+{
+"ko": "용어/학기",
+"en": "term"
+},
+{
+"ko": "가장 적은",
+"en": "least"
+},
+{
+"ko": "나이",
+"en": "age"
+},
+{
+"ko": "낮은",
+"en": "low"
+},
+{
+"ko": "~이내에",
+"en": "within"
+},
+{
+"ko": "과정",
+"en": "process"
+},
+{
+"ko": "공공의",
+"en": "public"
+},
+{
+"ko": "자주",
+"en": "often"
+},
+{
+"ko": "기차",
+"en": "train"
+},
+{
+"ko": "가능한",
+"en": "possible"
+},
+{
+"ko": "사실은",
+"en": "actually"
+},
+{
+"ko": "오히려",
+"en": "rather"
+},
+{
+"ko": "전망/견해",
+"en": "view"
+},
+{
+"ko": "함께",
+"en": "together"
+},
+{
+"ko": "고려하다",
+"en": "consider"
+},
+{
+"ko": "가격",
+"en": "price"
+},
+{
+"ko": "부모",
+"en": "parent"
+},
+{
+"ko": "딱딱한/어려운",
+"en": "hard"
+},
+{
+"ko": "파티/정당",
+"en": "party"
+},
+{
+"ko": "지역의",
+"en": "local"
+},
+{
+"ko": "통제하다",
+"en": "control"
+},
+{
+"ko": "이미",
+"en": "already"
+},
+{
+"ko": "걱정/관심사",
+"en": "concern"
+},
+{
+"ko": "제품",
+"en": "product"
+},
+{
+"ko": "잃다/지다",
+"en": "lose"
+},
+{
+"ko": "이야기",
+"en": "story"
+},
+{
+"ko": "거의",
+"en": "almost"
+},
+{
+"ko": "계속하다",
+"en": "continue"
+},
+{
+"ko": "서다",
+"en": "stand"
+},
+{
+"ko": "전체의",
+"en": "whole"
+},
+{
+"ko": "아직",
+"en": "yet"
+},
+{
+"ko": "비율",
+"en": "rate"
+},
+{
+"ko": "돌보다/관심",
+"en": "care"
+},
+{
+"ko": "기대하다",
+"en": "expect"
+},
+{
+"ko": "효과",
+"en": "effect"
+},
+{
+"ko": "종류/분류하다",
+"en": "sort"
+},
+{
+"ko": "언젠가/지금까지",
+"en": "ever"
+},
+{
+"ko": "무엇이든",
+"en": "anything"
+},
+{
+"ko": "원인/일으키다",
+"en": "cause"
+},
+{
+"ko": "떨어지다/가을",
+"en": "fall"
+},
+{
+"ko": "거래/다루다",
+"en": "deal"
+},
+{
+"ko": "물",
+"en": "water"
+},
+{
+"ko": "보내다",
+"en": "send"
+},
+{
+"ko": "허락하다",
+"en": "allow"
+},
+{
+"ko": "곧",
+"en": "soon"
+},
+{
+"ko": "보다/손목시계",
+"en": "watch"
+},
+{
+"ko": "기초/기지",
+"en": "base"
+},
+{
+"ko": "아마도",
+"en": "probably"
+},
+{
+"ko": "과거/지난",
+"en": "past"
+},
+{
+"ko": "힘/전력",
+"en": "power"
+},
+{
+"ko": "시험",
+"en": "test"
+},
+{
+"ko": "방문하다",
+"en": "visit"
+},
+{
+"ko": "중심",
+"en": "center"
+},
+{
+"ko": "자라다",
+"en": "grow"
+},
+{
+"ko": "아무것도 ~않다",
+"en": "nothing"
+},
+{
+"ko": "돌아오다",
+"en": "return"
+},
+{
+"ko": "어머니",
+"en": "mother"
+},
+{
+"ko": "걷다",
+"en": "walk"
+},
+{
+"ko": "문제/중요하다",
+"en": "matter"
+},
+{
+"ko": "마음",
+"en": "mind"
+},
+{
+"ko": "가치",
+"en": "value"
+},
+{
+"ko": "사무실",
+"en": "office"
+},
+{
+"ko": "기록하다/기록",
+"en": "record"
+},
+{
+"ko": "머무르다",
+"en": "stay"
+},
+{
+"ko": "힘/강요하다",
+"en": "force"
+},
+{
+"ko": "멈추다",
+"en": "stop"
+},
+{
+"ko": "여러 개의",
+"en": "several"
+},
+{
+"ko": "빛/가벼운",
+"en": "light"
+},
+{
+"ko": "개발하다/발전시키다",
+"en": "develop"
+},
+{
+"ko": "기억하다",
+"en": "remember"
+},
+{
+"ko": "조금",
+"en": "bit"
+},
+{
+"ko": "나누다",
+"en": "share"
+},
+{
+"ko": "진짜의",
+"en": "real"
+},
+{
+"ko": "대답/답하다",
+"en": "answer"
+},
+{
+"ko": "앉다",
+"en": "sit"
+},
+{
+"ko": "숫자/모양/알아내다",
+"en": "figure"
+},
+{
+"ko": "편지/글자",
+"en": "letter"
+},
+{
+"ko": "결정하다",
+"en": "decide"
+},
+{
+"ko": "언어",
+"en": "language"
+},
+{
+"ko": "주제/과목",
+"en": "subject"
+},
+{
+"ko": "수업",
+"en": "class"
+},
+{
+"ko": "개발/발달",
+"en": "development"
+},
+{
+"ko": "마을",
+"en": "town"
+},
+{
+"ko": "절반",
+"en": "half"
+},
+{
+"ko": "분",
+"en": "minute"
+},
+{
+"ko": "음식",
+"en": "food"
+},
+{
+"ko": "깨다/휴식",
+"en": "break"
+},
+{
+"ko": "맑은/분명한",
+"en": "clear"
+},
+{
+"ko": "미래",
+"en": "future"
+},
+{
+"ko": "둘 중 하나",
+"en": "either"
+},
+{
+"ko": "~당",
+"en": "per"
+},
+{
+"ko": "남아 있다",
+"en": "remain"
+},
+{
+"ko": "꼭대기",
+"en": "top"
+},
+{
+"ko": "이기다",
+"en": "win"
+},
+{
+"ko": "색깔",
+"en": "color"
+},
+{
+"ko": "포함하다, 관련시키다",
+"en": "involve"
+},
+{
+"ko": "닿다/도달하다",
+"en": "reach"
+},
+{
+"ko": "사회의",
+"en": "social"
+},
+{
+"ko": "기간",
+"en": "period"
+},
+{
+"ko": "~을 가로질러",
+"en": "across"
+},
+{
+"ko": "메모/기록하다",
+"en": "note"
+},
+{
+"ko": "역사",
+"en": "history"
+},
+{
+"ko": "운전하다",
+"en": "drive"
+},
+{
+"ko": "~을 따라",
+"en": "along"
+},
+{
+"ko": "종류",
+"en": "type"
+},
+{
+"ko": "소리",
+"en": "sound"
+},
+{
+"ko": "눈",
+"en": "eye"
+},
+{
+"ko": "음악",
+"en": "music"
+},
+{
+"ko": "게임/경기",
+"en": "game"
+},
+{
+"ko": "정치의",
+"en": "political"
+},
+{
+"ko": "자유로운/무료의",
+"en": "free"
+},
+{
+"ko": "받다",
+"en": "receive"
+},
+{
+"ko": "순간",
+"en": "moment"
+},
+{
+"ko": "판매/할인",
+"en": "sale"
+},
+{
+"ko": "정책",
+"en": "policy"
+},
+{
+"ko": "더 멀리/더 나아가",
+"en": "further"
+},
+{
+"ko": "몸",
+"en": "body"
+},
+{
+"ko": "필요로 하다/요구하다",
+"en": "require"
+},
+{
+"ko": "기다리다",
+"en": "wait"
+},
+{
+"ko": "일반적인/장군",
+"en": "general"
+},
+{
+"ko": "나타나다",
+"en": "appear"
+},
+{
+"ko": "~쪽으로",
+"en": "toward"
+},
+{
+"ko": "팀",
+"en": "team"
+},
+{
+"ko": "쉬운",
+"en": "easy"
+},
+{
+"ko": "개인/개개의",
+"en": "individual"
+},
+{
+"ko": "가득 찬",
+"en": "full"
+},
+{
+"ko": "검은색의",
+"en": "black"
+},
+{
+"ko": "감각/의미",
+"en": "sense"
+},
+{
+"ko": "아마",
+"en": "perhaps"
+},
+{
+"ko": "더하다",
+"en": "add"
+},
+{
+"ko": "규칙",
+"en": "rule"
+},
+{
+"ko": "지나가다/통과하다",
+"en": "pass"
+},
+{
+"ko": "생산하다/농산물",
+"en": "produce"
+},
+{
+"ko": "팔다",
+"en": "sell"
+},
+{
+"ko": "짧은",
+"en": "short"
+},
+{
+"ko": "동의하다",
+"en": "agree"
+},
+{
+"ko": "법",
+"en": "law"
+},
+{
+"ko": "모든 것",
+"en": "everything"
+},
+{
+"ko": "연구",
+"en": "research"
+},
+{
+"ko": "덮다/표지",
+"en": "cover"
+},
+{
+"ko": "종이",
+"en": "paper"
+},
+{
+"ko": "위치/자세",
+"en": "position"
+},
+{
+"ko": "가까운",
+"en": "near"
+},
+{
+"ko": "인간",
+"en": "human"
+},
+{
+"ko": "컴퓨터",
+"en": "computer"
+},
+{
+"ko": "상황",
+"en": "situation"
+},
+{
+"ko": "직원",
+"en": "staff"
+},
+{
+"ko": "활동",
+"en": "activity"
+},
+{
+"ko": "영화/필름",
+"en": "film"
+},
+{
+"ko": "아침",
+"en": "morning"
+},
+{
+"ko": "전쟁",
+"en": "war"
+},
+{
+"ko": "계좌/설명",
+"en": "account"
+},
+{
+"ko": "가게",
+"en": "shop"
+},
+{
+"ko": "주요한/전공",
+"en": "major"
+},
+{
+"ko": "누군가",
+"en": "someone"
+},
+{
+"ko": "디자인",
+"en": "design"
+},
+{
+"ko": "행사",
+"en": "event"
+},
+{
+"ko": "특별한",
+"en": "special"
+},
+{
+"ko": "가끔",
+"en": "sometimes"
+},
+{
+"ko": "조건/상태",
+"en": "condition"
+},
+{
+"ko": "나르다",
+"en": "carry"
+},
+{
+"ko": "고르다",
+"en": "choose"
+},
+{
+"ko": "아버지",
+"en": "father"
+},
+{
+"ko": "결정",
+"en": "decision"
+},
+{
+"ko": "탁자/표",
+"en": "table"
+},
+{
+"ko": "앞으로",
+"en": "forward"
+},
+{
+"ko": "주요한",
+"en": "main"
+},
+{
+"ko": "죽다",
+"en": "die"
+},
+{
+"ko": "곰/참다",
+"en": "bear"
+},
+{
+"ko": "자르다",
+"en": "cut"
+},
+{
+"ko": "묘사하다, 설명하다",
+"en": "describe"
+},
+{
+"ko": "그 자신",
+"en": "himself"
+},
+{
+"ko": "이용 가능한",
+"en": "available"
+},
+{
+"ko": "특히",
+"en": "especially"
+},
+{
+"ko": "강한",
+"en": "strong"
+},
+{
+"ko": "오르다",
+"en": "rise"
+},
+{
+"ko": "소녀",
+"en": "girl"
+},
+{
+"ko": "공동체",
+"en": "community"
+},
+{
+"ko": "그 밖의",
+"en": "else"
+},
+{
+"ko": "특정한",
+"en": "particular"
+},
+{
+"ko": "역할",
+"en": "role"
+},
+{
+"ko": "가입하다/합류하다",
+"en": "join"
+},
+{
+"ko": "어려운",
+"en": "difficult"
+},
+{
+"ko": "제발/부디",
+"en": "please"
+},
+{
+"ko": "세부 사항",
+"en": "detail"
+},
+{
+"ko": "차이",
+"en": "difference"
+},
+{
+"ko": "행동",
+"en": "action"
+},
+{
+"ko": "건강",
+"en": "health"
+},
+{
+"ko": "먹다",
+"en": "eat"
+},
+{
+"ko": "걸음",
+"en": "step"
+},
+{
+"ko": "사실인",
+"en": "true"
+},
+{
+"ko": "전화기",
+"en": "phone"
+},
+{
+"ko": "그들 자신",
+"en": "themselves"
+},
+{
+"ko": "그리다",
+"en": "draw"
+},
+{
+"ko": "흰색의",
+"en": "white"
+},
+{
+"ko": "날짜/데이트",
+"en": "date"
+},
+{
+"ko": "연습하다/연습",
+"en": "practice"
+},
+{
+"ko": "모형/모델",
+"en": "model"
+},
+{
+"ko": "올리다/기르다",
+"en": "raise"
+},
+{
+"ko": "손님/고객",
+"en": "customer"
+},
+{
+"ko": "앞",
+"en": "front"
+},
+{
+"ko": "설명하다",
+"en": "explain"
+},
+{
+"ko": "문",
+"en": "door"
+},
+{
+"ko": "바깥",
+"en": "outside"
+},
+{
+"ko": "~뒤에",
+"en": "behind"
+},
+{
+"ko": "경제의",
+"en": "economic"
+},
+{
+"ko": "장소/사이트",
+"en": "site"
+},
+{
+"ko": "접근하다/접근법",
+"en": "approach"
+},
+{
+"ko": "선생님",
+"en": "teacher"
+},
+{
+"ko": "땅",
+"en": "land"
+},
+{
+"ko": "요금/청구하다",
+"en": "charge"
+},
+{
+"ko": "마침내",
+"en": "finally"
+},
+{
+"ko": "표지판/서명하다",
+"en": "sign"
+},
+{
+"ko": "주장하다",
+"en": "claim"
+},
+{
+"ko": "관계",
+"en": "relationship"
+},
+{
+"ko": "여행하다",
+"en": "travel"
+},
+{
+"ko": "즐기다",
+"en": "enjoy"
+},
+{
+"ko": "죽음",
+"en": "death"
+},
+{
+"ko": "좋은/멋진",
+"en": "nice"
+},
+{
+"ko": "양",
+"en": "amount"
+},
+{
+"ko": "개선하다",
+"en": "improve"
+},
+{
+"ko": "그림/사진",
+"en": "picture"
+},
+{
+"ko": "소년",
+"en": "boy"
+},
+{
+"ko": "~로 여기다",
+"en": "regard"
+},
+{
+"ko": "조직",
+"en": "organization"
+},
+{
+"ko": "행복한",
+"en": "happy"
+},
+{
+"ko": "부부/두 개",
+"en": "couple"
+},
+{
+"ko": "행동하다/행위",
+"en": "act"
+},
+{
+"ko": "범위",
+"en": "range"
+},
+{
+"ko": "품질",
+"en": "quality"
+},
+{
+"ko": "프로젝트",
+"en": "project"
+},
+{
+"ko": "둥근",
+"en": "round"
+},
+{
+"ko": "기회",
+"en": "opportunity"
+},
+{
+"ko": "길",
+"en": "road"
+},
+{
+"ko": "일치하다; 합의",
+"en": "accord"
+},
+{
+"ko": "목록",
+"en": "list"
+},
+{
+"ko": "소원/바라다",
+"en": "wish"
+},
+{
+"ko": "그러므로",
+"en": "therefore"
+},
+{
+"ko": "입다",
+"en": "wear"
+},
+{
+"ko": "기금",
+"en": "fund"
+},
+{
+"ko": "쉬다/나머지",
+"en": "rest"
+},
+{
+"ko": "산업",
+"en": "industry"
+},
+{
+"ko": "교육",
+"en": "education"
+},
+{
+"ko": "재다/조치",
+"en": "measure"
+},
+{
+"ko": "죽이다",
+"en": "kill"
+},
+{
+"ko": "제공하다/섬기다",
+"en": "serve"
+},
+{
+"ko": "~할 것 같은",
+"en": "likely"
+},
+{
+"ko": "확실히",
+"en": "certainly"
+},
+{
+"ko": "국가의",
+"en": "national"
+},
+{
+"ko": "그것 자체",
+"en": "itself"
+},
+{
+"ko": "가르치다",
+"en": "teach"
+},
+{
+"ko": "들판/분야",
+"en": "field"
+},
+{
+"ko": "보안/안전",
+"en": "security"
+},
+{
+"ko": "공기",
+"en": "air"
+},
+{
+"ko": "이익",
+"en": "benefit"
+},
+{
+"ko": "무역",
+"en": "trade"
+},
+{
+"ko": "위험",
+"en": "risk"
+},
+{
+"ko": "뉴스",
+"en": "news"
+},
+{
+"ko": "표준",
+"en": "standard"
+},
+{
+"ko": "투표하다",
+"en": "vote"
+},
+{
+"ko": "퍼센트",
+"en": "percent"
+},
+{
+"ko": "초점/집중하다",
+"en": "focus"
+},
+{
+"ko": "무대",
+"en": "stage"
+},
+{
+"ko": "공간/우주",
+"en": "space"
+},
+{
+"ko": "대신에",
+"en": "instead"
+},
+{
+"ko": "깨닫다",
+"en": "realize"
+},
+{
+"ko": "보통",
+"en": "usually"
+},
+{
+"ko": "자료",
+"en": "data"
+},
+{
+"ko": "하나의/독신의",
+"en": "single"
+},
+{
+"ko": "주소",
+"en": "address"
+},
+{
+"ko": "공연/성과",
+"en": "performance"
+},
+{
+"ko": "받아들이다",
+"en": "accept"
+},
+{
+"ko": "사회",
+"en": "society"
+},
+{
+"ko": "기술",
+"en": "technology"
+},
+{
+"ko": "언급하다",
+"en": "mention"
+},
+{
+"ko": "선택",
+"en": "choice"
+},
+{
+"ko": "저장하다/구하다",
+"en": "save"
+},
+{
+"ko": "흔한",
+"en": "common"
+},
+{
+"ko": "문화",
+"en": "culture"
+},
+{
+"ko": "합계/전체의",
+"en": "total"
+},
+{
+"ko": "요구/수요",
+"en": "demand"
+},
+{
+"ko": "재료/자료",
+"en": "material"
+},
+{
+"ko": "한계/제한하다",
+"en": "limit"
+},
+{
+"ko": "~할 예정인",
+"en": "due"
+},
+{
+"ko": "틀린",
+"en": "wrong"
+},
+{
+"ko": "발",
+"en": "foot"
+},
+{
+"ko": "노력",
+"en": "effort"
+},
+{
+"ko": "주의",
+"en": "attention"
+},
+{
+"ko": "확인하다",
+"en": "check"
+},
+{
+"ko": "완전한/끝내다",
+"en": "complete"
+},
+{
+"ko": "거짓말/눕다",
+"en": "lie"
+},
+{
+"ko": "고르다/따다",
+"en": "pick"
+},
+{
+"ko": "줄이다",
+"en": "reduce"
+},
+{
+"ko": "개인의",
+"en": "personal"
+},
+{
+"ko": "땅바닥",
+"en": "ground"
+},
+{
+"ko": "동물",
+"en": "animal"
+},
+{
+"ko": "도착하다",
+"en": "arrive"
+},
+{
+"ko": "환자/참을성 있는",
+"en": "patient"
+},
+{
+"ko": "현재의",
+"en": "current"
+},
+{
+"ko": "세기",
+"en": "century"
+},
+{
+"ko": "증거",
+"en": "evidence"
+},
+{
+"ko": "존재하다",
+"en": "exist"
+},
+{
+"ko": "비슷한",
+"en": "similar"
+},
+{
+"ko": "싸우다",
+"en": "fight"
+},
+{
+"ko": "지도자",
+"en": "leader"
+},
+{
+"ko": "좋은/괜찮은",
+"en": "fine"
+},
+{
+"ko": "거리",
+"en": "street"
+},
+{
+"ko": "이전의",
+"en": "former"
+},
+{
+"ko": "연락",
+"en": "contact"
+},
+{
+"ko": "아내",
+"en": "wife"
+},
+{
+"ko": "스포츠",
+"en": "sport"
+},
+{
+"ko": "준비하다",
+"en": "prepare"
+},
+{
+"ko": "논의하다",
+"en": "discuss"
+},
+{
+"ko": "응답/반응",
+"en": "response"
+},
+{
+"ko": "목소리",
+"en": "voice"
+},
+{
+"ko": "조각/한 개",
+"en": "piece"
+},
+{
+"ko": "끝내다",
+"en": "finish"
+},
+{
+"ko": "~라고 생각하다, 가정하다",
+"en": "suppose"
+},
+{
+"ko": "지원하다/적용하다",
+"en": "apply"
+},
+{
+"ko": "대통령",
+"en": "president"
+},
+{
+"ko": "불",
+"en": "fire"
+},
+{
+"ko": "비교하다",
+"en": "compare"
+},
+{
+"ko": "법원/코트",
+"en": "court"
+},
+{
+"ko": "경찰",
+"en": "police"
+},
+{
+"ko": "가게/저장하다",
+"en": "store"
+},
+{
+"ko": "가난한",
+"en": "poor"
+},
+{
+"ko": "지식",
+"en": "knowledge"
+},
+{
+"ko": "웃다",
+"en": "laugh"
+},
+{
+"ko": "팔",
+"en": "arm"
+},
+{
+"ko": "심장/마음",
+"en": "heart"
+},
+{
+"ko": "출처",
+"en": "source"
+},
+{
+"ko": "해내다, 관리하다",
+"en": "manage"
+},
+{
+"ko": "단순히",
+"en": "simply"
+},
+{
+"ko": "은행",
+"en": "bank"
+},
+{
+"ko": "회사/단단한",
+"en": "firm"
+},
+{
+"ko": "세포/감방",
+"en": "cell"
+},
+{
+"ko": "기사",
+"en": "article"
+},
+{
+"ko": "빠른",
+"en": "fast"
+},
+{
+"ko": "공격하다",
+"en": "attack"
+},
+{
+"ko": "외국의",
+"en": "foreign"
+},
+{
+"ko": "놀라움/놀라게 하다",
+"en": "surprise"
+},
+{
+"ko": "특징",
+"en": "feature"
+},
+{
+"ko": "요인",
+"en": "factor"
+},
+{
+"ko": "예쁜/꽤",
+"en": "pretty"
+},
+{
+"ko": "최근에",
+"en": "recently"
+},
+{
+"ko": "영향을 미치다",
+"en": "affect"
+},
+{
+"ko": "떨어뜨리다/방울",
+"en": "drop"
+},
+{
+"ko": "최근의",
+"en": "recent"
+},
+{
+"ko": "관련짓다",
+"en": "relate"
+},
+{
+"ko": "공식적인",
+"en": "official"
+},
+{
+"ko": "금융의",
+"en": "financial"
+},
+{
+"ko": "그리워하다/놓치다",
+"en": "miss"
+},
+{
+"ko": "미술",
+"en": "art"
+},
+{
+"ko": "캠페인",
+"en": "campaign"
+},
+{
+"ko": "사적인",
+"en": "private"
+},
+{
+"ko": "잠시 멈추다; 멈춤",
+"en": "pause"
+},
+{
+"ko": "모든 사람",
+"en": "everyone"
+},
+{
+"ko": "잊다",
+"en": "forget"
+},
+{
+"ko": "쪽",
+"en": "page"
+},
+{
+"ko": "걱정하다",
+"en": "worry"
+},
+{
+"ko": "여름",
+"en": "summer"
+},
+{
+"ko": "마시다/음료",
+"en": "drink"
+},
+{
+"ko": "의견",
+"en": "opinion"
+},
+{
+"ko": "공원",
+"en": "park"
+},
+{
+"ko": "대표하다, 나타내다",
+"en": "represent"
+},
+{
+"ko": "열쇠",
+"en": "key"
+},
+{
+"ko": "안쪽",
+"en": "inside"
+},
+{
+"ko": "관리자",
+"en": "manager"
+},
+{
+"ko": "국제적인",
+"en": "international"
+},
+{
+"ko": "담고 있다",
+"en": "contain"
+},
+{
+"ko": "알아차리다/공지",
+"en": "notice"
+},
+{
+"ko": "궁금하다",
+"en": "wonder"
+},
+{
+"ko": "자연",
+"en": "nature"
+},
+{
+"ko": "구조",
+"en": "structure"
+},
+{
+"ko": "구역/부분",
+"en": "section"
+},
+{
+"ko": "나 자신",
+"en": "myself"
+},
+{
+"ko": "정확히",
+"en": "exactly"
+},
+{
+"ko": "식물",
+"en": "plant"
+},
+{
+"ko": "칠하다, 그리다; 페인트",
+"en": "paint"
+},
+{
+"ko": "일하는 사람, 노동자",
+"en": "worker"
+},
+{
+"ko": "누르다/언론",
+"en": "press"
+},
+{
+"ko": "필요한",
+"en": "necessary"
+},
+{
+"ko": "성장",
+"en": "growth"
+},
+{
+"ko": "저녁",
+"en": "evening"
+},
+{
+"ko": "영향(을 주다)",
+"en": "influence"
+},
+{
+"ko": "존경/존중하다",
+"en": "respect"
+},
+{
+"ko": "다양한",
+"en": "various"
+},
+{
+"ko": "따라서",
+"en": "thus"
+},
+{
+"ko": "기술, 솜씨",
+"en": "skill"
+},
+{
+"ko": "시도",
+"en": "attempt"
+},
+{
+"ko": "아들",
+"en": "son"
+},
+{
+"ko": "간단한",
+"en": "simple"
+},
+{
+"ko": "중간의/매체",
+"en": "medium"
+},
+{
+"ko": "평균",
+"en": "average"
+},
+{
+"ko": "주식/재고",
+"en": "stock"
+},
+{
+"ko": "관리",
+"en": "management"
+},
+{
+"ko": "성격/등장인물",
+"en": "character"
+},
+{
+"ko": "침대",
+"en": "bed"
+},
+{
+"ko": "치다",
+"en": "hit"
+},
+{
+"ko": "세우다, 확립하다",
+"en": "establish"
+},
+{
+"ko": "정말로",
+"en": "indeed"
+},
+{
+"ko": "마지막의",
+"en": "final"
+},
+{
+"ko": "경제",
+"en": "economy"
+},
+{
+"ko": "맞다/건강한",
+"en": "fit"
+},
+{
+"ko": "녀석/남자",
+"en": "guy"
+},
+{
+"ko": "기능/작용",
+"en": "function"
+},
+{
+"ko": "어제",
+"en": "yesterday"
+},
+{
+"ko": "이미지",
+"en": "image"
+},
+{
+"ko": "크기",
+"en": "size"
+},
+{
+"ko": "추가",
+"en": "addition"
+},
+{
+"ko": "결정하다/알아내다",
+"en": "determine"
+},
+{
+"ko": "역/방송국",
+"en": "station"
+},
+{
+"ko": "인구",
+"en": "population"
+},
+{
+"ko": "실패하다",
+"en": "fail"
+},
+{
+"ko": "환경",
+"en": "environment"
+},
+{
+"ko": "생산",
+"en": "production"
+},
+{
+"ko": "계약",
+"en": "contract"
+},
+{
+"ko": "선수",
+"en": "player"
+},
+{
+"ko": "댓글/의견",
+"en": "comment"
+},
+{
+"ko": "들어가다",
+"en": "enter"
+},
+{
+"ko": "일어나다, 생기다",
+"en": "occur"
+},
+{
+"ko": "혼자",
+"en": "alone"
+},
+{
+"ko": "약/마약",
+"en": "drug"
+},
+{
+"ko": "벽",
+"en": "wall"
+},
+{
+"ko": "연속/시리즈",
+"en": "series"
+},
+{
+"ko": "직접적인",
+"en": "direct"
+},
+{
+"ko": "성공",
+"en": "success"
+},
+{
+"ko": "내일",
+"en": "tomorrow"
+},
+{
+"ko": "감독",
+"en": "director"
+},
+{
+"ko": "분명히",
+"en": "clearly"
+},
+{
+"ko": "부족",
+"en": "lack"
+},
+{
+"ko": "검토/후기",
+"en": "review"
+},
+{
+"ko": "~에 달려 있다, 의지하다",
+"en": "depend"
+},
+{
+"ko": "경주/인종",
+"en": "race"
+},
+{
+"ko": "알아보다, 인정하다",
+"en": "recognize"
+},
+{
+"ko": "창문",
+"en": "window"
+},
+{
+"ko": "목적",
+"en": "purpose"
+},
+{
+"ko": "부서",
+"en": "department"
+},
+{
+"ko": "얻다",
+"en": "gain"
+},
+{
+"ko": "나무",
+"en": "tree"
+},
+{
+"ko": "대학",
+"en": "college"
+},
+{
+"ko": "다투다, 주장하다",
+"en": "argue"
+},
+{
+"ko": "판/탑승하다",
+"en": "board"
+},
+{
+"ko": "휴일/휴가",
+"en": "holiday"
+},
+{
+"ko": "표시/점수",
+"en": "mark"
+},
+{
+"ko": "교회",
+"en": "church"
+},
+{
+"ko": "기계",
+"en": "machine"
+},
+{
+"ko": "이루다",
+"en": "achieve"
+},
+{
+"ko": "물건, 항목",
+"en": "item"
+},
+{
+"ko": "증명하다",
+"en": "prove"
+},
+{
+"ko": "센트",
+"en": "cent"
+},
+{
+"ko": "계절",
+"en": "season"
+},
+{
+"ko": "바닥/층",
+"en": "floor"
+},
+{
+"ko": "물건",
+"en": "stuff"
+},
+{
+"ko": "넓은",
+"en": "wide"
+},
+{
+"ko": "누구든",
+"en": "anyone"
+},
+{
+"ko": "방법",
+"en": "method"
+},
+{
+"ko": "분석",
+"en": "analysis"
+},
+{
+"ko": "선거",
+"en": "election"
+},
+{
+"ko": "군대의",
+"en": "military"
+},
+{
+"ko": "호텔",
+"en": "hotel"
+},
+{
+"ko": "클럽",
+"en": "club"
+},
+{
+"ko": "아래에",
+"en": "below"
+},
+{
+"ko": "영화",
+"en": "movie"
+},
+{
+"ko": "의사",
+"en": "doctor"
+},
+{
+"ko": "토론",
+"en": "discussion"
+},
+{
+"ko": "미안한",
+"en": "sorry"
+},
+{
+"ko": "도전",
+"en": "challenge"
+},
+{
+"ko": "국가",
+"en": "nation"
+},
+{
+"ko": "진술/성명",
+"en": "statement"
+},
+{
+"ko": "연결/링크",
+"en": "link"
+},
+{
+"ko": "~에도 불구하고",
+"en": "despite"
+},
+{
+"ko": "소개하다",
+"en": "introduce"
+},
+{
+"ko": "이점",
+"en": "advantage"
+},
+{
+"ko": "준비된",
+"en": "ready"
+},
+{
+"ko": "결혼하다",
+"en": "marry"
+},
+{
+"ko": "치다/파업",
+"en": "strike"
+},
+{
+"ko": "마일(약 1.6km)",
+"en": "mile"
+},
+{
+"ko": "찾다/추구하다",
+"en": "seek"
+},
+{
+"ko": "능력",
+"en": "ability"
+},
+{
+"ko": "단위",
+"en": "unit"
+},
+{
+"ko": "카드",
+"en": "card"
+},
+{
+"ko": "병원",
+"en": "hospital"
+},
+{
+"ko": "빨리",
+"en": "quickly"
+},
+{
+"ko": "면접/인터뷰",
+"en": "interview"
+},
+{
+"ko": "합의",
+"en": "agreement"
+},
+{
+"ko": "풀어주다/출시",
+"en": "release"
+},
+{
+"ko": "세금",
+"en": "tax"
+},
+{
+"ko": "해결책",
+"en": "solution"
+},
+{
+"ko": "수도/자본",
+"en": "capital"
+},
+{
+"ko": "인기 있는",
+"en": "popular"
+},
+{
+"ko": "구체적인",
+"en": "specific"
+},
+{
+"ko": "아름다운",
+"en": "beautiful"
+},
+{
+"ko": "두려움",
+"en": "fear"
+},
+{
+"ko": "목표; 겨누다",
+"en": "aim"
+},
+{
+"ko": "텔레비전",
+"en": "television"
+},
+{
+"ko": "심각한",
+"en": "serious"
+},
+{
+"ko": "목표물",
+"en": "target"
+},
+{
+"ko": "도/학위",
+"en": "degree"
+},
+{
+"ko": "당기다",
+"en": "pull"
+},
+{
+"ko": "빨간색의",
+"en": "red"
+},
+{
+"ko": "남편",
+"en": "husband"
+},
+{
+"ko": "접근/접속",
+"en": "access"
+},
+{
+"ko": "움직임",
+"en": "movement"
+},
+{
+"ko": "대하다/치료하다/간식",
+"en": "treat"
+},
+{
+"ko": "알아내다, 확인하다",
+"en": "identify"
+},
+{
+"ko": "손실/상실",
+"en": "loss"
+},
+{
+"ko": "~할 것이다/~할까요",
+"en": "shall"
+},
+{
+"ko": "현대의",
+"en": "modern"
+},
+{
+"ko": "압력",
+"en": "pressure"
+},
+{
+"ko": "버스",
+"en": "bus"
+},
+{
+"ko": "치료/대우",
+"en": "treatment"
+},
+{
+"ko": "회의",
+"en": "conference"
+},
+{
+"ko": "너 자신",
+"en": "yourself"
+},
+{
+"ko": "공급",
+"en": "supply"
+},
+{
+"ko": "가치 있는",
+"en": "worth"
+},
+{
+"ko": "자연의",
+"en": "natural"
+},
+{
+"ko": "표현하다/급행의",
+"en": "express"
+},
+{
+"ko": "가리키다, 나타내다",
+"en": "indicate"
+},
+{
+"ko": "참석하다, 다니다",
+"en": "attend"
+},
+{
+"ko": "형제",
+"en": "brother"
+},
+{
+"ko": "투자",
+"en": "investment"
+},
+{
+"ko": "점수",
+"en": "score"
+},
+{
+"ko": "정리하다, 준비하다",
+"en": "organize"
+},
+{
+"ko": "여행",
+"en": "trip"
+},
+{
+"ko": "~너머",
+"en": "beyond"
+},
+{
+"ko": "자다/잠",
+"en": "sleep"
+},
+{
+"ko": "물고기",
+"en": "fish"
+},
+{
+"ko": "약속(하다)",
+"en": "promise"
+},
+{
+"ko": "잠재력",
+"en": "potential"
+},
+{
+"ko": "에너지",
+"en": "energy"
+},
+{
+"ko": "문제/곤란",
+"en": "trouble"
+},
+{
+"ko": "만지다",
+"en": "touch"
+},
+{
+"ko": "파일/서류철",
+"en": "file"
+},
+{
+"ko": "가운데",
+"en": "middle"
+},
+{
+"ko": "술집/막대",
+"en": "bar"
+},
+{
+"ko": "고통받다, 겪다",
+"en": "suffer"
+},
+{
+"ko": "전략",
+"en": "strategy"
+},
+{
+"ko": "깊은",
+"en": "deep"
+},
+{
+"ko": "~을 제외하고",
+"en": "except"
+},
+{
+"ko": "깨끗한/청소하다",
+"en": "clean"
+},
+{
+"ko": "~하는 편이다",
+"en": "tend"
+},
+{
+"ko": "전진/앞서다",
+"en": "advance"
+},
+{
+"ko": "채우다",
+"en": "fill"
+},
+{
+"ko": "별",
+"en": "star"
+},
+{
+"ko": "네트워크",
+"en": "network"
+},
+{
+"ko": "일반적으로",
+"en": "generally"
+},
+{
+"ko": "수술/작동",
+"en": "operation"
+},
+{
+"ko": "경기/어울리다",
+"en": "match"
+},
+{
+"ko": "피하다",
+"en": "avoid"
+},
+{
+"ko": "좌석",
+"en": "seat"
+},
+{
+"ko": "던지다",
+"en": "throw"
+},
+{
+"ko": "과제/임무",
+"en": "task"
+},
+{
+"ko": "보통의",
+"en": "normal"
+},
+{
+"ko": "목표/골",
+"en": "goal"
+},
+{
+"ko": "연관 짓다",
+"en": "associate"
+},
+{
+"ko": "파란색의",
+"en": "blue"
+},
+{
+"ko": "긍정적인",
+"en": "positive"
+},
+{
+"ko": "선택지",
+"en": "option"
+},
+{
+"ko": "상자",
+"en": "box"
+},
+{
+"ko": "거대한",
+"en": "huge"
+},
+{
+"ko": "메시지",
+"en": "message"
+},
+{
+"ko": "경우, 예",
+"en": "instance"
+},
+{
+"ko": "스타일",
+"en": "style"
+},
+{
+"ko": "가리키다, 언급하다",
+"en": "refer"
+},
+{
+"ko": "추운/감기",
+"en": "cold"
+},
+{
+"ko": "밀다",
+"en": "push"
+},
+{
+"ko": "4분의 1/분기",
+"en": "quarter"
+},
+{
+"ko": "당연히 그렇다고 생각하다",
+"en": "assume"
+},
+{
+"ko": "아기",
+"en": "baby"
+},
+{
+"ko": "성공한",
+"en": "successful"
+},
+{
+"ko": "노래하다",
+"en": "sing"
+},
+{
+"ko": "의심",
+"en": "doubt"
+},
+{
+"ko": "경쟁/대회",
+"en": "competition"
+},
+{
+"ko": "이론",
+"en": "theory"
+},
+{
+"ko": "제안하다, 청혼하다",
+"en": "propose"
+},
+{
+"ko": "참조/언급",
+"en": "reference"
+},
+{
+"ko": "논쟁/주장",
+"en": "argument"
+},
+{
+"ko": "어른",
+"en": "adult"
+},
+{
+"ko": "날다/파리",
+"en": "fly"
+},
+{
+"ko": "문서",
+"en": "document"
+},
+{
+"ko": "무늬, 양식",
+"en": "pattern"
+},
+{
+"ko": "신청/응용",
+"en": "application"
+},
+{
+"ko": "뜨거운",
+"en": "hot"
+},
+{
+"ko": "분명하지 않은",
+"en": "unclear"
+},
+{
+"ko": "청구서",
+"en": "bill"
+},
+{
+"ko": "찾다/검색",
+"en": "search"
+},
+{
+"ko": "분리된",
+"en": "separate"
+},
+{
+"ko": "중앙의",
+"en": "central"
+},
+{
+"ko": "경력/직업",
+"en": "career"
+},
+{
+"ko": "어쨌든",
+"en": "anyway"
+},
+{
+"ko": "연설",
+"en": "speech"
+},
+{
+"ko": "개",
+"en": "dog"
+},
+{
+"ko": "경찰관/장교",
+"en": "officer"
+},
+{
+"ko": "도처에",
+"en": "throughout"
+},
+{
+"ko": "기름",
+"en": "oil"
+},
+{
+"ko": "드레스/옷을 입다",
+"en": "dress"
+},
+{
+"ko": "추측하다",
+"en": "guess"
+},
+{
+"ko": "재미있는/재미",
+"en": "fun"
+},
+{
+"ko": "보호하다",
+"en": "protect"
+},
+{
+"ko": "자원, 자료",
+"en": "resource"
+},
+{
+"ko": "과학",
+"en": "science"
+},
+{
+"ko": "질병",
+"en": "disease"
+},
+{
+"ko": "균형/잔액",
+"en": "balance"
+},
+{
+"ko": "손상",
+"en": "damage"
+},
+{
+"ko": "기초",
+"en": "basis"
+},
+{
+"ko": "작가",
+"en": "author"
+},
+{
+"ko": "기본적인",
+"en": "basic"
+},
+{
+"ko": "격려하다, 권하다",
+"en": "encourage"
+},
+{
+"ko": "머리카락",
+"en": "hair"
+},
+{
+"ko": "남성(의)",
+"en": "male"
+},
+{
+"ko": "작동하다, 운영하다, 수술하다",
+"en": "operate"
+},
+{
+"ko": "비추다, 반영하다",
+"en": "reflect"
+},
+{
+"ko": "운동(하다)",
+"en": "exercise"
+},
+{
+"ko": "유용한",
+"en": "useful"
+},
+{
+"ko": "식당",
+"en": "restaurant"
+},
+{
+"ko": "소득",
+"en": "income"
+},
+{
+"ko": "재산",
+"en": "property"
+},
+{
+"ko": "어두운",
+"en": "dark"
+},
+{
+"ko": "상상하다",
+"en": "imagine"
+},
+{
+"ko": "괜찮은/좋아",
+"en": "okay"
+},
+{
+"ko": "(돈을) 벌다",
+"en": "earn"
+},
+{
+"ko": "딸",
+"en": "daughter"
+},
+{
+"ko": "게시하다/우편",
+"en": "post"
+},
+{
+"ko": "신문",
+"en": "newspaper"
+},
+{
+"ko": "정의하다",
+"en": "define"
+},
+{
+"ko": "결론",
+"en": "conclusion"
+},
+{
+"ko": "시계",
+"en": "clock"
+},
+{
+"ko": "모두",
+"en": "everybody"
+},
+{
+"ko": "주말",
+"en": "weekend"
+},
+{
+"ko": "공연하다/수행하다",
+"en": "perform"
+},
+{
+"ko": "전문적인/전문가",
+"en": "professional"
+},
+{
+"ko": "나의 것/광산",
+"en": "mine"
+},
+{
+"ko": "기억",
+"en": "memory"
+},
+{
+"ko": "초록색의",
+"en": "green"
+},
+{
+"ko": "노래",
+"en": "song"
+},
+{
+"ko": "물건; 반대하다",
+"en": "object"
+},
+{
+"ko": "유지하다",
+"en": "maintain"
+},
+{
+"ko": "신용/공로",
+"en": "credit"
+},
+{
+"ko": "반지/울리다",
+"en": "ring"
+},
+{
+"ko": "발견하다",
+"en": "discover"
+},
+{
+"ko": "죽은",
+"en": "dead"
+},
+{
+"ko": "오후",
+"en": "afternoon"
+},
+{
+"ko": "더 좋아하다",
+"en": "prefer"
+},
+{
+"ko": "늘리다, 연장하다",
+"en": "extend"
+},
+{
+"ko": "가능성",
+"en": "possibility"
+},
+{
+"ko": "방향",
+"en": "direction"
+},
+{
+"ko": "시설",
+"en": "facility"
+},
+{
+"ko": "다양성/종류",
+"en": "variety"
+},
+{
+"ko": "매일의",
+"en": "daily"
+},
+{
+"ko": "옷",
+"en": "clothes"
+},
+{
+"ko": "화면",
+"en": "screen"
+},
+{
+"ko": "길/추적하다",
+"en": "track"
+},
+{
+"ko": "춤추다",
+"en": "dance"
+},
+{
+"ko": "완전히",
+"en": "completely"
+},
+{
+"ko": "여성(의)",
+"en": "female"
+},
+{
+"ko": "책임",
+"en": "responsibility"
+},
+{
+"ko": "원래의",
+"en": "original"
+},
+{
+"ko": "언니/누나/여동생",
+"en": "sister"
+},
+{
+"ko": "바위/록 음악",
+"en": "rock"
+},
+{
+"ko": "꿈",
+"en": "dream"
+},
+{
+"ko": "~도 아니다",
+"en": "nor"
+},
+{
+"ko": "쉽게",
+"en": "easily"
+},
+{
+"ko": "기관",
+"en": "agency"
+},
+{
+"ko": "달러",
+"en": "dollar"
+},
+{
+"ko": "정원",
+"en": "garden"
+},
+{
+"ko": "고치다",
+"en": "fix"
+},
+{
+"ko": "앞에",
+"en": "ahead"
+},
+{
+"ko": "십자가/건너다",
+"en": "cross"
+},
+{
+"ko": "응",
+"en": "yeah"
+},
+{
+"ko": "후보",
+"en": "candidate"
+},
+{
+"ko": "무게",
+"en": "weight"
+},
+{
+"ko": "합법적인/법률의",
+"en": "legal"
+},
+{
+"ko": "제안",
+"en": "proposal"
+},
+{
+"ko": "버전/판",
+"en": "version"
+},
+{
+"ko": "대화",
+"en": "conversation"
+},
+{
+"ko": "파운드(무게·돈)",
+"en": "pound"
+},
+{
+"ko": "잡지",
+"en": "magazine"
+},
+{
+"ko": "모양",
+"en": "shape"
+},
+{
+"ko": "바다",
+"en": "sea"
+},
+{
+"ko": "즉시",
+"en": "immediately"
+},
+{
+"ko": "환영하다",
+"en": "welcome"
+},
+{
+"ko": "미소(짓다)",
+"en": "smile"
+},
+{
+"ko": "의사소통",
+"en": "communication"
+},
+{
+"ko": "요원/대리인",
+"en": "agent"
+},
+{
+"ko": "전통적인",
+"en": "traditional"
+},
+{
+"ko": "바꾸다, 대신하다",
+"en": "replace"
+},
+{
+"ko": "판사/판단하다",
+"en": "judge"
+},
+{
+"ko": "그녀 자신",
+"en": "herself"
+},
+{
+"ko": "갑자기",
+"en": "suddenly"
+},
+{
+"ko": "세대",
+"en": "generation"
+},
+{
+"ko": "어림잡다; 견적",
+"en": "estimate"
+},
+{
+"ko": "가장 좋아하는",
+"en": "favorite"
+},
+{
+"ko": "어려움",
+"en": "difficulty"
+},
+{
+"ko": "구매(하다)",
+"en": "purchase"
+},
+{
+"ko": "쏘다/촬영하다",
+"en": "shoot"
+},
+{
+"ko": "발표하다",
+"en": "announce"
+},
+{
+"ko": "~하지 않는 한",
+"en": "unless"
+},
+{
+"ko": "독립적인",
+"en": "independent"
+},
+{
+"ko": "추천하다",
+"en": "recommend"
+},
+{
+"ko": "조사",
+"en": "survey"
+},
+{
+"ko": "대다수",
+"en": "majority"
+},
+{
+"ko": "막대기/붙이다",
+"en": "stick"
+},
+{
+"ko": "요청(하다)",
+"en": "request"
+},
+{
+"ko": "부유한",
+"en": "rich"
+},
+{
+"ko": "바람",
+"en": "wind"
+},
+{
+"ko": "아무것도 ~없다",
+"en": "none"
+},
+{
+"ko": "교환",
+"en": "exchange"
+},
+{
+"ko": "예산",
+"en": "budget"
+},
+{
+"ko": "유명한",
+"en": "famous"
+},
+{
+"ko": "피",
+"en": "blood"
+},
+{
+"ko": "적절한",
+"en": "appropriate"
+},
+{
+"ko": "블록/막다",
+"en": "block"
+},
+{
+"ko": "따뜻한",
+"en": "warm"
+},
+{
+"ko": "세다",
+"en": "count"
+},
+{
+"ko": "장면",
+"en": "scene"
+},
+{
+"ko": "내용",
+"en": "content"
+},
+{
+"ko": "막다",
+"en": "prevent"
+},
+{
+"ko": "안전한",
+"en": "safe"
+},
+{
+"ko": "초대하다",
+"en": "invite"
+},
+{
+"ko": "섞다",
+"en": "mix"
+},
+{
+"ko": "요소",
+"en": "element"
+},
+{
+"ko": "효과적인",
+"en": "effective"
+},
+{
+"ko": "맞는",
+"en": "correct"
+},
+{
+"ko": "의학의",
+"en": "medical"
+},
+{
+"ko": "인정하다",
+"en": "admit"
+},
+{
+"ko": "이기다/치다",
+"en": "beat"
+},
+{
+"ko": "전화",
+"en": "telephone"
+},
+{
+"ko": "복사(하다)",
+"en": "copy"
+},
+{
+"ko": "위원회",
+"en": "committee"
+},
+{
+"ko": "알고 있는",
+"en": "aware"
+},
+{
+"ko": "조언",
+"en": "advice"
+},
+{
+"ko": "손잡이/다루다",
+"en": "handle"
+},
+{
+"ko": "유리/잔",
+"en": "glass"
+},
+{
+"ko": "재판/시험",
+"en": "trial"
+},
+{
+"ko": "스트레스",
+"en": "stress"
+},
+{
+"ko": "라디오",
+"en": "radio"
+},
+{
+"ko": "행정/정부",
+"en": "administration"
+},
+{
+"ko": "복잡한",
+"en": "complex"
+},
+{
+"ko": "글/문자",
+"en": "text"
+},
+{
+"ko": "맥락",
+"en": "context"
+},
+{
+"ko": "타다",
+"en": "ride"
+},
+{
+"ko": "직접",
+"en": "directly"
+},
+{
+"ko": "무거운",
+"en": "heavy"
+},
+{
+"ko": "제거하다",
+"en": "remove"
+},
+{
+"ko": "실시하다, 지휘하다",
+"en": "conduct"
+},
+{
+"ko": "장비",
+"en": "equipment"
+},
+{
+"ko": "그렇지 않으면",
+"en": "otherwise"
+},
+{
+"ko": "제목",
+"en": "title"
+},
+{
+"ko": "추가의",
+"en": "extra"
+},
+{
+"ko": "임원",
+"en": "executive"
+},
+{
+"ko": "의자",
+"en": "chair"
+},
+{
+"ko": "비싼",
+"en": "expensive"
+},
+{
+"ko": "견본, 표본",
+"en": "sample"
+},
+{
+"ko": "성별/성관계",
+"en": "sex"
+},
+{
+"ko": "배달하다, 전하다",
+"en": "deliver"
+},
+{
+"ko": "영상",
+"en": "video"
+},
+{
+"ko": "연결",
+"en": "connection"
+},
+{
+"ko": "주된",
+"en": "primary"
+},
+{
+"ko": "날씨",
+"en": "weather"
+},
+{
+"ko": "모으다",
+"en": "collect"
+},
+{
+"ko": "알리다",
+"en": "inform"
+},
+{
+"ko": "원칙",
+"en": "principle"
+},
+{
+"ko": "곧은/똑바로",
+"en": "straight"
+},
+{
+"ko": "호소/매력",
+"en": "appeal"
+},
+{
+"ko": "믿다/신뢰",
+"en": "trust"
+},
+{
+"ko": "멋진",
+"en": "wonderful"
+},
+{
+"ko": "평평한/아파트",
+"en": "flat"
+},
+{
+"ko": "전적으로",
+"en": "absolutely"
+},
+{
+"ko": "흐름/흐르다",
+"en": "flow"
+},
+{
+"ko": "공정한/박람회",
+"en": "fair"
+},
+{
+"ko": "책임 있는",
+"en": "responsible"
+},
+{
+"ko": "농장",
+"en": "farm"
+},
+{
+"ko": "수집품",
+"en": "collection"
+},
+{
+"ko": "걸다/매달리다",
+"en": "hang"
+},
+{
+"ko": "부정적인",
+"en": "negative"
+},
+{
+"ko": "밴드/띠",
+"en": "band"
+},
+{
+"ko": "친척; 상대적인",
+"en": "relative"
+},
+{
+"ko": "여행/관광",
+"en": "tour"
+},
+{
+"ko": "대안",
+"en": "alternative"
+},
+{
+"ko": "소프트웨어",
+"en": "software"
+},
+{
+"ko": "한 쌍",
+"en": "pair"
+},
+{
+"ko": "배",
+"en": "ship"
+},
+{
+"ko": "태도",
+"en": "attitude"
+},
+{
+"ko": "싼",
+"en": "cheap"
+},
+{
+"ko": "두 배의",
+"en": "double"
+},
+{
+"ko": "다리",
+"en": "leg"
+},
+{
+"ko": "관찰하다, 지키다",
+"en": "observe"
+},
+{
+"ko": "문장; 판결",
+"en": "sentence"
+},
+{
+"ko": "인쇄하다",
+"en": "print"
+},
+{
+"ko": "진전/진행",
+"en": "progress"
+},
+{
+"ko": "진실",
+"en": "truth"
+},
+{
+"ko": "아무도 ~않다",
+"en": "nobody"
+},
+{
+"ko": "살펴보다, 검사하다",
+"en": "examine"
+},
+{
+"ko": "놓다/눕혔다(lie 과거)",
+"en": "lay"
+},
+{
+"ko": "속도",
+"en": "speed"
+},
+{
+"ko": "정치",
+"en": "politics"
+},
+{
+"ko": "대답하다; 답장",
+"en": "reply"
+},
+{
+"ko": "전시(하다)/화면",
+"en": "display"
+},
+{
+"ko": "이동/이체",
+"en": "transfer"
+},
+{
+"ko": "완벽한",
+"en": "perfect"
+},
+{
+"ko": "약간",
+"en": "slightly"
+},
+{
+"ko": "전반적인",
+"en": "overall"
+},
+{
+"ko": "~할 생각이다",
+"en": "intend"
+},
+{
+"ko": "사용자",
+"en": "user"
+},
+{
+"ko": "답하다, 반응하다",
+"en": "respond"
+},
+{
+"ko": "저녁식사",
+"en": "dinner"
+},
+{
+"ko": "느린",
+"en": "slow"
+},
+{
+"ko": "규칙적인",
+"en": "regular"
+},
+{
+"ko": "신체의",
+"en": "physical"
+},
+{
+"ko": "떨어져",
+"en": "apart"
+},
+{
+"ko": "정장/어울리다",
+"en": "suit"
+},
+{
+"ko": "연방의",
+"en": "federal"
+},
+{
+"ko": "드러내다, 밝히다",
+"en": "reveal"
+},
+{
+"ko": "평화",
+"en": "peace"
+},
+{
+"ko": "지위/상태",
+"en": "status"
+},
+{
+"ko": "범죄",
+"en": "crime"
+},
+{
+"ko": "줄어들다, 거절하다",
+"en": "decline"
+},
+{
+"ko": "10년",
+"en": "decade"
+},
+{
+"ko": "발사하다/출시",
+"en": "launch"
+},
+{
+"ko": "경고하다",
+"en": "warn"
+},
+{
+"ko": "소비자",
+"en": "consumer"
+},
+{
+"ko": "부탁, 호의",
+"en": "favor"
+},
+{
+"ko": "마른/말리다",
+"en": "dry"
+},
+{
+"ko": "동반자",
+"en": "partner"
+},
+{
+"ko": "기관, 제도",
+"en": "institution"
+},
+{
+"ko": "점/장소",
+"en": "spot"
+},
+{
+"ko": "말",
+"en": "horse"
+},
+{
+"ko": "결국",
+"en": "eventually"
+},
+{
+"ko": "열/더위",
+"en": "heat"
+},
+{
+"ko": "신나게 하다",
+"en": "excite"
+},
+{
+"ko": "읽는 사람, 독자",
+"en": "reader"
+},
+{
+"ko": "중요함",
+"en": "importance"
+},
+{
+"ko": "안내(하다)/안내원",
+"en": "guide"
+},
+{
+"ko": "허락하다/보조금",
+"en": "grant"
+},
+{
+"ko": "택시",
+"en": "taxi"
+},
+{
+"ko": "먹이를 주다",
+"en": "feed"
+},
+{
+"ko": "통증",
+"en": "pain"
+},
+{
+"ko": "부문",
+"en": "sector"
+},
+{
+"ko": "실수",
+"en": "mistake"
+},
+{
+"ko": "보장하다",
+"en": "ensure"
+},
+{
+"ko": "만족시키다",
+"en": "satisfy"
+},
+{
+"ko": "우두머리",
+"en": "chief"
+},
+{
+"ko": "시원한/멋진",
+"en": "cool"
+},
+{
+"ko": "전문가",
+"en": "expert"
+},
+{
+"ko": "파도/흔들다",
+"en": "wave"
+},
+{
+"ko": "남쪽",
+"en": "south"
+},
+{
+"ko": "노동",
+"en": "labor"
+},
+{
+"ko": "표면",
+"en": "surface"
+},
+{
+"ko": "도서관",
+"en": "library"
+},
+{
+"ko": "훌륭한",
+"en": "excellent"
+},
+{
+"ko": "가장자리",
+"en": "edge"
+},
+{
+"ko": "캠프/야영",
+"en": "camp"
+},
+{
+"ko": "관객",
+"en": "audience"
+},
+{
+"ko": "들어 올리다; 태워 주기",
+"en": "lift"
+},
+{
+"ko": "절차",
+"en": "procedure"
+},
+{
+"ko": "이메일",
+"en": "email"
+},
+{
+"ko": "세계적인",
+"en": "global"
+},
+{
+"ko": "애쓰다/투쟁",
+"en": "struggle"
+},
+{
+"ko": "광고하다",
+"en": "advertise"
+},
+{
+"ko": "둘러싸다",
+"en": "surround"
+},
+{
+"ko": "정도, 범위",
+"en": "extent"
+},
+{
+"ko": "강",
+"en": "river"
+},
+{
+"ko": "매년의",
+"en": "annual"
+},
+{
+"ko": "차이, 대조",
+"en": "contrast"
+},
+{
+"ko": "구르다/두루마리",
+"en": "roll"
+},
+{
+"ko": "현실",
+"en": "reality"
+},
+{
+"ko": "사진",
+"en": "photograph"
+},
+{
+"ko": "예술가",
+"en": "artist"
+},
+{
+"ko": "갈등",
+"en": "conflict"
+},
+{
+"ko": "존재/참석",
+"en": "presence"
+},
+{
+"ko": "군중",
+"en": "crowd"
+},
+{
+"ko": "모퉁이",
+"en": "corner"
+},
+{
+"ko": "가스/휘발유",
+"en": "gas"
+},
+{
+"ko": "옮기다; 근무 시간대",
+"en": "shift"
+},
+{
+"ko": "그물/순수한",
+"en": "net"
+},
+{
+"ko": "범주, 종류",
+"en": "category"
+},
+{
+"ko": "비서",
+"en": "secretary"
+},
+{
+"ko": "방어",
+"en": "defense"
+},
+{
+"ko": "요리하다/요리사",
+"en": "cook"
+},
+{
+"ko": "퍼지다/펼치다",
+"en": "spread"
+},
+{
+"ko": "핵의",
+"en": "nuclear"
+},
+{
+"ko": "규모/저울",
+"en": "scale"
+},
+{
+"ko": "운전자",
+"en": "driver"
+},
+{
+"ko": "공",
+"en": "ball"
+},
+{
+"ko": "울다/외치다",
+"en": "cry"
+},
+{
+"ko": "소개, 도입",
+"en": "introduction"
+},
+{
+"ko": "필요한 조건",
+"en": "requirement"
+},
+{
+"ko": "북쪽",
+"en": "north"
+},
+{
+"ko": "선배의/노인",
+"en": "senior"
+},
+{
+"ko": "거절하다",
+"en": "refuse"
+},
+{
+"ko": "수송/교통",
+"en": "transport"
+},
+{
+"ko": "나타나다, 드러나다",
+"en": "emerge"
+},
+{
+"ko": "지도",
+"en": "map"
+},
+{
+"ko": "개념",
+"en": "concept"
+},
+{
+"ko": "섬",
+"en": "island"
+},
+{
+"ko": "개혁; 고치다",
+"en": "reform"
+},
+{
+"ko": "어느 쪽도 ~않다",
+"en": "neither"
+},
+{
+"ko": "축구",
+"en": "football"
+},
+{
+"ko": "살아남다",
+"en": "survive"
+},
+{
+"ko": "비행",
+"en": "flight"
+},
+{
+"ko": "왼쪽/떠났다",
+"en": "left"
+},
+{
+"ko": "풀다, 해결하다",
+"en": "solve"
+},
+{
+"ko": "이웃",
+"en": "neighbor"
+},
+{
+"ko": "배경",
+"en": "background"
+},
+{
+"ko": "기법, 기술",
+"en": "technique"
+},
+{
+"ko": "교통",
+"en": "traffic"
+},
+{
+"ko": "나아짐, 개선",
+"en": "improvement"
+},
+{
+"ko": "도구",
+"en": "tool"
+},
+{
+"ko": "상황, 형편",
+"en": "circumstance"
+},
+{
+"ko": "연기/담배 피우다",
+"en": "smoke"
+},
+{
+"ko": "반응",
+"en": "reaction"
+},
+{
+"ko": "비",
+"en": "rain"
+},
+{
+"ko": "바쁜",
+"en": "busy"
+},
+{
+"ko": "수업, 교훈",
+"en": "lesson"
+},
+{
+"ko": "뇌",
+"en": "brain"
+},
+{
+"ko": "덩어리/대중",
+"en": "mass"
+},
+{
+"ko": "웃긴",
+"en": "funny"
+},
+{
+"ko": "기여하다, 보태다",
+"en": "contribute"
+},
+{
+"ko": "실패",
+"en": "failure"
+},
+{
+"ko": "일정",
+"en": "schedule"
+},
+{
+"ko": "말하는 사람; 스피커",
+"en": "speaker"
+},
+{
+"ko": "바닥/맨 아래",
+"en": "bottom"
+},
+{
+"ko": "입양하다, 받아들이다",
+"en": "adopt"
+},
+{
+"ko": "합치다",
+"en": "combine"
+},
+{
+"ko": "산",
+"en": "mountain"
+},
+{
+"ko": "낭비/쓰레기",
+"en": "waste"
+},
+{
+"ko": "숨다, 숨기다",
+"en": "hide"
+},
+{
+"ko": "결혼",
+"en": "marriage"
+},
+{
+"ko": "표",
+"en": "ticket"
+},
+{
+"ko": "식사",
+"en": "meal"
+},
+{
+"ko": "직장 동료",
+"en": "colleague"
+},
+{
+"ko": "가방",
+"en": "bag"
+},
+{
+"ko": "되풀이하다",
+"en": "repeat"
+},
+{
+"ko": "같은/동등한",
+"en": "equal"
+},
+{
+"ko": "표현, 표정",
+"en": "expression"
+},
+{
+"ko": "더하기",
+"en": "plus"
+},
+{
+"ko": "극도로",
+"en": "extremely"
+},
+{
+"ko": "주인",
+"en": "owner"
+},
+{
+"ko": "비행기",
+"en": "plane"
+},
+{
+"ko": "상업의/광고",
+"en": "commercial"
+},
+{
+"ko": "숙녀",
+"en": "lady"
+},
+{
+"ko": "의무",
+"en": "duty"
+},
+{
+"ko": "힘",
+"en": "strength"
+},
+{
+"ko": "잇다, 연결하다",
+"en": "connect"
+},
+{
+"ko": "문화의",
+"en": "cultural"
+},
+{
+"ko": "정하다, 마련하다, 배열하다",
+"en": "arrange"
+},
+{
+"ko": "계획, 제도",
+"en": "scheme"
+},
+{
+"ko": "지불",
+"en": "payment"
+},
+{
+"ko": "불행히도",
+"en": "unfortunately"
+},
+{
+"ko": "짧은, 간단한",
+"en": "brief"
+},
+{
+"ko": "새",
+"en": "bird"
+},
+{
+"ko": "보여 주다, 시위하다",
+"en": "demonstrate"
+},
+{
+"ko": "기여, 기부",
+"en": "contribution"
+},
+{
+"ko": "감사하다/진가를 알아보다",
+"en": "appreciate"
+},
+{
+"ko": "장(章)",
+"en": "chapter"
+},
+{
+"ko": "비밀",
+"en": "secret"
+},
+{
+"ko": "듣자 하니",
+"en": "apparently"
+},
+{
+"ko": "소설/새로운",
+"en": "novel"
+},
+{
+"ko": "연합/조합",
+"en": "union"
+},
+{
+"ko": "타다, 태우다, 데다",
+"en": "burn"
+},
+{
+"ko": "흐름, 유행",
+"en": "trend"
+},
+{
+"ko": "처음의",
+"en": "initial"
+},
+{
+"ko": "기쁨, 즐거움",
+"en": "pleasure"
+},
+{
+"ko": "비판적인/중요한",
+"en": "critical"
+},
+{
+"ko": "모이다, 모으다",
+"en": "gather"
+},
+{
+"ko": "대부분",
+"en": "mostly"
+},
+{
+"ko": "지구/땅",
+"en": "earth"
+},
+{
+"ko": "팝/펑 터지다",
+"en": "pop"
+},
+{
+"ko": "필수적인",
+"en": "essential"
+},
+{
+"ko": "욕망/바라다",
+"en": "desire"
+},
+{
+"ko": "승진시키다, 홍보하다",
+"en": "promote"
+},
+{
+"ko": "현재",
+"en": "currently"
+},
+{
+"ko": "고용하다",
+"en": "employ"
+},
+{
+"ko": "주제, 화제",
+"en": "topic"
+},
+{
+"ko": "해변",
+"en": "beach"
+},
+{
+"ko": "끌다, 끌어들이다",
+"en": "attract"
+},
+{
+"ko": "참여하다, 관심을 끌다",
+"en": "engage"
+},
+{
+"ko": "강력한",
+"en": "powerful"
+},
+{
+"ko": "꽃",
+"en": "flower"
+},
+{
+"ko": "위기",
+"en": "crisis"
+},
+{
+"ko": "자리 잡다, 해결하다",
+"en": "settle"
+},
+{
+"ko": "도움/지원",
+"en": "aid"
+},
+{
+"ko": "팬/선풍기",
+"en": "fan"
+},
+{
+"ko": "부엌",
+"en": "kitchen"
+},
+{
+"ko": "두 번",
+"en": "twice"
+},
+{
+"ko": "신선한",
+"en": "fresh"
+},
+{
+"ko": "늦추다; 지연",
+"en": "delay"
+},
+{
+"ko": "안전",
+"en": "safety"
+},
+{
+"ko": "기술자, 엔지니어",
+"en": "engineer"
+},
+{
+"ko": "조용한",
+"en": "quiet"
+},
+{
+"ko": "보험",
+"en": "insurance"
+},
+{
+"ko": "간호사",
+"en": "nurse"
+},
+{
+"ko": "길이",
+"en": "length"
+},
+{
+"ko": "조사/수사",
+"en": "investigation"
+},
+{
+"ko": "소포, 꾸러미",
+"en": "package"
+},
+{
+"ko": "어딘가",
+"en": "somewhere"
+},
+{
+"ko": "넓히다, 커지다",
+"en": "expand"
+},
+{
+"ko": "저지르다, 약속하다",
+"en": "commit"
+},
+{
+"ko": "분명한",
+"en": "obvious"
+},
+{
+"ko": "뛰다",
+"en": "jump"
+},
+{
+"ko": "무기",
+"en": "weapon"
+},
+{
+"ko": "비교적",
+"en": "relatively"
+},
+{
+"ko": "주인/진행자",
+"en": "host"
+},
+{
+"ko": "겨울",
+"en": "winter"
+},
+{
+"ko": "지역/구역",
+"en": "district"
+},
+{
+"ko": "타이어; 지치게 하다",
+"en": "tire"
+},
+{
+"ko": "봄/용수철",
+"en": "spring"
+},
+{
+"ko": "정신/영혼",
+"en": "spirit"
+},
+{
+"ko": "점심",
+"en": "lunch"
+},
+{
+"ko": "실제의",
+"en": "actual"
+},
+{
+"ko": "수영장/웅덩이",
+"en": "pool"
+},
+{
+"ko": "전투",
+"en": "battle"
+},
+{
+"ko": "전통",
+"en": "tradition"
+},
+{
+"ko": "현금",
+"en": "cash"
+},
+{
+"ko": "거의 ~않다",
+"en": "hardly"
+},
+{
+"ko": "상",
+"en": "award"
+},
+{
+"ko": "코치",
+"en": "coach"
+},
+{
+"ko": "실험",
+"en": "experiment"
+},
+{
+"ko": "고려, 배려",
+"en": "consideration"
+},
+{
+"ko": "이상한",
+"en": "strange"
+},
+{
+"ko": "암호/코드",
+"en": "code"
+},
+{
+"ko": "아마도/가능한 한",
+"en": "possibly"
+},
+{
+"ko": "위협",
+"en": "threat"
+},
+{
+"ko": "사고",
+"en": "accident"
+},
+{
+"ko": "불가능한",
+"en": "impossible"
+},
+{
+"ko": "수익",
+"en": "revenue"
+},
+{
+"ko": "할 수 있게 하다",
+"en": "enable"
+},
+{
+"ko": "두려운",
+"en": "afraid"
+},
+{
+"ko": "활동적인",
+"en": "active"
+},
+{
+"ko": "결론을 내리다, 끝내다",
+"en": "conclude"
+},
+{
+"ko": "종교적인",
+"en": "religious"
+},
+{
+"ko": "암",
+"en": "cancer"
+},
+{
+"ko": "납득시키다",
+"en": "convince"
+},
+{
+"ko": "서로 다르다, 달라지다",
+"en": "vary"
+},
+{
+"ko": "환경의",
+"en": "environmental"
+},
+{
+"ko": "해/태양",
+"en": "sun"
+},
+{
+"ko": "건강한",
+"en": "healthy"
+},
+{
+"ko": "불다/타격",
+"en": "blow"
+},
+{
+"ko": "음량/부피",
+"en": "volume"
+},
+{
+"ko": "위치",
+"en": "location"
+},
+{
+"ko": "투자하다",
+"en": "invest"
+},
+{
+"ko": "나아가다, 계속하다",
+"en": "proceed"
+},
+{
+"ko": "씻다, 빨다",
+"en": "wash"
+},
+{
+"ko": "배우",
+"en": "actor"
+},
+{
+"ko": "기쁜",
+"en": "glad"
+},
+{
+"ko": "테이프",
+"en": "tape"
+},
+{
+"ko": "~인 반면에",
+"en": "whereas"
+},
+{
+"ko": "반대의",
+"en": "opposite"
+},
+{
+"ko": "돌",
+"en": "stone"
+},
+{
+"ko": "금액, 합계",
+"en": "sum"
+},
+{
+"ko": "살인",
+"en": "murder"
+},
+{
+"ko": "화면; 지켜보다",
+"en": "monitor"
+},
+{
+"ko": "군인",
+"en": "soldier"
+},
+{
+"ko": "금융/재정",
+"en": "finance"
+},
+{
+"ko": "미워하다",
+"en": "hate"
+},
+{
+"ko": "달걀, 알",
+"en": "egg"
+},
+{
+"ko": "공연, 콘서트",
+"en": "concert"
+},
+{
+"ko": "충격; 놀라게 하다",
+"en": "shock"
+},
+{
+"ko": "편안한",
+"en": "comfortable"
+},
+{
+"ko": "평소의",
+"en": "usual"
+},
+{
+"ko": "조심스럽게, 꼼꼼히",
+"en": "carefully"
+},
+{
+"ko": "짐을 싸다/꾸러미",
+"en": "pack"
+},
+{
+"ko": "기억해 내다",
+"en": "recall"
+},
+{
+"ko": "포도주",
+"en": "wine"
+},
+{
+"ko": "카메라",
+"en": "camera"
+},
+{
+"ko": "헤엄치다",
+"en": "swim"
+},
+{
+"ko": "만들다, 제조하다",
+"en": "manufacture"
+},
+{
+"ko": "극장",
+"en": "theater"
+},
+{
+"ko": "순환/자전거",
+"en": "cycle"
+},
+{
+"ko": "커피",
+"en": "coffee"
+},
+{
+"ko": "박물관",
+"en": "museum"
+},
+{
+"ko": "방문객",
+"en": "visitor"
+},
+{
+"ko": "자유",
+"en": "freedom"
+},
+{
+"ko": "건설",
+"en": "construction"
+},
+{
+"ko": "사랑하는/소중한",
+"en": "dear"
+},
+{
+"ko": "목표",
+"en": "objective"
+},
+{
+"ko": "게다가",
+"en": "moreover"
+},
+{
+"ko": "~위로",
+"en": "onto"
+},
+{
+"ko": "역사적인",
+"en": "historical"
+},
+{
+"ko": "반대하다",
+"en": "oppose"
+},
+{
+"ko": "나뭇가지; 지점",
+"en": "branch"
+},
+{
+"ko": "차량",
+"en": "vehicle"
+},
+{
+"ko": "과학자",
+"en": "scientist"
+},
+{
+"ko": "경로",
+"en": "route"
+},
+{
+"ko": "묶다",
+"en": "bind"
+},
+{
+"ko": "~의 것이다, 속하다",
+"en": "belong"
+},
+{
+"ko": "맛/맛보다",
+"en": "taste"
+},
+{
+"ko": "오늘 밤",
+"en": "tonight"
+},
+{
+"ko": "패션",
+"en": "fashion"
+},
+{
+"ko": "폭탄",
+"en": "bomb"
+},
+{
+"ko": "군대",
+"en": "army"
+},
+{
+"ko": "위험한",
+"en": "dangerous"
+},
+{
+"ko": "줄다, 줄이다",
+"en": "decrease"
+},
+{
+"ko": "다치게 하다/아프다",
+"en": "hurt"
+},
+{
+"ko": "편집자",
+"en": "editor"
+},
+{
+"ko": "보통은",
+"en": "normally"
+},
+{
+"ko": "보는 것, 시야, 광경",
+"en": "sight"
+},
+{
+"ko": "만들어 내다",
+"en": "generate"
+},
+{
+"ko": "선물",
+"en": "gift"
+},
+{
+"ko": "배달",
+"en": "delivery"
+},
+{
+"ko": "아니라고 하다, 부인하다",
+"en": "deny"
+},
+{
+"ko": "손님",
+"en": "guest"
+},
+{
+"ko": "누구든, 아무나",
+"en": "anybody"
+},
+{
+"ko": "침실",
+"en": "bedroom"
+},
+{
+"ko": "인용하다; 견적",
+"en": "quote"
+},
+{
+"ko": "기본적으로",
+"en": "basically"
+},
+{
+"ko": "폭력",
+"en": "violence"
+},
+{
+"ko": "장관/목사",
+"en": "minister"
+},
+{
+"ko": "주로",
+"en": "mainly"
+},
+{
+"ko": "입",
+"en": "mouth"
+},
+{
+"ko": "시끄러운 소리",
+"en": "noise"
+},
+{
+"ko": "방식, 태도",
+"en": "manner"
+},
+{
+"ko": "총",
+"en": "gun"
+},
+{
+"ko": "정사각형",
+"en": "square"
+},
+{
+"ko": "때, 특별한 날",
+"en": "occasion"
+},
+{
+"ko": "익숙한",
+"en": "familiar"
+},
+{
+"ko": "못 본 척하다, 무시하다",
+"en": "ignore"
+},
+{
+"ko": "부수다, 망치다",
+"en": "destroy"
+},
+{
+"ko": "일, 사건",
+"en": "affair"
+},
+{
+"ko": "시민의",
+"en": "civil"
+},
+{
+"ko": "위치를 찾다, ~에 두다",
+"en": "locate"
+},
+{
+"ko": "시민, 국민",
+"en": "citizen"
+},
+{
+"ko": "온도/체온",
+"en": "temperature"
+},
+{
+"ko": "금",
+"en": "gold"
+},
+{
+"ko": "국내의/가정의",
+"en": "domestic"
+},
+{
+"ko": "짐; 싣다",
+"en": "load"
+},
+{
+"ko": "믿음",
+"en": "belief"
+},
+{
+"ko": "부대, 무리",
+"en": "troop"
+},
+{
+"ko": "기술적인",
+"en": "technical"
+},
+{
+"ko": "떠올리게 하다, 알려 주다",
+"en": "remind"
+},
+{
+"ko": "준비, 정해 둔 것",
+"en": "arrangement"
+},
+{
+"ko": "피부",
+"en": "skin"
+},
+{
+"ko": "감옥",
+"en": "prison"
+},
+{
+"ko": "스위치/바꾸다",
+"en": "switch"
+},
+{
+"ko": "얻다, 사들이다",
+"en": "acquire"
+},
+{
+"ko": "기업의",
+"en": "corporate"
+},
+{
+"ko": "꽤, 공정하게",
+"en": "fairly"
+},
+{
+"ko": "나무/목재",
+"en": "wood"
+},
+{
+"ko": "참여하다",
+"en": "participate"
+},
+{
+"ko": "힘든/질긴",
+"en": "tough"
+},
+{
+"ko": "눈물; 찢다",
+"en": "tear"
+},
+{
+"ko": "대표, 담당자",
+"en": "representative"
+},
+{
+"ko": "용량/능력",
+"en": "capacity"
+},
+{
+"ko": "국경/경계",
+"en": "border"
+},
+{
+"ko": "흔들다, 떨다",
+"en": "shake"
+},
+{
+"ko": "평가",
+"en": "assessment"
+},
+{
+"ko": "신발",
+"en": "shoe"
+},
+{
+"ko": "~해야 한다(ought to)",
+"en": "ought"
+},
+{
+"ko": "광고",
+"en": "ad"
+},
+{
+"ko": "요금, 수수료",
+"en": "fee"
+},
+{
+"ko": "복도/회관",
+"en": "hall"
+},
+{
+"ko": "규정, 규제",
+"en": "regulation"
+},
+{
+"ko": "탈출하다",
+"en": "escape"
+},
+{
+"ko": "스튜디오",
+"en": "studio"
+},
+{
+"ko": "쉬다, 긴장을 풀다",
+"en": "relax"
+},
+{
+"ko": "관광객",
+"en": "tourist"
+},
+{
+"ko": "부품, 구성 요소",
+"en": "component"
+},
+{
+"ko": "(~할) 여유가 되다",
+"en": "afford"
+},
+{
+"ko": "변호사",
+"en": "lawyer"
+},
+{
+"ko": "의심하다; 용의자",
+"en": "suspect"
+},
+{
+"ko": "컵",
+"en": "cup"
+},
+{
+"ko": "설명/묘사",
+"en": "description"
+},
+{
+"ko": "자신감",
+"en": "confidence"
+},
+{
+"ko": "산업의",
+"en": "industrial"
+},
+{
+"ko": "불평하다",
+"en": "complain"
+},
+{
+"ko": "보는 눈, 관점",
+"en": "perspective"
+},
+{
+"ko": "오류, 잘못",
+"en": "error"
+},
+{
+"ko": "체포하다",
+"en": "arrest"
+},
+{
+"ko": "평가하다",
+"en": "assess"
+},
+{
+"ko": "등록하다",
+"en": "register"
+},
+{
+"ko": "자산",
+"en": "asset"
+},
+{
+"ko": "신호",
+"en": "signal"
+},
+{
+"ko": "손가락",
+"en": "finger"
+},
+{
+"ko": "관련 있는",
+"en": "relevant"
+},
+{
+"ko": "둘러보다, 탐험하다",
+"en": "explore"
+},
+{
+"ko": "리더십/지도력",
+"en": "leadership"
+},
+{
+"ko": "약속, 헌신",
+"en": "commitment"
+},
+{
+"ko": "깨다/깨우다",
+"en": "wake"
+},
+{
+"ko": "반드시",
+"en": "necessarily"
+},
+{
+"ko": "밝은",
+"en": "bright"
+},
+{
+"ko": "틀, 액자",
+"en": "frame"
+},
+{
+"ko": "천천히",
+"en": "slowly"
+},
+{
+"ko": "유대/채권",
+"en": "bond"
+},
+{
+"ko": "고용하다, 빌리다",
+"en": "hire"
+},
+{
+"ko": "구멍",
+"en": "hole"
+},
+{
+"ko": "묶다; 넥타이",
+"en": "tie"
+},
+{
+"ko": "내부의",
+"en": "internal"
+},
+{
+"ko": "사슬/체인",
+"en": "chain"
+},
+{
+"ko": "문학",
+"en": "literature"
+},
+{
+"ko": "피해자",
+"en": "victim"
+},
+{
+"ko": "위협하다",
+"en": "threaten"
+},
+{
+"ko": "나눗셈/부서",
+"en": "division"
+},
+{
+"ko": "안전한/확보하다",
+"en": "secure"
+},
+{
+"ko": "깜짝 놀라게 하다",
+"en": "amaze"
+},
+{
+"ko": "기기",
+"en": "device"
+},
+{
+"ko": "출생",
+"en": "birth"
+},
+{
+"ko": "숲",
+"en": "forest"
+},
+{
+"ko": "상표, 이름표",
+"en": "label"
+},
+{
+"ko": "뿌리",
+"en": "root"
+},
+{
+"ko": "공장",
+"en": "factory"
+},
+{
+"ko": "비용, 지출",
+"en": "expense"
+},
+{
+"ko": "채널",
+"en": "channel"
+},
+{
+"ko": "조사하다",
+"en": "investigate"
+},
+{
+"ko": "추천, 권고",
+"en": "recommendation"
+},
+{
+"ko": "순위, 계급",
+"en": "rank"
+},
+{
+"ko": "전형적인, 흔히 있는",
+"en": "typical"
+},
+{
+"ko": "서쪽",
+"en": "west"
+},
+{
+"ko": "친절한/다정한",
+"en": "friendly"
+},
+{
+"ko": "주민",
+"en": "resident"
+},
+{
+"ko": "제공, 조항",
+"en": "provision"
+},
+{
+"ko": "집중하다",
+"en": "concentrate"
+},
+{
+"ko": "충분한 양",
+"en": "plenty"
+},
+{
+"ko": "수출하다; 수출",
+"en": "export"
+},
+{
+"ko": "강하게",
+"en": "strongly"
+},
+{
+"ko": "~로 이루어지다",
+"en": "consist"
+},
+{
+"ko": "졸업하다; 졸업생",
+"en": "graduate"
+},
+{
+"ko": "상표",
+"en": "brand"
+},
+{
+"ko": "도덕적인; 교훈",
+"en": "moral"
+},
+{
+"ko": "우기다, 꼭 ~하겠다고 하다",
+"en": "insist"
+},
+{
+"ko": "조합",
+"en": "combination"
+},
+{
+"ko": "학대/남용",
+"en": "abuse"
+},
+{
+"ko": "얼음",
+"en": "ice"
+},
+{
+"ko": "교장; 주된",
+"en": "principal"
+},
+{
+"ko": "주인/숙달하다",
+"en": "master"
+},
+{
+"ko": "회기/시간",
+"en": "session"
+},
+{
+"ko": "등급/학년",
+"en": "grade"
+},
+{
+"ko": "그럼에도",
+"en": "nevertheless"
+},
+{
+"ko": "예측하다",
+"en": "predict"
+},
+{
+"ko": "이전에",
+"en": "previously"
+},
+{
+"ko": "보호",
+"en": "protection"
+},
+{
+"ko": "대체로",
+"en": "largely"
+},
+{
+"ko": "집세; 빌리다",
+"en": "rent"
+},
+{
+"ko": "쏘았다(shoot 과거)/한 방",
+"en": "shot"
+},
+{
+"ko": "외모/등장",
+"en": "appearance"
+},
+{
+"ko": "합리적인, 적당한",
+"en": "reasonable"
+},
+{
+"ko": "보장하다; 보증",
+"en": "guarantee"
+},
+{
+"ko": "주제",
+"en": "theme"
+},
+{
+"ko": "판단, 판결",
+"en": "judgment"
+},
+{
+"ko": "이상한; 홀수의",
+"en": "odd"
+},
+{
+"ko": "승인하다, 좋게 보다",
+"en": "approve"
+},
+{
+"ko": "대출",
+"en": "loan"
+},
+{
+"ko": "정의, 뜻풀이",
+"en": "definition"
+},
+{
+"ko": "(투표로) 뽑다",
+"en": "elect"
+},
+{
+"ko": "분위기, 대기",
+"en": "atmosphere"
+},
+{
+"ko": "농부",
+"en": "farmer"
+},
+{
+"ko": "비교",
+"en": "comparison"
+},
+{
+"ko": "면허, 허가",
+"en": "license"
+},
+{
+"ko": "의지하다, 믿다",
+"en": "rely"
+},
+{
+"ko": "좁은",
+"en": "narrow"
+},
+{
+"ko": "성공하다",
+"en": "succeed"
+},
+{
+"ko": "정체성",
+"en": "identity"
+},
+{
+"ko": "책상",
+"en": "desk"
+},
+{
+"ko": "허락하다; 허가증",
+"en": "permit"
+},
+{
+"ko": "진지하게",
+"en": "seriously"
+},
+{
+"ko": "야생의",
+"en": "wild"
+},
+{
+"ko": "빈",
+"en": "empty"
+},
+{
+"ko": "위원회/수수료",
+"en": "commission"
+},
+{
+"ko": "독특한",
+"en": "unique"
+},
+{
+"ko": "협회",
+"en": "association"
+},
+{
+"ko": "악기, 기구",
+"en": "instrument"
+},
+{
+"ko": "투자자",
+"en": "investor"
+},
+{
+"ko": "실용적인, 현실적인",
+"en": "practical"
+},
+{
+"ko": "차",
+"en": "tea"
+},
+{
+"ko": "사랑스러운/멋진",
+"en": "lovely"
+},
+{
+"ko": "부드러운",
+"en": "soft"
+},
+{
+"ko": "줄/노 젓다",
+"en": "row"
+},
+{
+"ko": "젊음/청소년",
+"en": "youth"
+},
+{
+"ko": "잠그다; 자물쇠",
+"en": "lock"
+},
+{
+"ko": "연료",
+"en": "fuel"
+},
+{
+"ko": "기대",
+"en": "expectation"
+},
+{
+"ko": "고용, 일자리",
+"en": "employment"
+},
+{
+"ko": "축하하다",
+"en": "celebrate"
+},
+{
+"ko": "성적인",
+"en": "sexual"
+},
+{
+"ko": "어깨",
+"en": "shoulder"
+},
+{
+"ko": "숨",
+"en": "breath"
+},
+{
+"ko": "갈수록 더",
+"en": "increasingly"
+},
+{
+"ko": "수입하다; 수입",
+"en": "import"
+},
+{
+"ko": "병",
+"en": "bottle"
+},
+{
+"ko": "우리 자신",
+"en": "ourselves"
+},
+{
+"ko": "(종이) 한 장; 침대 시트",
+"en": "sheet"
+},
+{
+"ko": "엔진",
+"en": "engine"
+},
+{
+"ko": "출연진/던지다",
+"en": "cast"
+},
+{
+"ko": "생각, 개념",
+"en": "notion"
+},
+{
+"ko": "보수적인",
+"en": "conservative"
+},
+{
+"ko": "여행/여정",
+"en": "journey"
+},
+{
+"ko": "반대",
+"en": "opposition"
+},
+{
+"ko": "안도, 구호",
+"en": "relief"
+},
+{
+"ko": "빚",
+"en": "debt"
+},
+{
+"ko": "영예/존경하다",
+"en": "honor"
+},
+{
+"ko": "둘, 2",
+"en": "two"
+},
+{
+"ko": "셋, 3",
+"en": "three"
+},
+{
+"ko": "넷, 4",
+"en": "four"
+},
+{
+"ko": "다섯, 5",
+"en": "five"
+},
+{
+"ko": "여섯, 6",
+"en": "six"
+},
+{
+"ko": "일곱, 7",
+"en": "seven"
+},
+{
+"ko": "여덟, 8",
+"en": "eight"
+},
+{
+"ko": "아홉, 9",
+"en": "nine"
+},
+{
+"ko": "열, 10",
+"en": "ten"
+},
+{
+"ko": "열하나, 11",
+"en": "eleven"
+},
+{
+"ko": "열둘, 12",
+"en": "twelve"
+},
+{
+"ko": "열다섯, 15",
+"en": "fifteen"
+},
+{
+"ko": "열아홉, 19",
+"en": "nineteen"
+},
+{
+"ko": "스물, 20",
+"en": "twenty"
+},
+{
+"ko": "서른, 30",
+"en": "thirty"
+},
+{
+"ko": "마흔, 40",
+"en": "forty"
+},
+{
+"ko": "쉰, 50",
+"en": "fifty"
+},
+{
+"ko": "예순, 60",
+"en": "sixty"
+},
+{
+"ko": "일흔, 70",
+"en": "seventy"
+},
+{
+"ko": "여든, 80",
+"en": "eighty"
+},
+{
+"ko": "아흔, 90",
+"en": "ninety"
+},
+{
+"ko": "백, 100",
+"en": "hundred"
+},
+{
+"ko": "천, 1,000",
+"en": "thousand"
+},
+{
+"ko": "백만",
+"en": "million"
+}
+]
