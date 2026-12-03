@@ -271,3 +271,8 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 젬마 차례를 기다리지 않는다. `tools/newconv/review.py` 가 바꿔쓰기 답이 없는 120편은 밑글을 본문으로 저장(`src: claude`, 고칠 줄은 `fix.tsv` 의 edit). 먼저 거친 10편(l1_chat_01~10)은 그대로.
 - 120편 1,155줄을 한 번 더 읽음 — 고친 줄 없음. 저장 `data/review/newconv/out/l1.json`(60편 480줄)·`l2.json`(30편 288줄)·`l3.json`(40편 467줄). 앱·서버·음성·리뷰 페이지에는 아직 안 넣음(쓰임새는 사용자 결정).
 - `tools/newconv/paraphrase.py` 는 더 쓰지 않는다. 진행률 페이지 표는 「밑글 확정 n/m」.
+
+### 12-03 밤 글쓴이 표시(공지 da7bf34e, 사용자 「클로드로만 쓴건 표시」)
+- 편 파일 맨 위 `written_by`: c = Claude 가 쓴 그대로 · cg = Claude 밑글 + 다른 모델 손질 · x = 다른 모델이 대사를 쓴 옛 회화. 앱은 이 칸을 읽지 않는다(화면·공개 페이지에 드러내지 않음).
+- 앱 회화 66편: x 59(뼈대만 Claude, 대사는 다른 모델 — `data/review/grok/queue_en.txt`) · cg 7(11-07 Claude 샘플을 11-09 다른 모델이 구어 손질, 커밋 71c9cb6). 토익 회화 18편 x. L0 문장 220 = c(`en_l0_sentences.json` 맨 위). 언어감각 10급 = c(`sense_course.json` 맨 위). 새 회화 130편 = c 120 · cg 10(`out/l*.json`, `review.py` 가 붙임). 시험 연습 문장은 따로 없고 회화 줄을 쓴다.
+- 편 목록 `~/talkverse/train/written_by/en.tsv`(225줄, 저장소 밖 — 공개 저장소라 커밋하지 않음).
