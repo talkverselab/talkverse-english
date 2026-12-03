@@ -127,6 +127,7 @@ class Dialogue {
   final String? art; // 편 대표 장면 그림 URL(나중에 채움)
   final GrammarPoint? grammar; // 토익: 이 편의 문법 포인트
   final GrammarCheck? check; // 토익: 대사에서 뽑은 빈칸 문제
+  final bool free; // 이용권 없이 열리는 편(편 파일의 `free`, tools/free_mark.py) — 서버 원고로 바꿀 수 있다
   const Dialogue({
     required this.id,
     required this.region,
@@ -144,9 +145,11 @@ class Dialogue {
     this.art,
     this.grammar,
     this.check,
+    this.free = false,
   });
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: j['id'] as String,
+        free: j['free'] == true,
         region: j['region'] as String? ?? 'R1',
         island: j['island'] as String? ?? '',
         kind: j['kind'] as String? ?? 'long',

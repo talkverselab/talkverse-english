@@ -1,0 +1,56 @@
+{
+ "R0": {
+  "all": 14,
+  "free": [
+   "r0_culture_a1",
+   "r0_friends_a1",
+   "r0_life_a1",
+   "r0_love_a1",
+   "r0_study_a1",
+   "r0_survival_a1",
+   "r0_travel_a1"
+  ]
+ },
+ "R1": {
+  "all": 21,
+  "free": [
+   "r1_culture_a1",
+   "r1_culture_a2",
+   "r1_friends_c1",
+   "r1_friends_c2",
+   "r1_life_a1",
+   "r1_life_a2",
+   "r1_love_a1",
+   "r1_study_a1",
+   "r1_survival_s1",
+   "r1_travel_a1",
+   "r1_work_a1"
+  ]
+ },
+ "R2": {
+  "all": 17,
+  "free": [
+   "r2_culture_b1",
+   "r2_friends_b1",
+   "r2_life_b1",
+   "r2_love_b1",
+   "r2_study_b1"
+  ]
+ },
+ "R3": {
+  "all": 13,
+  "free": [
+   "r3_culture_c1",
+   "r3_friends_c1",
+   "r3_life_c1",
+   "r3_love_b1",
+   "r3_study_c1"
+  ]
+ },
+ "R4": {
+  "all": 1,
+  "free": [
+   "r4_work_d1"
+  ]
+ }
+}

@@ -71,8 +71,8 @@ void main() {
       t.view.physicalSize = Size(w, 800);
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
+      L0Data.debugSet(all);
       await t.pumpWidget(const MaterialApp(home: L0DayScreen(day: 2)));
-      await t.runAsync(() => L0Data.load());
       await t.pumpAndSettle();
       expect(find.byKey(const ValueKey('l0-review-box')), findsOneWidget);
       expect(find.text(all[20].en), findsOneWidget);

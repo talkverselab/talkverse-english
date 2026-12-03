@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 토익 `assets/data/toeic/dialogues/T*/**.json` + (있으면) 언어감각 과정 `assets/data/grammar/sense_course.json`.
+대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 토익 `assets/data/toeic/dialogues/T*/**.json` + (있으면) 언어감각 과정 `assets/data/grammar/sense_course.json` + 자주 쓰는 문장 `sentences/*.json`.
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -31,6 +31,9 @@ def current():
     # 영어 R0~R4 + 토익 등 앱내앱 T 회화(같은 원고 서버 script/en — 앱은 자기 앱 회화만 읽는다)
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + sorted(glob.glob(str(DATA / 'toeic/dialogues/T[0-9]/*/*.json')))
     paths += [str(p) for p in [DATA / 'grammar/sense_course.json'] if p.exists()]
+    # 자주 쓰는 문장(2026-12-03, 베트남어 체크리스트 1-3) — 문장을 고치면 새 빌드 없이 앱이 받는다.
+    # ⚠ .json 만 넣을 것: 깔린 앱은 목록에 .json 아닌 경로가 하나라도 있으면 그 판을 통째로 받지 않는다(script_sync.dart). 단어장 CSV 는 그래서 앱에 묶인 것만 쓴다.
+    paths += sorted(glob.glob(str(DATA / 'sentences/*.json')))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

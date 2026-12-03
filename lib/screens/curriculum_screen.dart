@@ -7,6 +7,7 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/curriculum_service.dart';
 import '../services/entitlement.dart';
+import 'dialogue_screen.dart';
 import 'paywall_screen.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
@@ -466,7 +467,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   @override
   void initState() {
     super.initState();
-    Usage.dialogue(d.id); // 열람 기록 — 같은 회화는 어디서 열든 화면 하나
+    if (Entitlement.episodeOpen(d)) Usage.dialogue(d.id); // 열람 기록 — 같은 회화는 어디서 열든 화면 하나(잠긴 편은 남기지 않음)
   }
 
   @override
@@ -514,6 +515,8 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // 무료 단계 안의 편이라도 `free` 가 없으면 이용권이 필요하다(2026-12-03) — 본문 대신 회화 화면의 자물쇠 안내
+    if (!Entitlement.episodeOpen(d)) return DialogueScreen(dialogue: d);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

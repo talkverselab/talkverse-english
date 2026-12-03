@@ -104,10 +104,10 @@ void main() {
     expect(parseCsvLine('5,a,,"하나의, 어떤",a,det,R1,N'), ['5', 'a', '', '하나의, 어떤', 'a', 'det', 'R1', 'N']);
   });
 
-  testWidgets('절벽 단어: 단어장 2,809줄, L0A 43 · 학습 범위 1,626 · 수 24', (t) async {
+  testWidgets('절벽 단어: 단어장 2,809줄, L0 64 · 학습 범위 1,626 · 수 24', (t) async {
     final words = await t.runAsync(WordList.load);
     expect(words!.length, 2809);
-    expect(words.where((w) => w.level == 'R1').length, 43);
+    expect(words.where((w) => w.level == 'R1').length, 64);
     expect(words.where((w) => w.level.startsWith('R')).length, 1626);
     expect(words.where((w) => w.level == 'N').length, 24);
     expect(words.every((w) => w.ko.isNotEmpty), isTrue);
@@ -218,9 +218,9 @@ void main() {
 
   test('앱 소개 구간표: 확정 구간, L4 는 1,626위 끝', () {
     final r = AboutScreen.rows();
-    expect(r.map((x) => x.$1).toList(), ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']);
-    expect(r.map((x) => x.$2).toList(), ['1-43', '44-64', '65-435', '436-1,136', '1,137-1,353', '1,354-1,626']);
-    expect(r.map((x) => x.$3).toList(), ['43', '21', '371', '701', '217', '273']);
+    expect(r.map((x) => x.$1).toList(), ['L0', 'L1', 'L2', 'L3', 'L4']);
+    expect(r.map((x) => x.$2).toList(), ['1-64', '65-435', '436-1,136', '1,137-1,353', '1,354-1,626']);
+    expect(r.map((x) => x.$3).toList(), ['64', '371', '701', '217', '273']);
   });
 
   test('강세 표시는 기본 미표시, 저장값을 따른다', () async {

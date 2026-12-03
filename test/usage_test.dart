@@ -9,14 +9,14 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// 열람 기록 화면 목록(tool/usage_catalog.json)의 무료·유료가 앱 잠금과 같은지.
 void main() {
-  test('화면 목록 tier = 앱 잠금(회화 R0·R1 무료, 언어감각 S5 까지 무료) · 빠진 화면 없음', () {
+  test('화면 목록 tier = 앱 잠금(회화는 free 가 붙은 편만 무료, 언어감각 S5 까지 무료) · 빠진 화면 없음', () {
     Purchase.debugReset();
     CurriculumPlan.instance.freeSenseLevels = (jsonDecode(File('assets/curriculum_en.json').readAsStringSync()) as Map)['freeSenseLevels'] as int;
     final pages = {for (final p in (jsonDecode(File('tool/usage_catalog.json').readAsStringSync())['pages'] as List).cast<Map>()) p['page'] as String: p['tier'] as String};
     var n = 0;
     for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json'))) {
       final d = jsonDecode(f.readAsStringSync()) as Map;
-      expect(pages[d['id']], Entitlement.regionOpen(d['region'] as String) ? 'free' : 'pro', reason: '${d['id']}');
+      expect(pages[d['id']], d['free'] == true ? 'free' : 'pro', reason: '${d['id']}');
       n++;
     }
     final levels = (jsonDecode(File('assets/data/grammar/sense_course.json').readAsStringSync())['levels'] as List).cast<Map>();

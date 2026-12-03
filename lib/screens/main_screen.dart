@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/english_decor.dart';
+import '../services/entitlement.dart';
 import '../widgets/today_mission.dart';
 import 'about_screen.dart';
 import 'curriculum_screen.dart';
@@ -337,7 +338,7 @@ class _LearnTabState extends State<LearnTab> {
     if (last != null) today = svc.byId(last);
     if (today == null) {
       final list = svc.list();
-      if (list.isNotEmpty) today = list.first;
+      if (list.isNotEmpty) today = list.firstWhere(Entitlement.episodeOpen, orElse: () => list.first); // 처음엔 열려 있는 편부터
     }
     if (mounted) {
       setState(() {
@@ -444,7 +445,7 @@ class _LearnTabState extends State<LearnTab> {
             NavRow(
               seal: 'Word',
               sealColor: AppColors.kinDeep,
-              title: tr('절벽 단어 L0A~L4'),
+              title: tr('절벽 단어 L0~L4'),
               subtitle: tr('빈도 1,626위 · 20어 단원 · 그림 · 미국/영국/호주 발음'),
               onTap: () => openPane(context, (_) => const WordFreqScreen()),
             ),
@@ -528,7 +529,7 @@ class ReviewTab extends StatelessWidget {
               seal: 'Pic',
               sealColor: AppColors.beni,
               title: tr('그림 단어 퀴즈'),
-              subtitle: tr('그림 보고 낱말 고르기 · L0A~L4'),
+              subtitle: tr('그림 보고 낱말 고르기 · L0~L4'),
               onTap: () => openFull(context, (_) => const WordQuizScreen()),
             ),
             // 「문장 플래시카드」(읽은 회화에서 랜덤 20)는 기능이 생기면 여기에 NavRow 로 넣는다 — 빈 「준비 중」 줄은 두지 않는다(2026-11-22 심사 정리)
@@ -562,7 +563,7 @@ class ExploreTab extends StatelessWidget {
         NavRow(
           seal: 'Word',
           title: tr('단어 빈도'),
-          subtitle: 'Vocabulary · L0A~L4',
+          subtitle: 'Vocabulary · L0~L4',
           onTap: () => openPane(context, (_) => const WordFreqScreen()),
         ),
         NavRow(

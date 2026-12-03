@@ -29,18 +29,19 @@ void main() {
     CurriculumPlan.instance.debugReset();
   });
 
-  test('이용권 없음 — 1단계·R0·R1·언어감각 1급만 열림', () {
+  test('이용권 없음 — 1단계·free 가 붙은 편·언어감각 1급만 열림', () {
     expect(Entitlement.premium, isFalse);
     expect(Entitlement.stageOpen('1'), isTrue);
     expect(Entitlement.stageOpen('2'), isFalse);
     expect(Entitlement.stageOpen('3'), isFalse);
-    expect((Entitlement.regionOpen('R0'), Entitlement.regionOpen('R1'), Entitlement.regionOpen('R2'), Entitlement.regionOpen('R4')), (true, true, false, false));
+    Dialogue ep(String r, {bool free = false}) => Dialogue.fromJson({'id': 'x', 'region': r, if (free) 'free': true});
+    expect((Entitlement.episodeOpen(ep('R1', free: true)), Entitlement.episodeOpen(ep('R1')), Entitlement.episodeOpen(ep('R3', free: true)), Entitlement.episodeOpen(ep('R3'))), (true, false, true, false));
     expect((Entitlement.senseOpen(0), Entitlement.senseOpen(1)), (true, false));
   });
 
   test('이용권(영어·종합, 기한 안) 있으면 모두 열림 · 기한 지난 구독은 닫힘 · 다른 언어 상품은 무관', () async {
     await Purchase.grant('lang_en_1y', DateTime.now().millisecondsSinceEpoch);
-    expect(Entitlement.stageOpen('2') && Entitlement.regionOpen('R3') && Entitlement.senseOpen(5), isTrue);
+    expect(Entitlement.stageOpen('2') && Entitlement.episodeOpen(Dialogue.fromJson({'id': 'x', 'region': 'R3'})) && Entitlement.senseOpen(5), isTrue);
     Purchase.owned.value = {'lang_en_1m': DateTime.now().subtract(const Duration(days: 1)).millisecondsSinceEpoch};
     expect(Entitlement.premium, isFalse);
     Purchase.owned.value = {'lang_ja_life': 0};

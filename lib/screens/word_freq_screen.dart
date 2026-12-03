@@ -21,7 +21,7 @@ const kWordCap = 1650;
 const kUnit = 20;
 
 /// 절벽 단어 — 일본어앱 `word_freq_screen.dart` 구조(2026-11-07 개편): 20어 단원 + 네모 타일 + 회화 단어 포함 버튼.
-/// 데이터 = `assets/data/words/en_words.csv`. `tools/cliff_words_en.py` 가 만든다. 내부 키 R1~R6 = 화면 L0A ≤43 · L0B ≤64 · L1 ≤435 · L2 ≤1,136 · L3 ≤1,353 · L4 ≤1,626, N = 수.
+/// 데이터 = `assets/data/words/en_words.csv`. `tools/cliff_words_en.py` 가 만든다. 내부 키 R1~R6 = 화면 L0 ≤64 · L1 ≤435 · L2 ≤1,136 · L3 ≤1,353 · L4 ≤1,626, N = 수.
 /// 타일을 누르면 고른 발음(미국·영국·호주)으로 읽는다.
 class WordFreqScreen extends StatefulWidget {
   const WordFreqScreen({super.key});
@@ -157,7 +157,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final list = pool.where((w) => (_filter == 'ALL' || w.level == _filter) && (!_pictureOnly || w.picturable)).toList();
     final units = wordUnits(list);
     final convFrom = list.where((w) => w.level != 'C').length; // 회화 구간이 시작하는 자리
-    final levels = ['ALL', 'R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'N', if (_withConv) 'C'];
+    final levels = ['ALL', 'R1', 'R3', 'R4', 'R5', 'R6', 'N', if (_withConv) 'C'];
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

@@ -58,7 +58,7 @@ class RootFamily {
 }
 
 const Map<String, Color> _levelColors = {'R1': AppColors.beni, 'R2': AppColors.kinDeep, 'R3': AppColors.matcha, 'R4': AppColors.sakuraDeep, 'R5': AppColors.aiDeep, 'R6': AppColors.ai, 'X': AppColors.muted};
-const _levelLabel = {'ALL': '전체', 'R1': 'L0A', 'R2': 'L0B', 'R3': 'L1', 'R4': 'L2', 'R5': 'L3', 'R6': 'L4', 'N': '수', 'X': '밖'};
+const _levelLabel = {'ALL': '전체', 'R1': 'L0', 'R2': 'L0', 'R3': 'L1', 'R4': 'L2', 'R5': 'L3', 'R6': 'L4', 'N': '수', 'X': '밖'};
 
 class _RootsScreenState extends State<RootsScreen> {
   List<RootFamily> _roots = const [];
@@ -164,7 +164,7 @@ class _RootsScreenState extends State<RootsScreen> {
                   child: ListView(
                     scrollDirection: Axis.horizontal,
                     children: [
-                      for (final k in ['ALL', 'R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'X'])
+                      for (final k in ['ALL', 'R1', 'R3', 'R4', 'R5', 'R6', 'X'])
                         Padding(
                           padding: const EdgeInsets.only(right: 8),
                           child: _LevelChip(

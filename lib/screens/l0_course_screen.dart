@@ -1,14 +1,14 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/l0_audio.dart';
+import '../services/script_sync.dart';
 import '../services/usage.dart';
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장, 하루 20문장(베트남어앱 l0_course_screen 을 옮김, 2026-12-02).
@@ -24,7 +24,12 @@ class L0Data {
   static const perDay = 20;
   static const asset = 'assets/data/sentences/en_l0_sentences.json';
   static Future<List<L0Item>>? _f;
-  static Future<List<L0Item>> load() => _f ??= rootBundle.load(assetPath(asset)).then((b) => parse(utf8.decode(b.buffer.asUint8List())));
+  /// 서버 원고(ScriptSync)에 새 판이 있으면 그것, 없으면 앱에 묶은 파일.
+  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
+
+  /// 시험용 — 파일을 읽지 않고 문장을 꽂는다(위젯 테스트의 가짜 시계에서는 파일 읽기가 끝나지 않는다).
+  @visibleForTesting
+  static void debugSet(List<L0Item> items) => _f = SynchronousFuture(items);
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

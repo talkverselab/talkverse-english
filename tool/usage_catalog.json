@@ -7,7 +7,7 @@
   },
   {
    "page": "r0_culture_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "How are you 의 정답"
   },
   {
@@ -17,7 +17,7 @@
   },
   {
    "page": "r0_friends_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "피자는 반반"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "page": "r0_life_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "세탁기는 내 편"
   },
   {
@@ -37,7 +37,7 @@
   },
   {
    "page": "r0_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "커피 또 사 줄게"
   },
   {
@@ -52,7 +52,7 @@
   },
   {
    "page": "r0_survival_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "버스 안 탈 건데요"
   },
   {
@@ -62,12 +62,12 @@
   },
   {
    "page": "r0_travel_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "호텔 방 번호"
   },
   {
    "page": "r0_work_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "첫 출근 문"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "page": "r1_friends_c3",
-   "tier": "free",
+   "tier": "pro",
    "title": "마야의 팟캐스트 손님"
   },
   {
@@ -112,12 +112,12 @@
   },
   {
    "page": "r1_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "리드줄이 엉켰다"
   },
   {
    "page": "r1_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "엘리베이터 9층"
   },
   {
@@ -127,7 +127,7 @@
   },
   {
    "page": "r1_study_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "시험 전날 밤"
   },
   {
@@ -137,22 +137,22 @@
   },
   {
    "page": "r1_survival_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "오늘 밤 제 이름은 디너"
   },
   {
    "page": "r1_survival_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "쿠키 하나에 팁 30%"
   },
   {
    "page": "r1_survival_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "약국에서 \"Sure\"의 값"
   },
   {
    "page": "r1_survival_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "지하철 카드 잔액 0"
   },
   {
@@ -162,7 +162,7 @@
   },
   {
    "page": "r1_travel_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "제 자리인데요"
   },
   {
@@ -172,12 +172,12 @@
   },
   {
    "page": "r1_work_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "시급 이야기"
   },
   {
    "page": "r2_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "핼러윈 파티에 정장 입고 감"
   },
   {
@@ -187,7 +187,7 @@
   },
   {
    "page": "r2_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "단톡방에 \"누가 내 피자 먹었어?\""
   },
   {
@@ -197,7 +197,7 @@
   },
   {
    "page": "r2_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "집주인 문자는 늘 짧다"
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "page": "r2_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "막차 놓쳐도 돼?"
   },
   {
@@ -222,7 +222,7 @@
   },
   {
    "page": "r2_study_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "조별 과제 단톡방"
   },
   {
@@ -262,12 +262,12 @@
   },
   {
    "page": "r3_culture_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "Kiss Cam Slip"
   },
   {
    "page": "r3_friends_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "캠핑 단톡방에 엄마가 있다"
   },
   {
@@ -277,7 +277,7 @@
   },
   {
    "page": "r3_life_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "집 보러 갔더니 볼링장 위"
   },
   {
@@ -287,7 +287,7 @@
   },
   {
    "page": "r3_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "질투? 조금"
   },
   {
@@ -302,7 +302,7 @@
   },
   {
    "page": "r3_study_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "Language Exchange Secret"
   },
   {
@@ -327,7 +327,7 @@
   },
   {
    "page": "r4_work_d1",
-   "tier": "pro",
+   "tier": "free",
    "title": "One More Sentence"
   },
   {

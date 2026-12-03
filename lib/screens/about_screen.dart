@@ -12,8 +12,9 @@ import 'word_freq_screen.dart' show kCliffEnd;
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
-  static const cliffs = [43, 64, 435, 1136, 1353];
-  static const _pct = ['54.7%', '60.0%', '82.0%', '92.8%', '94.6%', '96.4%'];
+  static const cliffs = [64, 435, 1136, 1353];
+  static const _keys = ['R1', 'R3', 'R4', 'R5', 'R6'];
+  static const _pct = ['60.0%', '82.0%', '92.8%', '94.6%', '96.4%'];
   static const _colors = [AppColors.beni, AppColors.ai, AppColors.kinDeep, AppColors.matcha, AppColors.aiDeep, AppColors.sakuraDeep];
   static const sourceUrl = 'http://www.newgeneralservicelist.com';
   static const licenseUrl = 'https://creativecommons.org/licenses/by-sa/4.0/';
@@ -25,7 +26,7 @@ class AboutScreen extends StatelessWidget {
     final ends = [...cliffs, kCliffEnd];
     return [
       for (var i = 0; i < ends.length; i++)
-        (cliffLabel('R${i + 1}'), '${_n(i == 0 ? 1 : ends[i - 1] + 1)}-${_n(ends[i])}', _n(ends[i] - (i == 0 ? 0 : ends[i - 1])), _pct[i]),
+        (cliffLabel(_keys[i]), '${_n(i == 0 ? 1 : ends[i - 1] + 1)}-${_n(ends[i])}', _n(ends[i] - (i == 0 ? 0 : ends[i - 1])), _pct[i]),
     ];
   }
 
@@ -59,10 +60,10 @@ class AboutScreen extends StatelessWidget {
           const SizedBox(height: 10),
           _H(tr('2. 산출 방식')),
           _Para(tr('빈도 — 빈도가 높은 기본형 2,500개를 전체로 놓고, 각 낱말이 차지하는 몫을 빈도순으로 더합니다.')),
-          _Para(tr('구간 — L0A·L0B 는 전체의 55%·60%. L1 은 L0 를 뺀 나머지의 55%. L2·L3·L4 는 L0·L1 을 뺀 나머지의 60%·70%·80%. 끝 순위는 그 비율에 닿기 직전 순위입니다.')),
+          _Para(tr('구간 — L0 는 전체의 60%. L1 은 L0 를 뺀 나머지의 55%. L2·L3·L4 는 L0·L1 을 뺀 나머지의 60%·70%·80%. 끝 순위는 그 비율에 닿기 직전 순위입니다.')),
           const SizedBox(height: 10),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — L0A→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장의 밑줄 친 낱말을 누르면 단어 시트가 열립니다.')),
           _Para(tr('그림 단어 퀴즈 — 구간별로 그림을 보고 낱말을 고릅니다.')),
           const SizedBox(height: 10),

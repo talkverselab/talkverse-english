@@ -67,6 +67,8 @@ class ScriptSync {
       baseRev = (b['rev'] as int?) ?? 0;
       _base = ((b['files'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v'));
     } catch (_) {}
+    // 위젯 테스트에서는 기기 폴더를 찾는 호출이 끝나지 않는다 — 시험용 폴더를 주지 않았으면 앱에 묶은 원고만 쓴다
+    if (_testDir == null && Platform.environment.containsKey('FLUTTER_TEST')) return;
     try {
       _dir = _testDir ?? Directory('${await dataDir()}/script');
       final f = File('${_dir!.path}/state.json');

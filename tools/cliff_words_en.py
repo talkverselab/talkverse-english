@@ -2,12 +2,12 @@
 """앱 단어장 assets/data/words/en_words.csv 를 확정한 절벽구간으로 만든다(사용자 확정 2026-12-02).
   python3 tools/cliff_words_en.py
 1~1,626위 = data/review/cliff/cliff_words_en.csv(공개 낱말 목록에서 만든 순위 — data/freq_src/README.md, CC BY-SA 4.0)의 학습 범위.
-  구간(내부 키) R1 L0A ≤43 · R2 L0B ≤64 · R3 L1 ≤435 · R4 L2 ≤1,136 · R5 L3 ≤1,353 · R6 L4 ≤1,626.
+  구간(내부 키) R1 L0 ≤64(2026-12-03 L0A·L0B 를 L0 하나로 — 키 R2 는 쓰지 않음) · R3 L1 ≤435 · R4 L2 ≤1,136 · R5 L3 ≤1,353 · R6 L4 ≤1,626.
 그 뒤 = 수 낱말 24개(N, 그 목록에 없어 따로 붙임) · 옛 단어장에만 있던 낱말(X — 화면 목록에는 안 보이고 회화 낱말 칩·그림·뿌리 가족이 쓴다).
 뜻·품사·그림 가능 여부 = 옛 단어장(data/words_src/en_words_old.csv) → 없으면 data/review/cliff/gloss_add_en.txt."""
 import csv, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
-ENDS = [('R1', 43), ('R2', 64), ('R3', 435), ('R4', 1136), ('R5', 1353), ('R6', 1626)]
+ENDS = [('R1', 64), ('R3', 435), ('R4', 1136), ('R5', 1353), ('R6', 1626)]
 NUMS = [('two', '둘, 2'), ('three', '셋, 3'), ('four', '넷, 4'), ('five', '다섯, 5'), ('six', '여섯, 6'), ('seven', '일곱, 7'), ('eight', '여덟, 8'), ('nine', '아홉, 9'), ('ten', '열, 10'),
         ('eleven', '열하나, 11'), ('twelve', '열둘, 12'), ('fifteen', '열다섯, 15'), ('nineteen', '열아홉, 19'), ('twenty', '스물, 20'), ('thirty', '서른, 30'), ('forty', '마흔, 40'),
         ('fifty', '쉰, 50'), ('sixty', '예순, 60'), ('seventy', '일흔, 70'), ('eighty', '여든, 80'), ('ninety', '아흔, 90'), ('hundred', '백, 100'), ('thousand', '천, 1,000'), ('million', '백만')]

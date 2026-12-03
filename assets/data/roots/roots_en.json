@@ -64,7 +64,7 @@
 "publ"
 ],
 "best": 57,
-"level": "R2",
+"level": "R1",
 "words": [
 {
 "w": "people",
@@ -75,7 +75,7 @@
 ],
 "hint": "populus 가 프랑스어를 거쳐 → 사람들",
 "rank": 57,
-"level": "R2",
+"level": "R1",
 "ko": "사람들",
 "pos": "noun",
 "pre": "",
@@ -180,7 +180,7 @@
 "ver"
 ],
 "best": 63,
-"level": "R2",
+"level": "R1",
 "words": [
 {
 "w": "very",
@@ -191,7 +191,7 @@
 ],
 "hint": "참된 → 진짜로·매우",
 "rank": 63,
-"level": "R2",
+"level": "R1",
 "ko": "매우",
 "pos": "adv",
 "pre": "",
