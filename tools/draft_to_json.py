@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """회화 초안 글(data/drafts/*.txt) → 편 JSON(assets/data/dialogues/R<레벨>/<주제>/<편id>.json).
-초안 형식은 tools/prompts/dialogue_r1.md. Grok 재작성이 끝난 편은 JSON 이 원본이라 다시 만들지 않는다(review 칸이 있으면 건너뜀).
+초안 형식은 tools/prompts/dialogue_common.md §6(2026-12-03 새 형식 — `twist: none`·표시 `key`·`dict`·끝의 `key:` 줄·`domain:` 은 아직 읽지 못한다, 새 초안을 받기 전에 고칠 것). Grok 재작성이 끝난 편은 JSON 이 원본이라 다시 만들지 않는다(review 칸이 있으면 건너뜀).
   python3 tools/draft_to_json.py [data/drafts/파일.txt ...]   # 없으면 전부"""
 import glob, json, re, sys
 from pathlib import Path
