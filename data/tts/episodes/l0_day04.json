@@ -1,0 +1,169 @@
+{
+ "id": "l0_day04",
+ "title": "L0 4일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Can you help me?",
+   "ko": "좀 도와줄 수 있어요?",
+   "emotion": "neutral",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Can I ask you something?",
+   "ko": "뭐 좀 물어봐도 돼요?",
+   "emotion": "neutral",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Could you say that again?",
+   "ko": "다시 한번 말해 줄래요?",
+   "emotion": "neutral",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Can you show me how to do it?",
+   "ko": "어떻게 하는지 보여 줄 수 있어요?",
+   "emotion": "neutral",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Let me help you with that.",
+   "ko": "그거 내가 도와줄게.",
+   "emotion": "neutral",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Do you need anything?",
+   "ko": "필요한 거 있어?",
+   "emotion": "neutral",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I need your help.",
+   "ko": "네 도움이 필요해.",
+   "emotion": "neutral",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Just let me know if you need anything.",
+   "ko": "필요한 게 있으면 말만 해.",
+   "emotion": "neutral",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Can I get some water, please?",
+   "ko": "물 좀 주시겠어요?",
+   "emotion": "neutral",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Can I have this one?",
+   "ko": "이걸로 주세요. · 이거 가져도 돼요?",
+   "emotion": "neutral",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Please tell me what happened.",
+   "ko": "무슨 일이 있었는지 말해 줘요.",
+   "emotion": "neutral",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Give me a second.",
+   "ko": "잠깐만요.",
+   "emotion": "neutral",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Could you call me back later?",
+   "ko": "나중에 다시 전화해 줄래요?",
+   "emotion": "neutral",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "Put it over there, please.",
+   "ko": "저기에 놓아 주세요.",
+   "emotion": "neutral",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "Can you keep it for me?",
+   "ko": "그거 좀 맡아 줄래요?",
+   "emotion": "neutral",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "Don't tell anyone.",
+   "ko": "아무한테도 말하지 마.",
+   "emotion": "neutral",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "Would you like to come in?",
+   "ko": "들어오실래요?",
+   "emotion": "neutral",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "Is it okay if I use this?",
+   "ko": "이거 써도 돼요?",
+   "emotion": "neutral",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "Let me see.",
+   "ko": "어디 보자. · 좀 볼게요.",
+   "emotion": "neutral",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "I'll take care of it.",
+   "ko": "내가 처리할게.",
+   "emotion": "neutral",
+   "sid": "s080"
+  }
+ ]
+}

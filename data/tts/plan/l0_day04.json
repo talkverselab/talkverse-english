@@ -1,0 +1,168 @@
+{
+ "ep": "l0_day04",
+ "cast": {
+  "B": "af"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Can you help me?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Can I ask you something?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Could you say that again?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Can you show me how to do it?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Let me help you with that."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Do you need anything?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "I need your help."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Just let me know if you need anything."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Can I get some water, please?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Can I have this one?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Please tell me what happened."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Give me a second."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Could you call me back later?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Put it over there, please."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Can you keep it for me?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Don't tell anyone."
+    ]
+   ]
+  },
+  "17": {
+   "segs": [
+    [
+     "neutral",
+     "Would you like to come in?"
+    ]
+   ]
+  },
+  "18": {
+   "segs": [
+    [
+     "neutral",
+     "Is it okay if I use this?"
+    ]
+   ]
+  },
+  "19": {
+   "segs": [
+    [
+     "neutral",
+     "Let me see."
+    ]
+   ]
+  },
+  "20": {
+   "segs": [
+    [
+     "neutral",
+     "I'll take care of it."
+    ]
+   ]
+  }
+ }
+}

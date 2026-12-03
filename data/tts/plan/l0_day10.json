@@ -1,0 +1,168 @@
+{
+ "ep": "l0_day10",
+ "cast": {
+  "B": "af"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "That's it."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Here you go."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "There you are."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Me too."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Of course."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sounds good."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Good for you."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Same here."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Not yet."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Not really."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Maybe next time."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "It's been a long time."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Long time no see."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "You know what I mean?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "To be honest, I don't really know."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "The thing is, I don't have enough money."
+    ]
+   ]
+  },
+  "17": {
+   "segs": [
+    [
+     "neutral",
+     "As far as I know, it's free."
+    ]
+   ]
+  },
+  "18": {
+   "segs": [
+    [
+     "neutral",
+     "That's how it is."
+    ]
+   ]
+  },
+  "19": {
+   "segs": [
+    [
+     "neutral",
+     "It is what it is."
+    ]
+   ]
+  },
+  "20": {
+   "segs": [
+    [
+     "neutral",
+     "Thank you for everything."
+    ]
+   ]
+  }
+ }
+}

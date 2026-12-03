@@ -1,0 +1,169 @@
+{
+ "id": "l0_day06",
+ "title": "L0 6일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What happened?",
+   "ko": "무슨 일이야?",
+   "emotion": "neutral",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "What's going on here?",
+   "ko": "여기 무슨 일이야?",
+   "emotion": "neutral",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Is everything all right?",
+   "ko": "다 괜찮아요?",
+   "emotion": "neutral",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Something is not right.",
+   "ko": "뭔가 이상해.",
+   "emotion": "neutral",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "It's not a big deal.",
+   "ko": "별일 아니야.",
+   "emotion": "neutral",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Don't worry about it.",
+   "ko": "걱정하지 마.",
+   "emotion": "neutral",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "It's going to be okay.",
+   "ko": "괜찮아질 거야.",
+   "emotion": "neutral",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "There's nothing we can do about it now.",
+   "ko": "이제 우리가 할 수 있는 게 없어.",
+   "emotion": "neutral",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I didn't mean to do that.",
+   "ko": "일부러 그런 게 아니야.",
+   "emotion": "neutral",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "It was not my fault.",
+   "ko": "내 잘못이 아니었어.",
+   "emotion": "neutral",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I made a mistake.",
+   "ko": "내가 실수했어.",
+   "emotion": "neutral",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I can't find my phone.",
+   "ko": "내 전화기를 못 찾겠어.",
+   "emotion": "neutral",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "I think I left it at home.",
+   "ko": "집에 두고 온 것 같아.",
+   "emotion": "neutral",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "I've been looking for you all day.",
+   "ko": "하루 종일 너를 찾았어.",
+   "emotion": "neutral",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "Where have you been?",
+   "ko": "어디 있었어?",
+   "emotion": "neutral",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "Why didn't you tell me?",
+   "ko": "왜 나한테 말 안 했어?",
+   "emotion": "neutral",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "I should have told you before.",
+   "ko": "미리 말했어야 했는데.",
+   "emotion": "neutral",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "We need to talk.",
+   "ko": "우리 얘기 좀 해.",
+   "emotion": "neutral",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "What do we do now?",
+   "ko": "이제 우리 어떻게 하지?",
+   "emotion": "neutral",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "I'll try again next time.",
+   "ko": "다음에 다시 해 볼게.",
+   "emotion": "neutral",
+   "sid": "s120"
+  }
+ ]
+}

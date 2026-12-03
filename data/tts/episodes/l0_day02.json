@@ -1,0 +1,169 @@
+{
+ "id": "l0_day02",
+ "title": "L0 2일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I don't know.",
+   "ko": "모르겠어요.",
+   "emotion": "neutral",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I don't think so.",
+   "ko": "아닌 것 같아요.",
+   "emotion": "neutral",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I know what you mean.",
+   "ko": "무슨 말인지 알아요.",
+   "emotion": "neutral",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "What do you mean?",
+   "ko": "무슨 뜻이에요?",
+   "emotion": "neutral",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Are you sure?",
+   "ko": "확실해요?",
+   "emotion": "neutral",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I'm not sure.",
+   "ko": "잘 모르겠어요. · 확실하지 않아요.",
+   "emotion": "neutral",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "That's right.",
+   "ko": "맞아요.",
+   "emotion": "neutral",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "That's not what I said.",
+   "ko": "내가 한 말은 그게 아니에요.",
+   "emotion": "neutral",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "You're right about that.",
+   "ko": "그건 네 말이 맞아.",
+   "emotion": "neutral",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "I was just about to say that.",
+   "ko": "나도 막 그 말 하려고 했어.",
+   "emotion": "neutral",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "That's a good point.",
+   "ko": "좋은 지적이에요.",
+   "emotion": "neutral",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "It's up to you.",
+   "ko": "너한테 달렸어. · 네가 정해.",
+   "emotion": "neutral",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "I'll think about it.",
+   "ko": "생각해 볼게요.",
+   "emotion": "neutral",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "Let me know what you think.",
+   "ko": "어떻게 생각하는지 알려 줘요.",
+   "emotion": "neutral",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "That's what I thought.",
+   "ko": "나도 그렇게 생각했어.",
+   "emotion": "neutral",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "I can't believe it.",
+   "ko": "믿을 수가 없어.",
+   "emotion": "neutral",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "Are you kidding me?",
+   "ko": "장난해? · 진짜야?",
+   "emotion": "neutral",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "I have no idea.",
+   "ko": "전혀 모르겠어.",
+   "emotion": "neutral",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "It doesn't really matter.",
+   "ko": "별로 상관없어.",
+   "emotion": "neutral",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "That's all I know.",
+   "ko": "내가 아는 건 그게 다야.",
+   "emotion": "neutral",
+   "sid": "s040"
+  }
+ ]
+}

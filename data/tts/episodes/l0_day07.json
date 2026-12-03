@@ -1,0 +1,169 @@
+{
+ "id": "l0_day07",
+ "title": "L0 7일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Do you know where it is?",
+   "ko": "그게 어디 있는지 알아요?",
+   "emotion": "neutral",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Do you know what time it starts?",
+   "ko": "몇 시에 시작하는지 알아요?",
+   "emotion": "neutral",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "How do you know that?",
+   "ko": "그걸 어떻게 알아?",
+   "emotion": "neutral",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Who told you that?",
+   "ko": "누가 그래?",
+   "emotion": "neutral",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "How long have you been here?",
+   "ko": "여기 온 지 얼마나 됐어요?",
+   "emotion": "neutral",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "How much is this?",
+   "ko": "이거 얼마예요?",
+   "emotion": "neutral",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "How many people are coming?",
+   "ko": "몇 명이 와요?",
+   "emotion": "neutral",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Which one do you like better?",
+   "ko": "어느 쪽이 더 좋아?",
+   "emotion": "neutral",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Whose is this?",
+   "ko": "이거 누구 거야?",
+   "emotion": "neutral",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "When are you coming back?",
+   "ko": "언제 돌아와?",
+   "emotion": "neutral",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Why not?",
+   "ko": "왜 안 돼? · 좋지, 그러자.",
+   "emotion": "neutral",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "What is this called?",
+   "ko": "이건 뭐라고 불러요?",
+   "emotion": "neutral",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "What does that mean?",
+   "ko": "그게 무슨 뜻이에요?",
+   "emotion": "neutral",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "What should I do?",
+   "ko": "나 어떻게 해야 해?",
+   "emotion": "neutral",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "What would you do if you were me?",
+   "ko": "네가 나라면 어떻게 할 거야?",
+   "emotion": "neutral",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "Is there anything else?",
+   "ko": "다른 건 없어요?",
+   "emotion": "neutral",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "Have you ever been there?",
+   "ko": "거기 가 본 적 있어요?",
+   "emotion": "neutral",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "Did you see that?",
+   "ko": "저거 봤어?",
+   "emotion": "neutral",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "Is this yours?",
+   "ko": "이거 네 거야?",
+   "emotion": "neutral",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "Do you live around here?",
+   "ko": "이 근처에 살아요?",
+   "emotion": "neutral",
+   "sid": "s140"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day08",
+ "title": "L0 8일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I work for a small company.",
+   "ko": "작은 회사에서 일해요.",
+   "emotion": "neutral",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I've been here for three years.",
+   "ko": "여기 온 지 3년 됐어요.",
+   "emotion": "neutral",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I live with my family.",
+   "ko": "가족이랑 같이 살아요.",
+   "emotion": "neutral",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I go to school every day.",
+   "ko": "매일 학교에 가요.",
+   "emotion": "neutral",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I have two children.",
+   "ko": "아이가 둘 있어요.",
+   "emotion": "neutral",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "This is my first time here.",
+   "ko": "여기는 처음이에요.",
+   "emotion": "neutral",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I used to live in a big city.",
+   "ko": "예전에는 큰 도시에 살았어요.",
+   "emotion": "neutral",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I get up at the same time every day.",
+   "ko": "매일 같은 시간에 일어나요.",
+   "emotion": "neutral",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I don't have any money on me.",
+   "ko": "지금 가진 돈이 없어요.",
+   "emotion": "neutral",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "I'm still at work.",
+   "ko": "아직 회사야.",
+   "emotion": "neutral",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "It's been a long week.",
+   "ko": "긴 한 주였어.",
+   "emotion": "neutral",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I had a really bad night.",
+   "ko": "어젯밤은 정말 힘들었어.",
+   "emotion": "neutral",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "We had a great time last night.",
+   "ko": "어젯밤에 정말 즐거웠어.",
+   "emotion": "neutral",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "I'm going to bed.",
+   "ko": "나 자러 갈게.",
+   "emotion": "neutral",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "My job is not that hard.",
+   "ko": "내 일은 그렇게 힘들지 않아.",
+   "emotion": "neutral",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "I'm new here.",
+   "ko": "저는 여기 처음이에요. · 새로 왔어요.",
+   "emotion": "neutral",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "We've known each other for years.",
+   "ko": "우리는 알고 지낸 지 몇 년 됐어.",
+   "emotion": "neutral",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "I do the same thing every day.",
+   "ko": "매일 같은 일을 해요.",
+   "emotion": "neutral",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "It's my day off today.",
+   "ko": "오늘은 쉬는 날이야.",
+   "emotion": "neutral",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "I'm looking for a new job.",
+   "ko": "새 일자리를 찾고 있어요.",
+   "emotion": "neutral",
+   "sid": "s160"
+  }
+ ]
+}

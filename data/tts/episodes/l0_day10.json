@@ -1,0 +1,169 @@
+{
+ "id": "l0_day10",
+ "title": "L0 10일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "That's it.",
+   "ko": "바로 그거야. · 그게 다야.",
+   "emotion": "neutral",
+   "sid": "s181"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Here you go.",
+   "ko": "여기 있어요.",
+   "emotion": "neutral",
+   "sid": "s182"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "There you are.",
+   "ko": "거기 있었구나. · 여기 있어요.",
+   "emotion": "neutral",
+   "sid": "s183"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Me too.",
+   "ko": "나도.",
+   "emotion": "neutral",
+   "sid": "s184"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Of course.",
+   "ko": "물론이죠.",
+   "emotion": "neutral",
+   "sid": "s185"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Sounds good.",
+   "ko": "좋아요.",
+   "emotion": "neutral",
+   "sid": "s186"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Good for you.",
+   "ko": "잘됐네.",
+   "emotion": "neutral",
+   "sid": "s187"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Same here.",
+   "ko": "나도 마찬가지야.",
+   "emotion": "neutral",
+   "sid": "s188"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Not yet.",
+   "ko": "아직이요.",
+   "emotion": "neutral",
+   "sid": "s189"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Not really.",
+   "ko": "별로. · 꼭 그렇지는 않아.",
+   "emotion": "neutral",
+   "sid": "s190"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Maybe next time.",
+   "ko": "다음에 하자.",
+   "emotion": "neutral",
+   "sid": "s191"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "It's been a long time.",
+   "ko": "오랜만이야.",
+   "emotion": "neutral",
+   "sid": "s192"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Long time no see.",
+   "ko": "오랜만이에요.",
+   "emotion": "neutral",
+   "sid": "s193"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "You know what I mean?",
+   "ko": "무슨 말인지 알지?",
+   "emotion": "neutral",
+   "sid": "s194"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "To be honest, I don't really know.",
+   "ko": "솔직히 잘 모르겠어.",
+   "emotion": "neutral",
+   "sid": "s195"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "The thing is, I don't have enough money.",
+   "ko": "문제는 돈이 모자라다는 거야.",
+   "emotion": "neutral",
+   "sid": "s196"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "As far as I know, it's free.",
+   "ko": "내가 알기로는 무료야.",
+   "emotion": "neutral",
+   "sid": "s197"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "That's how it is.",
+   "ko": "원래 그런 거야.",
+   "emotion": "neutral",
+   "sid": "s198"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "It is what it is.",
+   "ko": "어쩔 수 없지.",
+   "emotion": "neutral",
+   "sid": "s199"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "Thank you for everything.",
+   "ko": "여러모로 고마워요.",
+   "emotion": "neutral",
+   "sid": "s200"
+  }
+ ]
+}

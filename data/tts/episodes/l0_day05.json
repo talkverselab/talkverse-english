@@ -1,0 +1,169 @@
+{
+ "id": "l0_day05",
+ "title": "L0 5일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I like it a lot.",
+   "ko": "정말 마음에 들어요.",
+   "emotion": "neutral",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I love this place.",
+   "ko": "여기 정말 좋아.",
+   "emotion": "neutral",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I really like your house.",
+   "ko": "네 집 정말 마음에 든다.",
+   "emotion": "neutral",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I don't like it that much.",
+   "ko": "그렇게 좋아하지는 않아.",
+   "emotion": "neutral",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That's the best thing I've ever seen.",
+   "ko": "내가 본 것 중에 최고야.",
+   "emotion": "neutral",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I feel so much better now.",
+   "ko": "이제 훨씬 나아졌어.",
+   "emotion": "neutral",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I don't feel good today.",
+   "ko": "오늘 몸이 안 좋아.",
+   "emotion": "neutral",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I'm so happy for you.",
+   "ko": "정말 잘됐다. · 나도 기뻐.",
+   "emotion": "neutral",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "It was a great day.",
+   "ko": "멋진 하루였어.",
+   "emotion": "neutral",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "That's too bad.",
+   "ko": "안됐네요. · 아쉽네요.",
+   "emotion": "neutral",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "What do you think about this?",
+   "ko": "이거 어떻게 생각해?",
+   "emotion": "neutral",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "It looks good on you.",
+   "ko": "너한테 잘 어울려.",
+   "emotion": "neutral",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "That was the hardest thing I've ever done.",
+   "ko": "내가 해 본 일 중에 가장 힘들었어.",
+   "emotion": "neutral",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "This is not what I wanted.",
+   "ko": "이건 내가 원한 게 아니야.",
+   "emotion": "neutral",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "I've never seen anything like it.",
+   "ko": "이런 건 처음 봐.",
+   "emotion": "neutral",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "It's not as bad as you think.",
+   "ko": "생각만큼 나쁘지 않아.",
+   "emotion": "neutral",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "I love you.",
+   "ko": "사랑해.",
+   "emotion": "neutral",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "I miss you.",
+   "ko": "보고 싶어.",
+   "emotion": "neutral",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "You look great today.",
+   "ko": "오늘 정말 멋져 보여.",
+   "emotion": "neutral",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "I'm so tired.",
+   "ko": "너무 피곤해.",
+   "emotion": "neutral",
+   "sid": "s100"
+  }
+ ]
+}

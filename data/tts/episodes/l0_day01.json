@@ -1,0 +1,169 @@
+{
+ "id": "l0_day01",
+ "title": "L0 1일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "How are you?",
+   "ko": "잘 지내요?",
+   "emotion": "neutral",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I'm good, thanks.",
+   "ko": "잘 지내요, 고마워요.",
+   "emotion": "neutral",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "What's up?",
+   "ko": "무슨 일이야? · 잘 지내?",
+   "emotion": "neutral",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Not much.",
+   "ko": "별일 없어.",
+   "emotion": "neutral",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Nice to meet you.",
+   "ko": "만나서 반가워요.",
+   "emotion": "neutral",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "What's your name?",
+   "ko": "이름이 뭐예요?",
+   "emotion": "neutral",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Where are you from?",
+   "ko": "어디에서 왔어요?",
+   "emotion": "neutral",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Thank you so much.",
+   "ko": "정말 고마워요.",
+   "emotion": "neutral",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "You're welcome.",
+   "ko": "천만에요.",
+   "emotion": "neutral",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "No problem.",
+   "ko": "괜찮아요. · 별거 아니에요.",
+   "emotion": "neutral",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I'm sorry.",
+   "ko": "미안해요.",
+   "emotion": "neutral",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "That's okay.",
+   "ko": "괜찮아요.",
+   "emotion": "neutral",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Excuse me.",
+   "ko": "실례합니다. · 저기요.",
+   "emotion": "neutral",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "See you later.",
+   "ko": "나중에 봐요.",
+   "emotion": "neutral",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "Have a good day.",
+   "ko": "좋은 하루 보내요.",
+   "emotion": "neutral",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "Good night.",
+   "ko": "잘 자요.",
+   "emotion": "neutral",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "Take care.",
+   "ko": "잘 지내요. · 조심히 가요.",
+   "emotion": "neutral",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "Yes, please.",
+   "ko": "네, 부탁해요.",
+   "emotion": "neutral",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "No, thank you.",
+   "ko": "아니요, 괜찮아요.",
+   "emotion": "neutral",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "I think so.",
+   "ko": "그런 것 같아요.",
+   "emotion": "neutral",
+   "sid": "s020"
+  }
+ ]
+}

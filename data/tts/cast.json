@@ -24,5 +24,6 @@
  "Officer": "man_m",
  "Mom": "woman_o",
  "Passenger": "man_y",
- "Flight attendant": "woman_y"
+ "Flight attendant": "woman_y",
+ "L0 Reader": "af"
 }

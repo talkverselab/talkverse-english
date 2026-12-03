@@ -1,0 +1,169 @@
+{
+ "id": "l0_day03",
+ "title": "L0 3일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What are you doing?",
+   "ko": "뭐 하고 있어?",
+   "emotion": "neutral",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I'm just looking around.",
+   "ko": "그냥 둘러보는 중이에요.",
+   "emotion": "neutral",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "What do you want to do today?",
+   "ko": "오늘 뭐 하고 싶어?",
+   "emotion": "neutral",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I want to go home.",
+   "ko": "집에 가고 싶어.",
+   "emotion": "neutral",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Do you want to come with me?",
+   "ko": "나랑 같이 갈래?",
+   "emotion": "neutral",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Where are you going?",
+   "ko": "어디 가?",
+   "emotion": "neutral",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'm on my way.",
+   "ko": "가는 중이야.",
+   "emotion": "neutral",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I'll be there in a few minutes.",
+   "ko": "몇 분 뒤에 도착해.",
+   "emotion": "neutral",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I'll be right back.",
+   "ko": "금방 돌아올게.",
+   "emotion": "neutral",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Wait for me.",
+   "ko": "기다려 줘.",
+   "emotion": "neutral",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Let's go.",
+   "ko": "가자.",
+   "emotion": "neutral",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Come on, we're going to be late.",
+   "ko": "어서, 우리 늦겠어.",
+   "emotion": "neutral",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "I need to go now.",
+   "ko": "이제 가야 해.",
+   "emotion": "neutral",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "I have to work today.",
+   "ko": "오늘 일해야 해.",
+   "emotion": "neutral",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "What time is it?",
+   "ko": "지금 몇 시야?",
+   "emotion": "neutral",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "Do you have time right now?",
+   "ko": "지금 시간 있어?",
+   "emotion": "neutral",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "I don't have much time.",
+   "ko": "시간이 별로 없어.",
+   "emotion": "neutral",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "It's time to go.",
+   "ko": "갈 시간이야.",
+   "emotion": "neutral",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "I'll see you there.",
+   "ko": "거기서 봐.",
+   "emotion": "neutral",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "Are you still there?",
+   "ko": "아직 거기 있어?",
+   "emotion": "neutral",
+   "sid": "s060"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day09",
+ "title": "L0 9일차",
+ "speakers": {
+  "B": "L0 Reader"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I'm going to do it anyway.",
+   "ko": "어쨌든 할 거야.",
+   "emotion": "neutral",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I'll do my best.",
+   "ko": "최선을 다할게.",
+   "emotion": "neutral",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "You can do it.",
+   "ko": "넌 할 수 있어.",
+   "emotion": "neutral",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "You should give it a try.",
+   "ko": "한번 해 봐.",
+   "emotion": "neutral",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Let's do it again some other time.",
+   "ko": "다음에 또 하자.",
+   "emotion": "neutral",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I've already done that.",
+   "ko": "그건 벌써 했어.",
+   "emotion": "neutral",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'm not done yet.",
+   "ko": "아직 안 끝났어.",
+   "emotion": "neutral",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "We're almost there.",
+   "ko": "거의 다 왔어.",
+   "emotion": "neutral",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "It's too late now.",
+   "ko": "이제 너무 늦었어.",
+   "emotion": "neutral",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "I'll call you when I get home.",
+   "ko": "집에 도착하면 전화할게.",
+   "emotion": "neutral",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I'll let you know as soon as I can.",
+   "ko": "되는 대로 바로 알려 줄게.",
+   "emotion": "neutral",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I was going to tell you, but I didn't have time.",
+   "ko": "말하려고 했는데 시간이 없었어.",
+   "emotion": "neutral",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "If you want, we can go now.",
+   "ko": "원하면 지금 가도 돼.",
+   "emotion": "neutral",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "You don't have to do that.",
+   "ko": "그렇게 안 해도 돼.",
+   "emotion": "neutral",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "You might want to see this.",
+   "ko": "이거 한번 보는 게 좋을 거야.",
+   "emotion": "neutral",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "I would do the same thing if I were you.",
+   "ko": "내가 너라도 똑같이 했을 거야.",
+   "emotion": "neutral",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "en": "Take your time.",
+   "ko": "천천히 해.",
+   "emotion": "neutral",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "en": "Never mind.",
+   "ko": "신경 쓰지 마. · 아무것도 아니야.",
+   "emotion": "neutral",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "en": "I changed my mind.",
+   "ko": "마음이 바뀌었어.",
+   "emotion": "neutral",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "en": "Let's see what happens.",
+   "ko": "어떻게 되나 보자.",
+   "emotion": "neutral",
+   "sid": "s180"
+  }
+ ]
+}
