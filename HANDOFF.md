@@ -256,3 +256,7 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 원본 `tools/i18n/extract_content.py` → `data/i18n/content_src/` · 원고 `data/i18n/content_tr/<코드>/` · 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md` · `tools/i18n/pack_content.py --upload` 가 서버 `script/en/i18n_content/<코드>.json` 에 올림(올렸음, 6개 언어). 앱(fc9d4c3 부터)은 고른 언어 것만 받아 문장 뜻·낱말 뜻에 쓴다. 싼 모델 번역, 원어민 검수 없음.
 - 뜻이 같은 한국어 풀이는 번역 하나를 같이 쓴다(키가 한국어 문장). 회화의 한국어 뜻·뿌리 단어 풀이·언어감각 과정은 아직 한국어 — 회화는 새 회화가 앱에 들어온 뒤에.
 - 남은 언어 14개는 uk 차례·한도를 보고(에이전트 동시 2개까지).
+
+### 12-03 18:40 진행률 아티팩트 갱신(uk 전달 사용자 지시)
+- https://claude.ai/artifact/YFLXeS9K1gD8pF2YJESP4L — `tools/review/progress_en.py` 가 L0 하나(L0A·L0B 없앰) · 새 회화 수(밑글·바꿔쓰기·확정) · 「앱 상태」 구역(무료 범위·화면 목록 수·화면 언어·음성·낱말 그림·마지막 빌드·사용자가 정할 것)을 낸다. 음성·그림 수는 서버 목록을 읽어 센다. 빌드 문구는 환경 변수 `BUILD_NOTE`.
+- 다시 올릴 때: `BUILD_NOTE="…" ~/.venvs/en/bin/python tools/review/progress_en.py` → 아티팩트에 `data/review/cliff/cliff_progress_en.html` 을 index.html 로.
