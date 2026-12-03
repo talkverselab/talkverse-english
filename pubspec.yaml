@@ -73,6 +73,7 @@ flutter:
     - assets/data/words/
     - assets/data/freq/
     - assets/data/sentences/
+    - assets/data/i18n/
     - assets/data/roots/
     - assets/data/grammar/
     - assets/images/ipa/

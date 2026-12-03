@@ -34,6 +34,7 @@ def current():
     # 자주 쓰는 문장(2026-12-03, 베트남어 체크리스트 1-3) — 문장을 고치면 새 빌드 없이 앱이 받는다.
     # ⚠ .json 만 넣을 것: 깔린 앱은 목록에 .json 아닌 경로가 하나라도 있으면 그 판을 통째로 받지 않는다(script_sync.dart). 단어장 CSV 는 그래서 앱에 묶인 것만 쓴다.
     paths += sorted(glob.glob(str(DATA / 'sentences/*.json')))
+    paths += sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 화면 문구 번역 묶음(tools/i18n/pack_ui.py) — 번역을 고치면 새 빌드 없이
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

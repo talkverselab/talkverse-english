@@ -1,9 +1,11 @@
-/// 표시 언어 기능 없음 — 화면 문구는 한국어 그대로(공통 프롬프터 §3).
-String tr(String ko) => ko;
+import 'ui_lang.dart';
 
-/// 보간 문구 — 템플릿의 `{0}`, `{1}`… 자리에 값을 채운다.
+/// 화면 문구 — 원문은 한국어, 고른 화면 언어의 번역 묶음에 있으면 그 말로(UiLang, 2026-12-03).
+String tr(String ko) => UiLang.tr(ko);
+
+/// 보간 문구 — 템플릿의 `{0}`, `{1}`… 자리에 값을 채운다. 템플릿을 먼저 옮기고 값을 채운다.
 String trf(String template, List<Object?> args) {
-  var s = template;
+  var s = UiLang.tr(template);
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }

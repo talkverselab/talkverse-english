@@ -4,8 +4,10 @@ import 'core/app_flavor.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
+import 'core/ui_lang.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
 import 'services/data_version.dart';
@@ -54,6 +56,9 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
+  // 화면 언어(번역 묶음은 서버 원고에서도 오므로 원고 확인 뒤에 읽는다). 단독 앱은 처음 열 때 고르기 화면부터.
+  await UiLang.init();
+  UiLang.askFirst = standalone;
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -67,10 +72,33 @@ Widget embedApp({VoidCallback? onSwitchLanguage, void Function(double shortest)?
   return EnglishUniverseApp(syncFirst: _syncFirst, onOrientation: onOrientation);
 }
 
-class EnglishUniverseApp extends StatelessWidget {
+class EnglishUniverseApp extends StatefulWidget {
   final bool syncFirst;
   final void Function(double shortest)? onOrientation;
   const EnglishUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
+
+  @override
+  State<EnglishUniverseApp> createState() => _EnglishUniverseAppState();
+}
+
+class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
+  bool get syncFirst => widget.syncFirst;
+  void Function(double shortest)? get onOrientation => widget.onOrientation;
+  bool _synced = false; // 그림 받기 화면은 한 번만(화면 언어를 바꿔 앱을 다시 그려도 다시 받지 않는다)
+
+  @override
+  void initState() {
+    super.initState();
+    UiLang.notifier.addListener(_relang);
+  }
+
+  @override
+  void dispose() {
+    UiLang.notifier.removeListener(_relang);
+    super.dispose();
+  }
+
+  void _relang() => setState(() {});
 
   /// 앱내앱(2026-11-08): 빌드된 앱(--dart-define=APP)에 따라 첫 화면이 다르다. 통합 앱에서는 english.
   static Widget get _home => switch (embedded ? AppFlavor.english : AppFlavor.current) {
@@ -80,13 +108,15 @@ class EnglishUniverseApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final home = syncFirst && !_synced ? SyncScreen(next: Builder(builder: (_) { _synced = true; return _home; })) : _home;
     return MaterialApp(
+      key: ValueKey('app-${UiLang.code}-${UiLang.chosen}'), // 화면 언어가 바뀌면 처음부터 다시 그린다
       title: tr(AppFlavor.current.nameKo),
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.light,
-      home: syncFirst ? SyncScreen(next: _home) : _home,
+      home: UiLang.askFirst && !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : home,
       // 아이폰 Dynamic Type·갤럭시 글자 크기 설정이 커도 타일이 깨지지 않게 1.2배까지만
       builder: (context, child) {
         final mq = MediaQuery.of(context);

@@ -3,6 +3,8 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 import '../core/app_flavor.dart';
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
+import 'ui_lang_select_screen.dart';
 import '../services/entitlement.dart';
 import '../services/purchase.dart';
 import 'paywall_screen.dart';
@@ -133,6 +135,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ]),
       const SizedBox(height: 18),
       _SectionTitle(tr('설정')),
+      _SettingsGroup(items: [
+        _SettingItem(icon: Icons.language, title: tr('화면 언어'), subtitle: UiLang.nameOf(UiLang.code), onTap: () => openFull(context, (_) => const UiLangSelectScreen())),
+      ]),
+      const SizedBox(height: 8),
       const SizedBox(height: 8),
       _SettingsGroup(items: [
         _SettingItem(

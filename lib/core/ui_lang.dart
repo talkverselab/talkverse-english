@@ -1,0 +1,114 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../services/script_sync.dart';
+import 'embed_env.dart';
+
+/// 화면 언어(설명 언어) — 출시국에서 쓰는 말 가운데 고른다(2026-12-03, 베트남어앱 `ui_lang.dart` 를 옮김).
+/// 처음 열 때 고르고 「나 → 화면 언어」에서 바꾼다. 원문은 한국어이고 번역 묶음 `assets/data/i18n/<코드>.json` 의
+/// `s` 가 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 새 빌드 없이 고칠 수 있다.
+/// 묶음에 없는 문장은 한국어 그대로 나온다. 이 앱이 가르치는 말(영어)은 목록에 없다.
+/// 화면 문구는 모두 `tr()`·`trf()`(l10n.dart)를 거친다 — 새 문구를 쓰면 `tools/i18n/extract_ui.py` 부터 다시.
+class UiLang {
+  UiLang._();
+
+  /// (코드, 그 언어로 쓴 이름, 한국어 이름)
+  static const langs = <(String, String, String)>[
+    ('ko', '한국어', '한국어'),
+    ('ja', '日本語', '일본어'),
+    ('zh-Hant', '繁體中文', '중국어 번체'),
+    ('vi', 'Tiếng Việt', '베트남어'),
+    ('th', 'ไทย', '태국어'),
+    ('id', 'Bahasa Indonesia', '인도네시아어'),
+    ('ms', 'Bahasa Melayu', '말레이어'),
+    ('fil', 'Filipino', '필리핀어'),
+    ('my', 'မြန်မာ', '미얀마어'),
+    ('km', 'ខ្មែរ', '크메르어'),
+    ('lo', 'ລາວ', '라오어'),
+    ('hi', 'हिन्दी', '힌디어'),
+    ('uz', 'Oʻzbekcha', '우즈베크어'),
+    ('kk', 'Қазақша', '카자흐어'),
+    ('mn', 'Монгол', '몽골어'),
+    ('es', 'Español', '스페인어'),
+    ('pt', 'Português', '포르투갈어'),
+    ('de', 'Deutsch', '독일어'),
+    ('fr', 'Français', '프랑스어'),
+    ('it', 'Italiano', '이탈리아어'),
+    ('nl', 'Nederlands', '네덜란드어'),
+  ];
+
+  static String code = 'ko';
+  static bool chosen = false;
+
+  /// 단독 앱을 처음 열 때 고르기 화면을 먼저 보일지 — `embedInit(standalone: true)` 가 켠다(통합 앱·테스트에서는 끔).
+  static bool askFirst = false;
+
+  /// 바뀌면 앱 전체를 다시 그린다(embed.dart 가 듣는다).
+  static final ValueNotifier<String> notifier = ValueNotifier<String>('ko');
+
+  static const _key = '${storePrefix}ui_lang';
+  static Map<String, String> _s = const {};
+  static final _hangul = RegExp('[가-힣ㄱ-ㅎ]');
+
+  static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
+
+  static Future<void> init() async {
+    final p = await SharedPreferences.getInstance();
+    final c = p.getString(_key);
+    chosen = c != null;
+    if (c != null && langs.any((l) => l.$1 == c)) {
+      code = c;
+      await _load();
+    }
+    notifier.value = code;
+  }
+
+  /// 기기 언어에서 짐작한 첫 제안(목록에 없는 말이면 한국어).
+  static String guess() {
+    final l = PlatformDispatcher.instance.locale;
+    if (l.languageCode == 'zh') return 'zh-Hant';
+    if (l.languageCode == 'tl') return 'fil';
+    return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'ko';
+  }
+
+  static Future<void> set(String c) async {
+    code = c;
+    chosen = true;
+    final p = await SharedPreferences.getInstance();
+    await p.setString(_key, c);
+    await _load();
+    notifier.value = c;
+  }
+
+  static Future<void> _load() async {
+    _s = const {};
+    if (code == 'ko') return;
+    try {
+      _s = parse(await ScriptSync.instance.load('i18n/$code.json'));
+    } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+  }
+
+  @visibleForTesting
+  static Map<String, String> parse(String text) => {
+        for (final e in ((json.decode(text) as Map<String, dynamic>)['s'] as Map<String, dynamic>? ?? const {}).entries)
+          if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
+      };
+
+  @visibleForTesting
+  static void debugSet(String c, Map<String, String> s) {
+    code = c;
+    _s = s;
+  }
+
+  /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
+  static String tr(String ko) {
+    if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
+    final hit = _s[ko];
+    if (hit != null) return hit;
+    final t = ko.trim();
+    final h2 = t.length != ko.length ? _s[t] : null;
+    return h2 == null ? ko : ko.replaceFirst(t, h2);
+  }
+}

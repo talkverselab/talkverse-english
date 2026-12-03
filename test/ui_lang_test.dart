@@ -1,0 +1,36 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:english_universe/core/l10n.dart';
+import 'package:english_universe/core/ui_lang.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  tearDown(() => UiLang.debugSet('ko', const {}));
+
+  test('화면 언어 — 한국어면 그대로, 묶음에 있으면 옮기고 없으면 한국어, 틀은 옮긴 뒤 값을 채움', () {
+    expect(tr('저장'), '저장');
+    UiLang.debugSet('ja', UiLang.parse('{"s":{"저장":"保存","{0}편":"{0}話","빈 값":""}}'));
+    expect(tr('저장'), '保存');
+    expect(tr(' 저장 '), ' 保存 ');
+    expect(tr('없는 문구'), '없는 문구');
+    expect(tr('빈 값'), '빈 값');
+    expect(tr('Hello'), 'Hello');
+    expect(trf('{0}편', [3]), '3話');
+  });
+
+  test('화면 언어 목록 21개 — 한국어 + 20개, 가르치는 말(영어)은 없음 · 묶음 파일은 목록의 언어뿐이고 자리표가 원문과 같음', () {
+    expect(UiLang.langs.length, 21);
+    expect(UiLang.langs.any((l) => l.$1 == 'en'), isFalse);
+    final ph = RegExp(r'\{\d+\}');
+    List<String> phs(String s) => ph.allMatches(s).map((m) => m[0]!).toList()..sort();
+    final dir = Directory('assets/data/i18n');
+    for (final f in dir.existsSync() ? dir.listSync().whereType<File>().where((f) => f.path.endsWith('.json')) : <File>[]) {
+      final code = f.uri.pathSegments.last.replaceAll('.json', '');
+      expect(UiLang.langs.any((l) => l.$1 == code), isTrue, reason: code);
+      for (final e in ((jsonDecode(f.readAsStringSync()) as Map)['s'] as Map).entries) {
+        expect(phs(e.value as String), phs(e.key as String), reason: '$code ${e.key}');
+      }
+    }
+  });
+}
