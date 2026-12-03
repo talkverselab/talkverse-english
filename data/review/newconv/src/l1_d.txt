@@ -1,0 +1,120 @@
+=== l1_chat_31 | 비 오니까 집에 | ☔ | 비 오는 주말, 집에 있기로 한다 | 계획 취소와 대신 할 일 | Maya
+A | It's raining again. | 또 비 와. | sad dict
+B | I know. So much for the park. | 알아. 공원은 물 건너갔네. | sad key
+A | What should we do now? | 이제 뭐 하지? | neutral
+B | Stay home and watch something? | 집에서 뭐 볼까? | neutral
+A | Together? Or each at home? | 같이? 아니면 각자 집에서? | neutral
+B | Come over. I have food. | 우리 집으로 와. 먹을 거 있어. | cheerful key dict
+A | You had me at food. | 먹을 거라는 말에 넘어갔어. | amused key
+B | I know you so well. | 내가 널 너무 잘 알지. | teasing
+key: So much for … | a plan did not work, and you feel a little sad | …는 틀렸네
+key: Come over. | come to my house | 우리 집에 와
+key: You had me at … | that one word was enough to make you say yes | …라는 말에 넘어갔어
+=== l1_chat_32 | 무슨 책 읽어? | 📚 | 책 읽는 친구에게 묻는다 | 지금 하는 것과 느낌 말하기 | Jake
+B | What are you reading these days? | 요즘 뭐 읽어? | neutral key dict
+A | A book about money. | 돈에 대한 책. | neutral
+B | Is it any good? | 괜찮아? | neutral key
+A | I'm on page ten. For a month. | 열 쪽 읽는 중이야. 한 달째. | amused dict
+B | So, not good. | 그럼 별로란 거네. | amused
+A | No, it's good. I'm just slow. | 아니, 좋은 책이야. 내가 느린 거지. | neutral
+B | Tell me how it ends. | 끝이 어떻게 되는지 알려 줘. | neutral
+A | Sure. See you next year. | 그럼. 내년에 봐. | teasing key
+key: these days | in the days around now | 요즘
+key: Is it any good? | you ask if something is good or not | 그거 괜찮아?
+key: See you next year. | a joke: it will take a very long time | 내년에 보자(오래 걸린다는 농담)
+=== l1_chat_33 | 전화해도 돼? | 📞 | 글보다 전화로 말하고 싶다 | 통화해도 되는지 묻기 | Emma
+A | Can I call you now? | 지금 전화해도 돼? | neutral dict
+B | Now? Is something wrong? | 지금? 무슨 일 있어? | worried key
+A | No, nothing. It's good news. | 아니, 아무 일도. 좋은 소식이야. | cheerful
+B | Then just tell me here! | 그럼 그냥 여기서 말해! | excited
+A | No. I want to hear your voice. | 싫어. 네 목소리 듣고 싶어. | shy heart dict
+B | Okay. Give me two minutes. | 알았어. 이 분만 줘. | cheerful key
+A | I can't wait that long. | 그렇게 오래는 못 기다려. | teasing key
+B | Two minutes! Don't go anywhere. | 이 분이야! 어디 가지 마. | amused
+key: Is something wrong? | you ask if there is a problem | 무슨 일 있어?
+key: Give me two minutes. | you ask someone to wait a short time | 이 분만 줘
+key: I can't wait. | you want something very much, right now | 못 기다리겠어
+=== l1_chat_34 | 새 방 | 🛋️ | 이사한 친구가 방 사진을 보낸다 | 새집 이야기 | Daniel
+B | I moved in today. Look. | 오늘 이사했어. 봐. | cheerful key dict
+A | Nice room! Lots of light. | 방 좋다! 빛이 잘 드네. | cheerful
+B | Yes. But there's one problem. | 응. 근데 문제가 하나 있어. | neutral
+A | What is it? | 뭔데? | neutral
+B | I have no bed yet. | 아직 침대가 없어. | amused dict
+A | So where will you sleep tonight? | 그럼 오늘 밤엔 어디서 자? | worried
+B | Good question. On my books? | 좋은 질문이야. 책 위에서? | amused key
+A | Come stay at my place. | 우리 집에 와서 자. | gentle key
+key: move in | to start to live in a new house or room | 이사 들어오다
+key: Good question. | you say this when you don't know the answer | 좋은 질문이네(나도 모르겠다)
+key: my place | my house or room | 우리 집
+=== l1_chat_35 | 좋은 소식 | 🎉 | 합격 소식을 전한다 | 좋은 소식 전하기와 축하 | Lily
+A | Guess what! | 있잖아, 맞혀 봐! | excited key dict
+B | What? Tell me! | 뭔데? 말해 줘! | excited
+A | I got the job! | 나 취직했어! | excited dict
+B | No way! Really? | 말도 안 돼! 진짜? | surprised key
+A | Yes! They called me this morning. | 응! 오늘 아침에 전화 왔어. | cheerful
+B | I'm so happy for you! | 정말 잘됐다! | cheerful key
+A | I still can't believe it. | 아직도 안 믿겨. | cheerful
+B | Believe it. And buy me dinner. | 믿어. 그리고 저녁 사. | teasing
+key: Guess what! | you say this before big news | 있잖아, 맞혀 봐
+key: No way! | you are very surprised and can't believe it | 말도 안 돼!
+key: I'm so happy for you. | you feel good about someone's good news | 정말 잘됐다
+=== l1_chat_36 | 안 좋은 하루 | 😞 | 힘든 하루를 보낸 친구를 달랜다 | 위로하는 말 | Sam
+B | You don't sound okay. | 목소리가 안 좋네. | worried key dict
+A | I had a really bad day. | 오늘 정말 안 좋은 하루였어. | sad dict
+B | Do you want to talk, or not? | 얘기할래, 말래? | gentle
+A | Not now. Maybe later. | 지금은 말고. 나중에. | sad
+B | Okay. I'm here if you need me. | 알았어. 필요하면 나 여기 있어. | gentle key
+A | I know. Thank you. | 알아. 고마워. | gentle
+B | Tomorrow will be better. | 내일은 더 나을 거야. | gentle key
+A | It has to be. | 그래야만 해. | amused
+key: You don't sound okay. | you can hear or feel that someone is not well | 괜찮지 않은 것 같네
+key: I'm here if you need me. | you offer help but do not push | 필요하면 나 여기 있어
+key: Tomorrow will be better. | words of hope after a bad day | 내일은 나아질 거야
+=== l1_chat_37 | 오랜만이야 | 🕰️ | 오랫동안 연락 없던 친구에게 | 오랜만에 연락하기 | Chloe
+A | Hey! Long time no talk. | 야! 오랜만이다. | cheerful key dict
+B | {name}! How long has it been? | {name}! 이게 얼마 만이야? | surprised key
+A | Almost a year, I think. | 거의 일 년 된 것 같아. | neutral
+B | That long? How have you been? | 그렇게나? 어떻게 지냈어? | surprised dict
+A | Good. Same job, same house. | 잘 지냈어. 직장도 집도 그대로야. | neutral
+B | And the same you? | 너도 그대로고? | teasing
+A | A little older. That's all. | 좀 더 늙었지. 그게 다야. | amused key
+B | Let's meet soon. I mean it. | 조만간 보자. 진심이야. | cheerful
+key: Long time no talk. | you say this when you have not talked for a long time | 오랜만이야
+key: How long has it been? | you ask how much time has passed | 이게 얼마 만이야?
+key: That's all. | there is nothing more | 그게 다야
+=== l1_chat_38 | 어느 쪽이 나아? | 👕 | 옷 두 벌 사진을 보내고 고른다 | 둘 중 고르기와 의견 묻기 | Ryan
+A | Which one is better? One or two? | 어느 쪽이 나아? 일 번, 이 번? | neutral dict
+B | They look the same to me. | 내 눈엔 똑같은데. | neutral key
+A | No! One is black. Two is… less black. | 아니야! 일 번은 검은색. 이 번은… 덜 검은색. | amused
+B | Okay. Then two. | 알았어. 그럼 이 번. | neutral
+A | Really? I like one more. | 진짜? 난 일 번이 더 좋은데. | neutral dict
+B | Then why did you ask me? | 그럼 나한테 왜 물어봤어? | tsukkomi key
+A | I just needed someone to agree. | 그냥 맞장구쳐 줄 사람이 필요했어. | amused
+B | Fine. One. Great choice. | 그래. 일 번. 탁월한 선택이야. | teasing key
+key: They look the same to me. | you can't see a difference | 내 눈엔 똑같아 보여
+key: Why did you ask me? | you say this when someone asks but already decided | 그럼 왜 물어봤어?
+key: Great choice. | you say someone chose well | 잘 골랐네
+=== l1_chat_39 | 모임에서 | 🥳 | 모임에 먼저 온 친구에게 문자 | 어디 있는지와 분위기 묻기 | Zoe
+B | Are you coming or not? | 오는 거야, 마는 거야? | neutral key dict
+A | I'm on my way. How is it? | 가는 길이야. 분위기 어때? | neutral key
+B | Good. But I don't know anyone. | 좋아. 근데 아는 사람이 없어. | worried dict
+A | So what are you doing? | 그래서 뭐 하고 있어? | neutral
+B | Standing next to the food. | 음식 옆에 서 있어. | amused
+A | Good plan. Stay there. | 좋은 계획이야. 거기 있어. | amused
+B | Please run. | 제발 뛰어와. | worried
+A | Five minutes. Save me some food. | 오 분이면 돼. 먹을 거 좀 남겨 놔. | cheerful key
+key: Are you coming or not? | you want a clear yes or no | 오는 거야, 마는 거야?
+key: I'm on my way. | you already left and are coming | 가는 중이야
+key: Save me some. | keep a little for me | 내 것 좀 남겨 줘
+=== l1_chat_40 | 다음 주에 봐 | ✈️ | 여행 가는 친구와 마지막 문자 | 잘 다녀오라는 말 | Noah
+B | I leave in an hour. | 한 시간 뒤에 떠나. | neutral dict
+A | Already? Do you have everything? | 벌써? 다 챙겼어? | surprised key
+B | I think so. I hope so. | 그런 것 같아. 그랬으면 좋겠다. | worried
+A | Have a great time over there. | 거기서 좋은 시간 보내. | cheerful key dict
+B | I will. I'll send you pictures. | 그럴게. 사진 보낼게. | cheerful
+A | Every day, please. | 매일 보내 줘. | cheerful
+B | Even of my food? | 음식 사진도? | teasing
+A | That first. See you next week. | 그게 제일 먼저지. 다음 주에 봐. | amused key
+key: Do you have everything? | you ask if someone forgot something | 다 챙겼어?
+key: Have a great time. | you say this to someone who is going on a trip or to a party | 좋은 시간 보내
+key: See you next week. | you say when you will meet again | 다음 주에 봐

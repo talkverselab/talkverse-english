@@ -1,0 +1,170 @@
+=== l3_scene_01 | 엘리베이터에서 만난 이웃 | 🛗 | 아침에 엘리베이터에서 위층 이웃을 만난다 | 이웃과 가벼운 안부 나누기 | Helen
+B | Morning! You're up early today. | 좋은 아침이에요! 오늘 일찍 나오셨네요. | cheerful dict
+A | Morning. I have an early meeting, so I couldn't sleep in. | 안녕하세요. 아침 일찍 회의가 있어서 늦잠을 못 잤어요. | neutral key
+B | That's too bad. I hope we weren't too loud last night. | 저런. 어젯밤에 우리 집이 너무 시끄럽진 않았나 모르겠어요. | worried key
+A | Not at all. Did you have people over? | 전혀요. 손님이 오셨어요? | neutral key dict
+B | My son's birthday. Ten kids in a small room. I'm still tired. | 아들 생일이었어요. 작은 방에 애들이 열 명. 아직도 피곤해요. | amused
+A | Ten? You should get a prize for that. | 열 명요? 상 받으셔야겠는데요. | amused
+B | I'll take a quiet weekend. By the way, how's the new job going? | 조용한 주말이면 돼요. 그나저나 새 직장은 어때요? | cheerful
+A | Busy, but good. I'm still learning everyone's name. | 바쁘지만 좋아요. 아직 사람들 이름 외우는 중이에요. | neutral dict
+B | It takes time. Oh, this is my floor. There's cake left, so come by later. | 시간이 걸리죠. 아, 저 여기서 내려요. 케이크가 남았으니 나중에 들르세요. | cheerful key
+A | I never say no to cake. Have a good one! | 케이크는 거절 못 하죠. 좋은 하루 보내세요! | cheerful key
+key: sleep in | to stay in bed later than usual in the morning | 늦잠 자다
+key: That's too bad. | you feel sorry about someone's small problem | 저런, 안됐네요
+key: have people over | to have friends or family come to your home | 집에 손님을 부르다
+key: come by | to visit for a short time | 들르다
+key: Have a good one! | a friendly way to say goodbye, like "have a good day" | 좋은 하루 보내요
+=== l3_scene_02 | 길에서 만난 동창 | 🚶 | 길에서 몇 년 만에 학교 친구를 마주친다 | 오랜만에 만난 사람과 근황 나누기 | Mark
+B | {name}? Is that really you? | {name}? 진짜 너야? | surprised dict
+A | Mark! I don't believe it. What are you doing here? | 마크! 믿을 수가 없네. 여기서 뭐 해? | surprised
+B | I work right around the corner. It's been, what, five years? | 바로 요 앞에서 일해. 이게, 뭐야, 오 년 만인가? | cheerful key
+A | At least. You haven't changed a bit. | 적어도. 넌 하나도 안 변했다. | cheerful key dict
+B | You're too kind. I have less hair and more work. | 말만이라도 고맙다. 머리는 줄고 일은 늘었어. | amused
+A | Same here. So, what have you been up to? | 나도 그래. 그래서 그동안 어떻게 지냈어? | neutral key
+B | I got married two years ago, and we just had a baby. | 이 년 전에 결혼했고, 얼마 전에 아기가 태어났어. | cheerful
+A | No way! You always said you would never get married. | 말도 안 돼! 넌 절대 결혼 안 한다고 했잖아. | surprised
+B | I know. Then I met someone who laughs at my bad jokes. | 알아. 그러다 내 썰렁한 농담에 웃어 주는 사람을 만났지. | amused dict
+A | Then she's the one. Listen, I have to run, but let's catch up soon. | 그럼 그 사람이 운명이네. 저기, 나 가 봐야 하는데 조만간 만나서 얘기하자. | cheerful key
+B | For sure. Here, put your number in my phone. | 당연하지. 자, 내 폰에 번호 찍어 줘. | cheerful
+A | Done. And this time, let's not wait five years. | 됐어. 그리고 이번엔 오 년씩 기다리지 말자. | amused
+key: right around the corner | very near here | 바로 요 근처에
+key: You haven't changed a bit. | you look the same as before | 하나도 안 변했네
+key: What have you been up to? | you ask what someone did in the time you did not meet | 그동안 뭐 하고 지냈어?
+key: I have to run. | you must leave now | 나 가 봐야 해
+key: catch up | to meet and talk about what happened in each other's lives | 만나서 밀린 얘기를 하다
+=== l3_scene_03 | 길을 알려 주다 | 🗺️ | 길을 잃은 여행자가 역으로 가는 길을 묻는다 | 길 알려 주기 | Tourist
+B | Excuse me, could you help me? I think I'm lost. | 실례합니다, 좀 도와주실 수 있나요? 길을 잃은 것 같아요. | polite dict
+A | Sure. Where are you trying to go? | 그럼요. 어디로 가려고 하세요? | polite key
+B | The train station. My phone says ten minutes, but I've walked for thirty. | 기차역이요. 폰은 십 분이라는데 삼십 분째 걷고 있어요. | worried
+A | Oh, you went the wrong way. It's back the way you came. | 아, 반대로 오셨네요. 오신 길로 돌아가셔야 해요. | neutral key
+B | You're kidding. All the way back? | 설마요. 그 길을 다 돌아가요? | flustered key
+A | Not all the way. Go straight for two blocks, then turn left at the bank. | 다는 아니에요. 두 블록 직진하다가 은행에서 왼쪽으로 도세요. | neutral dict
+B | Two blocks, then left at the bank. Got it. | 두 블록, 그다음 은행에서 왼쪽. 알겠어요. | neutral key
+A | You'll see a big clock. The station is right under it. You can't miss it. | 큰 시계가 보일 거예요. 역이 바로 그 아래예요. 못 찾을 수가 없어요. | neutral key dict
+B | Thank you so much. You saved me. My train leaves in twenty minutes. | 정말 감사합니다. 살았어요. 기차가 이십 분 뒤에 떠나거든요. | cheerful
+A | Then you'd better walk fast. Good luck! | 그럼 빨리 걸으셔야겠네요. 행운을 빌어요! | cheerful
+key: Where are you trying to go? | you ask a lost person where they want to be | 어디 가려고 하세요?
+key: the way you came | the road you already walked | 온 길
+key: You're kidding. | you can't believe what you heard | 설마, 농담이죠
+key: Got it. | you understand | 알겠어요
+key: You can't miss it. | it is very easy to see or find | 못 찾을 수가 없어요
+=== l3_scene_04 | 집들이 | 🪴 | 친구의 새집에 처음 가 본다 | 집 칭찬하고 선물 건네기 | Sara
+B | You made it! Come in, come in. | 왔구나! 들어와, 들어와. | cheerful key dict
+A | Sorry I'm late. I got off at the wrong stop. | 늦어서 미안. 정류장을 잘못 내렸어. | flustered
+B | Everyone does the first time. Did you find the place okay after that? | 처음엔 다들 그래. 그 뒤론 잘 찾아왔어? | gentle
+A | Yes. Here, this is for you. It's just a little something. | 응. 자, 이거 받아. 별건 아니야. | cheerful key dict
+B | You didn't have to! Oh, a plant. I love it. | 안 그래도 되는데! 아, 화분이네. 너무 좋다. | cheerful
+A | The man at the store said it's very hard to kill. | 가게 아저씨가 웬만해선 안 죽는대. | amused
+B | He doesn't know me. I've killed four this year. | 그분이 날 모르시네. 올해만 네 개 죽였어. | amused
+A | Then this one is a test. Wow, look at this room. So much light! | 그럼 이건 시험이네. 와, 이 방 좀 봐. 빛이 엄청 잘 들어! | cheerful
+B | That's why I took it. The kitchen is small, but I can live with that. | 그래서 이 집으로 했어. 부엌은 작지만 그 정도는 괜찮아. | neutral key dict
+A | It feels like you already. I'm happy for you. | 벌써 딱 네 집 같아. 잘됐다. | gentle
+B | Thanks. Make yourself at home. What can I get you to drink? | 고마워. 편하게 있어. 마실 건 뭐 줄까? | cheerful key
+A | Anything cold. That walk from the wrong stop was long. | 차가운 거 아무거나. 잘못 내린 데서 걸어오느라 멀었어. | amused
+key: You made it! | you are glad someone came | 왔구나!
+key: It's just a little something. | you say this when you give a small present | 별건 아니야
+key: I can live with that. | it is not perfect, but it is okay for me | 그 정도는 괜찮아
+key: Make yourself at home. | please relax, like in your own house | 편하게 있어
+=== l3_scene_05 | 주운 지갑 | 👛 | 카페에서 주운 지갑의 주인이 돌아온다 | 물건을 돌려주고 고마움 받기 | Paul
+A | Excuse me, is this yours? It was under the table. | 저기요, 이거 손님 거예요? 탁자 밑에 있었어요. | polite dict
+B | Oh, thank God. I've been looking everywhere for that. | 아, 살았다. 그거 찾느라 사방을 뒤졌어요. | surprised key
+A | I was about to give it to the staff. Good timing. | 직원한테 맡기려던 참이었어요. 딱 맞춰 오셨네요. | cheerful key dict
+B | Everything is in there. My cards, my money, my whole life. | 거기 다 들어 있어요. 카드, 돈, 제 인생 전부요. | flustered
+A | I didn't open it, so I hope it's all there. | 안 열어 봤으니까 다 그대로 있을 거예요. | neutral
+B | It is. I can't thank you enough. Please, let me buy you a coffee. | 그대로네요. 뭐라고 감사해야 할지 모르겠어요. 커피 한 잔 살게요. | cheerful key
+A | That's kind, but really, it's no big deal. | 감사하지만 정말 별일 아니에요. | polite key
+B | It is to me. Last year I lost my phone, and nobody brought it back. | 저한텐 큰일이에요. 작년엔 폰을 잃어버렸는데 아무도 안 돌려줬어요. | sad dict
+A | That's terrible. Okay, one coffee. But a small one. | 그건 너무하네요. 좋아요, 커피 한 잔. 근데 작은 걸로요. | amused
+B | A large one. And cake. I won't take no for an answer. | 큰 걸로요. 그리고 케이크도요. 거절은 안 받아요. | cheerful key
+key: I've been looking everywhere. | you looked in all places for a long time | 사방을 찾아다녔어요
+key: I was about to … | I was going to do it in the next moment | 막 …하려던 참이었어요
+key: I can't thank you enough. | a very strong thank-you | 뭐라고 감사해야 할지
+key: It's no big deal. | it is not important; it was easy | 별일 아니에요
+key: I won't take no for an answer. | you must say yes | 거절은 안 받아요
+=== l3_scene_06 | 설거지는 누가? | 🍽️ | 룸메이트와 집안일 문제로 이야기한다 | 불만을 부드럽게 꺼내고 정하기 | Nick
+A | Hey, do you have a second? I want to talk about the kitchen. | 저기, 잠깐 시간 돼? 부엌 얘기 좀 하고 싶어서. | neutral dict
+B | Uh-oh. Is this about the dishes? | 어, 이거 설거지 얘기야? | worried
+A | Kind of. They've been in the sink since Monday. | 비슷해. 월요일부터 싱크대에 그대로 있어. | neutral key
+B | I know, I know. I've been so busy this week. I keep meaning to do them. | 알아, 알아. 이번 주에 너무 바빴어. 계속 하려고는 했는데. | flustered key dict
+A | I get that. I'm not mad. I just don't want it to become a problem. | 이해해. 화난 건 아니야. 그냥 이게 문제가 되는 건 싫어서. | gentle key
+B | You're right. It's not fair to you. | 네 말이 맞아. 너한테 불공평하지. | neutral
+A | How about this? Whoever cooks doesn't have to clean. | 이건 어때? 요리한 사람은 설거지 안 하기. | cheerful dict
+B | But you cook almost every day. | 근데 요리는 거의 매일 네가 하잖아. | worried
+A | Yes. That's the idea. | 응. 그게 핵심이야. | teasing
+B | Okay, okay. That's fair. I'll do them right now. | 알았어, 알았어. 공평하네. 지금 바로 할게. | amused key
+A | Thanks. And I'll make dinner, so you'll have more to wash later. | 고마워. 그리고 내가 저녁 할 테니까 이따 씻을 게 더 생길 거야. | teasing
+B | I walked right into that one. | 내가 제 발로 걸려들었네. | amused key dict
+key: since Monday | from Monday until now | 월요일부터 쭉
+key: I keep meaning to … | I want to do it, but I still haven't | 계속 …하려고는 했는데
+key: I get that. | I understand your situation | 그건 이해해
+key: That's fair. | I agree that it is right for both of us | 그건 공평하네
+key: I walked right into that. | I made it easy for you to joke about me | 내가 제 발로 걸려들었네
+=== l3_scene_07 | 돈 좀 빌려줄래? | 💸 | 친구가 어렵게 돈 이야기를 꺼낸다 | 어려운 부탁을 하고 받아 주기 | Kevin
+B | Can I ask you something? It's a little hard to say. | 뭐 하나 물어봐도 돼? 말하기가 좀 어렵네. | worried dict
+A | Of course. You can tell me anything. | 당연하지. 뭐든 말해도 돼. | gentle
+B | I'm a little short on money this month. My car broke down last week. | 이번 달에 돈이 좀 모자라. 지난주에 차가 고장 났거든. | flustered key
+A | Oh no. How much do you need? | 저런. 얼마나 필요해? | worried dict
+B | Two hundred. I'll pay you back as soon as I get paid, I promise. | 이백. 월급 받는 대로 바로 갚을게, 약속해. | flustered key
+A | That's fine. I can send it to you tonight. | 괜찮아. 오늘 밤에 보내 줄게. | gentle
+B | Really? Just like that? You're not going to ask any questions? | 진짜? 그렇게 바로? 아무것도 안 물어봐? | surprised key
+A | You helped me move twice. I think I can trust you with two hundred. | 넌 내 이사를 두 번이나 도와줬잖아. 이백 정도는 믿고 맡길 수 있지. | amused dict
+B | I feel bad for asking. I hate this. | 부탁해서 미안하다. 이런 거 진짜 싫어. | sad key
+A | Don't. Everyone has a bad month. Next time it could be me. | 그러지 마. 누구나 힘든 달이 있어. 다음엔 내가 될 수도 있고. | gentle
+B | Then I'll be there for you. With interest. | 그럼 그땐 내가 도울게. 이자까지 쳐서. | cheerful
+A | No interest. Just help me move a third time. | 이자는 됐어. 이사나 세 번째로 도와줘. | teasing
+key: short on money | not having enough money right now | 돈이 모자란
+key: pay you back | to give back money that I took from you | 돈을 갚다
+key: Just like that? | so fast and easy, with no questions? | 그렇게 바로?
+key: I feel bad for asking. | you are sorry that you had to ask | 부탁해서 미안해
+=== l3_scene_08 | 헤어진 친구 위로 | 🫂 | 헤어지고 힘들어하는 친구 곁에 있어 준다 | 위로하고 곁에 있어 주기 | Jenny
+A | I came as soon as I got your message. Are you okay? | 문자 받자마자 왔어. 괜찮아? | worried dict
+B | Not really. We broke up last night. It's really over this time. | 별로. 어젯밤에 헤어졌어. 이번엔 진짜 끝이야. | sad key
+A | Oh, Jenny. I'm so sorry. Come here. | 아, 제니. 정말 마음이 아프다. 이리 와. | gentle
+B | Two years. And he ended it in five minutes, on the phone. | 이 년이야. 근데 걔는 전화로 오 분 만에 끝냈어. | sad dict
+A | On the phone? You deserve so much better than that. | 전화로? 넌 그보다 훨씬 나은 대접을 받아야 해. | annoyed key
+B | I keep thinking I did something wrong. | 계속 내가 뭘 잘못했나 생각하게 돼. | sad
+A | You didn't. Sometimes two good people just don't work out. | 아니야. 가끔은 좋은 두 사람이어도 그냥 안 맞는 거야. | gentle key dict
+B | It doesn't feel that way right now. | 지금은 그렇게 안 느껴져. | sad
+A | I know. It won't for a while, and that's okay. | 알아. 한동안은 그럴 거고, 그래도 괜찮아. | gentle key
+B | Can you stay tonight? I don't want to be alone. | 오늘 밤 같이 있어 줄 수 있어? 혼자 있기 싫어. | sad
+A | I'm not going anywhere. I brought ice cream and bad movies. | 나 어디 안 가. 아이스크림이랑 유치한 영화 가져왔어. | gentle heart
+B | You always know what to bring. | 넌 항상 뭘 가져와야 하는지 아는구나. | gentle
+key: break up | to end a love relationship | 헤어지다
+key: You deserve better. | you should have someone or something better than this | 넌 더 좋은 걸 누릴 자격이 있어
+key: work out | to end well; to go the way you hoped | 잘 풀리다
+key: for a while | for some time, not short | 한동안
+=== l3_scene_09 | 여행 계획 | 🧳 | 친구와 여름 여행지를 정한다 | 의견 내고 맞춰 가기 | Dana
+B | So, have you thought about where we should go this summer? | 그래서 이번 여름에 어디 갈지 생각해 봤어? | cheerful dict
+A | A little. I'm leaning toward the beach. What about you? | 조금. 난 바다 쪽으로 기울고 있어. 넌? | neutral key
+B | I was thinking of the mountains. Fewer people, cooler air. | 난 산을 생각했어. 사람도 적고 공기도 시원하고. | neutral
+A | But there's nothing to do there after dark. | 근데 거긴 해 지면 할 게 없잖아. | neutral dict
+B | That's the point. We sit, we talk, we look at the sky. | 그게 핵심이야. 앉아서 얘기하고 하늘 보는 거지. | cheerful key
+A | For five days? I'd go crazy by day three. | 닷새 동안? 난 사흘째에 미칠 거야. | amused key
+B | Okay, how about we split it? Three days at the beach, two in the mountains. | 좋아, 나누는 건 어때? 바다 사흘, 산 이틀. | cheerful dict
+A | Now you're talking. Can we afford both? | 이제 말이 통하네. 둘 다 갈 돈이 될까? | cheerful key
+B | If we book early and share a room, yes. | 일찍 예약하고 방을 같이 쓰면 돼. | neutral
+A | Then let's do it tonight, before one of us changes our mind. | 그럼 오늘 밤에 하자, 둘 중 하나가 마음 바꾸기 전에. | cheerful key
+B | You mean before you change your mind. | 네가 마음 바꾸기 전에, 겠지. | teasing
+A | That's fair. Get your computer. | 인정. 컴퓨터 가져와. | amused
+key: I'm leaning toward … | I think I will choose it, but I'm not sure yet | … 쪽으로 기울고 있어
+key: That's the point. | that is the real reason | 그게 핵심이야
+key: go crazy | to feel very bad because you are bored or angry | 미칠 것 같다
+key: Now you're talking. | now you are saying something I like | 이제 말이 통하네
+key: change your mind | to decide something different | 마음을 바꾸다
+=== l3_scene_10 | 영화 취향 | 🎞️ | 같이 볼 영화를 고르다가 취향이 갈린다 | 좋고 싫음을 말하고 양보하기 | Alan
+A | Okay, your turn to pick. But please, not another scary one. | 좋아, 네가 고를 차례야. 근데 제발 무서운 건 또 안 돼. | neutral key dict
+B | Come on. The last one wasn't that scary. | 에이. 지난번 건 그렇게 무섭지 않았잖아. | amused key
+A | I slept with the light on for a week. | 나 일주일 동안 불 켜고 잤어. | flustered
+B | Really? You should have told me. | 진짜? 말하지 그랬어. | surprised
+A | I didn't want you to laugh at me. Like you're doing right now. | 네가 날 비웃을까 봐 그랬지. 지금처럼. | tsukkomi dict
+B | Sorry, sorry. Okay, no scary ones. What are you in the mood for? | 미안, 미안. 좋아, 무서운 건 빼고. 뭐가 당겨? | amused key
+A | Something light. Something where nobody dies. | 가벼운 거. 아무도 안 죽는 거. | neutral
+B | That leaves love stories and movies about food. | 그럼 사랑 이야기랑 음식 영화만 남는데. | amused dict
+A | Perfect. Food it is. | 완벽해. 음식 영화로 하자. | cheerful key
+B | Fine. But I'm going to get hungry, and that's on you. | 좋아. 근데 나 배고파질 건데, 그건 네 책임이야. | teasing key
+A | I'll order something before it starts. | 시작하기 전에 뭐 시킬게. | cheerful
+key: your turn | now it is your time to do it | 네 차례
+key: Come on. | you say this when you don't agree, in a friendly way | 에이, 왜 그래
+key: What are you in the mood for? | you ask what someone feels like having or doing now | 뭐가 당겨?
+key: Food it is. | we decided: food | 음식으로 하자
+key: That's on you. | you are the reason, so you must fix it | 그건 네 책임이야

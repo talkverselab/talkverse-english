@@ -1,0 +1,134 @@
+=== l2_talk_21 | 이사 온 이웃 | 📦 | 옆집에 새로 이사 온 사람을 돕는다 | 이웃과 친구 되기 | Tom
+A | Do you need a hand with those boxes? | 그 상자들 좀 도와드릴까요? | polite key dict
+B | That would be great. I have way too many. | 그럼 정말 좋죠. 너무 많아서요. | cheerful key
+A | I'm {name}. I live right next door. | 전 {name}예요. 바로 옆집에 살아요. | cheerful
+B | Tom. I just moved here for work. | 톰이에요. 일 때문에 막 이사 왔어요. | neutral dict
+A | Then you don't know the area yet. | 그럼 아직 이 동네는 잘 모르시겠네요. | neutral
+B | Not at all. I can't even find a place to eat. | 전혀요. 밥 먹을 데도 못 찾겠어요. | amused
+A | There's a great place down the street. I can show you. | 길 아래쪽에 좋은 집이 있어요. 알려 드릴게요. | cheerful dict
+B | Tonight? I'll buy, since you carried half my house. | 오늘 밤에요? 제가 살게요, 우리 집 절반을 옮겨 주셨으니. | cheerful key
+A | Then I'll carry the other half too. | 그럼 나머지 절반도 옮겨 드리죠. | amused
+key: need a hand | need some help | 도움이 필요하다
+key: way too many | a lot more than is good | 너무너무 많은
+key: since | because | …니까
+=== l2_chat_22 | 질투 | 😶 | 다른 사람과 찍은 사진 때문에 마음이 쓰인다 | 서운한 마음 말하기 | Zoey
+A | Who was that in your picture yesterday? | 어제 네 사진에 있던 사람 누구야? | neutral dict
+B | Which one? The one at the party? | 어떤 거? 파티에서 찍은 거? | neutral
+A | Yes. You two looked very close. | 응. 둘이 아주 가까워 보이더라. | stiff key
+B | Wait. Are you jealous? | 잠깐. 너 질투해? | amused key dict
+A | No. Maybe. A little. | 아니. 글쎄. 조금. | shy
+B | That's my brother. He's visiting this week. | 우리 오빠야. 이번 주에 놀러 왔어. | amused
+A | Oh. Now I feel really stupid. | 아. 이제 내가 진짜 바보 같네. | flustered dict
+B | Don't. I think it's kind of sweet. | 그러지 마. 좀 귀엽다고 생각해. | gentle heart
+A | Can we forget this talk ever happened? | 이 대화 없었던 걸로 하면 안 될까? | flustered key
+B | Never. I'm telling my brother right now. | 절대. 지금 오빠한테 말할 거야. | teasing
+key: look close | to seem like good friends or more | 가까워 보이다
+key: jealous | unhappy because someone you like is with another person | 질투하는
+key: forget this ever happened | to act like it was never said or done | 없었던 일로 하다
+=== l2_talk_23 | 같이 점심 먹을래요? | 🥗 | 새로 온 동료에게 점심을 권한다 | 새 동료와 친해지기 | Ivy
+A | Have you had lunch yet? | 점심 드셨어요? | polite dict
+B | Not yet. I don't really know where people eat. | 아직요. 다들 어디서 먹는지 잘 몰라서요. | neutral
+A | Come with us. We go to the same place every Friday. | 우리랑 가요. 금요일마다 같은 데 가거든요. | cheerful dict
+B | Are you sure? I don't want to get in the way. | 정말요? 방해되고 싶진 않은데. | polite key
+A | You won't. We need someone new to talk to. | 방해 아니에요. 우리도 새로운 얘기 상대가 필요해요. | amused
+B | Why? What's wrong with the old ones? | 왜요? 원래 있던 사람들이 어때서요? | amused
+A | We've told the same three stories for two years. | 이 년째 똑같은 얘기 세 개만 하고 있거든요. | amused key
+B | Then I'll bring some new ones. Give me one minute. | 그럼 제가 새 얘기를 가져갈게요. 일 분만요. | cheerful dict
+A | Take your time. Welcome to the team, by the way. | 천천히 하세요. 그나저나 우리 팀에 온 거 환영해요. | cheerful key
+key: get in the way | to make things harder for other people | 방해가 되다
+key: the same three stories | a joke: people who talk about the same things again and again | 맨날 하는 그 얘기
+key: Welcome to the team. | a warm thing to say to a new person at work | 우리 팀에 온 걸 환영해요
+=== l2_chat_24 | 장거리 연애 | 🌍 | 멀리 있는 연인과 시차 속에 문자 | 보고 싶다는 말 | Max
+B | Good morning from the other side of the world. | 지구 반대편에서 좋은 아침. | cheerful dict
+A | It's almost midnight here. Good night from me. | 여긴 거의 자정이야. 난 잘 자라고 할게. | amused
+B | I hate this. I only get you for ten minutes a day. | 이거 정말 싫다. 하루에 십 분만 널 볼 수 있잖아. | sad key
+A | Twenty days left. I'm counting. | 이십 일 남았어. 세고 있어. | gentle key dict
+B | Nineteen, for me. It's already tomorrow here. | 난 십구 일. 여긴 벌써 내일이거든. | teasing
+A | See? You're already one day closer. | 봐. 넌 벌써 하루 더 가까워졌잖아. | gentle heart
+B | When you say it like that, it doesn't sound so bad. | 그렇게 말하니까 그렇게 나쁘게 안 들리네. | gentle dict
+A | Go have a good day. I'll be here when you wake up. | 가서 좋은 하루 보내. 네가 일어나면 난 여기 있을게. | gentle
+B | You mean when you wake up. | 네가 일어나면, 이겠지. | amused
+A | I never know what day it is anymore. | 이제 오늘이 며칠인지도 모르겠어. | amused
+key: I only get you for ten minutes. | I can be with you for just ten minutes | 널 십 분밖에 못 봐
+key: I'm counting. | you count the days because you can't wait | 날짜를 세고 있어
+=== l2_talk_25 | 영화가 끝나고 | 🍿 | 첫 영화 데이트 뒤 헤어지기 아쉽다 | 더 같이 있자고 말하기 | Ellie
+B | So, what did you think of the movie? | 그래서 영화 어땠어? | neutral key dict
+A | Honestly? I wasn't really watching. | 솔직히? 제대로 안 봤어. | shy
+B | Why not? It was your idea. | 왜? 네가 보자고 했잖아. | surprised
+A | I kept looking at you to see if you liked it. | 네가 재밌어하는지 보려고 계속 널 봤어. | shy heart dict
+B | So that's why you laughed at the wrong times. | 그래서 이상한 데서 웃었구나. | teasing
+A | You saw that? | 그걸 봤어? | flustered
+B | I was looking at you too. | 나도 널 보고 있었거든. | shy heart
+A | Then nobody watched the movie. | 그럼 영화는 아무도 안 본 거네. | amused dict
+B | We should see it again some time. | 언제 다시 봐야겠다. | cheerful
+A | Or we could just get something to eat right now. | 아니면 그냥 지금 뭐 좀 먹으러 가도 되고. | cheerful key
+B | I like that better. I'm not ready to go home yet. | 그게 더 좋다. 아직 집에 가고 싶지 않아. | gentle
+key: What did you think of …? | you ask for someone's thought about something | … 어땠어?
+key: get something to eat | to go and have some food | 뭐 좀 먹다
+=== l2_chat_26 | 언어교류 친구 | 🌐 | 언어교류 앱에서 한 달째 얘기한 친구 | 온라인 친구와 가까워지기 | Aria
+B | Do you know we've talked every day for a month? | 우리 한 달 동안 매일 얘기한 거 알아? | cheerful dict
+A | Really? It feels longer than that. | 정말? 그보다 오래된 것 같은데. | neutral key
+B | In a good way or a bad way? | 좋은 뜻으로, 아니면 나쁜 뜻으로? | teasing key
+A | In a good way. I feel like I've known you for years. | 좋은 뜻으로. 널 몇 년은 안 것 같아. | gentle heart dict
+B | Same here. Is it strange that we've never met? | 나도. 한 번도 안 만났다는 게 이상하지? | neutral key
+A | A little. But I know how you take your coffee. | 조금. 근데 네가 커피를 어떻게 마시는지는 알아. | amused
+B | And I know you can't sleep without music. | 그리고 난 네가 음악 없인 못 자는 걸 알지. | amused
+A | Maybe we should fix the "never met" part. | 그 "한 번도 안 만난" 부분을 고쳐야 할지도. | shy dict
+B | I was hoping you would say that. | 네가 그 말 해 주길 바랐어. | cheerful
+key: It feels longer. | the time seems like more than it is | 더 오래된 것 같아
+key: in a good way | you mean it as a nice thing | 좋은 뜻으로
+key: Same here. | it is the same for me | 나도 그래
+=== l2_talk_27 | 생일 선물 | 🎁 | 사귄 뒤 첫 생일, 선물을 건넨다 | 선물 주고받을 때 하는 말 | Josh
+A | Close your eyes. And no looking. | 눈 감아. 보면 안 돼. | cheerful dict
+B | You didn't have to get me anything. | 아무것도 안 사 줘도 됐는데. | shy key
+A | I know. Okay, open them. | 알아. 됐어, 눈 떠. | cheerful
+B | Oh, wow. How did you know I wanted this? | 와. 내가 이거 갖고 싶어 한 거 어떻게 알았어? | surprised dict
+A | You stopped in front of that store three times. | 네가 그 가게 앞에서 세 번이나 멈췄잖아. | amused
+B | You noticed that? I didn't say a word. | 그걸 눈치챘어? 한마디도 안 했는데. | surprised key
+A | You didn't need to. Your face said everything. | 말할 필요 없었어. 네 얼굴에 다 쓰여 있었거든. | gentle heart dict
+B | This is the best birthday I've had in years. | 몇 년 만에 최고의 생일이야. | gentle
+A | Wait until you see the cake. I made it. | 케이크 볼 때까지 기다려. 내가 만들었어. | amused
+B | Now I'm worried. | 이제 걱정되네. | teasing
+key: You didn't have to. | a polite thing to say when you get a present | 안 그래도 됐는데
+key: notice | to see something small that other people miss | 눈치채다, 알아차리다
+=== l2_chat_28 | 바람맞은 날 | 🕗 | 약속에 못 간 걸 사과한다 | 크게 사과하고 만회하기 | Eva
+A | I'm so, so sorry about tonight. | 오늘 밤 일 정말 정말 미안해. | sad dict
+B | I waited for forty minutes, {name}. | 사십 분을 기다렸어, {name}. | annoyed
+A | I know. My boss kept me late, and I couldn't get to my phone. | 알아. 상사가 늦게까지 붙잡아서 폰을 볼 수가 없었어. | flustered key
+B | I understand work. But I felt really stupid sitting there alone. | 일은 이해해. 근데 혼자 앉아 있으니 진짜 바보 같았어. | sad dict
+A | You have every right to be mad. | 화낼 만해. | gentle key
+B | I'm not mad. I'm just sad. That's worse. | 화난 게 아니야. 그냥 슬퍼. 그게 더 나쁘지. | sad
+A | Let me make it up to you. Tomorrow, any place you want. | 내가 만회할게. 내일, 네가 원하는 어디든. | gentle key dict
+B | Any place? Even the really expensive one? | 어디든? 진짜 비싼 데도? | teasing
+A | Even that one. I'll be there an hour early. | 거기도. 한 시간 일찍 가 있을게. | gentle
+B | Thirty minutes is enough. Don't be late. | 삼십 분이면 충분해. 늦지 마. | amused
+key: kept me late | made me stay at work longer | 늦게까지 붙잡았다
+key: You have every right to be mad. | it is fair for you to be angry | 화낼 만해
+key: make it up to you | to do something nice because I did something bad | 만회하다
+=== l2_talk_29 | 같은 버스 | 🚌 | 매일 같은 버스를 타는 사람과 처음 말한다 | 자주 마주치는 사람에게 말 걸기 | Wendy
+B | I think we take the same bus every morning. | 우리 매일 아침 같은 버스 타는 것 같아요. | neutral dict
+A | We do. You always sit in the third seat. | 맞아요. 항상 세 번째 자리에 앉으시죠. | cheerful
+B | You noticed? That's a little scary. | 알고 있었어요? 좀 무서운데요. | amused
+A | Sorry. And you always read. What's the book today? | 죄송해요. 그리고 항상 책을 읽으시죠. 오늘은 무슨 책이에요? | cheerful dict
+B | A love story. It's really bad, but I can't put it down. | 사랑 이야기요. 정말 별로인데 손에서 놓을 수가 없어요. | amused key
+A | Those are the best kind. | 그런 게 제일 좋은 책이죠. | amused
+B | Do you read on the bus too? | 그쪽도 버스에서 책 읽어요? | neutral
+A | No. I just look out the window and think about breakfast. | 아니요. 그냥 창밖을 보면서 아침밥 생각을 해요. | amused dict
+B | That's honest. This is my stop. See you tomorrow? | 솔직하네요. 저 여기서 내려요. 내일 봐요? | cheerful key
+A | Third seat. I'll save the one next to it. | 세 번째 자리. 그 옆자리 맡아 둘게요. | cheerful heart
+key: can't put it down | the book is so interesting that you can't stop reading | 손에서 놓을 수 없다
+key: This is my stop. | you get off the bus or train here | 저 여기서 내려요
+=== l2_chat_30 | 일 주년 | 🥂 | 사귄 지 일 년 되는 날 아침 | 기념일에 마음 전하기 | Jay
+B | Do you know what day it is today? | 오늘이 무슨 날인지 알아? | cheerful dict
+A | Friday? | 금요일? | neutral
+B | {name}. | {name}. | stiff
+A | I'm joking. One year. Of course I remember. | 농담이야. 일 년. 당연히 기억하지. | amused key dict
+B | You scared me. I almost took back your present. | 놀랐잖아. 선물 도로 가져갈 뻔했어. | amused key
+A | You got me a present? Now I'm really in trouble. | 선물 샀어? 이제 나 진짜 큰일 났네. | flustered key
+B | You forgot to get one? | 선물 사는 거 잊었어? | surprised
+A | I didn't forget. Look outside your door. | 안 잊었어. 문밖을 봐. | cheerful heart dict
+B | You're here? Right now? | 여기 왔어? 지금? | surprised
+A | Happy one year. Open the door. It's cold. | 일 주년 축하해. 문 열어 줘. 추워. | cheerful
+key: I'm joking. | it was not true; I said it for fun | 농담이야
+key: take back | to take again something you gave | 도로 가져가다
+key: in trouble | in a bad situation, often because of something you did | 큰일 난

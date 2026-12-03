@@ -1,0 +1,116 @@
+=== l1_chat_01 | 처음 인사 | 👋 | 언어교류 앱에서 처음 말을 건다 | 처음 말 트기와 반갑다는 말 | Maya
+B | Hi! Are you new here? | 안녕! 여기 처음이야? | cheerful
+A | Yes, this is my first day. | 응, 오늘이 첫날이야. | neutral dict
+B | Nice to meet you. I'm Maya. | 만나서 반가워. 난 마야야. | cheerful key
+A | I'm {name}. Nice to meet you too. | 난 {name}. 나도 반가워. | cheerful
+B | So, what brings you here? | 그래서 여긴 어쩐 일이야? | neutral key
+A | I want to talk more. | 말을 더 많이 해 보고 싶어서. | neutral dict
+B | Good. Then talk to me every day. | 좋아. 그럼 매일 나한테 말 걸어. | teasing
+A | Every day? Okay, you asked for it. | 매일? 좋아, 네가 하라고 한 거야. | amused key
+key: Nice to meet you. | what you say when you meet someone for the first time | 만나서 반가워
+key: What brings you here? | a friendly way to ask why someone came | 여긴 어쩐 일이야?
+key: You asked for it. | you say this when someone gets what they wanted, good or bad | 네가 자초한 거야
+=== l1_chat_02 | 무슨 일 해? | 💼 | 서로 하는 일을 묻는다 | 하는 일 묻고 답하기 | Jake
+B | So what do you do? | 그래서 무슨 일 해? | neutral key dict
+A | I work at a small company. | 작은 회사에서 일해. | neutral
+B | Do you like it? | 일은 마음에 들어? | neutral
+A | It's okay. The people are nice. | 괜찮아. 사람들이 좋아. | neutral dict
+B | That's the most important thing. | 그게 제일 중요하지. | gentle
+A | How about you? | 너는? | neutral key
+B | I'm still in school. Don't ask. | 난 아직 학생이야. 묻지 마. | amused key
+A | Okay. I won't ask about school. | 알았어. 학교 얘긴 안 물을게. | teasing
+key: What do you do? | a question about someone's job, not about right now | 무슨 일 하세요?
+key: How about you? | you ask the same question back | 너는 어때?
+key: Don't ask. | you say this when the answer is not a happy one | 묻지 마
+=== l1_chat_03 | 거긴 몇 시야? | 🕙 | 시차가 있는 친구와 문자 | 시간 묻기와 늦은 시간에 하는 말 | Emma
+A | What time is it there? | 거긴 지금 몇 시야? | neutral dict
+B | It's two in the morning. | 새벽 두 시야. | neutral
+A | What? Why are you still up? | 뭐? 왜 아직 안 자? | surprised key
+B | I can't sleep. Too much on my mind. | 잠이 안 와. 생각이 너무 많아. | sad key
+A | Do you want to talk about it? | 얘기하고 싶어? | gentle dict
+B | Not really. Just stay with me. | 딱히. 그냥 같이 있어 줘. | gentle
+A | Okay. I'm here. | 알았어. 나 여기 있어. | gentle heart
+B | Thanks. That helps a lot. | 고마워. 정말 도움이 돼. | gentle
+key: still up | not sleeping yet, when it is late | 아직 안 자고 있는
+key: on my mind | things you keep thinking about | 마음에 걸리는, 계속 생각나는
+=== l1_chat_04 | 주말에 뭐 해? | 📅 | 친구가 주말 계획을 묻는다 | 계획 묻기와 같이 하자는 말 | Daniel
+B | Any plans for the weekend? | 주말에 계획 있어? | neutral key dict
+A | Nothing much. Maybe just stay home. | 별거 없어. 그냥 집에 있을 듯. | neutral key
+B | Again? You did that last week. | 또? 지난주에도 그랬잖아. | teasing
+A | I know. I like my house. | 알아. 난 우리 집이 좋아. | amused
+B | Come out with us this time. | 이번엔 우리랑 나가자. | cheerful
+A | Who is "us"? | "우리"가 누군데? | neutral
+B | Just me and two friends. | 나랑 친구 둘뿐이야. | neutral
+A | Okay. I'm in. | 좋아. 나도 낄게. | cheerful key dict
+key: Any plans? | a short way to ask what someone will do | 계획 있어?
+key: Nothing much. | you have no big plan or news | 별거 없어
+key: I'm in. | you say yes to a plan | 나도 할게
+=== l1_chat_05 | 오늘 어땠어? | 🌆 | 하루 끝에 친구에게 문자 | 하루를 묻고 짧게 답하기 | Lily
+B | How was your day? | 오늘 하루 어땠어? | gentle dict
+A | Long. Very long. | 길었어. 엄청 길었어. | neutral
+B | Oh no. What happened? | 저런. 무슨 일 있었어? | worried key
+A | Too much work, not enough time. | 일은 너무 많고 시간은 모자랐어. | neutral dict
+B | Did you eat something? | 뭐 좀 먹었어? | worried
+A | Not yet. I just got home. | 아직. 방금 집에 왔어. | neutral key
+B | Then eat first. Talk later. | 그럼 먼저 먹어. 얘긴 나중에 해. | gentle
+A | Yes, mom. | 네, 엄마. | teasing
+key: What happened? | you ask this when something seems wrong | 무슨 일 있었어?
+key: I just got home. | you came home a very short time ago | 방금 집에 왔어
+=== l1_chat_06 | 음식 사진 | 🍜 | 친구가 저녁 사진을 보냈다 | 음식 보고 하는 말 | Sam
+A | Look what I made today. | 오늘 내가 만든 것 좀 봐. | cheerful dict
+B | Wow, you made that? | 와, 그걸 네가 만들었어? | surprised
+A | Yes. It took two hours. | 응. 두 시간 걸렸어. | neutral key
+B | It looks so good. | 진짜 맛있어 보인다. | cheerful key dict
+A | Thanks. But it was not good. | 고마워. 근데 맛은 없었어. | amused
+B | What? Really? | 뭐? 진짜? | surprised
+A | It only looks good. | 보기에만 좋아. | neutral
+B | Then just send me the pictures. | 그럼 나한텐 사진만 보내 줘. | teasing
+key: It took two hours. | you needed two hours to do it | 두 시간 걸렸어
+key: It looks so good. | you say this about food or things you see and like | 맛있어 보인다, 좋아 보인다
+=== l1_chat_07 | 비 오는 날 | 🌧️ | 비가 와서 약속이 걱정된다 | 날씨 얘기와 약속 바꾸기 | Chloe
+B | Is it still raining there? | 거기 아직 비 와? | neutral dict
+A | Yes. It won't stop. | 응. 그칠 생각을 안 해. | neutral
+B | So, are we still on for today? | 그럼 오늘 약속 그대로 가는 거야? | neutral key
+A | I don't know. What do you think? | 모르겠어. 넌 어떻게 생각해? | neutral dict
+B | Let's do it another day. | 다른 날 하자. | neutral key
+A | Good idea. How about next week? | 좋은 생각이야. 다음 주 어때? | neutral
+B | Works for me. | 난 좋아. | cheerful key
+A | Okay. Stay home and stay warm. | 알았어. 집에서 따뜻하게 있어. | gentle
+key: Are we still on? | you ask if the plan has not changed | 약속 그대로야?
+key: another day | not today, some other day | 다른 날
+key: Works for me. | the plan is fine for you | 난 괜찮아
+=== l1_chat_08 | 내일 얘기할래? | 📱 | 지금은 바빠서 통화를 미룬다 | 나중에 얘기하자는 말 | Ryan
+B | Do you have a minute? | 잠깐 시간 돼? | neutral key dict
+A | Sorry, not right now. | 미안, 지금은 안 돼. | neutral
+B | Oh, are you at work? | 아, 일하는 중이야? | neutral
+A | Yes. Can we talk tomorrow? | 응. 내일 얘기해도 돼? | polite dict
+B | Sure. What time is good? | 그럼. 몇 시가 좋아? | neutral
+A | Any time after seven. | 일곱 시 이후면 언제든. | neutral key
+B | Okay. I'll call you then. | 알았어. 그때 전화할게. | neutral
+A | Thanks. Talk to you tomorrow. | 고마워. 내일 얘기하자. | cheerful key
+key: Do you have a minute? | you ask if someone has a little time to talk | 잠깐 시간 돼?
+key: any time after seven | seven or later, all times are okay | 일곱 시 이후 언제든
+key: Talk to you tomorrow. | a way to end the talk when you will speak again | 내일 얘기하자
+=== l1_chat_09 | 조금 늦어 | 🏃 | 약속에 늦어서 문자를 보낸다 | 늦는다고 알리기 | Zoe
+A | I'm so sorry. I'm running late. | 진짜 미안. 나 좀 늦어. | flustered key dict
+B | How late? | 얼마나? | neutral
+A | Ten minutes. Maybe fifteen. | 십 분. 아니면 십오 분. | flustered
+B | It's okay. Take your time. | 괜찮아. 천천히 와. | gentle key dict
+A | Are you there already? | 벌써 도착했어? | worried
+B | Yes. But I have a book. | 응. 근데 책 가져왔어. | neutral
+A | You always have a book. | 넌 항상 책이 있더라. | amused
+B | Because you are always late. | 네가 항상 늦으니까. | teasing
+key: I'm running late. | you will come later than the time you said | 나 좀 늦어
+key: Take your time. | you don't need to hurry | 천천히 해
+=== l1_chat_10 | 좋은 아침 | ☀️ | 아침 인사 문자 | 아침 인사와 하루 응원 | Noah
+B | Good morning! Are you up? | 좋은 아침! 일어났어? | cheerful dict
+A | Yes, but I don't want to be. | 응, 근데 일어나기 싫어. | neutral
+B | Big day today, right? | 오늘 중요한 날이지? | neutral key
+A | Yes. My first day at the new job. | 응. 새 직장 첫날이야. | worried
+B | You will do great. | 넌 잘할 거야. | gentle key dict
+A | I hope so. I feel a little sick. | 그랬으면 좋겠다. 속이 좀 안 좋아. | worried
+B | That's a good sign. It means you care. | 좋은 신호야. 그만큼 마음을 쓴다는 거니까. | gentle
+A | Thanks. I needed that. | 고마워. 그 말이 필요했어. | gentle key
+key: big day | a day when something important happens | 중요한 날
+key: You will do great. | you say this to give someone hope before something hard | 넌 잘할 거야
+key: I needed that. | someone's words or help came at the right time | 그게 필요했어

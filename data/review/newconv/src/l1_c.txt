@@ -1,0 +1,118 @@
+=== l1_chat_21 | 우리 가족 | 👨‍👩‍👧 | 가족 사진을 보여 준다 | 가족 소개하기 | Maya
+A | This is my family. | 여기가 우리 가족이야. | cheerful dict
+B | Wow, a big family! | 와, 대가족이네! | surprised
+A | Yes. Five of us. | 응. 다섯 명이야. | neutral
+B | Who is the little one? | 작은 애는 누구야? | neutral
+A | That's my little brother. | 내 남동생이야. | neutral dict
+B | He looks just like you. | 너랑 똑같이 생겼다. | amused key
+A | Everyone says that. He hates it. | 다들 그렇게 말해. 걔는 싫어하지만. | amused key
+B | Tell him it's a good thing. | 좋은 거라고 전해 줘. | teasing
+key: He looks just like you. | his face is the same as yours | 너랑 똑같이 생겼어
+key: Everyone says that. | many people told you the same thing | 다들 그렇게 말해
+=== l1_chat_22 | 우리 집 개 | 🐶 | 친구가 개 사진을 보냈다 | 귀엽다는 말과 이름 묻기 | Jake
+B | Look at this. My new dog. | 이것 좀 봐. 우리 집 새 식구야. | cheerful
+A | Oh my. So small! | 세상에. 진짜 작다! | surprised key
+B | She is only two months old. | 이제 겨우 두 달 됐어. | gentle dict
+A | What's her name? | 이름이 뭐야? | neutral dict
+B | I can't decide. Help me. | 못 정하겠어. 도와줘. | neutral key
+A | How about "Baby"? | "베이비" 어때? | neutral
+B | She won't be a baby next year. | 내년엔 아기가 아닐 텐데. | amused
+A | To you, she always will. | 너한텐 언제나 아기일걸. | gentle
+key: Oh my. | you say this when you are surprised | 어머, 세상에
+key: I can't decide. | you don't know which one to choose | 못 정하겠어
+=== l1_chat_23 | 커피 한잔 할래? | ☕ | 처음으로 만나자고 한다 | 만나자고 하기와 장소 정하기 | Emma
+A | Do you want to get coffee some time? | 언제 커피 한잔 할래? | shy key dict
+B | I thought you would never ask. | 네가 영영 안 물어볼 줄 알았어. | teasing key
+A | Is that a yes? | 그거 좋다는 뜻이야? | shy
+B | Yes. When? | 응. 언제? | cheerful
+A | How about this weekend? | 이번 주말 어때? | neutral dict
+B | Okay. Where do you want to meet? | 좋아. 어디서 만날까? | neutral
+A | There's a small place near my school. | 우리 학교 근처에 작은 가게가 있어. | neutral
+B | Send me the name. I'll be there. | 이름 보내 줘. 갈게. | cheerful heart key
+key: get coffee | to meet and have coffee together | 커피 한잔 하다
+key: I thought you would never ask. | you waited a long time for this question, and the answer is yes | 안 물어보는 줄 알았어
+key: I'll be there. | you will come for sure | 꼭 갈게
+=== l1_chat_24 | 어디야? | 📍 | 약속 장소에서 서로를 찾는다 | 위치 묻고 알려 주기 | Daniel
+B | Where are you? | 어디야? | neutral dict
+A | I'm here. Where are you? | 나 도착했어. 넌 어디야? | neutral
+B | I'm here too. I don't see you. | 나도 왔는데. 네가 안 보여. | neutral
+A | I'm in front of the big door. | 큰 문 앞에 있어. | neutral key dict
+B | Which door? There are two. | 어느 문? 두 개 있잖아. | neutral
+A | Oh. Wait. Turn around. | 아. 잠깐. 뒤돌아봐. | amused key
+B | Ha! You were right behind me. | 하! 바로 내 뒤에 있었네. | amused key
+A | For five minutes. | 오 분 동안이나. | teasing
+key: in front of | at the face side of something | … 앞에
+key: Turn around. | move your body to look the other way | 뒤돌아봐
+key: right behind me | very close at my back | 바로 내 뒤에
+=== l1_chat_25 | 잘 자 | 🌙 | 자기 전 마지막 문자 | 밤 인사 | Lily
+B | It's late. You should go to bed. | 늦었어. 이제 자야지. | gentle dict
+A | Five more minutes. | 오 분만 더. | neutral key
+B | You said that an hour ago. | 한 시간 전에도 그랬잖아. | teasing
+A | Did I? Time goes so fast with you. | 내가? 너랑 있으면 시간이 너무 빨리 가. | shy heart
+B | Good one. Now go to sleep. | 말은 잘해. 이제 자. | amused key
+A | Okay, okay. Good night. | 알았어, 알았어. 잘 자. | gentle dict
+B | Good night. Sweet dreams. | 잘 자. 좋은 꿈 꿔. | gentle key
+A | Talk to you tomorrow. | 내일 얘기하자. | gentle
+key: Five more minutes. | you ask for a little more time | 오 분만 더
+key: Good one. | you say this when someone says something funny or smart | 말 잘하네, 재밌네
+key: Sweet dreams. | a warm thing to say at night | 좋은 꿈 꿔
+=== l1_chat_26 | 내일 시험 | 📝 | 시험 전날 친구와 문자 | 걱정과 응원 | Sam
+A | I have a big test tomorrow. | 내일 중요한 시험이 있어. | worried dict
+B | Are you ready? | 준비됐어? | neutral
+A | Not at all. I'm so worried. | 전혀. 너무 걱정돼. | worried
+B | You always say that. | 넌 항상 그렇게 말하잖아. | amused
+A | This time it's true. | 이번엔 진짜야. | worried key
+B | And you always do well. | 그리고 넌 항상 잘 보잖아. | gentle dict
+A | I hope you are right. | 네 말이 맞았으면 좋겠다. | neutral key
+B | I am. Good luck. Now go study. | 맞아. 잘 봐. 이제 가서 공부해. | cheerful key
+key: This time it's true. | before it was not real, but now it is | 이번엔 진짜야
+key: I hope you are right. | you want to believe the other person | 네 말이 맞길 바라
+key: Good luck. | you say this before a test or something hard | 잘해, 행운을 빌어
+=== l1_chat_27 | 새 직장 | 🏢 | 새 직장 첫 주를 묻는다 | 새 일 어떠냐고 묻기 | Chloe
+B | So, how is the new job? | 그래서, 새 직장은 어때? | cheerful key dict
+A | So far, so good. | 지금까지는 괜찮아. | neutral key
+B | Are the people nice? | 사람들은 좋아? | neutral
+A | Yes. Everyone helps me a lot. | 응. 다들 많이 도와줘. | neutral dict
+B | And the work? | 일은? | neutral
+A | I don't understand anything yet. | 아직 아무것도 모르겠어. | amused
+B | That's okay. It's only week one. | 괜찮아. 이제 첫 주잖아. | gentle
+A | Ask me again next month. | 다음 달에 다시 물어봐 줘. | amused key
+key: How is the new job? | you ask about something new in someone's life | 새 직장은 어때?
+key: So far, so good. | until now, everything is okay | 지금까지는 좋아
+key: Ask me again next month. | it is too early to know the answer | 다음 달에 다시 물어봐
+=== l1_chat_28 | 번호 바꿨어 | 🔢 | 새 번호로 친구에게 문자를 보낸다 | 자기를 밝히기와 번호 알리기 | Ryan
+A | Hi. It's me, {name}. | 안녕. 나야, {name}. | neutral key dict
+B | Oh! Is this a new number? | 아! 이거 새 번호야? | surprised
+A | Yes. I lost my old phone. | 응. 전에 쓰던 폰을 잃어버렸어. | sad dict
+B | Again? That's two this year. | 또? 올해만 두 번째잖아. | surprised
+A | Three. But who's counting? | 세 번째야. 근데 누가 세고 있나? | amused key
+B | Okay. I'll save this one. | 알았어. 이 번호 저장할게. | neutral key
+A | Thanks. Please don't call the old one. | 고마워. 옛날 번호로는 전화하지 마. | neutral
+B | Why? Did someone find it? | 왜? 누가 주웠어? | neutral
+key: It's me. | you say who you are on the phone or in a message | 나야
+key: Who's counting? | a joke: the number is not important (but it is) | 누가 세고 있대?
+key: save the number | to keep a phone number in your phone | 번호를 저장하다
+=== l1_chat_29 | 점심 뭐 먹지 | 🥪 | 동료와 점심을 정한다 | 먹을 것 정하기 | Zoe
+B | What do you want for lunch? | 점심 뭐 먹고 싶어? | neutral dict
+A | I don't care. Anything is fine. | 상관없어. 아무거나 좋아. | neutral key
+B | Okay. How about that new place? | 그래. 새로 생긴 그 집 어때? | neutral
+A | No, not that one. | 아니, 거긴 말고. | neutral
+B | You said anything is fine. | 아무거나 좋다며. | teasing dict
+A | Anything but that place. | 거기만 빼고 아무거나. | amused key
+B | Then you choose. | 그럼 네가 골라. | neutral
+A | No, no. It's up to you. | 아냐, 아냐. 네 마음대로 해. | amused key
+key: Anything is fine. | all choices are okay for you | 아무거나 좋아
+key: anything but … | all things, only not this one | …만 빼고 다
+key: It's up to you. | the other person decides | 네가 정해
+=== l1_chat_30 | 게임 한 판? | 🎮 | 친구가 게임을 하자고 한다 | 하자고 하기와 한 번만 더 | Noah
+B | Do you have time for a game? | 게임 한 판 할 시간 있어? | cheerful dict
+A | Just one. I have to get up early. | 딱 한 판만. 일찍 일어나야 해. | neutral key
+B | Sure. Just one. | 그럼. 딱 한 판. | neutral
+A | I mean it this time. | 이번엔 진심이야. | neutral key
+B | I believe you. | 믿어. | amused
+A | Okay, that was fun. One more? | 좋아, 재밌었다. 한 판 더? | cheerful dict
+B | What about getting up early? | 일찍 일어난다며? | teasing
+A | That's a problem for tomorrow. | 그건 내일 걱정할 일이야. | amused key
+key: get up early | to leave your bed early in the morning | 일찍 일어나다
+key: I mean it. | you are not joking | 진심이야
+key: a problem for tomorrow | something you don't want to think about now | 내일 걱정할 일

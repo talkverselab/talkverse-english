@@ -1,0 +1,140 @@
+=== l2_talk_01 | 옆자리 비었어요? | ☕ | 카페에서 호감 가는 사람 옆에 앉는다 | 낯선 사람에게 자연스럽게 말 걸기 | Olivia
+B | Excuse me, is anyone sitting here? | 저기요, 여기 자리 있어요? | polite key dict
+A | No, go ahead. It's all yours. | 아니요, 앉으세요. 비어 있어요. | polite key
+B | Thanks. Every other seat is taken. | 고마워요. 다른 자리는 다 찼네요. | neutral
+A | Yeah, it gets really busy around this time. | 네, 이 시간쯤엔 정말 붐벼요. | neutral dict
+B | Do you come here a lot? | 여기 자주 오세요? | neutral
+A | Almost every day. The coffee is great, and it's close to my office. | 거의 매일요. 커피가 맛있고 사무실에서 가까워서요. | neutral
+B | Then you can tell me what's good. I can never decide. | 그럼 뭐가 맛있는지 알려 주세요. 전 늘 못 고르거든요. | cheerful
+A | Try the one with the long name. Trust me. | 이름 긴 걸로 드셔 보세요. 믿어 보세요. | amused key
+B | Okay. But if it's bad, you're buying the next one. | 좋아요. 근데 맛없으면 다음 건 그쪽이 사는 거예요. | teasing heart
+A | Deal. I'm {name}, by the way. | 좋아요. 그나저나 전 {name}예요. | cheerful key
+key: Is anyone sitting here? | a polite way to ask if a seat is free | 여기 자리 있어요?
+key: It's all yours. | you can have it or use it | 다 쓰세요, 당신 거예요
+key: Trust me. | believe me, I know this well | 날 믿어 봐
+key: by the way | you say this to add something new to the talk | 그나저나
+=== l2_chat_02 | 번호 받은 다음 날 | 📲 | 어제 번호를 받은 사람에게 첫 문자를 보낸다 | 첫 문자 보내기 | Ethan
+A | Hi, this is {name}. From the coffee place yesterday. | 안녕하세요, {name}예요. 어제 카페에서 본. | polite dict
+B | Oh, hi! I was hoping you would text. | 아, 안녕하세요! 문자 주길 바라고 있었어요. | cheerful key heart
+A | Really? I almost didn't. I was a little nervous. | 정말요? 안 보낼 뻔했어요. 좀 떨려서요. | shy key
+B | I'm glad you did. So, was the coffee good? | 보내 줘서 다행이에요. 그래서 커피는 맛있었어요? | cheerful dict
+A | The best. I owe you one. | 최고였어요. 제가 한 번 신세 졌네요. | cheerful key
+B | Then pay me back. Are you free on Saturday? | 그럼 갚으세요. 토요일에 시간 돼요? | teasing
+A | Saturday is good. Same place? | 토요일 좋아요. 같은 데서요? | neutral
+B | Same place. But this time I pick the drink. | 같은 데서. 근데 이번엔 음료는 제가 골라요. | teasing
+A | Should I be worried? | 걱정해야 하는 건가요? | amused
+B | A little. See you at two. | 조금은요. 두 시에 봐요. | amused
+key: I was hoping you would text. | you wanted this person to send a message | 문자 주길 바랐어요
+key: nervous | worried and not calm before something important | 떨리는, 긴장한
+key: I owe you one. | you did something nice for me, so I will do something for you | 신세 졌어, 한 번 빚졌어
+=== l2_talk_03 | 헬스장에서 | 🏋️ | 운동하다가 자주 보던 사람에게 말을 건다 | 자주 보는 사람에게 말 트기 | Mia
+A | Sorry, are you still using this? | 죄송한데, 이거 아직 쓰세요? | polite key dict
+B | No, I'm done. It's all yours. | 아니요, 다 썼어요. 쓰세요. | neutral
+A | Thanks. I think I see you here every morning. | 고마워요. 매일 아침 여기서 뵙는 것 같아요. | neutral
+B | Yeah, I come before work. You too, right? | 네, 출근 전에 와요. 그쪽도 그렇죠? | cheerful
+A | I try. Some days my bed wins. | 노력은 해요. 어떤 날은 침대가 이기지만요. | amused key
+B | Ha! I know what you mean. Monday is the worst. | 하! 무슨 말인지 알아요. 월요일이 제일 힘들죠. | amused key dict
+A | I'm {name}. Since we're here every day anyway. | 전 {name}예요. 어차피 매일 보니까요. | cheerful
+B | I'm Mia. Nice to finally meet you. | 전 미아예요. 드디어 인사하네요. | cheerful dict
+A | So, same time tomorrow? | 그럼 내일 같은 시간에요? | neutral
+B | If your bed doesn't win. | 침대한테 안 지면요. | teasing heart
+key: Are you still using this? | you ask if someone has finished with a thing | 이거 아직 쓰세요?
+key: Some days my bed wins. | a joke: some mornings you can't get up | 침대한테 지는 날도 있어요
+key: I know what you mean. | you understand because you feel the same | 무슨 말인지 알아요
+=== l2_chat_04 | 주말에 뭐 해요? | 🎟️ | 좋아하는 사람에게 데이트를 신청한다 | 데이트 신청하기 | Ava
+B | So, do you have any plans this weekend? | 그래서, 이번 주말에 계획 있어? | neutral dict
+A | Not really. Why do you ask? | 딱히. 왜 물어? | neutral
+B | There's a new movie I want to see. | 보고 싶은 새 영화가 있거든. | neutral
+A | Oh, nice. Who are you going with? | 아, 좋네. 누구랑 가는데? | neutral
+B | Well, that's why I'm asking you. | 음, 그래서 너한테 묻는 거야. | shy key heart
+A | Wait. Are you asking me out? | 잠깐. 지금 데이트 신청하는 거야? | surprised key dict
+B | Maybe. Is that okay? | 아마도. 괜찮아? | shy
+A | It's more than okay. I was going to ask you first. | 괜찮은 정도가 아니야. 내가 먼저 물어보려고 했는데. | cheerful
+B | Too slow. So, Saturday night? | 너무 느렸네. 그럼 토요일 밤? | teasing
+A | Saturday night. It's a date. | 토요일 밤. 약속한 거다. | cheerful key dict
+key: That's why I'm asking you. | this is the reason for my question | 그래서 너한테 묻는 거야
+key: ask someone out | to ask someone to go on a date | 데이트 신청하다
+key: It's a date. | the plan is set; also used for a real date | 약속한 거야
+=== l2_talk_05 | 부드러운 거절 | 🙅 | 관심 없는 사람의 신청을 정중히 거절한다 | 상처 주지 않고 거절하기 | Liam
+B | I was wondering if you'd like to have dinner some time. | 언제 저녁 같이 먹을 수 있을까 해서. | shy key dict
+A | Oh. That's really sweet of you. | 아. 정말 마음 써 줘서 고마워. | gentle key
+B | But? I can hear a "but" coming. | 근데? "근데"가 나올 것 같은데. | worried
+A | But I'm seeing someone right now. I'm sorry. | 근데 나 지금 만나는 사람이 있어. 미안해. | gentle key dict
+B | No, don't be sorry. I had to try. | 아니야, 미안해하지 마. 물어는 봐야 했으니까. | neutral
+A | I'm glad you asked, though. Really. | 그래도 물어봐 줘서 고마워. 진심이야. | gentle
+B | So we're still friends? No weird feelings? | 그럼 우리 여전히 친구지? 어색한 거 없이? | worried
+A | Of course. Nothing changes. | 당연하지. 달라지는 건 없어. | gentle dict
+B | Good. Because I still need your help on Monday. | 다행이다. 월요일에 네 도움이 여전히 필요하거든. | amused
+key: I was wondering if … | a soft, polite way to ask for something | 혹시 … 할 수 있을까 해서
+key: That's sweet of you. | you thank someone for being kind | 마음 써 줘서 고마워
+key: I'm seeing someone. | you have a boyfriend or girlfriend now | 만나는 사람이 있어
+=== l2_chat_06 | 첫 데이트 다음 | 💭 | 첫 데이트를 마치고 집에 와서 문자 | 데이트 뒤 마음 전하기 | Sophia
+B | Did you get home safe? | 집에 잘 들어갔어? | gentle dict
+A | Just now. I had a really good time tonight. | 방금. 오늘 밤 정말 즐거웠어. | cheerful
+B | Me too. I can't stop smiling. | 나도. 계속 웃음이 나. | shy heart key
+A | Even after I dropped my food on the table? | 내가 음식을 식탁에 떨어뜨렸는데도? | flustered
+B | That was the best part. You turned so red. | 그게 제일 좋았어. 얼굴이 빨개졌잖아. | teasing key dict
+A | Please forget that. | 그건 제발 잊어 줘. | flustered
+B | Never. So, when can I see you again? | 절대. 그래서, 언제 또 볼 수 있어? | cheerful dict
+A | Is tomorrow too soon? | 내일은 너무 빨라? | shy
+B | Tomorrow is perfect. | 내일 완벽해. | cheerful
+key: I can't stop smiling. | you are so happy that you keep smiling | 계속 웃음이 나
+key: the best part | the thing you liked most | 제일 좋았던 부분
+key: Is tomorrow too soon? | you ask if it is too early to meet again | 내일은 너무 이른가?
+=== l2_talk_07 | 친구의 연애 상담 | 🫖 | 친구가 문자 답이 없는 사람 때문에 고민한다 | 연애 고민 들어 주고 한마디 하기 | Hannah
+B | Can I ask you for some advice? | 조언 좀 구해도 돼? | worried key dict
+A | Sure. What's going on? | 그럼. 무슨 일인데? | neutral key
+B | I texted him two days ago, and he still hasn't answered. | 이틀 전에 문자를 보냈는데 아직 답이 없어. | sad
+A | Two days? Maybe he's just busy with work. | 이틀? 그냥 일이 바쁜 걸 수도 있잖아. | gentle
+B | Nobody is that busy. You can text in ten seconds. | 그렇게 바쁜 사람은 없어. 문자는 십 초면 보내. | annoyed dict
+A | That's true. So what do you want to do? | 그건 그래. 그래서 넌 어떻게 하고 싶은데? | neutral
+B | I want to text him again. Is that a bad idea? | 한 번 더 보내고 싶어. 안 좋은 생각일까? | worried
+A | Honestly? Wait one more day. If he likes you, he'll write back. | 솔직히? 하루만 더 기다려. 널 좋아하면 답할 거야. | gentle key dict
+B | And if he doesn't? | 안 하면? | sad
+A | Then he's not good enough for you. | 그럼 너한테 모자란 사람인 거지. | gentle
+B | I knew you would say that. That's why I asked. | 그렇게 말할 줄 알았어. 그래서 물어본 거야. | amused
+key: ask for advice | to ask someone what you should do | 조언을 구하다
+key: What's going on? | you ask what is happening | 무슨 일이야?
+key: Honestly? | you say this before you give your real thought | 솔직히 말하면?
+=== l2_chat_08 | 답이 늦은 이유 | 🔕 | 답이 없어서 서운했던 걸 푼다 | 오해 풀기 | Lucas
+A | Are you mad at me? | 나한테 화났어? | worried key dict
+B | No. Why would I be mad? | 아니. 내가 왜 화가 나? | stiff
+A | Because I didn't answer all day yesterday. | 어제 하루 종일 답을 안 해서. | worried
+B | Okay, maybe a little. I was worried about you. | 그래, 조금은. 걱정했단 말이야. | sad dict
+A | I'm sorry. My phone died, and I got home really late. | 미안해. 폰이 꺼졌는데 집에 진짜 늦게 들어갔어. | flustered key
+B | You could have told me this morning. | 오늘 아침에 말해 줄 수도 있었잖아. | annoyed key dict
+A | You're right. I should have. It won't happen again. | 네 말이 맞아. 그랬어야 했어. 다신 안 그럴게. | gentle
+B | Fine. But you owe me a long call tonight. | 좋아. 대신 오늘 밤 길게 통화해야 해. | teasing
+A | As long as you want. | 네가 원하는 만큼. | gentle heart
+key: mad at me | angry with me | 나한테 화난
+key: My phone died. | the phone has no power left | 폰이 꺼졌어
+key: You could have told me. | it was possible to tell me, but you didn't | 말해 줄 수도 있었잖아
+=== l2_talk_09 | 서점에서 | 📚 | 같은 책을 집으려다 말을 튼다 | 같은 관심사로 말 걸기 | Grace
+A | Oh, sorry. Were you going to take that one? | 아, 죄송해요. 그거 가져가려던 거였어요? | polite dict
+B | It's okay. There's only one left, though. | 괜찮아요. 근데 한 권밖에 안 남았네요. | neutral key
+A | You take it. You got here first. | 가져가세요. 먼저 오셨잖아요. | polite
+B | Are you sure? Have you read her other books? | 정말요? 이 사람 다른 책도 읽어 보셨어요? | cheerful
+A | All of them. I've been waiting for this one for a year. | 전부요. 이 책을 일 년이나 기다렸어요. | cheerful dict
+B | Then I can't take it. That wouldn't be fair. | 그럼 제가 가져가면 안 되죠. 그건 공평하지 않아요. | gentle key
+A | How about this? You read it first, then give it to me. | 이건 어때요? 먼저 읽고 저한테 주세요. | cheerful
+B | So I would need your number for that. | 그러려면 번호가 필요하겠네요. | teasing heart
+A | That was the idea, yes. | 네, 그럴 생각이었어요. | shy key dict
+B | Smooth. Okay, give me your phone. | 능숙하시네요. 좋아요, 폰 줘 봐요. | amused key
+key: only one left | just one is still here | 하나밖에 안 남은
+key: That wouldn't be fair. | it would not be right for both people | 그건 공평하지 않아
+key: That was the idea. | yes, that is what I planned | 그럴 생각이었어
+key: Smooth. | you say this when someone does something in a clever, easy way | 능숙하네
+=== l2_chat_10 | 친구로 지내자 | 🍂 | 몇 번 만난 사람에게 마음을 정리해서 말한다 | 관계를 정리하는 말 | Owen
+B | Hey. Can we talk about something? | 저기. 얘기 좀 할 수 있을까? | neutral dict
+A | Sure. That sounds serious. | 그럼. 뭔가 심각하게 들리네. | worried key
+B | It's not bad. I just want to be honest with you. | 나쁜 건 아니야. 그냥 솔직하고 싶어서. | gentle key
+A | Okay. I'm listening. | 알았어. 듣고 있어. | neutral
+B | I really like you. But I think we're better as friends. | 널 정말 좋아해. 근데 우린 친구가 더 맞는 것 같아. | gentle dict
+A | Honestly, I was thinking the same thing. | 솔직히 나도 같은 생각을 하고 있었어. | gentle
+B | Really? I was so afraid to say it. | 정말? 말하기 너무 무서웠는데. | surprised
+A | Me too. I'm glad you said it first. | 나도. 네가 먼저 말해 줘서 다행이야. | cheerful dict
+B | So, friends? Movie on Friday? | 그럼 친구? 금요일에 영화? | cheerful
+A | Friends. But you're buying this time. | 친구. 근데 이번엔 네가 사. | teasing
+key: That sounds serious. | you feel the talk will be about something big | 심각한 얘기 같네
+key: be honest with you | to tell you the truth | 너한테 솔직하다
+key: better as friends | happier as friends than as a couple | 친구로 지내는 게 더 나은
