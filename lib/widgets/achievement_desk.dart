@@ -99,7 +99,7 @@ class _WeekDots extends StatelessWidget {
   const _WeekDots({required this.a});
   @override
   Widget build(BuildContext context) {
-    const names = ['월', '화', '수', '목', '금', '토', '일'];
+    const names = ['월요일', '화요일', '수요일', '목요일', '금요일', '토요일', '일요일'];
     final week = a.week();
     return _card(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -113,7 +113,7 @@ class _WeekDots extends StatelessWidget {
                   margin: const EdgeInsets.symmetric(horizontal: 3),
                   alignment: Alignment.center,
                   decoration: BoxDecoration(color: n > 0 ? AppColors.beni.withValues(alpha: 0.14) : AppColors.washi, border: Border.all(color: n > 0 ? AppColors.beni : AppColors.line), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(_dayName(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 const SizedBox(height: 3),
                 Text(n > 0 ? trf('{0}편', [n]) : ' ', style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w800, color: AppColors.beni)),
@@ -267,4 +267,10 @@ class _EpisodeDoneOverlayState extends State<EpisodeDoneOverlay> with SingleTick
       },
     );
   }
+}
+
+/// 요일 약자 — 번역 묶음에 「월요일」 키가 있으면 그 값(그 언어의 약자), 없으면(한국어) 첫 글자.
+String _dayName(String key) {
+  final v = tr(key);
+  return v == key ? key.substring(0, 1) : v;
 }

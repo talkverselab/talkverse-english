@@ -481,7 +481,7 @@
 "첫머리에서도 성대를 울린다.": "Anche all'inizio della parola le corde vocali vibrano.",
 "첫소리는 한국어 「ㅍ」처럼 숨이 세다. 단어 끝은 터뜨리지 않고 닫기만 해도 된다.": "Il suono iniziale è aspirato, come il «ㅍ» coreano. In fondo alla parola non serve esplodere: basta chiudere.",
 "초보": "principiante",
-"최상급": "superlativo",
+"최상급": "Livello massimo",
 "최신 빌드": "Ultima build",
 "최신 상태입니다": "Hai già l'ultima versione",
 "추수감사절 저녁 초대": "Invito a cena per il Ringraziamento",
@@ -635,6 +635,13 @@
 "🔥 {0}일 연속": "🔥 {0} giorni di fila",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 {0} giorni di fila, ogni giorno. Ottimo!",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Sei tornato entro una settimana. Tornare è la cosa migliore che potessi fare!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bentornato! Essere tornato è già un ottimo risultato."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bentornato! Essere tornato è già un ottimo risultato.",
+"월요일": "L",
+"화요일": "M",
+"수요일": "M",
+"목요일": "G",
+"금요일": "V",
+"토요일": "S",
+"일요일": "D"
 }
 }

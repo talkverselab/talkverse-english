@@ -481,7 +481,7 @@
 "첫머리에서도 성대를 울린다.": "Ook aan het begin van een woord laat je de stembanden trillen.",
 "첫소리는 한국어 「ㅍ」처럼 숨이 세다. 단어 끝은 터뜨리지 않고 닫기만 해도 된다.": "De beginklank is krachtig geademd, zoals de «ㅍ» in het Koreaans. Aan het eind van een woord hoef je niet te ontploffen; sluiten is genoeg.",
 "초보": "beginner",
-"최상급": "overtreffende trap",
+"최상급": "Hoogste niveau",
 "최신 빌드": "Nieuwste build",
 "최신 상태입니다": "Je bent up-to-date",
 "추수감사절 저녁 초대": "Uitnodiging voor het Thanksgiving-diner",
@@ -635,6 +635,13 @@
 "🔥 {0}일 연속": "🔥 {0} dagen op rij",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 {0} dagen op rij, elke dag. Topprestatie!",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Je bent binnen een week terug. Terugkomen is het beste wat je kon doen!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Je bent er weer! Alleen al terugkomen is goed gedaan."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Je bent er weer! Alleen al terugkomen is goed gedaan.",
+"월요일": "ma",
+"화요일": "di",
+"수요일": "wo",
+"목요일": "do",
+"금요일": "vr",
+"토요일": "za",
+"일요일": "zo"
 }
 }

@@ -412,7 +412,7 @@
 "이중모음": "Diphthong",
 "이탈리아어": "Italienisch",
 "인도네시아어": "Indonesisch",
-"일": "Tag",
+"일": "Arbeit",
 "일본어": "Japanisch",
 "일시정지": "Pause",
 "읽기 시작": "Lesen beginnen",
@@ -481,7 +481,7 @@
 "첫머리에서도 성대를 울린다.": "Auch am Anfang schwingen die Stimmbänder.",
 "첫소리는 한국어 「ㅍ」처럼 숨이 세다. 단어 끝은 터뜨리지 않고 닫기만 해도 된다.": "Der Anlaut wird kräftig ausgeatmet wie das koreanische 「ㅍ」. Am Wortende reicht es, nur zu schließen, ohne zu explodieren.",
 "초보": "Anfänger",
-"최상급": "Superlativ",
+"최상급": "Höchststufe",
 "최신 빌드": "Neuester Build",
 "최신 상태입니다": "Auf dem neuesten Stand",
 "추수감사절 저녁 초대": "Einladung zum Thanksgiving-Abendessen",
@@ -635,6 +635,13 @@
 "🔥 {0}일 연속": "🔥 {0} Tage in Folge",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 {0} Tage in Folge täglich dabei. Großartig!",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Nach einer Woche zurück. Dass Sie wieder da sind, ist das Beste!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Wieder da! Allein das Zurückkommen zählt schon."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Wieder da! Allein das Zurückkommen zählt schon.",
+"월요일": "Mo",
+"화요일": "Di",
+"수요일": "Mi",
+"목요일": "Do",
+"금요일": "Fr",
+"토요일": "Sa",
+"일요일": "So"
 }
 }

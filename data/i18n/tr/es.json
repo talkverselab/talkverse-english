@@ -337,7 +337,7 @@
 "없음 — 회화에서 「○○」로 보여요": "Ninguna — en los diálogos aparece como «○○»",
 "에": "에",
 "에이": "에이",
-"여": "여",
+"여": "Femenino",
 "여기까지 하고 달성률 보기": "Hasta aquí y ver el progreso",
 "여성 — 탭하면 남성": "Femenino — toque para masculino",
 "여행": "Viajes",
@@ -412,7 +412,7 @@
 "이중모음": "Diptongo",
 "이탈리아어": "Italiano",
 "인도네시아어": "Indonesio",
-"일": "D",
+"일": "Trabajo",
 "일본어": "Japonés",
 "일시정지": "Pausa",
 "읽기 시작": "Empezar a leer",
@@ -481,7 +481,7 @@
 "첫머리에서도 성대를 울린다.": "También vibra al inicio.",
 "첫소리는 한국어 「ㅍ」처럼 숨이 세다. 단어 끝은 터뜨리지 않고 닫기만 해도 된다.": "El sonido inicial es aspirado, como el coreano «ㅍ». Al final de la palabra no hace falta soltar el aire: basta con cerrar.",
 "초보": "Principiante",
-"최상급": "Superlativo",
+"최상급": "Nivel máximo",
 "최신 빌드": "Última compilación",
 "최신 상태입니다": "Está actualizado",
 "추수감사절 저녁 초대": "Cena de invitación de Acción de Gracias",
@@ -635,6 +635,13 @@
 "🔥 {0}일 연속": "🔥 {0} días seguidos",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lleva {0} días practicando a diario. ¡Excelente!",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Volvió en una semana. ¡Lo mejor es volver!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 ¡Ha vuelto! Solo con volver ya lo ha hecho muy bien."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 ¡Ha vuelto! Solo con volver ya lo ha hecho muy bien.",
+"월요일": "L",
+"화요일": "M",
+"수요일": "X",
+"목요일": "J",
+"금요일": "V",
+"토요일": "S",
+"일요일": "D"
 }
 }

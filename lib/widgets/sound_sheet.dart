@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/english_phonetics.dart';
@@ -134,8 +135,10 @@ class _SoundSheetState extends State<_SoundSheet> {
               ],
             ],
             const SizedBox(height: 12),
-            _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), c),
-            const SizedBox(height: 12),
+            if (UiLang.code == 'ko') ...[
+              _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), c),
+              const SizedBox(height: 12),
+            ],
             _box(tr('✏️ 흔한 철자'), s.spell, c),
             if (s.pair.length == 2) ...[
               const SizedBox(height: 12),

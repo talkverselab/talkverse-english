@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/english_phonetics.dart';
@@ -55,7 +56,7 @@ class _SoundChartScreenState extends State<SoundChartScreen> {
                 ),
             ]),
             const SizedBox(height: 6),
-            Row(children: [
+            if (UiLang.code == 'ko') Row(children: [
               Text(tr('보조 표기'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w700)),
               const SizedBox(width: 8),
               SegmentedButton<bool>(
