@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
 import '../core/app_flavor.dart';
+import '../core/ui_lang.dart';
 import 'learner_prefs.dart';
 import 'script_sync.dart';
 import '../core/prefs.dart';
@@ -54,7 +55,10 @@ class DialogueTurn {
   final String speaker; // A(학습자)·B·C·D
   final String tl; // 목표어(영어) 문장
   final String reading; // 보조 줄(발음 표기 등, 없으면 빈 값)
-  final String rd; // 한글 독음(없으면 빈 값)
+  final String _rd; // 한글 독음(없으면 빈 값)
+
+  /// 한글 독음은 화면 언어가 한국어일 때만 보인다(다른 언어 사용자는 한글을 못 읽는다).
+  String get rd => UiLang.code == 'ko' ? _rd : '';
   final String ko;
   final String note;
   final List<String> tags;
@@ -70,7 +74,7 @@ class DialogueTurn {
     required this.speaker,
     required this.tl,
     required this.reading,
-    required this.rd,
+    required String rd,
     required this.ko,
     required this.note,
     required this.tags,
@@ -81,7 +85,7 @@ class DialogueTurn {
     this.art,
     this.lemmas = const [],
     this.gram,
-  });
+  }) : _rd = rd; // ignore: prefer_initializing_formals
   factory DialogueTurn.fromJson(Map<String, dynamic> j) => DialogueTurn(
         num: j['num'] as int? ?? 0,
         speaker: j['speaker'] as String? ?? 'A',
