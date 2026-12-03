@@ -59,8 +59,12 @@ class DialogueTurn {
 
   /// 한글 독음은 화면 언어가 한국어일 때만 보인다(다른 언어 사용자는 한글을 못 읽는다).
   String get rd => UiLang.code == 'ko' ? _rd : '';
-  final String ko;
-  final String note;
+  final String _ko; // 한국어 뜻(원문)
+  final String _note;
+
+  /// 뜻과 메모는 고른 화면 언어로(뜻풀이 묶음에 없으면 한국어 그대로, `tools/i18n/extract_content.py`).
+  String get ko => UiLang.tr(_ko);
+  String get note => UiLang.tr(_note);
   final List<String> tags;
   final List<String> newWords;
   final String? at; // 채팅 시각
@@ -75,8 +79,8 @@ class DialogueTurn {
     required this.tl,
     required this.reading,
     required String rd,
-    required this.ko,
-    required this.note,
+    required String ko,
+    required String note,
     required this.tags,
     required this.newWords,
     this.at,
@@ -85,7 +89,7 @@ class DialogueTurn {
     this.art,
     this.lemmas = const [],
     this.gram,
-  }) : _rd = rd; // ignore: prefer_initializing_formals
+  }) : _rd = rd, _ko = ko, _note = note; // ignore: prefer_initializing_formals
   factory DialogueTurn.fromJson(Map<String, dynamic> j) => DialogueTurn(
         num: j['num'] as int? ?? 0,
         speaker: j['speaker'] as String? ?? 'A',
@@ -119,9 +123,11 @@ class Dialogue {
   final String region; // R0..R4
   final String island; // survival friends love life travel culture work study
   final String kind; // survival short long chat
-  final String title;
+  final String _title;
   final String emoji;
-  final String scene;
+  final String _scene;
+  String get title => UiLang.tr(_title);
+  String get scene => UiLang.tr(_scene);
   final Map<String, String> speakers;
   final String register;
   final int twist;
@@ -137,9 +143,9 @@ class Dialogue {
     required this.region,
     required this.island,
     required this.kind,
-    required this.title,
+    required String title,
     required this.emoji,
-    required this.scene,
+    required String scene,
     required this.speakers,
     required this.register,
     required this.twist,
@@ -150,7 +156,7 @@ class Dialogue {
     this.grammar,
     this.check,
     this.free = false,
-  });
+  }) : _title = title, _scene = scene; // ignore: prefer_initializing_formals
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: j['id'] as String,
         free: j['free'] == true,
@@ -178,7 +184,7 @@ class Dialogue {
   /// 화자 표시 이름: `{name}`(학습자 자리) → 「나」, 그 밖의 중괄호는 뗀다.
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : UiLang.tr('나');
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
   /// 편 순서 키: survival → a → b → c, 번호 순.

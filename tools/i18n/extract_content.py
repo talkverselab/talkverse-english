@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""학습 자료 뜻풀이 뽑기 — 자주 쓰는 문장(L0)의 뜻과 절벽 단어(학습 범위 + 수)의 뜻을 번역 원본으로.
+"""학습 자료 뜻풀이 뽑기 — 자주 쓰는 문장(L0)의 뜻, 절벽 단어(학습 범위 + 수)의 뜻, 회화의 뜻을 번역 원본으로.
 
-  python3 tools/i18n/extract_content.py   → data/i18n/content_src/{sentences,words}.json  [{"ko": 한국어 뜻, "en": 영어 원문}]
+  python3 tools/i18n/extract_content.py   → data/i18n/content_src/{sentences,words,dialogues}.json  [{"ko": 한국어, "en": 영어 원문}]
 
-회화의 한국어 뜻은 아직 넣지 않는다(옛 회화는 새 회화로 바뀔 예정 — 새 회화가 앱에 들어온 뒤에).
+dialogues 는 영어앱 회화의 대사 뜻·메모·제목·장면(kind 칸). 화면에 안 나오는 where·goal 과 토익 회화는 넣지 않는다.
+화면 문구(ui_src.json)와 같은 문장은 뺀다 — 메뉴 번역표가 우선.
 번역 원고 data/i18n/content_tr/<코드>/<갈래>.json {한국어: 번역} → tools/i18n/pack_content.py 가 서버 묶음으로.
 """
 import csv
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,14 +18,16 @@ ROOT = Path(__file__).resolve().parents[2]
 def main():
     dst = ROOT / 'data/i18n/content_src'
     dst.mkdir(parents=True, exist_ok=True)
-    seen = set()
+    seen = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    first = set()  # 문장·낱말은 화면 문구와 겹쳐도 지금까지의 키를 지킨다
 
-    def put(name, rows):
+    def put(name, rows, skip=first):
         out = []
-        for ko, en in rows:
-            if ko and ko not in seen:
-                seen.add(ko)
-                out.append({'ko': ko, 'en': en})
+        for r in rows:
+            ko = r[0]
+            if ko and ko not in skip and re.search('[가-힣]', ko):
+                skip.add(ko)
+                out.append({'ko': ko, 'en': r[1], **({'kind': r[2]} if len(r) > 2 else {})})
         (dst / f'{name}.json').write_text(json.dumps(out, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         print(name, len(out), '문장', sum(len(r['ko']) for r in out), '글자')
 
@@ -31,6 +35,16 @@ def main():
     put('sentences', [(x.get('ko', ''), x['en']) for st in s['sets'] for x in st['sentences']])
     with open(ROOT / 'assets/data/words/en_words.csv', encoding='utf-8') as f:
         put('words', [(r['ko'], r['word']) for r in csv.DictReader(f) if r['level'] != 'X'])
+    rows = []
+    for q in sorted((ROOT / 'assets/data/dialogues').glob('R*/*/*.json')):
+        d = json.loads(q.read_text(encoding='utf-8'))
+        english = ' / '.join(t['en'] for t in d['turns'][:3])
+        rows.append((d.get('title', ''), english, 'title'))
+        rows.append((d.get('scene', ''), english, 'scene'))
+        for t in d['turns']:
+            rows.append((t.get('ko', ''), t['en'], 'line'))
+            rows.append((t.get('note', ''), t['en'], 'note'))
+    put('dialogues', rows, seen | first)
 
 
 if __name__ == '__main__':

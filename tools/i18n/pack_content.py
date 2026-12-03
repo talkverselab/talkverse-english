@@ -14,7 +14,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-HAN = re.compile('[가-힣ㄱ-ㅎ]')
+HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
+PH = re.compile(r'\{[A-Za-z0-9_]+\}')
 
 
 def main():
@@ -23,7 +24,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     for d in sorted(glob.glob(str(ROOT / 'data/i18n/content_tr/*/'))):
         code = Path(d).name
-        s, han = {}, 0
+        s, han, ph = {}, 0, 0
         for p in sorted(glob.glob(d + '/*.json')):
             for k, v in json.loads(Path(p).read_text(encoding='utf-8')).items():
                 if k not in src or not v or v == k:
@@ -31,10 +32,13 @@ def main():
                 if HAN.search(v):
                     han += 1
                     continue
+                if sorted(PH.findall(k)) != sorted(PH.findall(v)):
+                    ph += 1
+                    continue
                 s[k] = v
         f = out / f'{code}.json'
         f.write_text(json.dumps({'s': s}, ensure_ascii=False, separators=(',', ':'), sort_keys=True) + '\n', encoding='utf-8')
-        print(f'{code}: {len(s)}/{len(src)} · 한글 남아 뺌 {han}')
+        print(f'{code}: {len(s)}/{len(src)} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph}')
         if '--upload' in sys.argv:
             r = subprocess.run(['npx', '-y', 'wrangler@4', 'r2', 'object', 'put', f'talkverse-art/script/en/i18n_content/{code}.json', '--file', str(f),
                                 '--content-type', 'application/json; charset=utf-8', '--remote'], cwd=ROOT, capture_output=True, text=True)
