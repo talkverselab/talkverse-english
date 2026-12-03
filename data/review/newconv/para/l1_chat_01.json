@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_01",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "Hi! Are you new here?",
+   "p": [
+    "Hello! Are you new?",
+    "Hi! Is this your first time?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Yes, this is my first day.",
+   "p": [
+    "Yes, it is my first day.",
+    "Yes, I just started today."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Nice to meet you. I'm Maya.",
+   "p": [
+    "Nice to meet you. I am Maya.",
+    "Hi there. My name is Maya."
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "I'm {name}. Nice to meet you too.",
+   "p": [
+    "I am {name}. Nice to meet you too.",
+    "My name is {name}. Nice to meet you too."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "So, what brings you here?",
+   "p": [
+    "So, why are you here?",
+    "So, what are you doing here?"
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "I want to talk more.",
+   "p": [
+    "I want to speak more.",
+    "I want to chat more."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "Good. Then talk to me every day.",
+   "p": [
+    "Great. Talk to me every day.",
+    "Good. Let's talk every day."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Every day? Okay, you asked for it.",
+   "p": [
+    "Every day? Okay, I will.",
+    "Every day? Okay, if you want."
+   ]
+  }
+ ]
+}

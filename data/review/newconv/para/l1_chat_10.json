@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_10",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "Good morning! Are you up?",
+   "p": [
+    "Morning! Are you awake?",
+    "Good morning! Did you wake up?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Yes, but I don't want to be.",
+   "p": [
+    "Yes, but I want to sleep.",
+    "Yes, but I don't want to get up."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Big day today, right?",
+   "p": [
+    "Today is a big day, right?",
+    "It is a big day today, right?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "Yes. My first day at the new job.",
+   "p": [
+    "Yes. My first day of work.",
+    "Yes. It is my first day here."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "You will do great.",
+   "p": [
+    "You will be great.",
+    "You will do a good job."
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "I hope so. I feel a little sick.",
+   "p": [
+    "I hope so. I feel a bit sick.",
+    "I hope so. I feel a little bad."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "That's a good sign. It means you care.",
+   "p": [
+    "That is a good sign. You care.",
+    "That is good. It means you care."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Thanks. I needed that.",
+   "p": [
+    "Thanks. I needed to hear that.",
+    "Thank you. I needed that."
+   ]
+  }
+ ]
+}

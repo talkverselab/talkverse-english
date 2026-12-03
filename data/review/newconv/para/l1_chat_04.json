@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_04",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "Any plans for the weekend?",
+   "p": [
+    "What are you doing this weekend?",
+    "Do you have weekend plans?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Nothing much. Maybe just stay home.",
+   "p": [
+    "Not much. Maybe stay home.",
+    "Nothing. I might stay home."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Again? You did that last week.",
+   "p": [
+    "Again? You did that before.",
+    "Again? You stayed home last week."
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "I know. I like my house.",
+   "p": [
+    "I know. I love my home.",
+    "I know. I like being home."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "Come out with us this time.",
+   "p": [
+    "Come with us this time.",
+    "Join us this weekend."
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "Who is \"us\"?",
+   "p": [
+    "Who is coming?",
+    "Who are you with?"
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "Just me and two friends.",
+   "p": [
+    "Only me and two friends.",
+    "Just me and two other friends."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Okay. I'm in.",
+   "p": [
+    "Okay. I will come.",
+    "Fine. Count me in."
+   ]
+  }
+ ]
+}

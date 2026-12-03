@@ -1,0 +1,1383 @@
+{
+ "_meta": "새 회화(2026-12-03): 밑글 = Claude, 본문 en = GB10 gemma4:31b 바꿔 말하기 중 검토 통과본(src). 앱·서버·음성에는 아직 넣지 않음.",
+ "episodes": [
+  {
+   "id": "l1_chat_01",
+   "title": "처음 인사",
+   "emoji": "👋",
+   "scene": "언어교류 앱에서 처음 말을 건다",
+   "goal": "처음 말 트기와 반갑다는 말",
+   "B": "Maya",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "안녕! 여기 처음이야?",
+     "emo": "cheerful",
+     "base": "Hi! Are you new here?",
+     "en": "Hello! Are you new?",
+     "src": "gemma",
+     "alt": "Hi! Is this your first time?"
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "응, 오늘이 첫날이야.",
+     "emo": "neutral",
+     "base": "Yes, this is my first day.",
+     "dict": true,
+     "en": "Yes, I just started today.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Yes, it is my first day.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "만나서 반가워. 난 마야야.",
+     "emo": "cheerful",
+     "base": "Nice to meet you. I'm Maya.",
+     "key": true,
+     "en": "Hi there. Nice to meet you. I'm Maya.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Hi there. My name is Maya.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "난 {name}. 나도 반가워.",
+     "emo": "cheerful",
+     "base": "I'm {name}. Nice to meet you too.",
+     "en": "My name is {name}. Nice to meet you too.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "I am {name}. Nice to meet you too.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그래서 여긴 어쩐 일이야?",
+     "emo": "neutral",
+     "base": "So, what brings you here?",
+     "key": true,
+     "en": "So, tell me, what brings you here?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "So, why are you here?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "So, what are you doing here?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "말을 더 많이 해 보고 싶어서.",
+     "emo": "neutral",
+     "base": "I want to talk more.",
+     "dict": true,
+     "en": "I want to speak more.",
+     "src": "gemma",
+     "alt": "I want to chat more."
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "좋아. 그럼 매일 나한테 말 걸어.",
+     "emo": "teasing",
+     "base": "Good. Then talk to me every day.",
+     "en": "Good. Let's talk every day.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Great. Talk to me every day.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "매일? 좋아, 네가 하라고 한 거야.",
+     "emo": "amused",
+     "base": "Every day? Okay, you asked for it.",
+     "key": true,
+     "en": "Every day? Okay, if you want. You asked for it.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Every day? Okay, I will.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Every day? Okay, if you want.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Nice to meet you.",
+     "def": "what you say when you meet someone for the first time",
+     "ko": "만나서 반가워"
+    },
+    {
+     "expr": "What brings you here?",
+     "def": "a friendly way to ask why someone came",
+     "ko": "여긴 어쩐 일이야?"
+    },
+    {
+     "expr": "You asked for it.",
+     "def": "you say this when someone gets what they wanted, good or bad",
+     "ko": "네가 자초한 거야"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_02",
+   "title": "무슨 일 해?",
+   "emoji": "💼",
+   "scene": "서로 하는 일을 묻는다",
+   "goal": "하는 일 묻고 답하기",
+   "B": "Jake",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "그래서 무슨 일 해?",
+     "emo": "neutral",
+     "base": "So what do you do?",
+     "key": true,
+     "dict": true,
+     "en": "What do you do?",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "What is your job?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "작은 회사에서 일해.",
+     "emo": "neutral",
+     "base": "I work at a small company.",
+     "en": "I work for a small company.",
+     "src": "gemma",
+     "alt": "My company is small."
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "일은 마음에 들어?",
+     "emo": "neutral",
+     "base": "Do you like it?",
+     "en": "Do you enjoy it?",
+     "src": "gemma",
+     "alt": "Do you like your job?"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "괜찮아. 사람들이 좋아.",
+     "emo": "neutral",
+     "base": "It's okay. The people are nice.",
+     "dict": true,
+     "en": "It's fine. The people there are nice.",
+     "src": "gemma+edit"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그게 제일 중요하지.",
+     "emo": "gentle",
+     "base": "That's the most important thing.",
+     "en": "That's what matters most.",
+     "src": "gemma+edit"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "너는?",
+     "emo": "neutral",
+     "base": "How about you?",
+     "key": true,
+     "en": "And how about you?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "And you?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "What about you?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "난 아직 학생이야. 묻지 마.",
+     "emo": "amused",
+     "base": "I'm still in school. Don't ask.",
+     "key": true,
+     "en": "I'm still a student. Don't ask.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "I am still a student. Stop.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "I am still in school. No questions.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "알았어. 학교 얘긴 안 물을게.",
+     "emo": "teasing",
+     "base": "Okay. I won't ask about school.",
+     "en": "Okay. No more school talk.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Fine. I will not ask.",
+       "why": "검토에서 버림"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "What do you do?",
+     "def": "a question about someone's job, not about right now",
+     "ko": "무슨 일 하세요?"
+    },
+    {
+     "expr": "How about you?",
+     "def": "you ask the same question back",
+     "ko": "너는 어때?"
+    },
+    {
+     "expr": "Don't ask.",
+     "def": "you say this when the answer is not a happy one",
+     "ko": "묻지 마"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_03",
+   "title": "거긴 몇 시야?",
+   "emoji": "🕙",
+   "scene": "시차가 있는 친구와 문자",
+   "goal": "시간 묻기와 늦은 시간에 하는 말",
+   "B": "Emma",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "거긴 지금 몇 시야?",
+     "emo": "neutral",
+     "base": "What time is it there?",
+     "dict": true,
+     "en": "What time is it over there?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "What time is it there?",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "새벽 두 시야.",
+     "emo": "neutral",
+     "base": "It's two in the morning.",
+     "en": "It's two in the morning here.",
+     "src": "gemma+edit"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "뭐? 왜 아직 안 자?",
+     "emo": "surprised",
+     "base": "What? Why are you still up?",
+     "key": true,
+     "en": "What? You're not sleeping? Why are you still up?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "What? Why are you awake?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "What? Why are you not sleeping?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "잠이 안 와. 생각이 너무 많아.",
+     "emo": "sad",
+     "base": "I can't sleep. Too much on my mind.",
+     "key": true,
+     "en": "I can't sleep. I have too much on my mind.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "I can't sleep. I'm thinking too much.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "I can't sleep. I have much to think about.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "얘기하고 싶어?",
+     "emo": "gentle",
+     "base": "Do you want to talk about it?",
+     "dict": true,
+     "en": "Do you want to talk?",
+     "src": "gemma",
+     "alt": "Do you want to tell me?"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "딱히. 그냥 같이 있어 줘.",
+     "emo": "gentle",
+     "base": "Not really. Just stay with me.",
+     "en": "No, just stay here with me.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Not really. Just stay with me.",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "알았어. 나 여기 있어.",
+     "emo": "gentle",
+     "base": "Okay. I'm here.",
+     "heart": true,
+     "en": "Okay. I'm right here.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Okay. I am here.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "고마워. 정말 도움이 돼.",
+     "emo": "gentle",
+     "base": "Thanks. That helps a lot.",
+     "en": "Thanks. That really helps.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Thanks. That helps a lot.",
+       "why": "밑글과 같음"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "still up",
+     "def": "not sleeping yet, when it is late",
+     "ko": "아직 안 자고 있는"
+    },
+    {
+     "expr": "on my mind",
+     "def": "things you keep thinking about",
+     "ko": "마음에 걸리는, 계속 생각나는"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_04",
+   "title": "주말에 뭐 해?",
+   "emoji": "📅",
+   "scene": "친구가 주말 계획을 묻는다",
+   "goal": "계획 묻기와 같이 하자는 말",
+   "B": "Daniel",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "주말에 계획 있어?",
+     "emo": "neutral",
+     "base": "Any plans for the weekend?",
+     "key": true,
+     "dict": true,
+     "en": "Do you have any plans for the weekend?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "What are you doing this weekend?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Do you have weekend plans?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "별거 없어. 그냥 집에 있을 듯.",
+     "emo": "neutral",
+     "base": "Nothing much. Maybe just stay home.",
+     "key": true,
+     "en": "Nothing much. I might stay home.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Not much. Maybe stay home.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Nothing. I might stay home.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "또? 지난주에도 그랬잖아.",
+     "emo": "teasing",
+     "base": "Again? You did that last week.",
+     "en": "Again? You did that before.",
+     "src": "gemma",
+     "alt": "Again? You stayed home last week."
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "알아. 난 우리 집이 좋아.",
+     "emo": "amused",
+     "base": "I know. I like my house.",
+     "en": "I know. I love my home.",
+     "src": "gemma",
+     "alt": "I know. I like being home."
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "이번엔 우리랑 나가자.",
+     "emo": "cheerful",
+     "base": "Come out with us this time.",
+     "en": "Come with us this time.",
+     "src": "gemma",
+     "alt": "Join us this weekend."
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "\"우리\"가 누군데?",
+     "emo": "neutral",
+     "base": "Who is \"us\"?",
+     "en": "Who is coming?",
+     "src": "gemma",
+     "alt": "Who are you with?"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "나랑 친구 둘뿐이야.",
+     "emo": "neutral",
+     "base": "Just me and two friends.",
+     "en": "Only me and two friends.",
+     "src": "gemma",
+     "alt": "Just me and two other friends."
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "좋아. 나도 낄게.",
+     "emo": "cheerful",
+     "base": "Okay. I'm in.",
+     "key": true,
+     "dict": true,
+     "en": "Fine. I'm in.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Okay. I will come.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Fine. Count me in.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Any plans?",
+     "def": "a short way to ask what someone will do",
+     "ko": "계획 있어?"
+    },
+    {
+     "expr": "Nothing much.",
+     "def": "you have no big plan or news",
+     "ko": "별거 없어"
+    },
+    {
+     "expr": "I'm in.",
+     "def": "you say yes to a plan",
+     "ko": "나도 할게"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_05",
+   "title": "오늘 어땠어?",
+   "emoji": "🌆",
+   "scene": "하루 끝에 친구에게 문자",
+   "goal": "하루를 묻고 짧게 답하기",
+   "B": "Lily",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "오늘 하루 어땠어?",
+     "emo": "gentle",
+     "base": "How was your day?",
+     "dict": true,
+     "en": "How did your day go?",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "How was your day?",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "길었어. 엄청 길었어.",
+     "emo": "neutral",
+     "base": "Long. Very long.",
+     "en": "Long. So long.",
+     "src": "gemma",
+     "alt": "It was long. Very long."
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "저런. 무슨 일 있었어?",
+     "emo": "worried",
+     "base": "Oh no. What happened?",
+     "key": true,
+     "en": "Oh no. What happened today?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Oh no. Why?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Oh no. What went wrong?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "일은 너무 많고 시간은 모자랐어.",
+     "emo": "neutral",
+     "base": "Too much work, not enough time.",
+     "dict": true,
+     "en": "Too much work, no time.",
+     "src": "gemma",
+     "alt": "Lots of work, little time."
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "뭐 좀 먹었어?",
+     "emo": "worried",
+     "base": "Did you eat something?",
+     "en": "Did you eat yet?",
+     "src": "gemma",
+     "alt": "Have you eaten yet?"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "아직. 방금 집에 왔어.",
+     "emo": "neutral",
+     "base": "Not yet. I just got home.",
+     "key": true,
+     "en": "No, not yet. I just got home.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "No. I just came home.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Not yet. I am home now.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그럼 먼저 먹어. 얘긴 나중에 해.",
+     "emo": "gentle",
+     "base": "Then eat first. Talk later.",
+     "en": "Eat first. Talk after.",
+     "src": "gemma",
+     "alt": "Go eat now. Talk later."
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "네, 엄마.",
+     "emo": "teasing",
+     "base": "Yes, mom.",
+     "en": "Okay, mom.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Yes, mom.",
+       "why": "밑글과 같음"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "What happened?",
+     "def": "you ask this when something seems wrong",
+     "ko": "무슨 일 있었어?"
+    },
+    {
+     "expr": "I just got home.",
+     "def": "you came home a very short time ago",
+     "ko": "방금 집에 왔어"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_06",
+   "title": "음식 사진",
+   "emoji": "🍜",
+   "scene": "친구가 저녁 사진을 보냈다",
+   "goal": "음식 보고 하는 말",
+   "B": "Sam",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "오늘 내가 만든 것 좀 봐.",
+     "emo": "cheerful",
+     "base": "Look what I made today.",
+     "dict": true,
+     "en": "Look at what I made.",
+     "src": "gemma",
+     "alt": "See what I made today."
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "와, 그걸 네가 만들었어?",
+     "emo": "surprised",
+     "base": "Wow, you made that?",
+     "en": "Wow, did you make that?",
+     "src": "gemma",
+     "alt": "Wow, you made this?"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "응. 두 시간 걸렸어.",
+     "emo": "neutral",
+     "base": "Yes. It took two hours.",
+     "key": true,
+     "en": "Yes. It took two hours to make.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Yes. It took two hours.",
+       "why": "밑글과 같음"
+      },
+      {
+       "p": "Yes. I spent two hours.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "진짜 맛있어 보인다.",
+     "emo": "cheerful",
+     "base": "It looks so good.",
+     "key": true,
+     "dict": true,
+     "en": "Wow. It looks so good.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "It looks very good.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "It looks great.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "고마워. 근데 맛은 없었어.",
+     "emo": "amused",
+     "base": "Thanks. But it was not good.",
+     "en": "Thanks. But it tasted bad.",
+     "src": "gemma",
+     "alt": "Thanks. But it was not great."
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "뭐? 진짜?",
+     "emo": "surprised",
+     "base": "What? Really?",
+     "en": "What? Are you sure?",
+     "src": "gemma",
+     "alt": "What? Is that true?"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "보기에만 좋아.",
+     "emo": "neutral",
+     "base": "It only looks good.",
+     "en": "It only looks nice.",
+     "src": "gemma",
+     "alt": "It just looks good."
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "그럼 나한텐 사진만 보내 줘.",
+     "emo": "teasing",
+     "base": "Then just send me the pictures.",
+     "en": "Then just send the photos.",
+     "src": "gemma",
+     "alt": "Then just send me photos."
+    }
+   ],
+   "keys": [
+    {
+     "expr": "It took two hours.",
+     "def": "you needed two hours to do it",
+     "ko": "두 시간 걸렸어"
+    },
+    {
+     "expr": "It looks so good.",
+     "def": "you say this about food or things you see and like",
+     "ko": "맛있어 보인다, 좋아 보인다"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_07",
+   "title": "비 오는 날",
+   "emoji": "🌧️",
+   "scene": "비가 와서 약속이 걱정된다",
+   "goal": "날씨 얘기와 약속 바꾸기",
+   "B": "Chloe",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "거기 아직 비 와?",
+     "emo": "neutral",
+     "base": "Is it still raining there?",
+     "dict": true,
+     "en": "Is it raining there still?",
+     "src": "gemma",
+     "alt": "Is it still raining where you are?"
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "응. 그칠 생각을 안 해.",
+     "emo": "neutral",
+     "base": "Yes. It won't stop.",
+     "en": "Yes. It's not stopping.",
+     "src": "gemma+edit"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "그럼 오늘 약속 그대로 가는 거야?",
+     "emo": "neutral",
+     "base": "So, are we still on for today?",
+     "key": true,
+     "en": "Are we still on for today, then?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Are we still meeting today?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Are we still going today?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "모르겠어. 넌 어떻게 생각해?",
+     "emo": "neutral",
+     "base": "I don't know. What do you think?",
+     "dict": true,
+     "en": "I'm not sure. What do you think?",
+     "src": "gemma",
+     "alt": "I don't know. What's your idea?"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "다른 날 하자.",
+     "emo": "neutral",
+     "base": "Let's do it another day.",
+     "key": true,
+     "en": "Let's pick another day.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Let's do it some other day.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "좋은 생각이야. 다음 주 어때?",
+     "emo": "neutral",
+     "base": "Good idea. How about next week?",
+     "en": "That's a good idea. Next week?",
+     "src": "gemma",
+     "alt": "Good plan. How about next week?"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "난 좋아.",
+     "emo": "cheerful",
+     "base": "Works for me.",
+     "key": true,
+     "en": "That works for me.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "That is fine with me.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "알았어. 집에서 따뜻하게 있어.",
+     "emo": "gentle",
+     "base": "Okay. Stay home and stay warm.",
+     "en": "Okay. Stay inside and stay warm.",
+     "src": "gemma",
+     "alt": "Okay. Stay home and keep warm."
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Are we still on?",
+     "def": "you ask if the plan has not changed",
+     "ko": "약속 그대로야?"
+    },
+    {
+     "expr": "another day",
+     "def": "not today, some other day",
+     "ko": "다른 날"
+    },
+    {
+     "expr": "Works for me.",
+     "def": "the plan is fine for you",
+     "ko": "난 괜찮아"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_08",
+   "title": "내일 얘기할래?",
+   "emoji": "📱",
+   "scene": "지금은 바빠서 통화를 미룬다",
+   "goal": "나중에 얘기하자는 말",
+   "B": "Ryan",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "잠깐 시간 돼?",
+     "emo": "neutral",
+     "base": "Do you have a minute?",
+     "key": true,
+     "dict": true,
+     "en": "Hey, do you have a minute to talk?",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Do you have time?",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Can you talk now?",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "미안, 지금은 안 돼.",
+     "emo": "neutral",
+     "base": "Sorry, not right now.",
+     "en": "Sorry, I can't now.",
+     "src": "gemma",
+     "alt": "Sorry, not at this time."
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "아, 일하는 중이야?",
+     "emo": "neutral",
+     "base": "Oh, are you at work?",
+     "en": "Oh, are you working?",
+     "src": "gemma",
+     "alt": "Oh, are you at your job?"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "응. 내일 얘기해도 돼?",
+     "emo": "polite",
+     "base": "Yes. Can we talk tomorrow?",
+     "dict": true,
+     "en": "Yes. How about tomorrow?",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Yes. Can we talk tomorrow?",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그럼. 몇 시가 좋아?",
+     "emo": "neutral",
+     "base": "Sure. What time is good?",
+     "en": "Sure. When is a good time?",
+     "src": "gemma",
+     "alt": "Sure. What time works?"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "일곱 시 이후면 언제든.",
+     "emo": "neutral",
+     "base": "Any time after seven.",
+     "key": true,
+     "en": "Any time after seven is fine.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Any time after seven.",
+       "why": "밑글과 같음"
+      },
+      {
+       "p": "After seven is fine.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "알았어. 그때 전화할게.",
+     "emo": "neutral",
+     "base": "Okay. I'll call you then.",
+     "en": "Okay. I'll call you later.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Okay. I will call you then.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "고마워. 내일 얘기하자.",
+     "emo": "cheerful",
+     "base": "Thanks. Talk to you tomorrow.",
+     "key": true,
+     "en": "Thanks. I'll talk to you tomorrow, then.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "Thanks. See you tomorrow.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Thanks. I'll talk to you then.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Do you have a minute?",
+     "def": "you ask if someone has a little time to talk",
+     "ko": "잠깐 시간 돼?"
+    },
+    {
+     "expr": "any time after seven",
+     "def": "seven or later, all times are okay",
+     "ko": "일곱 시 이후 언제든"
+    },
+    {
+     "expr": "Talk to you tomorrow.",
+     "def": "a way to end the talk when you will speak again",
+     "ko": "내일 얘기하자"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_09",
+   "title": "조금 늦어",
+   "emoji": "🏃",
+   "scene": "약속에 늦어서 문자를 보낸다",
+   "goal": "늦는다고 알리기",
+   "B": "Zoe",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "진짜 미안. 나 좀 늦어.",
+     "emo": "flustered",
+     "base": "I'm so sorry. I'm running late.",
+     "key": true,
+     "dict": true,
+     "en": "Sorry. I'm running late.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "I am sorry. I am late.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "Sorry. I am running late.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "얼마나?",
+     "emo": "neutral",
+     "base": "How late?",
+     "en": "How many minutes?",
+     "src": "gemma",
+     "alt": "How late are you?"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "십 분. 아니면 십오 분.",
+     "emo": "flustered",
+     "base": "Ten minutes. Maybe fifteen.",
+     "en": "Ten or fifteen minutes.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Ten minutes. Maybe fifteen.",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "괜찮아. 천천히 와.",
+     "emo": "gentle",
+     "base": "It's okay. Take your time.",
+     "key": true,
+     "dict": true,
+     "en": "It's fine. Take your time.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "That is okay. No rush.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "벌써 도착했어?",
+     "emo": "worried",
+     "base": "Are you there already?",
+     "en": "Are you there now?",
+     "src": "gemma",
+     "alt": "Did you get there?"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "응. 근데 책 가져왔어.",
+     "emo": "neutral",
+     "base": "Yes. But I have a book.",
+     "en": "Yes. But I have my book.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Yes. I have a book.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "넌 항상 책이 있더라.",
+     "emo": "amused",
+     "base": "You always have a book.",
+     "en": "You always bring a book.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "You always have a book.",
+       "why": "밑글과 같음"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "네가 항상 늦으니까.",
+     "emo": "teasing",
+     "base": "Because you are always late.",
+     "en": "Because you are always late.",
+     "src": "base",
+     "dropped": [
+      {
+       "p": "Because you are always late.",
+       "why": "밑글과 같음"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I'm running late.",
+     "def": "you will come later than the time you said",
+     "ko": "나 좀 늦어"
+    },
+    {
+     "expr": "Take your time.",
+     "def": "you don't need to hurry",
+     "ko": "천천히 해"
+    }
+   ]
+  },
+  {
+   "id": "l1_chat_10",
+   "title": "좋은 아침",
+   "emoji": "☀️",
+   "scene": "아침 인사 문자",
+   "goal": "아침 인사와 하루 응원",
+   "B": "Noah",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "좋은 아침! 일어났어?",
+     "emo": "cheerful",
+     "base": "Good morning! Are you up?",
+     "dict": true,
+     "en": "Morning! Are you awake?",
+     "src": "gemma",
+     "alt": "Good morning! Did you wake up?"
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "응, 근데 일어나기 싫어.",
+     "emo": "neutral",
+     "base": "Yes, but I don't want to be.",
+     "en": "Yes, but I don't want to get up.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Yes, but I want to sleep.",
+       "why": "검토에서 버림"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "오늘 중요한 날이지?",
+     "emo": "neutral",
+     "base": "Big day today, right?",
+     "key": true,
+     "en": "Today is a big day, right?",
+     "src": "gemma",
+     "alt": "It is a big day today, right?"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "응. 새 직장 첫날이야.",
+     "emo": "worried",
+     "base": "Yes. My first day at the new job.",
+     "en": "Yes. My first day of work.",
+     "src": "gemma",
+     "alt": "Yes. It is my first day here."
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "넌 잘할 거야.",
+     "emo": "gentle",
+     "base": "You will do great.",
+     "key": true,
+     "dict": true,
+     "en": "You will do great. I know it.",
+     "src": "gemma+edit",
+     "dropped": [
+      {
+       "p": "You will be great.",
+       "why": "핵심 표현 빠짐"
+      },
+      {
+       "p": "You will do a good job.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그랬으면 좋겠다. 속이 좀 안 좋아.",
+     "emo": "worried",
+     "base": "I hope so. I feel a little sick.",
+     "en": "I hope so. I feel a bit sick.",
+     "src": "gemma",
+     "alt": "I hope so. I feel a little bad."
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "좋은 신호야. 그만큼 마음을 쓴다는 거니까.",
+     "emo": "gentle",
+     "base": "That's a good sign. It means you care.",
+     "en": "That's good. It means you care.",
+     "src": "gemma+edit"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "고마워. 그 말이 필요했어.",
+     "emo": "gentle",
+     "base": "Thanks. I needed that.",
+     "key": true,
+     "en": "Thank you. I needed that.",
+     "src": "gemma",
+     "dropped": [
+      {
+       "p": "Thanks. I needed to hear that.",
+       "why": "핵심 표현 빠짐"
+      }
+     ]
+    }
+   ],
+   "keys": [
+    {
+     "expr": "big day",
+     "def": "a day when something important happens",
+     "ko": "중요한 날"
+    },
+    {
+     "expr": "You will do great.",
+     "def": "you say this to give someone hope before something hard",
+     "ko": "넌 잘할 거야"
+    },
+    {
+     "expr": "I needed that.",
+     "def": "someone's words or help came at the right time",
+     "ko": "그게 필요했어"
+    }
+   ]
+  }
+ ]
+}

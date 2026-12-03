@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_05",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "How was your day?",
+   "p": [
+    "How was your day?",
+    "How did your day go?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Long. Very long.",
+   "p": [
+    "Long. So long.",
+    "It was long. Very long."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Oh no. What happened?",
+   "p": [
+    "Oh no. Why?",
+    "Oh no. What went wrong?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "Too much work, not enough time.",
+   "p": [
+    "Too much work, no time.",
+    "Lots of work, little time."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "Did you eat something?",
+   "p": [
+    "Did you eat yet?",
+    "Have you eaten yet?"
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "Not yet. I just got home.",
+   "p": [
+    "No. I just came home.",
+    "Not yet. I am home now."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "Then eat first. Talk later.",
+   "p": [
+    "Eat first. Talk after.",
+    "Go eat now. Talk later."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Yes, mom.",
+   "p": [
+    "Okay, mom.",
+    "Yes, mom."
+   ]
+  }
+ ]
+}

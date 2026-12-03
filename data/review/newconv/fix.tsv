@@ -1,0 +1,37 @@
+# 편id	줄	1|2|base|edit	고친 글	까닭
+l1_chat_01	2	2		
+l1_chat_01	3	edit	Hi there. Nice to meet you. I'm Maya.	핵심 표현 되살림
+l1_chat_01	4	2		줄임말 푼 판 대신
+l1_chat_01	5	edit	So, tell me, what brings you here?	핵심 표현 되살림
+l1_chat_01	7	2		
+l1_chat_01	8	edit	Every day? Okay, if you want. You asked for it.	핵심 표현 되살림
+l1_chat_02	4	edit	It's fine. The people there are nice.	레벨 밖 낱말(coworkers)·줄임말
+l1_chat_02	5	edit	That's what matters most.	줄임말
+l1_chat_02	6	edit	And how about you?	핵심 표현 되살림
+l1_chat_02	7	edit	I'm still a student. Don't ask.	핵심 표현 되살림
+l1_chat_02	8	2		
+l1_chat_03	1	edit	What time is it over there?	어색한 어순
+l1_chat_03	2	edit	It's two in the morning here.	줄임말
+l1_chat_03	3	edit	What? You're not sleeping? Why are you still up?	핵심 표현 되살림
+l1_chat_03	4	edit	I can't sleep. I have too much on my mind.	핵심 표현 되살림
+l1_chat_03	7	2		
+l1_chat_04	1	edit	Do you have any plans for the weekend?	핵심 표현 되살림
+l1_chat_04	2	edit	Nothing much. I might stay home.	핵심 표현 되살림
+l1_chat_04	8	edit	Fine. I'm in.	핵심 표현 되살림
+l1_chat_05	3	edit	Oh no. What happened today?	핵심 표현 되살림
+l1_chat_05	6	edit	No, not yet. I just got home.	핵심 표현 되살림
+l1_chat_06	3	edit	Yes. It took two hours to make.	핵심 표현 되살림
+l1_chat_06	4	edit	Wow. It looks so good.	핵심 표현 되살림
+l1_chat_07	2	edit	Yes. It's not stopping.	줄임말
+l1_chat_07	3	edit	Are we still on for today, then?	핵심 표현 되살림
+l1_chat_08	1	edit	Hey, do you have a minute to talk?	핵심 표현 되살림
+l1_chat_08	6	edit	Any time after seven is fine.	핵심 표현 되살림
+l1_chat_08	7	2		줄임말 푼 판 대신
+l1_chat_08	8	edit	Thanks. I'll talk to you tomorrow, then.	핵심 표현 되살림
+l1_chat_09	1	edit	Sorry. I'm running late.	줄임말
+l1_chat_09	4	edit	It's fine. Take your time.	줄임말
+l1_chat_09	6	2		
+l1_chat_09	8	base		변형 하나는 밑글과 같고 하나는 어색함(always behind)
+l1_chat_10	2	2		
+l1_chat_10	5	edit	You will do great. I know it.	핵심 표현 되살림
+l1_chat_10	7	edit	That's good. It means you care.	줄임말

@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_09",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "en": "I'm so sorry. I'm running late.",
+   "p": [
+    "I am sorry. I am late.",
+    "Sorry. I am running late."
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "en": "How late?",
+   "p": [
+    "How many minutes?",
+    "How late are you?"
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "en": "Ten minutes. Maybe fifteen.",
+   "p": [
+    "Ten minutes. Maybe fifteen.",
+    "Ten or fifteen minutes."
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "en": "It's okay. Take your time.",
+   "p": [
+    "That is okay. No rush.",
+    "It is fine. Take your time."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "en": "Are you there already?",
+   "p": [
+    "Are you there now?",
+    "Did you get there?"
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "en": "Yes. But I have a book.",
+   "p": [
+    "Yes. I have a book.",
+    "Yes. But I have my book."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "en": "You always have a book.",
+   "p": [
+    "You always have a book.",
+    "You always bring a book."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "en": "Because you are always late.",
+   "p": [
+    "Because you are always late.",
+    "Because you are always behind."
+   ]
+  }
+ ]
+}

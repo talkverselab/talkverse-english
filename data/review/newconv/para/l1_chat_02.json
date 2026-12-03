@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_02",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "So what do you do?",
+   "p": [
+    "What is your job?",
+    "What do you do?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "I work at a small company.",
+   "p": [
+    "I work for a small company.",
+    "My company is small."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Do you like it?",
+   "p": [
+    "Do you enjoy it?",
+    "Do you like your job?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "It's okay. The people are nice.",
+   "p": [
+    "It is fine. My coworkers are nice.",
+    "It is okay. The people are good."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "That's the most important thing.",
+   "p": [
+    "That is what matters most.",
+    "That is the main thing."
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "How about you?",
+   "p": [
+    "And you?",
+    "What about you?"
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "I'm still in school. Don't ask.",
+   "p": [
+    "I am still a student. Stop.",
+    "I am still in school. No questions."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Okay. I won't ask about school.",
+   "p": [
+    "Fine. I will not ask.",
+    "Okay. No more school talk."
+   ]
+  }
+ ]
+}

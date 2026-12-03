@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_03",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "en": "What time is it there?",
+   "p": [
+    "What time is it there?",
+    "What is the time there?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "en": "It's two in the morning.",
+   "p": [
+    "It is two in the morning.",
+    "It's 2 a.m. right now."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "en": "What? Why are you still up?",
+   "p": [
+    "What? Why are you awake?",
+    "What? Why are you not sleeping?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "en": "I can't sleep. Too much on my mind.",
+   "p": [
+    "I can't sleep. I'm thinking too much.",
+    "I can't sleep. I have much to think about."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "en": "Do you want to talk about it?",
+   "p": [
+    "Do you want to talk?",
+    "Do you want to tell me?"
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "en": "Not really. Just stay with me.",
+   "p": [
+    "Not really. Just stay with me.",
+    "No, just stay here with me."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "en": "Okay. I'm here.",
+   "p": [
+    "Okay. I am here.",
+    "Okay. I'm right here."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "en": "Thanks. That helps a lot.",
+   "p": [
+    "Thanks. That helps a lot.",
+    "Thanks. That really helps."
+   ]
+  }
+ ]
+}

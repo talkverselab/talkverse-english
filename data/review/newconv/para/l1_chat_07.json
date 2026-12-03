@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_07",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "Is it still raining there?",
+   "p": [
+    "Is it raining there still?",
+    "Is it still raining where you are?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Yes. It won't stop.",
+   "p": [
+    "Yes. It will not stop.",
+    "Yes. It is not stopping."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "So, are we still on for today?",
+   "p": [
+    "Are we still meeting today?",
+    "Are we still going today?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "I don't know. What do you think?",
+   "p": [
+    "I'm not sure. What do you think?",
+    "I don't know. What's your idea?"
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "Let's do it another day.",
+   "p": [
+    "Let's do it some other day.",
+    "Let's pick another day."
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "Good idea. How about next week?",
+   "p": [
+    "That's a good idea. Next week?",
+    "Good plan. How about next week?"
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "Works for me.",
+   "p": [
+    "That works for me.",
+    "That is fine with me."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Okay. Stay home and stay warm.",
+   "p": [
+    "Okay. Stay inside and stay warm.",
+    "Okay. Stay home and keep warm."
+   ]
+  }
+ ]
+}

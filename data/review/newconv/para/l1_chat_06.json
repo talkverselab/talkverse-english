@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_06",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "en": "Look what I made today.",
+   "p": [
+    "Look at what I made.",
+    "See what I made today."
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "en": "Wow, you made that?",
+   "p": [
+    "Wow, did you make that?",
+    "Wow, you made this?"
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "en": "Yes. It took two hours.",
+   "p": [
+    "Yes. It took two hours.",
+    "Yes. I spent two hours."
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "en": "It looks so good.",
+   "p": [
+    "It looks very good.",
+    "It looks great."
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "en": "Thanks. But it was not good.",
+   "p": [
+    "Thanks. But it tasted bad.",
+    "Thanks. But it was not great."
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "en": "What? Really?",
+   "p": [
+    "What? Are you sure?",
+    "What? Is that true?"
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "en": "It only looks good.",
+   "p": [
+    "It only looks nice.",
+    "It just looks good."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "en": "Then just send me the pictures.",
+   "p": [
+    "Then just send the photos.",
+    "Then just send me photos."
+   ]
+  }
+ ]
+}

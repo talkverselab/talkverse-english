@@ -1,0 +1,77 @@
+{
+ "id": "l1_chat_08",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "en": "Do you have a minute?",
+   "p": [
+    "Do you have time?",
+    "Can you talk now?"
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "en": "Sorry, not right now.",
+   "p": [
+    "Sorry, I can't now.",
+    "Sorry, not at this time."
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "en": "Oh, are you at work?",
+   "p": [
+    "Oh, are you working?",
+    "Oh, are you at your job?"
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "en": "Yes. Can we talk tomorrow?",
+   "p": [
+    "Yes. Can we talk tomorrow?",
+    "Yes. How about tomorrow?"
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "en": "Sure. What time is good?",
+   "p": [
+    "Sure. When is a good time?",
+    "Sure. What time works?"
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "en": "Any time after seven.",
+   "p": [
+    "Any time after seven.",
+    "After seven is fine."
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "en": "Okay. I'll call you then.",
+   "p": [
+    "Okay. I will call you then.",
+    "Okay. I'll call you later."
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "en": "Thanks. Talk to you tomorrow.",
+   "p": [
+    "Thanks. See you tomorrow.",
+    "Thanks. I'll talk to you then."
+   ]
+  }
+ ]
+}
