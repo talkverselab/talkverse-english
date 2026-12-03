@@ -1,0 +1,3287 @@
+{
+ "_meta": "새 회화(2026-12-03): 본문 en = Claude 밑글(src claude). 먼저 바꿔쓰기를 거친 10편만 src gemma·gemma+edit·base. 앱·서버·음성에는 아직 넣지 않음.",
+ "episodes": [
+  {
+   "id": "l2_talk_01",
+   "title": "옆자리 비었어요?",
+   "emoji": "☕",
+   "scene": "카페에서 호감 가는 사람 옆에 앉는다",
+   "goal": "낯선 사람에게 자연스럽게 말 걸기",
+   "B": "Olivia",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "저기요, 여기 자리 있어요?",
+     "emo": "polite",
+     "en": "Excuse me, is anyone sitting here?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "아니요, 앉으세요. 비어 있어요.",
+     "emo": "polite",
+     "en": "No, go ahead. It's all yours.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "고마워요. 다른 자리는 다 찼네요.",
+     "emo": "neutral",
+     "en": "Thanks. Every other seat is taken.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "네, 이 시간쯤엔 정말 붐벼요.",
+     "emo": "neutral",
+     "en": "Yeah, it gets really busy around this time.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "여기 자주 오세요?",
+     "emo": "neutral",
+     "en": "Do you come here a lot?",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "거의 매일요. 커피가 맛있고 사무실에서 가까워서요.",
+     "emo": "neutral",
+     "en": "Almost every day. The coffee is great, and it's close to my office.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그럼 뭐가 맛있는지 알려 주세요. 전 늘 못 고르거든요.",
+     "emo": "cheerful",
+     "en": "Then you can tell me what's good. I can never decide.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "이름 긴 걸로 드셔 보세요. 믿어 보세요.",
+     "emo": "amused",
+     "en": "Try the one with the long name. Trust me.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "좋아요. 근데 맛없으면 다음 건 그쪽이 사는 거예요.",
+     "emo": "teasing",
+     "en": "Okay. But if it's bad, you're buying the next one.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "좋아요. 그나저나 전 {name}예요.",
+     "emo": "cheerful",
+     "en": "Deal. I'm {name}, by the way.",
+     "src": "claude",
+     "key": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Is anyone sitting here?",
+     "def": "a polite way to ask if a seat is free",
+     "ko": "여기 자리 있어요?"
+    },
+    {
+     "expr": "It's all yours.",
+     "def": "you can have it or use it",
+     "ko": "다 쓰세요, 당신 거예요"
+    },
+    {
+     "expr": "Trust me.",
+     "def": "believe me, I know this well",
+     "ko": "날 믿어 봐"
+    },
+    {
+     "expr": "by the way",
+     "def": "you say this to add something new to the talk",
+     "ko": "그나저나"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_02",
+   "title": "번호 받은 다음 날",
+   "emoji": "📲",
+   "scene": "어제 번호를 받은 사람에게 첫 문자를 보낸다",
+   "goal": "첫 문자 보내기",
+   "B": "Ethan",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "안녕하세요, {name}예요. 어제 카페에서 본.",
+     "emo": "polite",
+     "en": "Hi, this is {name}. From the coffee place yesterday.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "아, 안녕하세요! 문자 주길 바라고 있었어요.",
+     "emo": "cheerful",
+     "en": "Oh, hi! I was hoping you would text.",
+     "src": "claude",
+     "key": true,
+     "heart": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "정말요? 안 보낼 뻔했어요. 좀 떨려서요.",
+     "emo": "shy",
+     "en": "Really? I almost didn't. I was a little nervous.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "보내 줘서 다행이에요. 그래서 커피는 맛있었어요?",
+     "emo": "cheerful",
+     "en": "I'm glad you did. So, was the coffee good?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "최고였어요. 제가 한 번 신세 졌네요.",
+     "emo": "cheerful",
+     "en": "The best. I owe you one.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "그럼 갚으세요. 토요일에 시간 돼요?",
+     "emo": "teasing",
+     "en": "Then pay me back. Are you free on Saturday?",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "토요일 좋아요. 같은 데서요?",
+     "emo": "neutral",
+     "en": "Saturday is good. Same place?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "같은 데서. 근데 이번엔 음료는 제가 골라요.",
+     "emo": "teasing",
+     "en": "Same place. But this time I pick the drink.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "걱정해야 하는 건가요?",
+     "emo": "amused",
+     "en": "Should I be worried?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "조금은요. 두 시에 봐요.",
+     "emo": "amused",
+     "en": "A little. See you at two.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I was hoping you would text.",
+     "def": "you wanted this person to send a message",
+     "ko": "문자 주길 바랐어요"
+    },
+    {
+     "expr": "nervous",
+     "def": "worried and not calm before something important",
+     "ko": "떨리는, 긴장한"
+    },
+    {
+     "expr": "I owe you one.",
+     "def": "you did something nice for me, so I will do something for you",
+     "ko": "신세 졌어, 한 번 빚졌어"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_03",
+   "title": "헬스장에서",
+   "emoji": "🏋️",
+   "scene": "운동하다가 자주 보던 사람에게 말을 건다",
+   "goal": "자주 보는 사람에게 말 트기",
+   "B": "Mia",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "죄송한데, 이거 아직 쓰세요?",
+     "emo": "polite",
+     "en": "Sorry, are you still using this?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "아니요, 다 썼어요. 쓰세요.",
+     "emo": "neutral",
+     "en": "No, I'm done. It's all yours.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "고마워요. 매일 아침 여기서 뵙는 것 같아요.",
+     "emo": "neutral",
+     "en": "Thanks. I think I see you here every morning.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "네, 출근 전에 와요. 그쪽도 그렇죠?",
+     "emo": "cheerful",
+     "en": "Yeah, I come before work. You too, right?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "노력은 해요. 어떤 날은 침대가 이기지만요.",
+     "emo": "amused",
+     "en": "I try. Some days my bed wins.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "하! 무슨 말인지 알아요. 월요일이 제일 힘들죠.",
+     "emo": "amused",
+     "en": "Ha! I know what you mean. Monday is the worst.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "전 {name}예요. 어차피 매일 보니까요.",
+     "emo": "cheerful",
+     "en": "I'm {name}. Since we're here every day anyway.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "전 미아예요. 드디어 인사하네요.",
+     "emo": "cheerful",
+     "en": "I'm Mia. Nice to finally meet you.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "그럼 내일 같은 시간에요?",
+     "emo": "neutral",
+     "en": "So, same time tomorrow?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "침대한테 안 지면요.",
+     "emo": "teasing",
+     "en": "If your bed doesn't win.",
+     "src": "claude",
+     "heart": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Are you still using this?",
+     "def": "you ask if someone has finished with a thing",
+     "ko": "이거 아직 쓰세요?"
+    },
+    {
+     "expr": "Some days my bed wins.",
+     "def": "a joke: some mornings you can't get up",
+     "ko": "침대한테 지는 날도 있어요"
+    },
+    {
+     "expr": "I know what you mean.",
+     "def": "you understand because you feel the same",
+     "ko": "무슨 말인지 알아요"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_04",
+   "title": "주말에 뭐 해요?",
+   "emoji": "🎟️",
+   "scene": "좋아하는 사람에게 데이트를 신청한다",
+   "goal": "데이트 신청하기",
+   "B": "Ava",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "그래서, 이번 주말에 계획 있어?",
+     "emo": "neutral",
+     "en": "So, do you have any plans this weekend?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "딱히. 왜 물어?",
+     "emo": "neutral",
+     "en": "Not really. Why do you ask?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "보고 싶은 새 영화가 있거든.",
+     "emo": "neutral",
+     "en": "There's a new movie I want to see.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "아, 좋네. 누구랑 가는데?",
+     "emo": "neutral",
+     "en": "Oh, nice. Who are you going with?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "음, 그래서 너한테 묻는 거야.",
+     "emo": "shy",
+     "en": "Well, that's why I'm asking you.",
+     "src": "claude",
+     "key": true,
+     "heart": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "잠깐. 지금 데이트 신청하는 거야?",
+     "emo": "surprised",
+     "en": "Wait. Are you asking me out?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "아마도. 괜찮아?",
+     "emo": "shy",
+     "en": "Maybe. Is that okay?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "괜찮은 정도가 아니야. 내가 먼저 물어보려고 했는데.",
+     "emo": "cheerful",
+     "en": "It's more than okay. I was going to ask you first.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "너무 느렸네. 그럼 토요일 밤?",
+     "emo": "teasing",
+     "en": "Too slow. So, Saturday night?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "토요일 밤. 약속한 거다.",
+     "emo": "cheerful",
+     "en": "Saturday night. It's a date.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "That's why I'm asking you.",
+     "def": "this is the reason for my question",
+     "ko": "그래서 너한테 묻는 거야"
+    },
+    {
+     "expr": "ask someone out",
+     "def": "to ask someone to go on a date",
+     "ko": "데이트 신청하다"
+    },
+    {
+     "expr": "It's a date.",
+     "def": "the plan is set; also used for a real date",
+     "ko": "약속한 거야"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_05",
+   "title": "부드러운 거절",
+   "emoji": "🙅",
+   "scene": "관심 없는 사람의 신청을 정중히 거절한다",
+   "goal": "상처 주지 않고 거절하기",
+   "B": "Liam",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "언제 저녁 같이 먹을 수 있을까 해서.",
+     "emo": "shy",
+     "en": "I was wondering if you'd like to have dinner some time.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "아. 정말 마음 써 줘서 고마워.",
+     "emo": "gentle",
+     "en": "Oh. That's really sweet of you.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "근데? \"근데\"가 나올 것 같은데.",
+     "emo": "worried",
+     "en": "But? I can hear a \"but\" coming.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "근데 나 지금 만나는 사람이 있어. 미안해.",
+     "emo": "gentle",
+     "en": "But I'm seeing someone right now. I'm sorry.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "아니야, 미안해하지 마. 물어는 봐야 했으니까.",
+     "emo": "neutral",
+     "en": "No, don't be sorry. I had to try.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그래도 물어봐 줘서 고마워. 진심이야.",
+     "emo": "gentle",
+     "en": "I'm glad you asked, though. Really.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그럼 우리 여전히 친구지? 어색한 거 없이?",
+     "emo": "worried",
+     "en": "So we're still friends? No weird feelings?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "당연하지. 달라지는 건 없어.",
+     "emo": "gentle",
+     "en": "Of course. Nothing changes.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "다행이다. 월요일에 네 도움이 여전히 필요하거든.",
+     "emo": "amused",
+     "en": "Good. Because I still need your help on Monday.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I was wondering if …",
+     "def": "a soft, polite way to ask for something",
+     "ko": "혹시 … 할 수 있을까 해서"
+    },
+    {
+     "expr": "That's sweet of you.",
+     "def": "you thank someone for being kind",
+     "ko": "마음 써 줘서 고마워"
+    },
+    {
+     "expr": "I'm seeing someone.",
+     "def": "you have a boyfriend or girlfriend now",
+     "ko": "만나는 사람이 있어"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_06",
+   "title": "첫 데이트 다음",
+   "emoji": "💭",
+   "scene": "첫 데이트를 마치고 집에 와서 문자",
+   "goal": "데이트 뒤 마음 전하기",
+   "B": "Sophia",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "집에 잘 들어갔어?",
+     "emo": "gentle",
+     "en": "Did you get home safe?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "방금. 오늘 밤 정말 즐거웠어.",
+     "emo": "cheerful",
+     "en": "Just now. I had a really good time tonight.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "나도. 계속 웃음이 나.",
+     "emo": "shy",
+     "en": "Me too. I can't stop smiling.",
+     "src": "claude",
+     "key": true,
+     "heart": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "내가 음식을 식탁에 떨어뜨렸는데도?",
+     "emo": "flustered",
+     "en": "Even after I dropped my food on the table?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그게 제일 좋았어. 얼굴이 빨개졌잖아.",
+     "emo": "teasing",
+     "en": "That was the best part. You turned so red.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그건 제발 잊어 줘.",
+     "emo": "flustered",
+     "en": "Please forget that.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "절대. 그래서, 언제 또 볼 수 있어?",
+     "emo": "cheerful",
+     "en": "Never. So, when can I see you again?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "내일은 너무 빨라?",
+     "emo": "shy",
+     "en": "Is tomorrow too soon?",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "내일 완벽해.",
+     "emo": "cheerful",
+     "en": "Tomorrow is perfect.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I can't stop smiling.",
+     "def": "you are so happy that you keep smiling",
+     "ko": "계속 웃음이 나"
+    },
+    {
+     "expr": "the best part",
+     "def": "the thing you liked most",
+     "ko": "제일 좋았던 부분"
+    },
+    {
+     "expr": "Is tomorrow too soon?",
+     "def": "you ask if it is too early to meet again",
+     "ko": "내일은 너무 이른가?"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_07",
+   "title": "친구의 연애 상담",
+   "emoji": "🫖",
+   "scene": "친구가 문자 답이 없는 사람 때문에 고민한다",
+   "goal": "연애 고민 들어 주고 한마디 하기",
+   "B": "Hannah",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "조언 좀 구해도 돼?",
+     "emo": "worried",
+     "en": "Can I ask you for some advice?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "그럼. 무슨 일인데?",
+     "emo": "neutral",
+     "en": "Sure. What's going on?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "이틀 전에 문자를 보냈는데 아직 답이 없어.",
+     "emo": "sad",
+     "en": "I texted him two days ago, and he still hasn't answered.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "이틀? 그냥 일이 바쁜 걸 수도 있잖아.",
+     "emo": "gentle",
+     "en": "Two days? Maybe he's just busy with work.",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그렇게 바쁜 사람은 없어. 문자는 십 초면 보내.",
+     "emo": "annoyed",
+     "en": "Nobody is that busy. You can text in ten seconds.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그건 그래. 그래서 넌 어떻게 하고 싶은데?",
+     "emo": "neutral",
+     "en": "That's true. So what do you want to do?",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "한 번 더 보내고 싶어. 안 좋은 생각일까?",
+     "emo": "worried",
+     "en": "I want to text him again. Is that a bad idea?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "솔직히? 하루만 더 기다려. 널 좋아하면 답할 거야.",
+     "emo": "gentle",
+     "en": "Honestly? Wait one more day. If he likes you, he'll write back.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "안 하면?",
+     "emo": "sad",
+     "en": "And if he doesn't?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "그럼 너한테 모자란 사람인 거지.",
+     "emo": "gentle",
+     "en": "Then he's not good enough for you.",
+     "src": "claude"
+    },
+    {
+     "n": 11,
+     "speaker": "B",
+     "ko": "그렇게 말할 줄 알았어. 그래서 물어본 거야.",
+     "emo": "amused",
+     "en": "I knew you would say that. That's why I asked.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "ask for advice",
+     "def": "to ask someone what you should do",
+     "ko": "조언을 구하다"
+    },
+    {
+     "expr": "What's going on?",
+     "def": "you ask what is happening",
+     "ko": "무슨 일이야?"
+    },
+    {
+     "expr": "Honestly?",
+     "def": "you say this before you give your real thought",
+     "ko": "솔직히 말하면?"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_08",
+   "title": "답이 늦은 이유",
+   "emoji": "🔕",
+   "scene": "답이 없어서 서운했던 걸 푼다",
+   "goal": "오해 풀기",
+   "B": "Lucas",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "나한테 화났어?",
+     "emo": "worried",
+     "en": "Are you mad at me?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "아니. 내가 왜 화가 나?",
+     "emo": "stiff",
+     "en": "No. Why would I be mad?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "어제 하루 종일 답을 안 해서.",
+     "emo": "worried",
+     "en": "Because I didn't answer all day yesterday.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "그래, 조금은. 걱정했단 말이야.",
+     "emo": "sad",
+     "en": "Okay, maybe a little. I was worried about you.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "미안해. 폰이 꺼졌는데 집에 진짜 늦게 들어갔어.",
+     "emo": "flustered",
+     "en": "I'm sorry. My phone died, and I got home really late.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "오늘 아침에 말해 줄 수도 있었잖아.",
+     "emo": "annoyed",
+     "en": "You could have told me this morning.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "네 말이 맞아. 그랬어야 했어. 다신 안 그럴게.",
+     "emo": "gentle",
+     "en": "You're right. I should have. It won't happen again.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "좋아. 대신 오늘 밤 길게 통화해야 해.",
+     "emo": "teasing",
+     "en": "Fine. But you owe me a long call tonight.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "네가 원하는 만큼.",
+     "emo": "gentle",
+     "en": "As long as you want.",
+     "src": "claude",
+     "heart": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "mad at me",
+     "def": "angry with me",
+     "ko": "나한테 화난"
+    },
+    {
+     "expr": "My phone died.",
+     "def": "the phone has no power left",
+     "ko": "폰이 꺼졌어"
+    },
+    {
+     "expr": "You could have told me.",
+     "def": "it was possible to tell me, but you didn't",
+     "ko": "말해 줄 수도 있었잖아"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_09",
+   "title": "서점에서",
+   "emoji": "📚",
+   "scene": "같은 책을 집으려다 말을 튼다",
+   "goal": "같은 관심사로 말 걸기",
+   "B": "Grace",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "아, 죄송해요. 그거 가져가려던 거였어요?",
+     "emo": "polite",
+     "en": "Oh, sorry. Were you going to take that one?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "괜찮아요. 근데 한 권밖에 안 남았네요.",
+     "emo": "neutral",
+     "en": "It's okay. There's only one left, though.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "가져가세요. 먼저 오셨잖아요.",
+     "emo": "polite",
+     "en": "You take it. You got here first.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "정말요? 이 사람 다른 책도 읽어 보셨어요?",
+     "emo": "cheerful",
+     "en": "Are you sure? Have you read her other books?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "전부요. 이 책을 일 년이나 기다렸어요.",
+     "emo": "cheerful",
+     "en": "All of them. I've been waiting for this one for a year.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "그럼 제가 가져가면 안 되죠. 그건 공평하지 않아요.",
+     "emo": "gentle",
+     "en": "Then I can't take it. That wouldn't be fair.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "이건 어때요? 먼저 읽고 저한테 주세요.",
+     "emo": "cheerful",
+     "en": "How about this? You read it first, then give it to me.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "그러려면 번호가 필요하겠네요.",
+     "emo": "teasing",
+     "en": "So I would need your number for that.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "네, 그럴 생각이었어요.",
+     "emo": "shy",
+     "en": "That was the idea, yes.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "능숙하시네요. 좋아요, 폰 줘 봐요.",
+     "emo": "amused",
+     "en": "Smooth. Okay, give me your phone.",
+     "src": "claude",
+     "key": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "only one left",
+     "def": "just one is still here",
+     "ko": "하나밖에 안 남은"
+    },
+    {
+     "expr": "That wouldn't be fair.",
+     "def": "it would not be right for both people",
+     "ko": "그건 공평하지 않아"
+    },
+    {
+     "expr": "That was the idea.",
+     "def": "yes, that is what I planned",
+     "ko": "그럴 생각이었어"
+    },
+    {
+     "expr": "Smooth.",
+     "def": "you say this when someone does something in a clever, easy way",
+     "ko": "능숙하네"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_10",
+   "title": "친구로 지내자",
+   "emoji": "🍂",
+   "scene": "몇 번 만난 사람에게 마음을 정리해서 말한다",
+   "goal": "관계를 정리하는 말",
+   "B": "Owen",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "저기. 얘기 좀 할 수 있을까?",
+     "emo": "neutral",
+     "en": "Hey. Can we talk about something?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "그럼. 뭔가 심각하게 들리네.",
+     "emo": "worried",
+     "en": "Sure. That sounds serious.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "나쁜 건 아니야. 그냥 솔직하고 싶어서.",
+     "emo": "gentle",
+     "en": "It's not bad. I just want to be honest with you.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "알았어. 듣고 있어.",
+     "emo": "neutral",
+     "en": "Okay. I'm listening.",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "널 정말 좋아해. 근데 우린 친구가 더 맞는 것 같아.",
+     "emo": "gentle",
+     "en": "I really like you. But I think we're better as friends.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "솔직히 나도 같은 생각을 하고 있었어.",
+     "emo": "gentle",
+     "en": "Honestly, I was thinking the same thing.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "정말? 말하기 너무 무서웠는데.",
+     "emo": "surprised",
+     "en": "Really? I was so afraid to say it.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "나도. 네가 먼저 말해 줘서 다행이야.",
+     "emo": "cheerful",
+     "en": "Me too. I'm glad you said it first.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "그럼 친구? 금요일에 영화?",
+     "emo": "cheerful",
+     "en": "So, friends? Movie on Friday?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "친구. 근데 이번엔 네가 사.",
+     "emo": "teasing",
+     "en": "Friends. But you're buying this time.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "That sounds serious.",
+     "def": "you feel the talk will be about something big",
+     "ko": "심각한 얘기 같네"
+    },
+    {
+     "expr": "be honest with you",
+     "def": "to tell you the truth",
+     "ko": "너한테 솔직하다"
+    },
+    {
+     "expr": "better as friends",
+     "def": "happier as friends than as a couple",
+     "ko": "친구로 지내는 게 더 나은"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_11",
+   "title": "수업 뒤에",
+   "emoji": "🎨",
+   "scene": "그림 수업에서 옆자리 사람과 친해진다",
+   "goal": "취미 모임에서 친구 사귀기",
+   "B": "Ben",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "와, 그쪽 그림이 제 것보다 훨씬 낫네요.",
+     "emo": "cheerful",
+     "en": "Wow, yours looks so much better than mine.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "아니에요. 전 여기 일 년째 다니는걸요.",
+     "emo": "amused",
+     "en": "No way. I've been coming here for a year.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "일 년요? 전 이번이 겨우 두 번째 수업이에요.",
+     "emo": "surprised",
+     "en": "A year? This is only my second class.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "그럼 정말 잘하시는 거예요. 제 건 처음에 엉망이었어요.",
+     "emo": "gentle",
+     "en": "Then you're doing great. Mine was terrible at first.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그 말 들으니 좀 낫네요. 전 벤이에요.",
+     "emo": "cheerful",
+     "en": "That makes me feel better. I'm Ben.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "{name}예요. 수업 끝나고 몇 명이 밥 먹는데, 같이 갈래요?",
+     "emo": "cheerful",
+     "en": "{name}. A few of us get food after class. Want to come?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "좋아요. 아직 여기 아는 사람이 없거든요.",
+     "emo": "cheerful",
+     "en": "I'd love to. I don't know anyone here yet.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "이제 있잖아요.",
+     "emo": "gentle",
+     "en": "You do now.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "so much better than mine",
+     "def": "a lot better than my one",
+     "ko": "내 것보다 훨씬 나은"
+    },
+    {
+     "expr": "at first",
+     "def": "in the beginning",
+     "ko": "처음에는"
+    },
+    {
+     "expr": "That makes me feel better.",
+     "def": "your words help me feel less bad",
+     "ko": "그 말 들으니 기분이 낫네"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_12",
+   "title": "먼저 보낸 문자",
+   "emoji": "💌",
+   "scene": "며칠 고민하다 먼저 연락한다",
+   "goal": "먼저 연락하는 용기",
+   "B": "Chris",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "안녕. 이상하게 들리지 않았으면 해.",
+     "emo": "shy",
+     "en": "Hi. I hope this isn't weird.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "그건 들어 봐야 알지. 뭔데?",
+     "emo": "amused",
+     "en": "That depends. What is it?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "사라한테 네 번호 받았어. 인사하고 싶어서.",
+     "emo": "shy",
+     "en": "I got your number from Sara. I wanted to say hi.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "아! 파티에서 본 그 사람이구나. 케이크 들고 있던.",
+     "emo": "surprised",
+     "en": "Oh! You're the one from the party. The one with the cake.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "응. 케이크 떨어뜨린 그 사람.",
+     "emo": "flustered",
+     "en": "Yes. The one who dropped the cake.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "기억나. 그날 밤 제일 재밌는 순간이었어.",
+     "emo": "teasing",
+     "en": "I remember. It was the best part of the night.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "그럼 그렇게 이상해 보이진 않았어?",
+     "emo": "shy",
+     "en": "So I didn't look too bad?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "전혀. 너랑 다시 얘기하고 싶었어.",
+     "emo": "gentle",
+     "en": "Not at all. I was hoping to talk to you again.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "다행이다. 이 문자 다섯 번이나 연습했거든.",
+     "emo": "amused",
+     "en": "Good. Because I practiced this text five times.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I hope this isn't weird.",
+     "def": "you say this when you worry your message may feel strange",
+     "ko": "이상하게 들리지 않았으면 해"
+    },
+    {
+     "expr": "That depends.",
+     "def": "the answer changes with the situation",
+     "ko": "경우에 따라 달라"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_13",
+   "title": "파티에서",
+   "emoji": "🥂",
+   "scene": "친구의 파티에서 혼자 온 사람과 말한다",
+   "goal": "모임에서 처음 본 사람과 이야기 잇기",
+   "B": "Nora",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "그래서 젠은 어떻게 알아요?",
+     "emo": "neutral",
+     "en": "So how do you know Jen?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "같이 일해요. 그쪽은요?",
+     "emo": "neutral",
+     "en": "We work together. And you?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "학교를 같이 다녔어요. 아주 오래전에.",
+     "emo": "neutral",
+     "en": "We went to school together. A long time ago.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "그럼 젠에 대한 재밌는 얘기 좀 아시겠네요.",
+     "emo": "amused",
+     "en": "Then you must have some good stories about her.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "아, 많죠. 근데 말하지 않겠다고 약속했어요.",
+     "emo": "amused",
+     "en": "Oh, I have many. But she made me promise not to tell.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "딱 하나만요. 회사에선 한마디도 안 할게요.",
+     "emo": "teasing",
+     "en": "Just one. I won't say a word at work.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "좋아요, 근데 먼저 한 잔 해야겠어요. 한 잔 할래요?",
+     "emo": "cheerful",
+     "en": "Okay, but I need a drink first. Do you want one?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "좋아요. 같이 가요. 여기 다른 사람은 모르거든요.",
+     "emo": "cheerful",
+     "en": "Sure. I'll come with you. I don't know anyone else here.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "잘됐네요. 저도요. 우리 구석에 있는 두 사람 해요.",
+     "emo": "amused",
+     "en": "Good. Me neither. Let's be the two people in the corner.",
+     "src": "claude",
+     "key": true,
+     "heart": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "How do you know …?",
+     "def": "you ask how two people met",
+     "ko": "…는 어떻게 알아요?"
+    },
+    {
+     "expr": "you must have",
+     "def": "I am sure you have",
+     "ko": "분명 …가 있겠네요"
+    },
+    {
+     "expr": "I won't say a word.",
+     "def": "I will keep it secret",
+     "ko": "한마디도 안 할게"
+    },
+    {
+     "expr": "Me neither.",
+     "def": "the same \"not\" is true for me",
+     "ko": "나도 아니야"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_14",
+   "title": "사진에 댓글",
+   "emoji": "📸",
+   "scene": "SNS 사진에 답글을 달다가 대화가 길어진다",
+   "goal": "SNS 에서 대화 잇기",
+   "B": "Leo",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "그 사진 오늘 아침 거야? 정말 멋지다.",
+     "emo": "cheerful",
+     "en": "Is that picture from this morning? It looks amazing.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "고마워! 그거 찍으려고 다섯 시에 일어났어.",
+     "emo": "cheerful",
+     "en": "Thanks! I got up at five to take it.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "다섯 시? 그런 시간이 진짜 있는 줄 몰랐어.",
+     "emo": "amused",
+     "en": "Five? I didn't know that hour was real.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "제일 좋은 시간이야. 주변에 아무도 없거든.",
+     "emo": "neutral",
+     "en": "It's the best time. Nobody is around.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "거기 어디야? 나도 가 보고 싶다.",
+     "emo": "neutral",
+     "en": "Where is it? I want to go there.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "비밀 장소야. 그냥은 못 알려 줘.",
+     "emo": "teasing",
+     "en": "It's a secret place. I can't just tell you.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "그럼 보여 줘.",
+     "emo": "cheerful",
+     "en": "Then show me.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "아침 다섯 시에?",
+     "emo": "teasing",
+     "en": "At five in the morning?",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "그 풍경이라면? 알람 세 개 맞출게.",
+     "emo": "cheerful",
+     "en": "For that view? I'll set three alarms.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I didn't know that was real.",
+     "def": "a joke: it is so strange that you can't believe it",
+     "ko": "그런 게 진짜 있는 줄 몰랐어"
+    },
+    {
+     "expr": "set an alarm",
+     "def": "to make your phone or clock wake you up",
+     "ko": "알람을 맞추다"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_15",
+   "title": "우산 같이 써요",
+   "emoji": "☂️",
+   "scene": "비 오는 퇴근길, 우산 없는 동료에게",
+   "goal": "도움을 건네며 가까워지기",
+   "B": "Ruby",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "우산 없어요?",
+     "emo": "neutral",
+     "en": "You don't have an umbrella?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "네. 아침엔 날씨가 그렇게 좋았는데.",
+     "emo": "sad",
+     "en": "No. It was so nice this morning.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "제 거 같이 써요. 어느 쪽으로 가세요?",
+     "emo": "gentle",
+     "en": "We can share mine. Which way are you going?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "역으로요. 근데 폐 끼치고 싶지 않아요.",
+     "emo": "polite",
+     "en": "To the station. But I don't want to trouble you.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "폐는요. 어차피 저도 그쪽으로 가요.",
+     "emo": "gentle",
+     "en": "It's no trouble. I'm going that way anyway.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "고마워요. 근데 우산이 작네요.",
+     "emo": "amused",
+     "en": "Thank you. It's a small umbrella, though.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "그럼 가까이 걸어야겠네요. 미안해요.",
+     "emo": "teasing",
+     "en": "Then we have to walk close. Sorry about that.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "하나도 안 미안한 목소리인데요.",
+     "emo": "amused",
+     "en": "You don't sound sorry at all.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "조금은 미안해요.",
+     "emo": "amused",
+     "en": "Maybe a little bit.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "share",
+     "def": "to use something together",
+     "ko": "같이 쓰다"
+    },
+    {
+     "expr": "I don't want to trouble you.",
+     "def": "you don't want to make work for someone",
+     "ko": "폐 끼치고 싶지 않아요"
+    },
+    {
+     "expr": "anyway",
+     "def": "it is true with or without this reason",
+     "ko": "어차피"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_16",
+   "title": "전 애인의 문자",
+   "emoji": "📵",
+   "scene": "친구가 전 애인에게서 온 문자를 보여 준다",
+   "goal": "친구의 고민에 솔직하게 말하기",
+   "B": "Ella",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "걔가 어젯밤에 문자했어. 여섯 달 만에.",
+     "emo": "flustered",
+     "en": "He texted me last night. After six months.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "뭐라고 했는데?",
+     "emo": "surprised",
+     "en": "What did he say?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "그냥 \"안녕. 보고 싶어.\" 그게 다야.",
+     "emo": "neutral",
+     "en": "Just \"Hey. I miss you.\" That's it.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "그게 다야? \"미안해\"도 없이? 아무것도?",
+     "emo": "annoyed",
+     "en": "That's it? No \"sorry\"? Nothing?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "아무것도. 근데 나도 좀 보고 싶긴 해.",
+     "emo": "sad",
+     "en": "Nothing. But I kind of miss him too.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "걔가 보고 싶은 거야, 아니면 누가 있는 게 그리운 거야?",
+     "emo": "gentle",
+     "en": "Do you miss him, or do you miss having someone?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "아야. 어려운 질문이네.",
+     "emo": "flustered",
+     "en": "Ouch. That's a hard question.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "답하기 전에 생각해 봐.",
+     "emo": "gentle",
+     "en": "Think about it before you answer him.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "알았어. 내일까지 기다려 볼게.",
+     "emo": "neutral",
+     "en": "Okay. I'll wait until tomorrow.",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "좋아. 그리고 오늘 밤엔 폰 나한테 맡겨.",
+     "emo": "teasing",
+     "en": "Good. And give me your phone tonight.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "That's it.",
+     "def": "there is nothing more",
+     "ko": "그게 다야"
+    },
+    {
+     "expr": "kind of",
+     "def": "a little; not fully",
+     "ko": "좀, 약간"
+    },
+    {
+     "expr": "I miss you.",
+     "def": "you feel sad because someone is not with you",
+     "ko": "보고 싶어"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_17",
+   "title": "저녁 사도 돼요?",
+   "emoji": "🍝",
+   "scene": "도와준 동료에게 저녁을 사겠다고 한다",
+   "goal": "고마움을 핑계로 다가가기",
+   "B": "Jack",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "지난주 일 고맙단 말도 못 했네요.",
+     "emo": "polite",
+     "en": "I never thanked you for last week.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "뭐가요? 한 시간 늦게 간 것뿐인데요.",
+     "emo": "neutral",
+     "en": "For what? I only stayed an hour late.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "그 한 시간이 제 한 주를 살렸어요. 저녁 살게요.",
+     "emo": "cheerful",
+     "en": "That hour saved my whole week. Let me buy you dinner.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "정말 안 그러셔도 돼요.",
+     "emo": "polite",
+     "en": "You really don't have to.",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "알아요. 하고 싶어서요.",
+     "emo": "gentle",
+     "en": "I know. I want to.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "이거 고마워서 사는 저녁이에요, 아니면 진짜 저녁이에요?",
+     "emo": "teasing",
+     "en": "Is this a thank-you dinner, or a dinner dinner?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "어느 쪽이면 좋다고 할 거예요?",
+     "emo": "shy",
+     "en": "Which one would you say yes to?",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "둘 다요. 근데 두 번째가 더 좋아요.",
+     "emo": "cheerful",
+     "en": "Both. But I like the second one more.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "그럼 두 번째로 해요. 금요일요?",
+     "emo": "cheerful",
+     "en": "Then it's the second one. Friday?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "금요일. 그리고 제가 좋은 데 알아요.",
+     "emo": "cheerful",
+     "en": "Friday. And I know a great place.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "saved my week",
+     "def": "helped so much that the whole week was okay",
+     "ko": "덕분에 한 주를 버텼다"
+    },
+    {
+     "expr": "a dinner dinner",
+     "def": "saying a word two times means \"the real kind\" — here, a date",
+     "ko": "진짜 (데이트) 저녁"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_18",
+   "title": "부모님께 소개",
+   "emoji": "🏡",
+   "scene": "사귄 지 석 달, 부모님을 만나자고 한다",
+   "goal": "중요한 부탁을 꺼내기",
+   "B": "Amy",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "우리 부모님이 널 만나고 싶어 하셔.",
+     "emo": "neutral",
+     "en": "My parents want to meet you.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "벌써? 이제 석 달밖에 안 됐는데.",
+     "emo": "surprised",
+     "en": "Already? It's only been three months.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "알아. 근데 내가 맨날 네 얘기를 하거든.",
+     "emo": "shy",
+     "en": "I know. But I talk about you all the time.",
+     "src": "claude",
+     "key": true,
+     "heart": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "나에 대해 뭐라고 하는데?",
+     "emo": "amused",
+     "en": "What do you say about me?",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "좋은 것만. 그래서 지금 기대가 크셔.",
+     "emo": "teasing",
+     "en": "Only good things. So now they have big hopes.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그럼 더 안 좋은데. 날 안 좋아하시면 어떡해?",
+     "emo": "worried",
+     "en": "That makes it worse. What if they don't like me?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "좋아하실 거야. 그냥 평소대로 해.",
+     "emo": "gentle",
+     "en": "They will. Just be yourself.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "그 \"평소의 나\"가 또 음식을 떨어뜨리면?",
+     "emo": "flustered",
+     "en": "And if \"myself\" drops the food again?",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "그럼 우리 아빠가 널 엄청 좋아하실걸. 아빠도 그러시거든.",
+     "emo": "amused",
+     "en": "Then my dad will love you. He does it too.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "all the time",
+     "def": "very often",
+     "ko": "맨날, 늘"
+    },
+    {
+     "expr": "What if …?",
+     "def": "you ask about something that may happen",
+     "ko": "…하면 어떡해?"
+    },
+    {
+     "expr": "Just be yourself.",
+     "def": "don't try to be a different person",
+     "ko": "평소대로 해"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_19",
+   "title": "달리기 모임",
+   "emoji": "🏃",
+   "scene": "달리기 모임 첫날, 옆 사람과 말한다",
+   "goal": "운동 모임에서 말 트기",
+   "B": "Kate",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "이 모임은 처음이세요?",
+     "emo": "neutral",
+     "en": "Is this your first time with the group?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "네. 그렇게 티 나요?",
+     "emo": "flustered",
+     "en": "Yes. Is it that easy to tell?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "조금요. 신발이 새 거고, 걱정스러워 보여서요.",
+     "emo": "amused",
+     "en": "A little. You have new shoes, and you look worried.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "몇 년 동안 안 뛰었어요. 오늘 죽을지도 몰라요.",
+     "emo": "worried",
+     "en": "I haven't run in years. I might die today.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "안 죽어요. 천천히 가고 많이 쉬어요.",
+     "emo": "gentle",
+     "en": "You won't. We go slow, and we stop a lot.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "오늘 들은 것 중 제일 좋은 소식이네요.",
+     "emo": "cheerful",
+     "en": "That's the best news I've heard all day.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "저랑 같이 가요. 전 늘 맨 뒤에 있어요.",
+     "emo": "cheerful",
+     "en": "Stay with me. I'm always at the back.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "완벽해요. 그럼 얘기만 하고 안 뛰어도 되겠네요.",
+     "emo": "amused",
+     "en": "Perfect. Then we can talk and not run.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "이제 이 모임을 이해하셨네요.",
+     "emo": "teasing",
+     "en": "Now you understand this group.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Is it that easy to tell?",
+     "def": "you ask if people can see it so easily",
+     "ko": "그렇게 티 나요?"
+    },
+    {
+     "expr": "the best news I've heard all day",
+     "def": "you are very glad to hear it",
+     "ko": "오늘 들은 최고의 소식"
+    },
+    {
+     "expr": "at the back",
+     "def": "behind the other people",
+     "ko": "맨 뒤에"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_20",
+   "title": "고백",
+   "emoji": "💗",
+   "scene": "오랜 친구에게 마음을 털어놓는다",
+   "goal": "마음 고백하기",
+   "B": "Dylan",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "좀 무서운 얘기 하나 해도 돼?",
+     "emo": "shy",
+     "en": "Can I tell you something a little scary?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "무서운 얘기? 벌써 무섭네. 말해 봐.",
+     "emo": "amused",
+     "en": "Scary? Now I'm scared. Go on.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "나 너 좋아하는 것 같아. 친구 이상으로.",
+     "emo": "shy",
+     "en": "I think I like you. More than a friend.",
+     "src": "claude",
+     "key": true,
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "잠깐만. 조금만 시간을 줘.",
+     "emo": "flustered",
+     "en": "Hold on. Give me a second.",
+     "src": "claude"
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "뭐라도 말해 줘. 아무 말이나.",
+     "emo": "worried",
+     "en": "Please say something. Anything.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "미안. 그냥 다시 읽고 있었어. 또 읽고.",
+     "emo": "shy",
+     "en": "Sorry. I was just reading it again. And again.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "그건 좋은 거야, 나쁜 거야?",
+     "emo": "worried",
+     "en": "Is that good or bad?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "좋은 거야. 네가 그 말 하길 기다리고 있었어.",
+     "emo": "gentle",
+     "en": "It's good. I've been waiting for you to say that.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "그랬어? 얼마나?",
+     "emo": "surprised",
+     "en": "You have? For how long?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "한 이 년쯤. 넌 진짜 느려.",
+     "emo": "teasing",
+     "en": "About two years. You're really slow.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "Go on.",
+     "def": "please continue",
+     "ko": "계속 말해 봐"
+    },
+    {
+     "expr": "more than a friend",
+     "def": "not only a friend; someone you love",
+     "ko": "친구 이상으로"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_21",
+   "title": "이사 온 이웃",
+   "emoji": "📦",
+   "scene": "옆집에 새로 이사 온 사람을 돕는다",
+   "goal": "이웃과 친구 되기",
+   "B": "Tom",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "그 상자들 좀 도와드릴까요?",
+     "emo": "polite",
+     "en": "Do you need a hand with those boxes?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "그럼 정말 좋죠. 너무 많아서요.",
+     "emo": "cheerful",
+     "en": "That would be great. I have way too many.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "전 {name}예요. 바로 옆집에 살아요.",
+     "emo": "cheerful",
+     "en": "I'm {name}. I live right next door.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "톰이에요. 일 때문에 막 이사 왔어요.",
+     "emo": "neutral",
+     "en": "Tom. I just moved here for work.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "그럼 아직 이 동네는 잘 모르시겠네요.",
+     "emo": "neutral",
+     "en": "Then you don't know the area yet.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "전혀요. 밥 먹을 데도 못 찾겠어요.",
+     "emo": "amused",
+     "en": "Not at all. I can't even find a place to eat.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "길 아래쪽에 좋은 집이 있어요. 알려 드릴게요.",
+     "emo": "cheerful",
+     "en": "There's a great place down the street. I can show you.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "오늘 밤에요? 제가 살게요, 우리 집 절반을 옮겨 주셨으니.",
+     "emo": "cheerful",
+     "en": "Tonight? I'll buy, since you carried half my house.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "그럼 나머지 절반도 옮겨 드리죠.",
+     "emo": "amused",
+     "en": "Then I'll carry the other half too.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "need a hand",
+     "def": "need some help",
+     "ko": "도움이 필요하다"
+    },
+    {
+     "expr": "way too many",
+     "def": "a lot more than is good",
+     "ko": "너무너무 많은"
+    },
+    {
+     "expr": "since",
+     "def": "because",
+     "ko": "…니까"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_22",
+   "title": "질투",
+   "emoji": "😶",
+   "scene": "다른 사람과 찍은 사진 때문에 마음이 쓰인다",
+   "goal": "서운한 마음 말하기",
+   "B": "Zoey",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "어제 네 사진에 있던 사람 누구야?",
+     "emo": "neutral",
+     "en": "Who was that in your picture yesterday?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "어떤 거? 파티에서 찍은 거?",
+     "emo": "neutral",
+     "en": "Which one? The one at the party?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "응. 둘이 아주 가까워 보이더라.",
+     "emo": "stiff",
+     "en": "Yes. You two looked very close.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "잠깐. 너 질투해?",
+     "emo": "amused",
+     "en": "Wait. Are you jealous?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "아니. 글쎄. 조금.",
+     "emo": "shy",
+     "en": "No. Maybe. A little.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "우리 오빠야. 이번 주에 놀러 왔어.",
+     "emo": "amused",
+     "en": "That's my brother. He's visiting this week.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "아. 이제 내가 진짜 바보 같네.",
+     "emo": "flustered",
+     "en": "Oh. Now I feel really stupid.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "그러지 마. 좀 귀엽다고 생각해.",
+     "emo": "gentle",
+     "en": "Don't. I think it's kind of sweet.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "이 대화 없었던 걸로 하면 안 될까?",
+     "emo": "flustered",
+     "en": "Can we forget this talk ever happened?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "절대. 지금 오빠한테 말할 거야.",
+     "emo": "teasing",
+     "en": "Never. I'm telling my brother right now.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "look close",
+     "def": "to seem like good friends or more",
+     "ko": "가까워 보이다"
+    },
+    {
+     "expr": "jealous",
+     "def": "unhappy because someone you like is with another person",
+     "ko": "질투하는"
+    },
+    {
+     "expr": "forget this ever happened",
+     "def": "to act like it was never said or done",
+     "ko": "없었던 일로 하다"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_23",
+   "title": "같이 점심 먹을래요?",
+   "emoji": "🥗",
+   "scene": "새로 온 동료에게 점심을 권한다",
+   "goal": "새 동료와 친해지기",
+   "B": "Ivy",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "점심 드셨어요?",
+     "emo": "polite",
+     "en": "Have you had lunch yet?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "아직요. 다들 어디서 먹는지 잘 몰라서요.",
+     "emo": "neutral",
+     "en": "Not yet. I don't really know where people eat.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "우리랑 가요. 금요일마다 같은 데 가거든요.",
+     "emo": "cheerful",
+     "en": "Come with us. We go to the same place every Friday.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "정말요? 방해되고 싶진 않은데.",
+     "emo": "polite",
+     "en": "Are you sure? I don't want to get in the way.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "방해 아니에요. 우리도 새로운 얘기 상대가 필요해요.",
+     "emo": "amused",
+     "en": "You won't. We need someone new to talk to.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "왜요? 원래 있던 사람들이 어때서요?",
+     "emo": "amused",
+     "en": "Why? What's wrong with the old ones?",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "이 년째 똑같은 얘기 세 개만 하고 있거든요.",
+     "emo": "amused",
+     "en": "We've told the same three stories for two years.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "그럼 제가 새 얘기를 가져갈게요. 일 분만요.",
+     "emo": "cheerful",
+     "en": "Then I'll bring some new ones. Give me one minute.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "천천히 하세요. 그나저나 우리 팀에 온 거 환영해요.",
+     "emo": "cheerful",
+     "en": "Take your time. Welcome to the team, by the way.",
+     "src": "claude",
+     "key": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "get in the way",
+     "def": "to make things harder for other people",
+     "ko": "방해가 되다"
+    },
+    {
+     "expr": "the same three stories",
+     "def": "a joke: people who talk about the same things again and again",
+     "ko": "맨날 하는 그 얘기"
+    },
+    {
+     "expr": "Welcome to the team.",
+     "def": "a warm thing to say to a new person at work",
+     "ko": "우리 팀에 온 걸 환영해요"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_24",
+   "title": "장거리 연애",
+   "emoji": "🌍",
+   "scene": "멀리 있는 연인과 시차 속에 문자",
+   "goal": "보고 싶다는 말",
+   "B": "Max",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "지구 반대편에서 좋은 아침.",
+     "emo": "cheerful",
+     "en": "Good morning from the other side of the world.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "여긴 거의 자정이야. 난 잘 자라고 할게.",
+     "emo": "amused",
+     "en": "It's almost midnight here. Good night from me.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "이거 정말 싫다. 하루에 십 분만 널 볼 수 있잖아.",
+     "emo": "sad",
+     "en": "I hate this. I only get you for ten minutes a day.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "이십 일 남았어. 세고 있어.",
+     "emo": "gentle",
+     "en": "Twenty days left. I'm counting.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "난 십구 일. 여긴 벌써 내일이거든.",
+     "emo": "teasing",
+     "en": "Nineteen, for me. It's already tomorrow here.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "봐. 넌 벌써 하루 더 가까워졌잖아.",
+     "emo": "gentle",
+     "en": "See? You're already one day closer.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그렇게 말하니까 그렇게 나쁘게 안 들리네.",
+     "emo": "gentle",
+     "en": "When you say it like that, it doesn't sound so bad.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "가서 좋은 하루 보내. 네가 일어나면 난 여기 있을게.",
+     "emo": "gentle",
+     "en": "Go have a good day. I'll be here when you wake up.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "네가 일어나면, 이겠지.",
+     "emo": "amused",
+     "en": "You mean when you wake up.",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "이제 오늘이 며칠인지도 모르겠어.",
+     "emo": "amused",
+     "en": "I never know what day it is anymore.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I only get you for ten minutes.",
+     "def": "I can be with you for just ten minutes",
+     "ko": "널 십 분밖에 못 봐"
+    },
+    {
+     "expr": "I'm counting.",
+     "def": "you count the days because you can't wait",
+     "ko": "날짜를 세고 있어"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_25",
+   "title": "영화가 끝나고",
+   "emoji": "🍿",
+   "scene": "첫 영화 데이트 뒤 헤어지기 아쉽다",
+   "goal": "더 같이 있자고 말하기",
+   "B": "Ellie",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "그래서 영화 어땠어?",
+     "emo": "neutral",
+     "en": "So, what did you think of the movie?",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "솔직히? 제대로 안 봤어.",
+     "emo": "shy",
+     "en": "Honestly? I wasn't really watching.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "왜? 네가 보자고 했잖아.",
+     "emo": "surprised",
+     "en": "Why not? It was your idea.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "네가 재밌어하는지 보려고 계속 널 봤어.",
+     "emo": "shy",
+     "en": "I kept looking at you to see if you liked it.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "그래서 이상한 데서 웃었구나.",
+     "emo": "teasing",
+     "en": "So that's why you laughed at the wrong times.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그걸 봤어?",
+     "emo": "flustered",
+     "en": "You saw that?",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "나도 널 보고 있었거든.",
+     "emo": "shy",
+     "en": "I was looking at you too.",
+     "src": "claude",
+     "heart": true
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "그럼 영화는 아무도 안 본 거네.",
+     "emo": "amused",
+     "en": "Then nobody watched the movie.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "언제 다시 봐야겠다.",
+     "emo": "cheerful",
+     "en": "We should see it again some time.",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "아니면 그냥 지금 뭐 좀 먹으러 가도 되고.",
+     "emo": "cheerful",
+     "en": "Or we could just get something to eat right now.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 11,
+     "speaker": "B",
+     "ko": "그게 더 좋다. 아직 집에 가고 싶지 않아.",
+     "emo": "gentle",
+     "en": "I like that better. I'm not ready to go home yet.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "What did you think of …?",
+     "def": "you ask for someone's thought about something",
+     "ko": "… 어땠어?"
+    },
+    {
+     "expr": "get something to eat",
+     "def": "to go and have some food",
+     "ko": "뭐 좀 먹다"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_26",
+   "title": "언어교류 친구",
+   "emoji": "🌐",
+   "scene": "언어교류 앱에서 한 달째 얘기한 친구",
+   "goal": "온라인 친구와 가까워지기",
+   "B": "Aria",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "우리 한 달 동안 매일 얘기한 거 알아?",
+     "emo": "cheerful",
+     "en": "Do you know we've talked every day for a month?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "정말? 그보다 오래된 것 같은데.",
+     "emo": "neutral",
+     "en": "Really? It feels longer than that.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "좋은 뜻으로, 아니면 나쁜 뜻으로?",
+     "emo": "teasing",
+     "en": "In a good way or a bad way?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "좋은 뜻으로. 널 몇 년은 안 것 같아.",
+     "emo": "gentle",
+     "en": "In a good way. I feel like I've known you for years.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "나도. 한 번도 안 만났다는 게 이상하지?",
+     "emo": "neutral",
+     "en": "Same here. Is it strange that we've never met?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "조금. 근데 네가 커피를 어떻게 마시는지는 알아.",
+     "emo": "amused",
+     "en": "A little. But I know how you take your coffee.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그리고 난 네가 음악 없인 못 자는 걸 알지.",
+     "emo": "amused",
+     "en": "And I know you can't sleep without music.",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "그 \"한 번도 안 만난\" 부분을 고쳐야 할지도.",
+     "emo": "shy",
+     "en": "Maybe we should fix the \"never met\" part.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "네가 그 말 해 주길 바랐어.",
+     "emo": "cheerful",
+     "en": "I was hoping you would say that.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "It feels longer.",
+     "def": "the time seems like more than it is",
+     "ko": "더 오래된 것 같아"
+    },
+    {
+     "expr": "in a good way",
+     "def": "you mean it as a nice thing",
+     "ko": "좋은 뜻으로"
+    },
+    {
+     "expr": "Same here.",
+     "def": "it is the same for me",
+     "ko": "나도 그래"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_27",
+   "title": "생일 선물",
+   "emoji": "🎁",
+   "scene": "사귄 뒤 첫 생일, 선물을 건넨다",
+   "goal": "선물 주고받을 때 하는 말",
+   "B": "Josh",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "눈 감아. 보면 안 돼.",
+     "emo": "cheerful",
+     "en": "Close your eyes. And no looking.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "아무것도 안 사 줘도 됐는데.",
+     "emo": "shy",
+     "en": "You didn't have to get me anything.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "알아. 됐어, 눈 떠.",
+     "emo": "cheerful",
+     "en": "I know. Okay, open them.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "와. 내가 이거 갖고 싶어 한 거 어떻게 알았어?",
+     "emo": "surprised",
+     "en": "Oh, wow. How did you know I wanted this?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "네가 그 가게 앞에서 세 번이나 멈췄잖아.",
+     "emo": "amused",
+     "en": "You stopped in front of that store three times.",
+     "src": "claude"
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "그걸 눈치챘어? 한마디도 안 했는데.",
+     "emo": "surprised",
+     "en": "You noticed that? I didn't say a word.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "말할 필요 없었어. 네 얼굴에 다 쓰여 있었거든.",
+     "emo": "gentle",
+     "en": "You didn't need to. Your face said everything.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "몇 년 만에 최고의 생일이야.",
+     "emo": "gentle",
+     "en": "This is the best birthday I've had in years.",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "케이크 볼 때까지 기다려. 내가 만들었어.",
+     "emo": "amused",
+     "en": "Wait until you see the cake. I made it.",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "이제 걱정되네.",
+     "emo": "teasing",
+     "en": "Now I'm worried.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "You didn't have to.",
+     "def": "a polite thing to say when you get a present",
+     "ko": "안 그래도 됐는데"
+    },
+    {
+     "expr": "notice",
+     "def": "to see something small that other people miss",
+     "ko": "눈치채다, 알아차리다"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_28",
+   "title": "바람맞은 날",
+   "emoji": "🕗",
+   "scene": "약속에 못 간 걸 사과한다",
+   "goal": "크게 사과하고 만회하기",
+   "B": "Eva",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "A",
+     "ko": "오늘 밤 일 정말 정말 미안해.",
+     "emo": "sad",
+     "en": "I'm so, so sorry about tonight.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "B",
+     "ko": "사십 분을 기다렸어, {name}.",
+     "emo": "annoyed",
+     "en": "I waited for forty minutes, {name}.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "A",
+     "ko": "알아. 상사가 늦게까지 붙잡아서 폰을 볼 수가 없었어.",
+     "emo": "flustered",
+     "en": "I know. My boss kept me late, and I couldn't get to my phone.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 4,
+     "speaker": "B",
+     "ko": "일은 이해해. 근데 혼자 앉아 있으니 진짜 바보 같았어.",
+     "emo": "sad",
+     "en": "I understand work. But I felt really stupid sitting there alone.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "A",
+     "ko": "화낼 만해.",
+     "emo": "gentle",
+     "en": "You have every right to be mad.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "B",
+     "ko": "화난 게 아니야. 그냥 슬퍼. 그게 더 나쁘지.",
+     "emo": "sad",
+     "en": "I'm not mad. I'm just sad. That's worse.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "A",
+     "ko": "내가 만회할게. 내일, 네가 원하는 어디든.",
+     "emo": "gentle",
+     "en": "Let me make it up to you. Tomorrow, any place you want.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 8,
+     "speaker": "B",
+     "ko": "어디든? 진짜 비싼 데도?",
+     "emo": "teasing",
+     "en": "Any place? Even the really expensive one?",
+     "src": "claude"
+    },
+    {
+     "n": 9,
+     "speaker": "A",
+     "ko": "거기도. 한 시간 일찍 가 있을게.",
+     "emo": "gentle",
+     "en": "Even that one. I'll be there an hour early.",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "B",
+     "ko": "삼십 분이면 충분해. 늦지 마.",
+     "emo": "amused",
+     "en": "Thirty minutes is enough. Don't be late.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "kept me late",
+     "def": "made me stay at work longer",
+     "ko": "늦게까지 붙잡았다"
+    },
+    {
+     "expr": "You have every right to be mad.",
+     "def": "it is fair for you to be angry",
+     "ko": "화낼 만해"
+    },
+    {
+     "expr": "make it up to you",
+     "def": "to do something nice because I did something bad",
+     "ko": "만회하다"
+    }
+   ]
+  },
+  {
+   "id": "l2_talk_29",
+   "title": "같은 버스",
+   "emoji": "🚌",
+   "scene": "매일 같은 버스를 타는 사람과 처음 말한다",
+   "goal": "자주 마주치는 사람에게 말 걸기",
+   "B": "Wendy",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "우리 매일 아침 같은 버스 타는 것 같아요.",
+     "emo": "neutral",
+     "en": "I think we take the same bus every morning.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "맞아요. 항상 세 번째 자리에 앉으시죠.",
+     "emo": "cheerful",
+     "en": "We do. You always sit in the third seat.",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "알고 있었어요? 좀 무서운데요.",
+     "emo": "amused",
+     "en": "You noticed? That's a little scary.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "죄송해요. 그리고 항상 책을 읽으시죠. 오늘은 무슨 책이에요?",
+     "emo": "cheerful",
+     "en": "Sorry. And you always read. What's the book today?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "사랑 이야기요. 정말 별로인데 손에서 놓을 수가 없어요.",
+     "emo": "amused",
+     "en": "A love story. It's really bad, but I can't put it down.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "그런 게 제일 좋은 책이죠.",
+     "emo": "amused",
+     "en": "Those are the best kind.",
+     "src": "claude"
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "그쪽도 버스에서 책 읽어요?",
+     "emo": "neutral",
+     "en": "Do you read on the bus too?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "아니요. 그냥 창밖을 보면서 아침밥 생각을 해요.",
+     "emo": "amused",
+     "en": "No. I just look out the window and think about breakfast.",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "솔직하네요. 저 여기서 내려요. 내일 봐요?",
+     "emo": "cheerful",
+     "en": "That's honest. This is my stop. See you tomorrow?",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "세 번째 자리. 그 옆자리 맡아 둘게요.",
+     "emo": "cheerful",
+     "en": "Third seat. I'll save the one next to it.",
+     "src": "claude",
+     "heart": true
+    }
+   ],
+   "keys": [
+    {
+     "expr": "can't put it down",
+     "def": "the book is so interesting that you can't stop reading",
+     "ko": "손에서 놓을 수 없다"
+    },
+    {
+     "expr": "This is my stop.",
+     "def": "you get off the bus or train here",
+     "ko": "저 여기서 내려요"
+    }
+   ]
+  },
+  {
+   "id": "l2_chat_30",
+   "title": "일 주년",
+   "emoji": "🥂",
+   "scene": "사귄 지 일 년 되는 날 아침",
+   "goal": "기념일에 마음 전하기",
+   "B": "Jay",
+   "turns": [
+    {
+     "n": 1,
+     "speaker": "B",
+     "ko": "오늘이 무슨 날인지 알아?",
+     "emo": "cheerful",
+     "en": "Do you know what day it is today?",
+     "src": "claude",
+     "dict": true
+    },
+    {
+     "n": 2,
+     "speaker": "A",
+     "ko": "금요일?",
+     "emo": "neutral",
+     "en": "Friday?",
+     "src": "claude"
+    },
+    {
+     "n": 3,
+     "speaker": "B",
+     "ko": "{name}.",
+     "emo": "stiff",
+     "en": "{name}.",
+     "src": "claude"
+    },
+    {
+     "n": 4,
+     "speaker": "A",
+     "ko": "농담이야. 일 년. 당연히 기억하지.",
+     "emo": "amused",
+     "en": "I'm joking. One year. Of course I remember.",
+     "src": "claude",
+     "key": true,
+     "dict": true
+    },
+    {
+     "n": 5,
+     "speaker": "B",
+     "ko": "놀랐잖아. 선물 도로 가져갈 뻔했어.",
+     "emo": "amused",
+     "en": "You scared me. I almost took back your present.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 6,
+     "speaker": "A",
+     "ko": "선물 샀어? 이제 나 진짜 큰일 났네.",
+     "emo": "flustered",
+     "en": "You got me a present? Now I'm really in trouble.",
+     "src": "claude",
+     "key": true
+    },
+    {
+     "n": 7,
+     "speaker": "B",
+     "ko": "선물 사는 거 잊었어?",
+     "emo": "surprised",
+     "en": "You forgot to get one?",
+     "src": "claude"
+    },
+    {
+     "n": 8,
+     "speaker": "A",
+     "ko": "안 잊었어. 문밖을 봐.",
+     "emo": "cheerful",
+     "en": "I didn't forget. Look outside your door.",
+     "src": "claude",
+     "dict": true,
+     "heart": true
+    },
+    {
+     "n": 9,
+     "speaker": "B",
+     "ko": "여기 왔어? 지금?",
+     "emo": "surprised",
+     "en": "You're here? Right now?",
+     "src": "claude"
+    },
+    {
+     "n": 10,
+     "speaker": "A",
+     "ko": "일 주년 축하해. 문 열어 줘. 추워.",
+     "emo": "cheerful",
+     "en": "Happy one year. Open the door. It's cold.",
+     "src": "claude"
+    }
+   ],
+   "keys": [
+    {
+     "expr": "I'm joking.",
+     "def": "it was not true; I said it for fun",
+     "ko": "농담이야"
+    },
+    {
+     "expr": "take back",
+     "def": "to take again something you gave",
+     "ko": "도로 가져가다"
+    },
+    {
+     "expr": "in trouble",
+     "def": "in a bad situation, often because of something you did",
+     "ko": "큰일 난"
+    }
+   ]
+  }
+ ]
+}

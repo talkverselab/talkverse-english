@@ -83,7 +83,7 @@ for l, c, _, _ in LV5:
     aud = f'문장 {L0REC}개 녹음 · {len(L0S) - L0REC}개 기기 음성' if l == 'L0' else f'{nep(l)}편 모두 녹음'
     dr += f'<tr>{dot(c, l)}<td class="tx">{MEAN[l][0]}</td><td class="tx">{MEAN[l][1]}</td><td>{have}</td>{new}<td class="tx">{aud}</td></tr>'
 # 새 회화 리뷰 진행
-rv = f'<tr>{dot("c0", "L0")}<td>문장 {len(L0S)}/{len(L0S)}</td><td>—</td><td>—</td><td>검수 없이 게시(12월 2일)</td><td>문장 {len(L0S)}</td></tr>' + ''.join(f'<tr>{dot(c, l)}<td>{ncn(l)}/{GOAL[l]}</td><td>{ncn(l, PARA)}</td><td>{ncn(l, DONE)}</td><td>0</td><td>0</td></tr>' for l, c, _, _ in LV5 if l in GOAL)
+rv = f'<tr>{dot("c0", "L0")}<td>문장 {len(L0S)}/{len(L0S)}</td><td>—</td><td>검수 없이 게시(12월 2일)</td><td>문장 {len(L0S)}</td></tr>' + ''.join(f'<tr>{dot(c, l)}<td>{ncn(l)}/{GOAL[l]}</td><td>{ncn(l, DONE)}/{ncn(l)}</td><td>0</td><td>0</td></tr>' for l, c, _, _ in LV5 if l in GOAL)
 # ② 레벨별 낱말 목표
 wr = ''; cum_seen = set(seen_l0)
 for l, c, s, e in LV5:
@@ -207,9 +207,9 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:10px">회화 {NEP}편은 모두 옛 방식(장면을 먼저 정하고 쓴 것)이고, 위 표에는 지금 앱에 보이는 단계 그대로 적었습니다. L1 줄에는 「왕초보」 {len(DLG.get('R0', []))}편이 들어 있습니다. 어느 편을 L1~L3에 남기고 어느 편을 L4로 넘길지는 아직 나누지 않았습니다. 절벽구간 낱말에 맞춰 새로 쓰는 회화는 밑글 {len(NCE)}편이 있고 아직 앱에는 넣지 않았습니다(아래 표). 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다.</p>
 <p class="mut" style="margin-top:6px">앱은 녹음이 있는 줄은 녹음을 틀고, 없는 줄만 기기 음성으로 읽습니다(12월 3일 빌드부터).</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
-<div class="tw"><table><thead><tr><th>레벨</th><th>밑글을 쓴 편 / 목표</th><th>바꿔쓰기 모델이 다듬은 편</th><th>검수 모델이 확정한 편</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
-<p style="margin-top:10px"><b>리뷰 페이지 없음 — 밑글 {len(NCE)}편 가운데 {len(DONE)}편 확정, 나머지는 바꿔쓰기 차례를 기다리는 중</b></p>
-<p class="mut" style="margin-top:6px">순서는 밑글 → 바꿔쓰기 모델이 줄마다 다듬음 → 검수 모델이 줄마다 통과본을 고르거나 고쳐 확정 → 사용자 리뷰 → 앱입니다. 새 회화를 어디에 어떻게 쓸지는 사용자가 정합니다. L0 「자주 쓰는 문장」은 사용자 지시로 검수 없이 12월 2일에 앱에 넣었습니다.</p></section>
+<div class="tw"><table><thead><tr><th>레벨</th><th>밑글을 쓴 편 / 목표</th><th>밑글 확정</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
+<p style="margin-top:10px"><b>리뷰 페이지 없음 — 밑글 확정 {len(DONE)}/{len(NCE)}편, 사용자 리뷰 전</b></p>
+<p class="mut" style="margin-top:6px">순서는 밑글 → 한 번 더 읽어 어색한 줄만 고쳐 확정 → 사용자 리뷰 → 앱입니다. 바꿔쓰기 모델은 12월 3일 밤부터 쓰지 않습니다(먼저 거친 10편은 그대로). 새 회화를 어디에 어떻게 쓸지는 사용자가 정합니다. L0 「자주 쓰는 문장」은 사용자 지시로 검수 없이 12월 2일에 앱에 넣었습니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {l1 - b}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장이나 앱의 어느 회화에든 나오는 낱말 수입니다. 회화의 낱말은 규칙으로 원형을 찾아 맞춘 것이라 몇 개는 어긋날 수 있습니다. 가르치지 않을 낱말(제외)은 아직 고르지 않았습니다. 뜻풀이는 L4까지 {l4:,}개 모두에 붙어 있고, 그중 304개는 새로 쓴 것이라 검수 전입니다.</p></section>
