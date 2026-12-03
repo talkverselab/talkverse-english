@@ -245,3 +245,9 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 번역: 원본 `data/i18n/ui_src.json`(636문장, `tools/i18n/extract_ui.py`) → 원고 `data/i18n/tr/<코드>.json`(싼 모델 하위 에이전트, 지침 `data/i18n/TRANSLATE_BRIEF.md`, vi 와 같은 문구 203개는 vi 번역을 가져옴) → `tools/i18n/pack_ui.py` → `assets/data/i18n/<코드>.json`. 한 낱말 메뉴(나·수 등)는 Claude 가 고침. **원어민 검수 없음.**
 - 서버 원고 대상에 `i18n/*.json` 을 넣었지만 **아직 올리지 않았다**(rev 5 그대로) — 옛 빌드가 쓰지도 않을 1.2MB 를 받게 돼서. 번역을 고칠 일이 생기면 그때 `script_publish.py --publish`.
 - 남은 것: ① `tr()` 을 거치지 않고 화면에 나오는 한국어가 있는지 폰에서 언어를 바꿔 훑기(자료 상수 약 200개는 표시 때 tr 을 거치는지 하나씩 못 봄) ② 학습 자료 뜻풀이(회화 한국어 뜻·낱말 뜻) 번역 — ja·zh-Hant·es·vi·th·id 부터 ③ 발음 설명 가운데 한글 보기를 든 문장은 일부 언어에서 빠져 한국어로 나온다.
+
+### 12-03 18시 음성 — 여자판 이름 줄 15줄을 Stella 로 다시 녹음
+- `data/tts/voices.json` 의 여자판 이름 Sara → Stella. 조각만 따로 만들어(`~/tts_work/en_fix`, PC `out/en_fix`) 기존 `~/tts_work/en3/wav/<편>/` 에 끼우고 10편을 `pack.py --upload`(옛 조각은 `en3/wav/_sara_backup`). 편 전체를 run_all 로 다시 돌리면 골라 둔 판이 덮이므로 이렇게 했다.
+- 미달: 「It says Stella there.」는 It 이 빠져 읽힌 판을 올림. L0 3문장(What's up? · Good night. · What happened?)은 다시 만들어도 군말이 붙어 안 올림(기기 음성). PC 작업은 같은 글이면 같은 소리가 나와 되풀이해도 소용없다 — 다음에는 참고 음성이나 글(쉼표·마침표)을 바꿔 볼 것.
+- 눈에 띈 대사 문제: `r0_friends_a1` 3번 「Cool, {name}... wait, Alex?」 — 남자 학습자 기본 이름이 Alex 라 「Alex... wait, Alex?」가 된다. 새 회화로 바꿀 때 고칠 것.
+- 토익 앱 회화 144줄은 녹음 없음(목소리 배정 사용자 결정 대기).

@@ -1,5 +1,5 @@
 {
- "_meta": "영어 회화 음성 — 목소리·감정·자리 채움. 일본어앱 data/tts/voices.json 과 같은 짜임. 미국 말투 한 벌. 여성판 이름은 고정 인물 Emma 와 겹치지 않게 Sara. 2026-11-07 사용자 청취 \"감정 과잉, 특히 남자\" → 지시를 약하게 고침, PC 폴더 ref_en2·en2.",
+ "_meta": "영어 회화 음성 — 목소리·감정·자리 채움. 일본어앱 data/tts/voices.json 과 같은 짜임. 미국 말투 한 벌. 여성판 이름은 Stella(2026-12-03 학습자 이름 통일, 그 전 Sara). 2026-11-07 사용자 청취 \"감정 과잉, 특히 남자\" → 지시를 약하게 고침, PC 폴더 ref_en2·en2.",
  "base_text": "I have a meeting this afternoon, so I got everything ready this morning. When it's over, let's grab dinner together, okay?",
  "voices": {
   "am": {
@@ -122,9 +122,9 @@
     "ko": "알렉스"
    },
    "f": {
-    "text": "Sara",
+    "text": "Stella",
     "rd": "",
-    "ko": "사라"
+    "ko": "스텔라"
    }
   },
   "{country}": {
