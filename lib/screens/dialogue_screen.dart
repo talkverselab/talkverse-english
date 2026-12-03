@@ -14,6 +14,7 @@ import '../widgets/stress_toggle.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/english_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -237,6 +238,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    DialogueAudio.warm();
   }
 
   @override
@@ -377,7 +379,7 @@ class _Bubble extends StatelessWidget {
                   Text('$name${t.at != null ? ' · ${t.at}' : ''}', style: const TextStyle(fontSize: 10, color: AppColors.muted)),
                   const SizedBox(width: 6),
                   InkWell(
-                    onTap: () => TtsService.instance.speakAs(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'\([^)]*\)'), ''), gender: LearnerPrefs.voiceGender(t.speaker)),
+                    onTap: () => DialogueAudio.speak(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'\([^)]*\)'), ''), gender: LearnerPrefs.voiceGender(t.speaker)),
                     child: const Icon(Icons.volume_up, size: 16, color: AppColors.beni),
                   ),
                   const SizedBox(width: 4),

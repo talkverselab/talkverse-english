@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
+import 'dialogue_audio.dart';
 
 /// 영어 발음 지역 — 미국·영국·호주(사용자 지시 2026-11-03). 프로필 「목소리」·리더 하단 칩에서 바꾼다.
 enum EnAccent {
@@ -137,7 +138,13 @@ class TtsService {
     await _tts.speak(text);
   }
 
+  /// 기기 음성과 회화 녹음을 함께 멈춘다.
   Future<void> stop() async {
+    await DialogueAudio.stop();
+    await stopTtsOnly();
+  }
+
+  Future<void> stopTtsOnly() async {
     await _tts.stop();
     _speaking = null;
   }

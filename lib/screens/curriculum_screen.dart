@@ -10,6 +10,7 @@ import '../services/entitlement.dart';
 import 'paywall_screen.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/english_decor.dart';
 
@@ -476,7 +477,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   }
 
   // 영어앱은 녹음 재생이 아직 없어 기기 TTS 로 읽는다(녹음이 생기면 녹음 먼저로 바꿈)
-  Future<void> _speak(DialogueTurn t) => TtsService.instance.speakAs(curLineText(t), gender: LearnerPrefs.voiceGender(t.speaker));
+  Future<void> _speak(DialogueTurn t) => DialogueAudio.speak(curLineText(t), gender: LearnerPrefs.voiceGender(t.speaker));
 
   Future<void> _playAll() async {
     _stop = false;

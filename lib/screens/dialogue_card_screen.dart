@@ -11,6 +11,7 @@ import '../services/content_sync.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/english_decor.dart';
 import '../widgets/lemma_chips.dart';
 import '../widgets/gram_note.dart';
@@ -104,7 +105,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
           padding: EdgeInsets.fromLTRB(16, 6, 16, 20 + bottomInset(context)),
           child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
             _Btn(icon: Icons.close, label: tr('틀렸어요'), color: AppColors.beni, onTap: () => _mark(false)),
-            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.ai, onTap: () => TtsService.instance.speakAs(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: LearnerPrefs.voiceGender(t.speaker))),
+            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.ai, onTap: () => DialogueAudio.speak(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: LearnerPrefs.voiceGender(t.speaker))),
             _Btn(icon: Icons.check, label: tr('맞았어요'), color: AppColors.matcha, onTap: () => _mark(true)),
           ]),
         ),
