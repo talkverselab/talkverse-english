@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """새 회화 한 편씩 GB10 젬마에 보내 줄마다 바꿔 말한 문장 2개를 받는다(uk 12-03). 한 번에 한 편, 제한 30분, 실패하면 5분 뒤 다시(세 번까지).
-  python3 tools/newconv/paraphrase.py [편id...]    받은 답은 data/review/newconv/para_raw/<편id>.json — 있는 편은 건너뛴다.
+  python3 tools/newconv/paraphrase.py [편id...]    받은 답은 data/review/newconv/para/<편id>.json — 있는 편은 건너뛴다.
 서버 설정·모델은 건드리지 않는다(다른 서비스가 같이 쓴다)."""
 import json, os, sys, time, urllib.request
 import nclib as L
@@ -9,7 +9,7 @@ LV = {'L1': 'very easy words only (about the 450 most common English words), 2 t
       'L2': 'easy words (about the 1,100 most common English words), up to 12 words per line',
       'L3': 'common everyday words (about the 1,400 most common English words)', 'L4': 'natural everyday words'}
 SYS = ('You rewrite lines of an English conversation for language learners. For every numbered line, write 2 different paraphrases: '
-       'the same meaning, the same tone and politeness, the same speaker, natural spoken American English, and the same difficulty. '
+       'the same meaning, the same tone and politeness, the same speaker, natural spoken American English, and the same difficulty. Keep contractions the way people speak; do not expand them into two words. Write numbers as words, never digits. Each paraphrase must be really different from the original in wording, not just one small change. '
        'Keep {name} exactly as it is. If a line has a [keep: ...] note, that exact expression must stay in both paraphrases, word for word; change only the rest of the line (if the whole line is the expression, add or change a small word around it). Do not add new information. Do not copy the original line. English only. '
        'Answer with JSON only: {"lines":[{"n":1,"p":["...","..."]}, ...]} with one item for every line.')
 
@@ -28,9 +28,9 @@ def ask(ep):
 
 
 def main():
-    os.makedirs(f'{L.D}/para_raw', exist_ok=True); want = set(sys.argv[1:])
+    os.makedirs(f'{L.D}/para', exist_ok=True); want = set(sys.argv[1:])
     for ep in L.episodes():
-        f = f"{L.D}/para_raw/{ep['id']}.json"
+        f = f"{L.D}/para/{ep['id']}.json"
         if (want and ep['id'] not in want) or os.path.exists(f):
             continue
         for k in range(3):
