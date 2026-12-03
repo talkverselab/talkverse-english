@@ -1,6 +1,8 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../services/script_sync.dart';
@@ -82,12 +84,42 @@ class UiLang {
     notifier.value = c;
   }
 
-  static Future<void> _load() async {
+  static Future<void> _load({bool fetch = true}) async {
     _s = const {};
     if (code == 'ko') return;
+    final s = <String, String>{};
+    // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     try {
-      _s = parse(await ScriptSync.instance.load('i18n/$code.json'));
+      s.addAll(parse(await ScriptSync.instance.load('i18n/$code.json')));
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+    try {
+      final f = await _contentFile(code);
+      if (f.existsSync()) s.addAll(parse(await f.readAsString()));
+    } catch (_) {}
+    _s = s;
+    if (fetch && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
+  }
+
+  /// 학습 자료 뜻풀이 묶음(문장 뜻·낱말 뜻) — 크므로 고른 언어 것만, 서버 자리 `script/en/i18n_content/<코드>.json` 에서 받는다
+  /// (`tools/i18n/pack_content.py --upload`). 서버 파일이 바뀌면(ETag) 다시 받아 다음 화면부터 쓴다. 형식은 화면 문구 묶음과 같다.
+  static Future<File> _contentFile(String c) async => File('${await dataDir()}/i18n_content_$c.json');
+
+  static Future<void> _fetchContent(String c) async {
+    try {
+      final p = await SharedPreferences.getInstance();
+      final tagKey = '${storePrefix}i18n_content_etag_$c';
+      final f = await _contentFile(c);
+      final r = await http.get(
+        Uri.parse('https://auth.talkverse.uk/art/script/en/i18n_content/$c.json'),
+        headers: {if (f.existsSync() && p.getString(tagKey) != null) 'If-None-Match': p.getString(tagKey)!},
+      ).timeout(const Duration(seconds: 40));
+      if (r.statusCode != 200) return;
+      parse(utf8.decode(r.bodyBytes)); // 깨진 것은 쓰지 않는다
+      await f.writeAsBytes(r.bodyBytes, flush: true);
+      final tag = r.headers['etag'];
+      if (tag != null) await p.setString(tagKey, tag);
+      if (c == code) await _load(fetch: false);
+    } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
   @visibleForTesting

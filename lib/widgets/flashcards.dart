@@ -197,7 +197,7 @@ class _Card extends StatelessWidget {
             AnimatedSwitcher(
               duration: const Duration(milliseconds: 180),
               child: back
-                  ? Text(word.ko, key: const ValueKey('b'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4))
+                  ? Text(tr(word.ko), key: const ValueKey('b'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4))
                   : Text(tr('탭해서 뜻 보기'), key: const ValueKey('f'), style: const TextStyle(fontSize: 13, color: AppColors.muted)),
             ),
             const SizedBox(height: 16),

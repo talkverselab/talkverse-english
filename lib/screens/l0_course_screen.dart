@@ -393,7 +393,7 @@ class L0Card extends StatelessWidget {
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(item.en, style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.3)),
                     const SizedBox(height: 2),
-                    Text(item.ko, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.sumiLight, height: 1.35)),
+                    Text(tr(item.ko), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.sumiLight, height: 1.35)),
                   ]),
                 ),
                 const Padding(padding: EdgeInsets.only(left: 6, top: 2), child: Icon(Icons.volume_up_rounded, size: 18, color: AppColors.muted)),
@@ -491,7 +491,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
               child: Padding(
                 padding: const EdgeInsets.all(18),
                 child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text(x.ko, key: const ValueKey('l0-q-ko'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
+                  Text(tr(x.ko), key: const ValueKey('l0-q-ko'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                   const SizedBox(height: 6),
                   Text(tr('영어로 말해 보세요'), style: const TextStyle(fontSize: 13, color: AppColors.muted)),
                   const SizedBox(height: 18),

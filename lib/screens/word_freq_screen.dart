@@ -346,7 +346,7 @@ class WordTile extends StatelessWidget {
               child: Center(child: FittedBox(child: WordArtThumb(word: w.word, rank: w.rank, size: 46, fallback: const SizedBox(width: 46, height: 8)))),
             ),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, maxLines: 1, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
-            Text(w.ko.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
+            Text(tr(w.ko).split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
           ]),
         ),
       ),
