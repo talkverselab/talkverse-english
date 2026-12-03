@@ -294,3 +294,10 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 음성: 새 편은 녹음 없음 → 기기 TTS(`DialogueAudio` 가 녹음 없으면 기기 음성). 녹음 대기 목록 `~/talkverse/train/moss_pending/en.tsv` 2,762줄(새 회화 2,310 · 토익 회화 448 · 미달 4) — 공지 58b2f1a1, 사용자가 말할 때까지 만들지 않음.
 - 그림(장면 컷)·뜻풀이 번역·사용자 리뷰는 없음. 사용자 알림은 보내지 않고 진행률 아티팩트 맨 위 두 줄 + `~/talkverse/CONV_DONE.tsv`·`BUILD_DONE.tsv`(공지 53757f4b).
 - **빌드 50 끝(12-03 20:37)**: https://apps.talkverse.uk/Eyi4j/961 (커밋 04e8f37, 새 회화 130편 포함). `~/talkverse/CONV_DONE.tsv`·`BUILD_DONE.tsv` 에 en 줄 적음, 진행률 아티팩트 맨 위 두 줄 갱신. 로컬 빌드는 하지 않아 flutter clean 할 것 없음(build 73MB). 사용자 「회화만 쓰고 마무리」 몫은 끝 — 메뉴 다시 옮기기·음성·번역은 멈춘 그대로, 다음 지시를 기다린다.
+
+## 12-03 밤 메뉴 표·뜻풀이 번역 — 중간에 멈춤(uk 가 전한 「추가 작업 중지, 토큰 없음」)
+- **메뉴 번역표 반영 끝**: `tools/i18n/apply_menu.py`(표 `~/talkverse/_shared/menu/`) → `pack_ui.py`. 커밋 989d978, `MENU_DONE.tsv` 기록. **서버 원고에는 아직 안 올림**(`tools/script_publish.py --publish`).
+- **회화 뜻 번역 표시 코드**: 대사 뜻·메모·제목·장면이 화면 언어를 따름(750c657). **새 빌드에 들어가야 함 — 아직 빌드 안 함**(마지막 빌드 50).
+- **뜻풀이**: 원본 `content_src/dialogues.json` 3,227문장. 끝 = ja·zh-Hant·es·th(각 5,031/5,031). vi·id 는 낱말·문장 1,804 만 있고 회화 남음. 나머지 14개(de fr pt it nl ms fil hi kk mn uz km lo my)는 전부 남음. Sonnet 에이전트 2개씩, 언어당 약 25만(회화만) 토큰.
+- **남은 순서(사용자가 다시 하라고 하면)**: 번역 → `pack_content.py --upload` → `script_publish.py --publish` → 빌드(CI)·Zealot → `~/talkverse/TR_DONE.tsv`·uk 한 줄.
+- 번역에서 나온 원문 의심: 약국 장면 「이 선생님이요?」(영어 This one?), 메모 「sounds = 좋다」, 언어교환 「딱딱해? 무슨 소리야?」.
