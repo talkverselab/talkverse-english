@@ -1,0 +1,224 @@
+{
+ "id": "l1_chat_29",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "점심 뭐 먹지",
+ "emoji": "🥪",
+ "scene": "동료와 점심을 정한다",
+ "where": "채팅",
+ "goal": "먹을 것 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Anything is fine.",
+  "anything but …",
+  "It's up to you."
+ ],
+ "keys": [
+  {
+   "expr": "Anything is fine.",
+   "def": "all choices are okay for you",
+   "ko": "아무거나 좋아"
+  },
+  {
+   "expr": "anything but …",
+   "def": "all things, only not this one",
+   "ko": "…만 빼고 다"
+  },
+  {
+   "expr": "It's up to you.",
+   "def": "the other person decides",
+   "ko": "네가 정해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What do you want for lunch?",
+   "ko": "점심 뭐 먹고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "lunch",
+     "lunch",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I don't care. Anything is fine.",
+   "ko": "상관없어. 아무거나 좋아.",
+   "note": "Anything is fine. = 아무거나 좋아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "care",
+     "care",
+     ""
+    ],
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Okay. How about that new place?",
+   "ko": "그래. 새로 생긴 그 집 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "No, not that one.",
+   "ko": "아니, 거긴 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "You said anything is fine.",
+   "ko": "아무거나 좋다며.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "dict": true,
+   "lemmas": [
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Anything but that place.",
+   "ko": "거기만 빼고 아무거나.",
+   "note": "anything but … = …만 빼고 다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Then you choose.",
+   "ko": "그럼 네가 골라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "choose",
+     "choose",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No, no. It's up to you.",
+   "ko": "아냐, 아냐. 네 마음대로 해.",
+   "note": "It's up to you. = 네가 정해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": []
+  }
+ ]
+}

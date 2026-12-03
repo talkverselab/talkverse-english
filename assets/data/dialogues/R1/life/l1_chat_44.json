@@ -1,0 +1,263 @@
+{
+ "id": "l1_chat_44",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "엄마가 오셔",
+ "emoji": "👩",
+ "scene": "어머니가 주말에 집에 오신다",
+ "where": "채팅",
+ "goal": "가족 방문 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "once a year",
+  "Not even close."
+ ],
+ "keys": [
+  {
+   "expr": "once a year",
+   "def": "one time every year",
+   "ko": "일 년에 한 번"
+  },
+  {
+   "expr": "Not even close.",
+   "def": "very far from it",
+   "ko": "턱도 없어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "My mother will visit this weekend.",
+   "ko": "어머니가 이번 주말에 오셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "mother",
+     "mother",
+     ""
+    ],
+    [
+     "visit",
+     "visit",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Nice! Does she come often?",
+   "ko": "좋겠다! 자주 오셔?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Once a year. She lives far away.",
+   "ko": "일 년에 한 번. 멀리 사시거든.",
+   "note": "once a year = 일 년에 한 번",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Once",
+     "once",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "lives",
+     "life",
+     ""
+    ],
+    [
+     "far",
+     "further",
+     ""
+    ],
+    [
+     "away",
+     "away",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "So your house is clean now?",
+   "ko": "그럼 지금 집은 깨끗해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "house",
+     "house",
+     ""
+    ],
+    [
+     "clean",
+     "clean",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Not even close. I need help.",
+   "ko": "턱도 없어. 도움이 필요해.",
+   "note": "Not even close. = 턱도 없어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "close",
+     "close",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I can come after work.",
+   "ko": "퇴근하고 갈 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Really? You would do that?",
+   "ko": "진짜? 그렇게 해 줄 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Sure. But you pay for dinner.",
+   "ko": "그럼. 대신 저녁은 네가 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ]
+   ]
+  }
+ ]
+}

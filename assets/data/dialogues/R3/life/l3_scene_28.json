@@ -1,0 +1,463 @@
+{
+ "id": "l3_scene_28",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "은행에서",
+ "emoji": "🏦",
+ "scene": "잃어버린 카드를 정지하고 새로 신청한다",
+ "where": "",
+ "goal": "문제를 설명하고 절차 따르기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agent"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "stop a card",
+  "right away",
+  "take a look",
+  "take out money"
+ ],
+ "keys": [
+  {
+   "expr": "stop a card",
+   "def": "to make a bank card not usable",
+   "ko": "카드를 정지하다"
+  },
+  {
+   "expr": "right away",
+   "def": "now, with no waiting",
+   "ko": "바로"
+  },
+  {
+   "expr": "take a look",
+   "def": "to look at something to check it",
+   "ko": "한번 보다"
+  },
+  {
+   "expr": "take out money",
+   "def": "to get your money from the bank",
+   "ko": "돈을 찾다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Good afternoon. How can I help you today?",
+   "ko": "안녕하세요. 무엇을 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "afternoon",
+     "afternoon",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I lost my card this morning, and I need to stop it.",
+   "ko": "오늘 아침에 카드를 잃어버려서 정지해야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "lost",
+     "lose",
+     ""
+    ],
+    [
+     "card",
+     "card",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "stop",
+     "stop",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I can do that right away. Can I see some ID?",
+   "ko": "바로 해 드릴 수 있어요. 신분증 좀 볼 수 있을까요?",
+   "note": "right away = 바로",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "away",
+     "away",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "ID",
+     "id",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Here you go. Can you tell if anyone has used it?",
+   "ko": "여기요. 누가 쓴 적 있는지 알 수 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ],
+    [
+     "used",
+     "used",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Let me take a look. No, the last time was yesterday at a food store.",
+   "ko": "확인해 볼게요. 아니요, 마지막 사용은 어제 식료품점이네요.",
+   "note": "take a look = 한번 보다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "yesterday",
+     "yesterday",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "store",
+     "store",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That was me. What a relief.",
+   "ko": "그건 저예요. 정말 다행이네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "relief",
+     "relief",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "The card is stopped now. Would you like me to order a new one?",
+   "ko": "카드는 이제 정지됐습니다. 새 카드를 신청해 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "card",
+     "card",
+     ""
+    ],
+    [
+     "stopped",
+     "stop",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "order",
+     "order",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Yes, please. How long does that take?",
+   "ko": "네, 부탁드려요. 얼마나 걸리나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "please",
+     "please",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "About a week. We'll send it to your home address.",
+   "ko": "일주일쯤요. 집 주소로 보내 드려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "send",
+     "send",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "address",
+     "address",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "A week? How do I pay for things until then?",
+   "ko": "일주일요? 그때까진 어떻게 결제하죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "things",
+     "thing",
+     ""
+    ],
+    [
+     "until",
+     "until",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "You can take out money here today, or use your phone to pay.",
+   "ko": "오늘 여기서 돈을 찾으시거나 폰으로 결제하시면 돼요.",
+   "note": "take out money = 돈을 찾다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ],
+    [
+     "use",
+     "use",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I'll take some out, then. Thank you for being so quick.",
+   "ko": "그럼 좀 찾아갈게요. 빨리 처리해 주셔서 감사해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "quick",
+     "quick",
+     ""
+    ]
+   ]
+  }
+ ]
+}

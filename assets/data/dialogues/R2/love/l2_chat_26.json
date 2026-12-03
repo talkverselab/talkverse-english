@@ -1,0 +1,340 @@
+{
+ "id": "l2_chat_26",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "언어교류 친구",
+ "emoji": "🌐",
+ "scene": "언어교류 앱에서 한 달째 얘기한 친구",
+ "where": "채팅",
+ "goal": "온라인 친구와 가까워지기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aria"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It feels longer.",
+  "in a good way",
+  "Same here."
+ ],
+ "keys": [
+  {
+   "expr": "It feels longer.",
+   "def": "the time seems like more than it is",
+   "ko": "더 오래된 것 같아"
+  },
+  {
+   "expr": "in a good way",
+   "def": "you mean it as a nice thing",
+   "ko": "좋은 뜻으로"
+  },
+  {
+   "expr": "Same here.",
+   "def": "it is the same for me",
+   "ko": "나도 그래"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Do you know we've talked every day for a month?",
+   "ko": "우리 한 달 동안 매일 얘기한 거 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "talked",
+     "talk",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Really? It feels longer than that.",
+   "ko": "정말? 그보다 오래된 것 같은데.",
+   "note": "It feels longer. = 더 오래된 것 같아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "feels",
+     "feel",
+     ""
+    ],
+    [
+     "longer",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "In a good way or a bad way?",
+   "ko": "좋은 뜻으로, 아니면 나쁜 뜻으로?",
+   "note": "in a good way = 좋은 뜻으로",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "In a good way. I feel like I've known you for years.",
+   "ko": "좋은 뜻으로. 널 몇 년은 안 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "known",
+     "know",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Same here. Is it strange that we've never met?",
+   "ko": "나도. 한 번도 안 만났다는 게 이상하지?",
+   "note": "Same here. = 나도 그래",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "strange",
+     "strange",
+     ""
+    ],
+    [
+     "met",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "A little. But I know how you take your coffee.",
+   "ko": "조금. 근데 네가 커피를 어떻게 마시는지는 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "And I know you can't sleep without music.",
+   "ko": "그리고 난 네가 음악 없인 못 자는 걸 알지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "sleep",
+     "sleep",
+     ""
+    ],
+    [
+     "without",
+     "without",
+     ""
+    ],
+    [
+     "music",
+     "music",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Maybe we should fix the \"never met\" part.",
+   "ko": "그 \"한 번도 안 만난\" 부분을 고쳐야 할지도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "dict": true,
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "fix",
+     "fix",
+     ""
+    ],
+    [
+     "met",
+     "meet",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I was hoping you would say that.",
+   "ko": "네가 그 말 해 주길 바랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "hoping",
+     "hope",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "l1_chat_56",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "이 근처야?",
+ "emoji": "🏘️",
+ "scene": "같은 동네에 사는 걸 알게 된다",
+ "where": "채팅",
+ "goal": "사는 곳 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "across the road",
+  "the other side of …",
+  "meet you half way"
+ ],
+ "keys": [
+  {
+   "expr": "across the road",
+   "def": "on the other side of the road",
+   "ko": "길 건너에"
+  },
+  {
+   "expr": "the other side of …",
+   "def": "the far side, not this side",
+   "ko": "…의 반대편"
+  },
+  {
+   "expr": "meet you half way",
+   "def": "each person walks half of the way",
+   "ko": "중간에서 만나다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Wait. You live in this area too?",
+   "ko": "잠깐. 너도 이 동네 살아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "live",
+     "live",
+     ""
+    ],
+    [
+     "area",
+     "area",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Yes. Just across the road from the school.",
+   "ko": "응. 학교 바로 길 건너.",
+   "note": "across the road = 길 건너에",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "across",
+     "across",
+     ""
+    ],
+    [
+     "road",
+     "road",
+     ""
+    ],
+    [
+     "school",
+     "school",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I'm on the other side of the park!",
+   "ko": "난 공원 반대편이야!",
+   "note": "the other side of … = …의 반대편",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "key": true,
+   "lemmas": [
+    [
+     "side",
+     "side",
+     ""
+    ],
+    [
+     "park",
+     "park",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That's a five minute walk.",
+   "ko": "걸어서 오 분이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "minute",
+     "minute",
+     ""
+    ],
+    [
+     "walk",
+     "walk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "How did we not know this?",
+   "ko": "우리가 어떻게 이걸 몰랐지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "We only talk about work.",
+   "ko": "우린 일 얘기만 하니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Then let's change that. Coffee?",
+   "ko": "그럼 그걸 바꾸자. 커피?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "let's",
+     "let",
+     ""
+    ],
+    [
+     "change",
+     "change",
+     ""
+    ],
+    [
+     "Coffee",
+     "coffee",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Now? Sure. Meet you half way.",
+   "ko": "지금? 좋아. 중간에서 만나.",
+   "note": "meet you half way = 중간에서 만나다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "Meet",
+     "meet",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  }
+ ]
+}

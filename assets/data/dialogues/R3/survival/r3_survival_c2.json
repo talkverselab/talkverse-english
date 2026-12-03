@@ -197,7 +197,7 @@
     ],
     [
      "depends",
-     "depends",
+     "depend",
      ""
     ],
     [
@@ -239,7 +239,7 @@
     ],
     [
      "flowers",
-     "flowers",
+     "flower",
      ""
     ]
    ]
@@ -347,7 +347,7 @@
     ],
     [
      "singing",
-     "singing",
+     "sing",
      ""
     ]
    ]

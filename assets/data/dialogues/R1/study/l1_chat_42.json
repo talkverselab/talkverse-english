@@ -1,0 +1,244 @@
+{
+ "id": "l1_chat_42",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "수업 어땠어?",
+ "emoji": "🏫",
+ "scene": "같은 수업을 듣는 친구와 문자",
+ "where": "채팅",
+ "goal": "수업 이야기와 숙제 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "by hand",
+  "I had no answer."
+ ],
+ "keys": [
+  {
+   "expr": "by hand",
+   "def": "with a pen, not a machine",
+   "ko": "손으로"
+  },
+  {
+   "expr": "I had no answer.",
+   "def": "I did not know what to say",
+   "ko": "답이 없었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "How was class today?",
+   "ko": "오늘 수업 어땠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "class",
+     "class",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Long. We had to write a letter.",
+   "ko": "길었어. 편지를 써야 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Long",
+     "long",
+     ""
+    ],
+    [
+     "write",
+     "write",
+     ""
+    ],
+    [
+     "letter",
+     "letter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "A letter? On paper?",
+   "ko": "편지? 종이에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "letter",
+     "letter",
+     ""
+    ],
+    [
+     "paper",
+     "paper",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Yes. By hand. No computer.",
+   "ko": "응. 손으로. 컴퓨터 없이.",
+   "note": "by hand = 손으로",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "hand",
+     "hand",
+     ""
+    ],
+    [
+     "computer",
+     "computer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Was it hard?",
+   "ko": "어려웠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "hard",
+     "hard",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "The first line took half an hour.",
+   "ko": "첫 줄에 삼십 분 걸렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "line",
+     "line",
+     ""
+    ],
+    [
+     "took",
+     "take",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "What was the subject?",
+   "ko": "주제가 뭐였는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "subject",
+     "subject",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "\"My future.\" I had no answer.",
+   "ko": "\"나의 미래.\" 답이 없더라.",
+   "note": "I had no answer. = 답이 없었어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "future",
+     "future",
+     ""
+    ],
+    [
+     "answer",
+     "answer",
+     ""
+    ]
+   ]
+  }
+ ]
+}

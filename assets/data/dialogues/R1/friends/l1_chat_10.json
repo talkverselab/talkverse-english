@@ -1,0 +1,270 @@
+{
+ "id": "l1_chat_10",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "좋은 아침",
+ "emoji": "☀️",
+ "scene": "아침 인사 문자",
+ "where": "채팅",
+ "goal": "아침 인사와 하루 응원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Noah"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "big day",
+  "You will do great.",
+  "I needed that."
+ ],
+ "keys": [
+  {
+   "expr": "big day",
+   "def": "a day when something important happens",
+   "ko": "중요한 날"
+  },
+  {
+   "expr": "You will do great.",
+   "def": "you say this to give someone hope before something hard",
+   "ko": "넌 잘할 거야"
+  },
+  {
+   "expr": "I needed that.",
+   "def": "someone's words or help came at the right time",
+   "ko": "그게 필요했어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Morning! Are you awake?",
+   "ko": "좋은 아침! 일어났어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Morning",
+     "morning",
+     ""
+    ],
+    [
+     "awake",
+     "awake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes, but I don't want to get up.",
+   "ko": "응, 근데 일어나기 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Today is a big day, right?",
+   "ko": "오늘 중요한 날이지?",
+   "note": "big day = 중요한 날",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Today",
+     "today",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Yes. My first day of work.",
+   "ko": "응. 새 직장 첫날이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "You will do great. I know it.",
+   "ko": "넌 잘할 거야.",
+   "note": "You will do great. = 넌 잘할 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I hope so. I feel a bit sick.",
+   "ko": "그랬으면 좋겠다. 속이 좀 안 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "bit",
+     "bit",
+     ""
+    ],
+    [
+     "sick",
+     "sick",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "That's good. It means you care.",
+   "ko": "좋은 신호야. 그만큼 마음을 쓴다는 거니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "means",
+     "mean",
+     ""
+    ],
+    [
+     "care",
+     "care",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Thank you. I needed that.",
+   "ko": "고마워. 그 말이 필요했어.",
+   "note": "I needed that. = 그게 필요했어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "needed",
+     "need",
+     ""
+    ]
+   ]
+  }
+ ]
+}

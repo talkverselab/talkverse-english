@@ -1,0 +1,296 @@
+{
+ "id": "l2_talk_15",
+ "written_by": "c",
+ "region": "R2",
+ "island": "work",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "우산 같이 써요",
+ "emoji": "☂️",
+ "scene": "비 오는 퇴근길, 우산 없는 동료에게",
+ "where": "",
+ "goal": "도움을 건네며 가까워지기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ruby"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "share",
+  "I don't want to trouble you.",
+  "anyway"
+ ],
+ "keys": [
+  {
+   "expr": "share",
+   "def": "to use something together",
+   "ko": "같이 쓰다"
+  },
+  {
+   "expr": "I don't want to trouble you.",
+   "def": "you don't want to make work for someone",
+   "ko": "폐 끼치고 싶지 않아요"
+  },
+  {
+   "expr": "anyway",
+   "def": "it is true with or without this reason",
+   "ko": "어차피"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "You don't have an umbrella?",
+   "ko": "우산 없어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "umbrella",
+     "umbrella",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "No. It was so nice this morning.",
+   "ko": "네. 아침엔 날씨가 그렇게 좋았는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "We can share mine. Which way are you going?",
+   "ko": "제 거 같이 써요. 어느 쪽으로 가세요?",
+   "note": "share = 같이 쓰다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "share",
+     "share",
+     ""
+    ],
+    [
+     "mine",
+     "mine",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "To the station. But I don't want to trouble you.",
+   "ko": "역으로요. 근데 폐 끼치고 싶지 않아요.",
+   "note": "I don't want to trouble you. = 폐 끼치고 싶지 않아요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "station",
+     "station",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "trouble",
+     "trouble",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "It's no trouble. I'm going that way anyway.",
+   "ko": "폐는요. 어차피 저도 그쪽으로 가요.",
+   "note": "anyway = 어차피",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "trouble",
+     "trouble",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "anyway",
+     "anyway",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Thank you. It's a small umbrella, though.",
+   "ko": "고마워요. 근데 우산이 작네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "umbrella",
+     "umbrella",
+     ""
+    ],
+    [
+     "though",
+     "though",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Then we have to walk close. Sorry about that.",
+   "ko": "그럼 가까이 걸어야겠네요. 미안해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "heart": true,
+   "lemmas": [
+    [
+     "walk",
+     "walk",
+     ""
+    ],
+    [
+     "close",
+     "close",
+     ""
+    ],
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "You don't sound sorry at all.",
+   "ko": "하나도 안 미안한 목소리인데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "sound",
+     "sound",
+     ""
+    ],
+    [
+     "sorry",
+     "sorry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Maybe a little bit.",
+   "ko": "조금은 미안해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "bit",
+     "bit",
+     ""
+    ]
+   ]
+  }
+ ]
+}

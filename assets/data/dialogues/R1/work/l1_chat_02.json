@@ -1,0 +1,219 @@
+{
+ "id": "l1_chat_02",
+ "written_by": "cg",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "무슨 일 해?",
+ "emoji": "💼",
+ "scene": "서로 하는 일을 묻는다",
+ "where": "채팅",
+ "goal": "하는 일 묻고 답하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What do you do?",
+  "How about you?",
+  "Don't ask."
+ ],
+ "keys": [
+  {
+   "expr": "What do you do?",
+   "def": "a question about someone's job, not about right now",
+   "ko": "무슨 일 하세요?"
+  },
+  {
+   "expr": "How about you?",
+   "def": "you ask the same question back",
+   "ko": "너는 어때?"
+  },
+  {
+   "expr": "Don't ask.",
+   "def": "you say this when the answer is not a happy one",
+   "ko": "묻지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What do you do?",
+   "ko": "그래서 무슨 일 해?",
+   "note": "What do you do? = 무슨 일 하세요?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I work for a small company.",
+   "ko": "작은 회사에서 일해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "company",
+     "company",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Do you enjoy it?",
+   "ko": "일은 마음에 들어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "enjoy",
+     "enjoy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "It's fine. The people there are nice.",
+   "ko": "괜찮아. 사람들이 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That's what matters most.",
+   "ko": "그게 제일 중요하지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "matters",
+     "matter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "And how about you?",
+   "ko": "너는?",
+   "note": "How about you? = 너는 어때?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'm still a student. Don't ask.",
+   "ko": "난 아직 학생이야. 묻지 마.",
+   "note": "Don't ask. = 묻지 마",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "student",
+     "student",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Okay. No more school talk.",
+   "ko": "알았어. 학교 얘긴 안 물을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "school",
+     "school",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  }
+ ]
+}

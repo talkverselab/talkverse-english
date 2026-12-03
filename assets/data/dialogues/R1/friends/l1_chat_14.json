@@ -1,0 +1,224 @@
+{
+ "id": "l1_chat_14",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "어제 고마웠어",
+ "emoji": "🙏",
+ "scene": "도와준 친구에게 고맙다고 한다",
+ "where": "채팅",
+ "goal": "고마움 전하기와 받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Thanks again.",
+  "It was nothing.",
+  "That's what friends are for."
+ ],
+ "keys": [
+  {
+   "expr": "Thanks again.",
+   "def": "you say thank you one more time, later",
+   "ko": "다시 한번 고마워"
+  },
+  {
+   "expr": "It was nothing.",
+   "def": "a kind answer to \"thank you\"",
+   "ko": "별거 아니야"
+  },
+  {
+   "expr": "That's what friends are for.",
+   "def": "friends help each other, so no thanks are needed",
+   "ko": "친구 좋다는 게 뭐야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Thanks again for yesterday.",
+   "ko": "어제 일 다시 한번 고마워.",
+   "note": "Thanks again. = 다시 한번 고마워",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "yesterday",
+     "yesterday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "It was nothing.",
+   "ko": "별거 아니었어.",
+   "note": "It was nothing. = 별거 아니야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "nothing",
+     "nothing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "No, it was a big help.",
+   "ko": "아니야, 큰 도움이 됐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That's what friends are for.",
+   "ko": "친구 좋다는 게 뭐야.",
+   "note": "That's what friends are for. = 친구 좋다는 게 뭐야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "friends",
+     "friend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Let me buy you lunch.",
+   "ko": "내가 점심 살게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "lunch",
+     "lunch",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "You don't have to do that.",
+   "ko": "그럴 필요 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I want to. Please.",
+   "ko": "하고 싶어서 그래. 제발.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "Please",
+     "please",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Okay. But I eat a lot.",
+   "ko": "알았어. 근데 나 많이 먹는다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "eat",
+     "eat",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  }
+ ]
+}

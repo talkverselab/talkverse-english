@@ -1,0 +1,468 @@
+{
+ "id": "l3_scene_07",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "돈 좀 빌려줄래?",
+ "emoji": "💸",
+ "scene": "친구가 어렵게 돈 이야기를 꺼낸다",
+ "where": "",
+ "goal": "어려운 부탁을 하고 받아 주기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kevin"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "short on money",
+  "pay you back",
+  "Just like that?",
+  "I feel bad for asking."
+ ],
+ "keys": [
+  {
+   "expr": "short on money",
+   "def": "not having enough money right now",
+   "ko": "돈이 모자란"
+  },
+  {
+   "expr": "pay you back",
+   "def": "to give back money that I took from you",
+   "ko": "돈을 갚다"
+  },
+  {
+   "expr": "Just like that?",
+   "def": "so fast and easy, with no questions?",
+   "ko": "그렇게 바로?"
+  },
+  {
+   "expr": "I feel bad for asking.",
+   "def": "you are sorry that you had to ask",
+   "ko": "부탁해서 미안해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Can I ask you something? It's a little hard to say.",
+   "ko": "뭐 하나 물어봐도 돼? 말하기가 좀 어렵네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Of course. You can tell me anything.",
+   "ko": "당연하지. 뭐든 말해도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I'm a little short on money this month. My car broke down last week.",
+   "ko": "이번 달에 돈이 좀 모자라. 지난주에 차가 고장 났거든.",
+   "note": "short on money = 돈이 모자란",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "short",
+     "short",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "car",
+     "car",
+     ""
+    ],
+    [
+     "broke",
+     "break",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Oh no. How much do you need?",
+   "ko": "저런. 얼마나 필요해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Two hundred. I'll pay you back as soon as I get paid, I promise.",
+   "ko": "이백. 월급 받는 대로 바로 갚을게, 약속해.",
+   "note": "pay you back = 돈을 갚다",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "hundred",
+     "hundred",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "paid",
+     "pay",
+     ""
+    ],
+    [
+     "promise",
+     "promise",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That's fine. I can send it to you tonight.",
+   "ko": "괜찮아. 오늘 밤에 보내 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "send",
+     "send",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Really? Just like that? You're not going to ask any questions?",
+   "ko": "진짜? 그렇게 바로? 아무것도 안 물어봐?",
+   "note": "Just like that? = 그렇게 바로?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "questions",
+     "question",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "You helped me move twice. I think I can trust you with two hundred.",
+   "ko": "넌 내 이사를 두 번이나 도와줬잖아. 이백 정도는 믿고 맡길 수 있지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "helped",
+     "help",
+     ""
+    ],
+    [
+     "move",
+     "move",
+     ""
+    ],
+    [
+     "twice",
+     "twice",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "trust",
+     "trust",
+     ""
+    ],
+    [
+     "hundred",
+     "hundred",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I feel bad for asking. I hate this.",
+   "ko": "부탁해서 미안하다. 이런 거 진짜 싫어.",
+   "note": "I feel bad for asking. = 부탁해서 미안해",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "asking",
+     "ask",
+     ""
+    ],
+    [
+     "hate",
+     "hate",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Don't. Everyone has a bad month. Next time it could be me.",
+   "ko": "그러지 마. 누구나 힘든 달이 있어. 다음엔 내가 될 수도 있고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "Next",
+     "next",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Then I'll be there for you. With interest.",
+   "ko": "그럼 그땐 내가 도울게. 이자까지 쳐서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "interest",
+     "interest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "No interest. Just help me move a third time.",
+   "ko": "이자는 됐어. 이사나 세 번째로 도와줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "interest",
+     "interest",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ],
+    [
+     "move",
+     "move",
+     ""
+    ],
+    [
+     "third",
+     "third",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  }
+ ]
+}

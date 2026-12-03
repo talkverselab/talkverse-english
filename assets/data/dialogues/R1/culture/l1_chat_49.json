@@ -1,0 +1,242 @@
+{
+ "id": "l1_chat_49",
+ "written_by": "c",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "팀이 이겼어",
+ "emoji": "🏆",
+ "scene": "응원하는 팀이 이긴 날",
+ "where": "채팅",
+ "goal": "기쁨 나누기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What a win!",
+  "Same."
+ ],
+ "keys": [
+  {
+   "expr": "What a win!",
+   "def": "you say this about a great win",
+   "ko": "대단한 승리야!"
+  },
+  {
+   "expr": "Same.",
+   "def": "it is the same for me",
+   "ko": "나도 그래"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Did you watch the game?",
+   "ko": "경기 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "dict": true,
+   "lemmas": [
+    [
+     "watch",
+     "watch",
+     ""
+    ],
+    [
+     "game",
+     "game",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Of course! What a win!",
+   "ko": "당연하지! 대단한 승리였어!",
+   "note": "What a win! = 대단한 승리야!",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "key": true,
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "win",
+     "win",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I almost lost hope near the end.",
+   "ko": "끝날 때쯤엔 거의 포기했었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "almost",
+     "almost",
+     ""
+    ],
+    [
+     "lost",
+     "lose",
+     ""
+    ],
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "end",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Me too. Then that last play!",
+   "ko": "나도. 근데 그 마지막 플레이!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "play",
+     "play",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "The whole town is out tonight.",
+   "ko": "오늘 밤 온 동네가 다 나왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "town",
+     "town",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Are you out too?",
+   "ko": "너도 나왔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "No. I'm at home, but I'm happy.",
+   "ko": "아니. 집이야, 그래도 행복해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "happy",
+     "happy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Same. Happy and on the sofa.",
+   "ko": "나도. 행복하게 소파에 있어.",
+   "note": "Same. = 나도 그래",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Happy",
+     "happy",
+     ""
+    ],
+    [
+     "sofa",
+     "sofa",
+     ""
+    ]
+   ]
+  }
+ ]
+}

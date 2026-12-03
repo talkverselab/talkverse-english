@@ -1,0 +1,458 @@
+{
+ "id": "l3_scene_11",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회사 첫날",
+ "emoji": "🪪",
+ "scene": "새 직장 첫날, 옆자리 동료가 안내해 준다",
+ "where": "",
+ "goal": "첫날 인사와 모르는 것 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rachel"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "You must be …",
+  "to be honest",
+  "show you around",
+  "I'd love to.",
+  "get stuck"
+ ],
+ "keys": [
+  {
+   "expr": "You must be …",
+   "def": "I am sure you are this person",
+   "ko": "… 씨 맞죠?"
+  },
+  {
+   "expr": "to be honest",
+   "def": "you say this before you tell the truth",
+   "ko": "솔직히 말하면"
+  },
+  {
+   "expr": "show you around",
+   "def": "to walk with you and show you a new place",
+   "ko": "여기저기 안내해 주다"
+  },
+  {
+   "expr": "I'd love to.",
+   "def": "a warm way to say yes",
+   "ko": "그럼요, 좋아요"
+  },
+  {
+   "expr": "get stuck",
+   "def": "to be not able to go on with something",
+   "ko": "막히다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "You must be {name}. I'm Rachel. I sit right next to you.",
+   "ko": "{name} 씨 맞죠? 전 레이철이에요. 바로 옆자리예요.",
+   "note": "You must be … = … 씨 맞죠?",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Rachel",
+     "rachel",
+     ""
+    ],
+    [
+     "sit",
+     "sit",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Nice to meet you. I'm a little lost, to be honest.",
+   "ko": "반갑습니다. 솔직히 좀 헤매고 있어요.",
+   "note": "to be honest = 솔직히 말하면",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "lost",
+     "lose",
+     ""
+    ],
+    [
+     "honest",
+     "honest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Everyone is on day one. Did they show you around yet?",
+   "ko": "첫날엔 다들 그래요. 사무실은 둘러봤어요?",
+   "note": "show you around = 여기저기 안내해 주다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "show",
+     "show",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Only the front desk and the coffee machine.",
+   "ko": "안내 데스크랑 커피 머신만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "front",
+     "front",
+     ""
+    ],
+    [
+     "desk",
+     "desk",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "machine",
+     "machine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Well, those are the two most important places.",
+   "ko": "음, 제일 중요한 두 군데는 보셨네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "important",
+     "important",
+     ""
+    ],
+    [
+     "places",
+     "place",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Is there anything I should know? Any rules nobody tells you?",
+   "ko": "제가 알아야 할 게 있나요? 아무도 안 알려 주는 규칙 같은 거요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "rules",
+     "rule",
+     ""
+    ],
+    [
+     "nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "tells",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Good question. Don't use the blue cup. It's the boss's.",
+   "ko": "좋은 질문이에요. 파란 컵은 쓰지 마세요. 사장님 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ],
+    [
+     "use",
+     "use",
+     ""
+    ],
+    [
+     "blue",
+     "blue",
+     ""
+    ],
+    [
+     "cup",
+     "cup",
+     ""
+    ],
+    [
+     "boss's",
+     "boss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Got it. No blue cup. Anything else?",
+   "ko": "알겠습니다. 파란 컵 금지. 또 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Got",
+     "get",
+     ""
+    ],
+    [
+     "blue",
+     "blue",
+     ""
+    ],
+    [
+     "cup",
+     "cup",
+     ""
+    ],
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "else",
+     "else",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Lunch is at twelve, and we usually eat together. You should join us.",
+   "ko": "점심은 열두 시고 보통 같이 먹어요. 같이 가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Lunch",
+     "lunch",
+     ""
+    ],
+    [
+     "twelve",
+     "twelve",
+     ""
+    ],
+    [
+     "usually",
+     "usual",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ],
+    [
+     "together",
+     "together",
+     ""
+    ],
+    [
+     "join",
+     "join",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I'd love to. Thanks for making this easier.",
+   "ko": "좋아요. 편하게 해 주셔서 감사해요.",
+   "note": "I'd love to. = 그럼요, 좋아요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "making",
+     "make",
+     ""
+    ],
+    [
+     "easier",
+     "easy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "No problem. If you get stuck on anything, just ask me.",
+   "ko": "별말씀을요. 뭐든 막히면 그냥 저한테 물어봐요.",
+   "note": "get stuck = 막히다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "stuck",
+     "stick",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  }
+ ]
+}

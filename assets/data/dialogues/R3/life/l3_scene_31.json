@@ -1,0 +1,429 @@
+{
+ "id": "l3_scene_31",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "중고 거래",
+ "emoji": "🚲",
+ "scene": "중고 자전거를 사러 가서 값을 흥정한다",
+ "where": "",
+ "goal": "물건 상태 묻고 값 깎기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sean"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm here about …",
+  "take it with me",
+  "other than that",
+  "in great shape",
+  "Would you take one twenty?",
+  "meet in the middle",
+  "drive a hard bargain"
+ ],
+ "keys": [
+  {
+   "expr": "I'm here about …",
+   "def": "you say why you came",
+   "ko": "… 때문에 왔어요"
+  },
+  {
+   "expr": "take it with me",
+   "def": "to bring it when I go",
+   "ko": "가져가다"
+  },
+  {
+   "expr": "other than that",
+   "def": "if we don't count that one thing",
+   "ko": "그것 말고는"
+  },
+  {
+   "expr": "in great shape",
+   "def": "in very good condition",
+   "ko": "상태가 아주 좋은"
+  },
+  {
+   "expr": "Would you take one twenty?",
+   "def": "you ask if a lower price is okay",
+   "ko": "백이십에 주실 수 있어요?"
+  },
+  {
+   "expr": "meet in the middle",
+   "def": "to agree on a number between yours and mine",
+   "ko": "중간에서 타협하다"
+  },
+  {
+   "expr": "drive a hard bargain",
+   "def": "to be strong when talking about a price",
+   "ko": "흥정을 세게 하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi, are you Sean? I'm here about the bike.",
+   "ko": "안녕하세요, 션 씨죠? 자전거 때문에 왔어요.",
+   "note": "I'm here about … = … 때문에 왔어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Sean",
+     "sean",
+     ""
+    ],
+    [
+     "bike",
+     "bike",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "That's me. Here it is. I've only had it for a year.",
+   "ko": "맞아요. 이거예요. 일 년밖에 안 탔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "It looks good. Why are you selling it?",
+   "ko": "좋아 보이네요. 왜 파세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "selling",
+     "sell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I'm moving next month, and I can't take it with me.",
+   "ko": "다음 달에 이사하는데 가져갈 수가 없어서요.",
+   "note": "take it with me = 가져가다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "moving",
+     "move",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Is there anything wrong with it? Anything I should know?",
+   "ko": "문제 있는 데는 없나요? 제가 알아야 할 거요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ],
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "The back light doesn't work. Other than that, it's in great shape.",
+   "ko": "뒤쪽 등이 안 들어와요. 그것 말고는 상태가 아주 좋아요.",
+   "note": "other than that = 그것 말고는",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "light",
+     "light",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "shape",
+     "shape",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Can I try it? Just down the street and back.",
+   "ko": "타 봐도 돼요? 길 끝까지만 갔다 올게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "street",
+     "street",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Go ahead. So? What do you think?",
+   "ko": "그러세요. 어때요? 어떤 것 같아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Go",
+     "go",
+     ""
+    ],
+    [
+     "ahead",
+     "ahead",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "I like it. You're asking one fifty, right? Would you take one twenty?",
+   "ko": "마음에 들어요. 백오십 부르셨죠? 백이십에 주실 수 있어요?",
+   "note": "Would you take one twenty? = 백이십에 주실 수 있어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "asking",
+     "ask",
+     ""
+    ],
+    [
+     "fifty",
+     "fifty",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "twenty",
+     "twenty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Hmm. Can we meet in the middle? One thirty-five.",
+   "ko": "음. 중간에서 만날까요? 백삼십오.",
+   "note": "meet in the middle = 중간에서 타협하다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "meet",
+     "meet",
+     ""
+    ],
+    [
+     "middle",
+     "middle",
+     ""
+    ],
+    [
+     "thirty",
+     "thirty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "One thirty, and I'll fix the light myself.",
+   "ko": "백삼십에 하고, 등은 제가 고칠게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "thirty",
+     "thirty",
+     ""
+    ],
+    [
+     "fix",
+     "fix",
+     ""
+    ],
+    [
+     "light",
+     "light",
+     ""
+    ],
+    [
+     "myself",
+     "myself",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "You drive a hard bargain. Okay, one thirty. It's yours.",
+   "ko": "흥정 잘하시네요. 좋아요, 백삼십. 가져가세요.",
+   "note": "drive a hard bargain = 흥정을 세게 하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "drive",
+     "drive",
+     ""
+    ],
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "bargain",
+     "bargain",
+     ""
+    ],
+    [
+     "thirty",
+     "thirty",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "l1_chat_04",
+ "written_by": "cg",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "주말에 뭐 해?",
+ "emoji": "📅",
+ "scene": "친구가 주말 계획을 묻는다",
+ "where": "채팅",
+ "goal": "계획 묻기와 같이 하자는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Any plans?",
+  "Nothing much.",
+  "I'm in."
+ ],
+ "keys": [
+  {
+   "expr": "Any plans?",
+   "def": "a short way to ask what someone will do",
+   "ko": "계획 있어?"
+  },
+  {
+   "expr": "Nothing much.",
+   "def": "you have no big plan or news",
+   "ko": "별거 없어"
+  },
+  {
+   "expr": "I'm in.",
+   "def": "you say yes to a plan",
+   "ko": "나도 할게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Do you have any plans for the weekend?",
+   "ko": "주말에 계획 있어?",
+   "note": "Any plans? = 계획 있어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "plans",
+     "plan",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Nothing much. I might stay home.",
+   "ko": "별거 없어. 그냥 집에 있을 듯.",
+   "note": "Nothing much. = 별거 없어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "stay",
+     "stay",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Again? You did that before.",
+   "ko": "또? 지난주에도 그랬잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "before",
+     "before",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I know. I love my home.",
+   "ko": "알아. 난 우리 집이 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Come with us this time.",
+   "ko": "이번엔 우리랑 나가자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Who is coming?",
+   "ko": "\"우리\"가 누군데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "coming",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Only me and two friends.",
+   "ko": "나랑 친구 둘뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "friends",
+     "friend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Fine. I'm in.",
+   "ko": "좋아. 나도 낄게.",
+   "note": "I'm in. = 나도 할게",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ]
+   ]
+  }
+ ]
+}

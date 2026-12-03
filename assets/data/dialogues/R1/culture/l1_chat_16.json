@@ -1,0 +1,254 @@
+{
+ "id": "l1_chat_16",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "무슨 음악 좋아해?",
+ "emoji": "🎧",
+ "scene": "음악 취향을 묻는다",
+ "where": "채팅",
+ "goal": "좋아하는 것 묻고 답하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What kind of … do you like?",
+  "have good taste"
+ ],
+ "keys": [
+  {
+   "expr": "What kind of … do you like?",
+   "def": "a question about what someone likes",
+   "ko": "어떤 …를 좋아해?"
+  },
+  {
+   "expr": "have good taste",
+   "def": "to know and like good things",
+   "ko": "취향이 좋다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What kind of music do you like?",
+   "ko": "어떤 음악 좋아해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "music",
+     "music",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "It changes every week.",
+   "ko": "매주 바뀌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "changes",
+     "change",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Okay, so what about this week?",
+   "ko": "그래, 그럼 이번 주는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Old music. Very old.",
+   "ko": "옛날 음악. 아주 옛날 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Old",
+     "old",
+     ""
+    ],
+    [
+     "music",
+     "music",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Like what my parents like?",
+   "ko": "우리 부모님이 좋아하는 그런 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Like",
+     "like",
+     ""
+    ],
+    [
+     "parents",
+     "parent",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Maybe. Your parents have good taste.",
+   "ko": "아마도. 너희 부모님 취향이 좋으시네.",
+   "note": "have good taste = 취향이 좋다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "parents",
+     "parent",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "taste",
+     "taste",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Send me one. I want to hear it.",
+   "ko": "하나 보내 줘. 듣고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Send",
+     "send",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Okay. But don't laugh.",
+   "ko": "알았어. 근데 웃지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "laugh",
+     "laugh",
+     ""
+    ]
+   ]
+  }
+ ]
+}

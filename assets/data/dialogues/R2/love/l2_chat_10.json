@@ -1,0 +1,331 @@
+{
+ "id": "l2_chat_10",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구로 지내자",
+ "emoji": "🍂",
+ "scene": "몇 번 만난 사람에게 마음을 정리해서 말한다",
+ "where": "채팅",
+ "goal": "관계를 정리하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Owen"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "That sounds serious.",
+  "be honest with you",
+  "better as friends"
+ ],
+ "keys": [
+  {
+   "expr": "That sounds serious.",
+   "def": "you feel the talk will be about something big",
+   "ko": "심각한 얘기 같네"
+  },
+  {
+   "expr": "be honest with you",
+   "def": "to tell you the truth",
+   "ko": "너한테 솔직하다"
+  },
+  {
+   "expr": "better as friends",
+   "def": "happier as friends than as a couple",
+   "ko": "친구로 지내는 게 더 나은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hey. Can we talk about something?",
+   "ko": "저기. 얘기 좀 할 수 있을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Sure. That sounds serious.",
+   "ko": "그럼. 뭔가 심각하게 들리네.",
+   "note": "That sounds serious. = 심각한 얘기 같네",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "sounds",
+     "sound",
+     ""
+    ],
+    [
+     "serious",
+     "serious",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "It's not bad. I just want to be honest with you.",
+   "ko": "나쁜 건 아니야. 그냥 솔직하고 싶어서.",
+   "note": "be honest with you = 너한테 솔직하다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "honest",
+     "honest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Okay. I'm listening.",
+   "ko": "알았어. 듣고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "listening",
+     "listen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I really like you. But I think we're better as friends.",
+   "ko": "널 정말 좋아해. 근데 우린 친구가 더 맞는 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "friends",
+     "friend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Honestly, I was thinking the same thing.",
+   "ko": "솔직히 나도 같은 생각을 하고 있었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Honestly",
+     "honest",
+     ""
+    ],
+    [
+     "thinking",
+     "think",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Really? I was so afraid to say it.",
+   "ko": "정말? 말하기 너무 무서웠는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "afraid",
+     "afraid",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Me too. I'm glad you said it first.",
+   "ko": "나도. 네가 먼저 말해 줘서 다행이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "glad",
+     "glad",
+     ""
+    ],
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "So, friends? Movie on Friday?",
+   "ko": "그럼 친구? 금요일에 영화?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "friends",
+     "friend",
+     ""
+    ],
+    [
+     "Movie",
+     "movie",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Friends. But you're buying this time.",
+   "ko": "친구. 근데 이번엔 네가 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Friends",
+     "friend",
+     ""
+    ],
+    [
+     "buying",
+     "buy",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  }
+ ]
+}

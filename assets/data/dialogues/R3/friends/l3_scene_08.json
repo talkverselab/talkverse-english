@@ -1,0 +1,429 @@
+{
+ "id": "l3_scene_08",
+ "written_by": "c",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "헤어진 친구 위로",
+ "emoji": "🫂",
+ "scene": "헤어지고 힘들어하는 친구 곁에 있어 준다",
+ "where": "",
+ "goal": "위로하고 곁에 있어 주기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jenny"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "break up",
+  "You deserve better.",
+  "work out",
+  "for a while"
+ ],
+ "keys": [
+  {
+   "expr": "break up",
+   "def": "to end a love relationship",
+   "ko": "헤어지다"
+  },
+  {
+   "expr": "You deserve better.",
+   "def": "you should have someone or something better than this",
+   "ko": "넌 더 좋은 걸 누릴 자격이 있어"
+  },
+  {
+   "expr": "work out",
+   "def": "to end well; to go the way you hoped",
+   "ko": "잘 풀리다"
+  },
+  {
+   "expr": "for a while",
+   "def": "for some time, not short",
+   "ko": "한동안"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I came as soon as I got your message. Are you okay?",
+   "ko": "문자 받자마자 왔어. 괜찮아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "came",
+     "come",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "message",
+     "message",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Not really. We broke up last night. It's really over this time.",
+   "ko": "별로. 어젯밤에 헤어졌어. 이번엔 진짜 끝이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "broke",
+     "break",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Oh, Jenny. I'm so sorry. Come here.",
+   "ko": "아, 제니. 정말 마음이 아프다. 이리 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Jenny",
+     "jenny",
+     ""
+    ],
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Come",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Two years. And he ended it in five minutes, on the phone.",
+   "ko": "이 년이야. 근데 걔는 전화로 오 분 만에 끝냈어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "years",
+     "year",
+     ""
+    ],
+    [
+     "ended",
+     "end",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "On the phone? You deserve so much better than that.",
+   "ko": "전화로? 넌 그보다 훨씬 나은 대접을 받아야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "key": true,
+   "lemmas": [
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "deserve",
+     "deserve",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I keep thinking I did something wrong.",
+   "ko": "계속 내가 뭘 잘못했나 생각하게 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "thinking",
+     "think",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You didn't. Sometimes two good people just don't work out.",
+   "ko": "아니야. 가끔은 좋은 두 사람이어도 그냥 안 맞는 거야.",
+   "note": "work out = 잘 풀리다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "It doesn't feel that way right now.",
+   "ko": "지금은 그렇게 안 느껴져.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "I know. It won't for a while, and that's okay.",
+   "ko": "알아. 한동안은 그럴 거고, 그래도 괜찮아.",
+   "note": "for a while = 한동안",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Can you stay tonight? I don't want to be alone.",
+   "ko": "오늘 밤 같이 있어 줄 수 있어? 혼자 있기 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "stay",
+     "stay",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "alone",
+     "alone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "I'm not going anywhere. I brought ice cream and bad movies.",
+   "ko": "나 어디 안 가. 아이스크림이랑 유치한 영화 가져왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "heart": true,
+   "lemmas": [
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "anywhere",
+     "anywhere",
+     ""
+    ],
+    [
+     "brought",
+     "bring",
+     ""
+    ],
+    [
+     "ice",
+     "ice",
+     ""
+    ],
+    [
+     "cream",
+     "cream",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "movies",
+     "movie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "You always know what to bring.",
+   "ko": "넌 항상 뭘 가져와야 하는지 아는구나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "bring",
+     "bring",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "id": "l3_scene_20",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "요리를 배우다",
+ "emoji": "🍳",
+ "scene": "친구에게 처음으로 요리를 배운다",
+ "where": "",
+ "goal": "순서 묻고 따라 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mina"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "cut into pieces",
+  "get a feel for it",
+  "keep it moving",
+  "It's not that hard.",
+  "Taste it."
+ ],
+ "keys": [
+  {
+   "expr": "cut into pieces",
+   "def": "to make something into small parts with a knife",
+   "ko": "조각으로 썰다"
+  },
+  {
+   "expr": "get a feel for it",
+   "def": "to learn how to do it by doing it many times",
+   "ko": "감을 잡다"
+  },
+  {
+   "expr": "keep it moving",
+   "def": "don't let it stop or stay in one place",
+   "ko": "계속 움직이게 하다"
+  },
+  {
+   "expr": "It's not that hard.",
+   "def": "it is easier than you think",
+   "ko": "그렇게 어렵지 않아"
+  },
+  {
+   "expr": "Taste it.",
+   "def": "put a little in your mouth to check it",
+   "ko": "맛을 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Okay, I'm ready. What do I do first?",
+   "ko": "좋아, 준비됐어. 뭐부터 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "ready",
+     "ready",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "First, wash your hands. Then cut the onion into small pieces.",
+   "ko": "먼저 손 씻어. 그다음 양파를 잘게 썰어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "First",
+     "first",
+     ""
+    ],
+    [
+     "wash",
+     "wash",
+     ""
+    ],
+    [
+     "hands",
+     "hand",
+     ""
+    ],
+    [
+     "cut",
+     "cut",
+     ""
+    ],
+    [
+     "onion",
+     "onion",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "pieces",
+     "piece",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Like this? Why are my eyes burning?",
+   "ko": "이렇게? 왜 눈이 따갑지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Like",
+     "like",
+     ""
+    ],
+    [
+     "eyes",
+     "eye",
+     ""
+    ],
+    [
+     "burning",
+     "burn",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That's normal. Don't touch your face. Now put some oil in the pan.",
+   "ko": "원래 그래. 얼굴 만지지 마. 이제 팬에 기름 좀 둘러.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "normal",
+     "normal",
+     ""
+    ],
+    [
+     "touch",
+     "touch",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "put",
+     "put",
+     ""
+    ],
+    [
+     "oil",
+     "oil",
+     ""
+    ],
+    [
+     "pan",
+     "pan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "How much is \"some\"?",
+   "ko": "\"좀\"이 얼마야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Just enough to cover the bottom. You'll get a feel for it.",
+   "ko": "바닥을 덮을 만큼만. 하다 보면 감이 와.",
+   "note": "get a feel for it = 감을 잡다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "cover",
+     "cover",
+     ""
+    ],
+    [
+     "bottom",
+     "bottom",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "It's making a loud sound. Is that okay?",
+   "ko": "큰 소리가 나는데. 괜찮은 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "making",
+     "make",
+     ""
+    ],
+    [
+     "loud",
+     "loud",
+     ""
+    ],
+    [
+     "sound",
+     "sound",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "That means it's hot enough. Put the onion in, and keep it moving.",
+   "ko": "충분히 뜨겁다는 뜻이야. 양파 넣고 계속 저어.",
+   "note": "keep it moving = 계속 움직이게 하다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "means",
+     "mean",
+     ""
+    ],
+    [
+     "hot",
+     "hot",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "Put",
+     "put",
+     ""
+    ],
+    [
+     "onion",
+     "onion",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "moving",
+     "move",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "It smells so good already. I can't believe I'm doing this.",
+   "ko": "벌써 냄새가 너무 좋다. 내가 이걸 하고 있다니 안 믿겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "smells",
+     "smell",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "believe",
+     "believe",
+     ""
+    ],
+    [
+     "doing",
+     "doing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "See? It's not that hard. Now add the rice and a little salt.",
+   "ko": "봐. 그렇게 어렵지 않지? 이제 밥이랑 소금 조금 넣어.",
+   "note": "It's not that hard. = 그렇게 어렵지 않아",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "add",
+     "add",
+     ""
+    ],
+    [
+     "rice",
+     "rice",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "salt",
+     "salt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "A little? You and your \"some\" and \"a little.\"",
+   "ko": "조금? 넌 맨날 \"좀\"이랑 \"조금\"이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Taste it. If it's good, it's enough. That's the only rule.",
+   "ko": "맛을 봐. 맛있으면 충분한 거야. 규칙은 그것뿐이야.",
+   "note": "Taste it. = 맛을 봐",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Taste",
+     "taste",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "rule",
+     "rule",
+     ""
+    ]
+   ]
+  }
+ ]
+}

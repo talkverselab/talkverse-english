@@ -1,0 +1,326 @@
+{
+ "id": "l2_chat_16",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "전 애인의 문자",
+ "emoji": "📵",
+ "scene": "친구가 전 애인에게서 온 문자를 보여 준다",
+ "where": "채팅",
+ "goal": "친구의 고민에 솔직하게 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ella"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "That's it.",
+  "kind of",
+  "I miss you."
+ ],
+ "keys": [
+  {
+   "expr": "That's it.",
+   "def": "there is nothing more",
+   "ko": "그게 다야"
+  },
+  {
+   "expr": "kind of",
+   "def": "a little; not fully",
+   "ko": "좀, 약간"
+  },
+  {
+   "expr": "I miss you.",
+   "def": "you feel sad because someone is not with you",
+   "ko": "보고 싶어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "He texted me last night. After six months.",
+   "ko": "걔가 어젯밤에 문자했어. 여섯 달 만에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "texted",
+     "text",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "After",
+     "after",
+     ""
+    ],
+    [
+     "months",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "What did he say?",
+   "ko": "뭐라고 했는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Just \"Hey. I miss you.\" That's it.",
+   "ko": "그냥 \"안녕. 보고 싶어.\" 그게 다야.",
+   "note": "That's it. = 그게 다야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "miss",
+     "miss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "That's it? No \"sorry\"? Nothing?",
+   "ko": "그게 다야? \"미안해\"도 없이? 아무것도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Nothing. But I kind of miss him too.",
+   "ko": "아무것도. 근데 나도 좀 보고 싶긴 해.",
+   "note": "kind of = 좀, 약간",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "miss",
+     "miss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Do you miss him, or do you miss having someone?",
+   "ko": "걔가 보고 싶은 거야, 아니면 누가 있는 게 그리운 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "miss",
+     "miss",
+     ""
+    ],
+    [
+     "miss",
+     "miss",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Ouch. That's a hard question.",
+   "ko": "아야. 어려운 질문이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Ouch",
+     "ouch",
+     ""
+    ],
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Think about it before you answer him.",
+   "ko": "답하기 전에 생각해 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Think",
+     "think",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "answer",
+     "answer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Okay. I'll wait until tomorrow.",
+   "ko": "알았어. 내일까지 기다려 볼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "until",
+     "until",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Good. And give me your phone tonight.",
+   "ko": "좋아. 그리고 오늘 밤엔 폰 나한테 맡겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "give",
+     "give",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  }
+ ]
+}

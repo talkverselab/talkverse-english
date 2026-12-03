@@ -1,0 +1,288 @@
+{
+ "id": "l2_chat_12",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "먼저 보낸 문자",
+ "emoji": "💌",
+ "scene": "며칠 고민하다 먼저 연락한다",
+ "where": "채팅",
+ "goal": "먼저 연락하는 용기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chris"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I hope this isn't weird.",
+  "That depends."
+ ],
+ "keys": [
+  {
+   "expr": "I hope this isn't weird.",
+   "def": "you say this when you worry your message may feel strange",
+   "ko": "이상하게 들리지 않았으면 해"
+  },
+  {
+   "expr": "That depends.",
+   "def": "the answer changes with the situation",
+   "ko": "경우에 따라 달라"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi. I hope this isn't weird.",
+   "ko": "안녕. 이상하게 들리지 않았으면 해.",
+   "note": "I hope this isn't weird. = 이상하게 들리지 않았으면 해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "weird",
+     "weird",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "That depends. What is it?",
+   "ko": "그건 들어 봐야 알지. 뭔데?",
+   "note": "That depends. = 경우에 따라 달라",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "depends",
+     "depend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I got your number from Sara. I wanted to say hi.",
+   "ko": "사라한테 네 번호 받았어. 인사하고 싶어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ],
+    [
+     "Sara",
+     "sara",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Oh! You're the one from the party. The one with the cake.",
+   "ko": "아! 파티에서 본 그 사람이구나. 케이크 들고 있던.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "party",
+     "party",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Yes. The one who dropped the cake.",
+   "ko": "응. 케이크 떨어뜨린 그 사람.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dropped",
+     "drop",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I remember. It was the best part of the night.",
+   "ko": "기억나. 그날 밤 제일 재밌는 순간이었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "remember",
+     "remember",
+     ""
+    ],
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "So I didn't look too bad?",
+   "ko": "그럼 그렇게 이상해 보이진 않았어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Not at all. I was hoping to talk to you again.",
+   "ko": "전혀. 너랑 다시 얘기하고 싶었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "hoping",
+     "hope",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Good. Because I practiced this text five times.",
+   "ko": "다행이다. 이 문자 다섯 번이나 연습했거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "practiced",
+     "practice",
+     ""
+    ],
+    [
+     "text",
+     "text",
+     ""
+    ],
+    [
+     "times",
+     "time",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "id": "l2_talk_07",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구의 연애 상담",
+ "emoji": "🫖",
+ "scene": "친구가 문자 답이 없는 사람 때문에 고민한다",
+ "where": "",
+ "goal": "연애 고민 들어 주고 한마디 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hannah"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "ask for advice",
+  "What's going on?",
+  "Honestly?"
+ ],
+ "keys": [
+  {
+   "expr": "ask for advice",
+   "def": "to ask someone what you should do",
+   "ko": "조언을 구하다"
+  },
+  {
+   "expr": "What's going on?",
+   "def": "you ask what is happening",
+   "ko": "무슨 일이야?"
+  },
+  {
+   "expr": "Honestly?",
+   "def": "you say this before you give your real thought",
+   "ko": "솔직히 말하면?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Can I ask you for some advice?",
+   "ko": "조언 좀 구해도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "advice",
+     "advice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Sure. What's going on?",
+   "ko": "그럼. 무슨 일인데?",
+   "note": "What's going on? = 무슨 일이야?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I texted him two days ago, and he still hasn't answered.",
+   "ko": "이틀 전에 문자를 보냈는데 아직 답이 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "texted",
+     "text",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ],
+    [
+     "answered",
+     "answer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Two days? Maybe he's just busy with work.",
+   "ko": "이틀? 그냥 일이 바쁜 걸 수도 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "busy",
+     "busy",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Nobody is that busy. You can text in ten seconds.",
+   "ko": "그렇게 바쁜 사람은 없어. 문자는 십 초면 보내.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "dict": true,
+   "lemmas": [
+    [
+     "Nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "busy",
+     "busy",
+     ""
+    ],
+    [
+     "text",
+     "text",
+     ""
+    ],
+    [
+     "seconds",
+     "second",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That's true. So what do you want to do?",
+   "ko": "그건 그래. 그래서 넌 어떻게 하고 싶은데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "true",
+     "true",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I want to text him again. Is that a bad idea?",
+   "ko": "한 번 더 보내고 싶어. 안 좋은 생각일까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "text",
+     "text",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "idea",
+     "idea",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Honestly? Wait one more day. If he likes you, he'll write back.",
+   "ko": "솔직히? 하루만 더 기다려. 널 좋아하면 답할 거야.",
+   "note": "Honestly? = 솔직히 말하면?",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Honestly",
+     "honest",
+     ""
+    ],
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "likes",
+     "like",
+     ""
+    ],
+    [
+     "write",
+     "write",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "And if he doesn't?",
+   "ko": "안 하면?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Then he's not good enough for you.",
+   "ko": "그럼 너한테 모자란 사람인 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I knew you would say that. That's why I asked.",
+   "ko": "그렇게 말할 줄 알았어. 그래서 물어본 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "knew",
+     "know",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "asked",
+     "ask",
+     ""
+    ]
+   ]
+  }
+ ]
+}

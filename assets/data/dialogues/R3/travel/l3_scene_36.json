@@ -1,0 +1,466 @@
+{
+ "id": "l3_scene_36",
+ "written_by": "c",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "버스를 놓치다",
+ "emoji": "🚏",
+ "scene": "막차를 놓치고 정류장에서 낯선 사람과 이야기한다",
+ "where": "",
+ "goal": "곤란한 상황에서 도움 주고받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Stranger"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm afraid so.",
+  "all the way from",
+  "once an hour",
+  "on my way",
+  "It was meant to be."
+ ],
+ "keys": [
+  {
+   "expr": "I'm afraid so.",
+   "def": "a soft way to say \"yes\" to bad news",
+   "ko": "안타깝지만 그래요"
+  },
+  {
+   "expr": "all the way from",
+   "def": "the whole distance from that place",
+   "ko": "…에서부터 줄곧"
+  },
+  {
+   "expr": "once an hour",
+   "def": "one time every hour",
+   "ko": "한 시간에 한 번"
+  },
+  {
+   "expr": "on my way",
+   "def": "on the road I am taking",
+   "ko": "가는 길에 있는"
+  },
+  {
+   "expr": "It was meant to be.",
+   "def": "it happened because it had to happen",
+   "ko": "그렇게 될 운명이었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Excuse me, was that the last bus?",
+   "ko": "저기요, 방금 그게 막차였나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "Excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I'm afraid so. It left about two minutes ago.",
+   "ko": "안타깝지만 그래요. 이 분쯤 전에 떠났어요.",
+   "note": "I'm afraid so. = 안타깝지만 그래요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "afraid",
+     "afraid",
+     ""
+    ],
+    [
+     "left",
+     "leave",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I can't believe it. I ran all the way from the station.",
+   "ko": "믿을 수가 없네요. 역에서부터 계속 뛰어왔는데.",
+   "note": "all the way from = …에서부터 줄곧",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "believe",
+     "believe",
+     ""
+    ],
+    [
+     "ran",
+     "run",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "station",
+     "station",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I missed it too. I was on the phone and didn't see it coming.",
+   "ko": "저도 놓쳤어요. 통화하느라 오는 걸 못 봤어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "missed",
+     "miss",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "coming",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "So what do we do now? Is there another way to get across town?",
+   "ko": "그럼 이제 어떡하죠? 시내 반대편으로 가는 다른 방법이 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "across",
+     "across",
+     ""
+    ],
+    [
+     "town",
+     "town",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "There's a night bus, but it only comes once an hour. Or we could share a taxi.",
+   "ko": "심야 버스가 있는데 한 시간에 한 대만 와요. 아니면 택시를 같이 타도 되고요.",
+   "note": "once an hour = 한 시간에 한 번",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "comes",
+     "come",
+     ""
+    ],
+    [
+     "once",
+     "once",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "share",
+     "share",
+     ""
+    ],
+    [
+     "taxi",
+     "taxi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Which way are you going?",
+   "ko": "어느 쪽으로 가세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Toward the river, near the old market.",
+   "ko": "강 쪽이요, 옛 시장 근처.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Toward",
+     "toward",
+     ""
+    ],
+    [
+     "river",
+     "river",
+     ""
+    ],
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ],
+    [
+     "market",
+     "market",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "That's on my way. If we split it, it won't cost much.",
+   "ko": "저 가는 길이네요. 나눠 내면 얼마 안 들 거예요.",
+   "note": "on my way = 가는 길에 있는",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "split",
+     "split",
+     ""
+    ],
+    [
+     "cost",
+     "cost",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Sounds good. I'll call one. It says four minutes.",
+   "ko": "좋아요. 제가 부를게요. 사 분 걸린대요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sounds",
+     "sound",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "call",
+     "call",
+     ""
+    ],
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Thank you. I thought I'd be walking home in the dark.",
+   "ko": "감사해요. 어두운 데서 집까지 걸어가야 하는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "walking",
+     "walk",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "dark",
+     "dark",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Two people who missed the same bus. It was meant to be.",
+   "ko": "같은 버스를 놓친 두 사람이네요. 이렇게 될 운명이었나 봐요.",
+   "note": "It was meant to be. = 그렇게 될 운명이었어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "missed",
+     "miss",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "meant",
+     "mean",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id": "l1_chat_08",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "내일 얘기할래?",
+ "emoji": "📱",
+ "scene": "지금은 바빠서 통화를 미룬다",
+ "where": "채팅",
+ "goal": "나중에 얘기하자는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Do you have a minute?",
+  "any time after seven",
+  "Talk to you tomorrow."
+ ],
+ "keys": [
+  {
+   "expr": "Do you have a minute?",
+   "def": "you ask if someone has a little time to talk",
+   "ko": "잠깐 시간 돼?"
+  },
+  {
+   "expr": "any time after seven",
+   "def": "seven or later, all times are okay",
+   "ko": "일곱 시 이후 언제든"
+  },
+  {
+   "expr": "Talk to you tomorrow.",
+   "def": "a way to end the talk when you will speak again",
+   "ko": "내일 얘기하자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hey, do you have a minute to talk?",
+   "ko": "잠깐 시간 돼?",
+   "note": "Do you have a minute? = 잠깐 시간 돼?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "minute",
+     "minute",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Sorry, I can't now.",
+   "ko": "미안, 지금은 안 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Oh, are you working?",
+   "ko": "아, 일하는 중이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "working",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Yes. How about tomorrow?",
+   "ko": "응. 내일 얘기해도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Sure. When is a good time?",
+   "ko": "그럼. 몇 시가 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Any time after seven is fine.",
+   "ko": "일곱 시 이후면 언제든.",
+   "note": "any time after seven = 일곱 시 이후 언제든",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Okay. I'll call you later.",
+   "ko": "알았어. 그때 전화할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "call",
+     "call",
+     ""
+    ],
+    [
+     "later",
+     "later",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Thanks. I'll talk to you tomorrow, then.",
+   "ko": "고마워. 내일 얘기하자.",
+   "note": "Talk to you tomorrow. = 내일 얘기하자",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

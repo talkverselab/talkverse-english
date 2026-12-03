@@ -1,0 +1,230 @@
+{
+ "id": "l1_chat_18",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 축하해",
+ "emoji": "🎂",
+ "scene": "친구 생일에 문자를 보낸다",
+ "where": "채팅",
+ "goal": "축하하기와 나이 농담",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Of course I did.",
+  "That's nice of you.",
+  "best … ever"
+ ],
+ "keys": [
+  {
+   "expr": "Of course I did.",
+   "def": "a strong yes about something you did",
+   "ko": "당연히 그랬지"
+  },
+  {
+   "expr": "That's nice of you.",
+   "def": "you thank someone for kind words or help",
+   "ko": "그렇게 해 줘서 고마워"
+  },
+  {
+   "expr": "best … ever",
+   "def": "the best one of all time; friends also say it as a joke",
+   "ko": "역대 최고의 …"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Happy birthday!",
+   "ko": "생일 축하해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Happy",
+     "happy",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Thank you! You remembered.",
+   "ko": "고마워! 기억했구나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "remembered",
+     "remember",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Of course I did.",
+   "ko": "당연히 기억하지.",
+   "note": "Of course I did. = 당연히 그랬지",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I feel so old today.",
+   "ko": "오늘 내가 너무 늙은 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You are not old.",
+   "ko": "너 안 늙었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "old",
+     "old",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Thanks. That's nice of you.",
+   "ko": "고마워. 그렇게 말해 줘서.",
+   "note": "That's nice of you. = 그렇게 해 줘서 고마워",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You are just not young.",
+   "ko": "그냥 젊지 않을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "young",
+     "young",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Wow. Best friend ever.",
+   "ko": "와. 최고의 친구네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Best",
+     "good",
+     ""
+    ],
+    [
+     "friend",
+     "friend",
+     ""
+    ]
+   ]
+  }
+ ]
+}

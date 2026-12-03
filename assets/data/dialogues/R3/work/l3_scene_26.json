@@ -1,0 +1,475 @@
+{
+ "id": "l3_scene_26",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "이사를 고민하다",
+ "emoji": "🏙️",
+ "scene": "다른 도시의 일자리 제안을 받고 친구와 상의한다",
+ "where": "",
+ "goal": "고민을 말하고 조언 듣기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What's on your mind?",
+  "How far are we talking?",
+  "Part of me does.",
+  "wonder \"what if\"",
+  "either way",
+  "Sleep on it."
+ ],
+ "keys": [
+  {
+   "expr": "What's on your mind?",
+   "def": "you ask what someone is thinking or worrying about",
+   "ko": "무슨 생각 해?"
+  },
+  {
+   "expr": "How far are we talking?",
+   "def": "you ask for the real number or size",
+   "ko": "얼마나 먼 건데?"
+  },
+  {
+   "expr": "Part of me does.",
+   "def": "one side of my heart wants it",
+   "ko": "마음 한쪽은 그래"
+  },
+  {
+   "expr": "wonder \"what if\"",
+   "def": "to keep thinking about the thing you did not do",
+   "ko": "\"만약에\" 하고 계속 생각하다"
+  },
+  {
+   "expr": "either way",
+   "def": "in both cases",
+   "ko": "어느 쪽이든"
+  },
+  {
+   "expr": "Sleep on it.",
+   "def": "wait until tomorrow before you decide",
+   "ko": "하룻밤 자면서 생각해 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "You've been quiet all night. What's on your mind?",
+   "ko": "밤새 조용하네. 무슨 생각 해?",
+   "note": "What's on your mind? = 무슨 생각 해?",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "quiet",
+     "quiet",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I got a job offer. A good one. But it's in another city.",
+   "ko": "일자리 제안을 받았어. 좋은 자리야. 근데 다른 도시야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ],
+    [
+     "offer",
+     "offer",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "city",
+     "city",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Wow. How far are we talking?",
+   "ko": "와. 얼마나 먼 건데?",
+   "note": "How far are we talking? = 얼마나 먼 건데?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "far",
+     "further",
+     ""
+    ],
+    [
+     "talking",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Five hours by train. I'd have to move by next month.",
+   "ko": "기차로 다섯 시간. 다음 달까지 이사해야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "hours",
+     "hour",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "move",
+     "move",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That's fast. Do you want it?",
+   "ko": "빠르네. 너는 하고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "fast",
+     "fast",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Part of me does. The pay is better, and it's what I studied for.",
+   "ko": "마음 한쪽은 하고 싶어. 돈도 더 주고, 내가 공부한 분야거든.",
+   "note": "Part of me does. = 마음 한쪽은 그래",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Part",
+     "part",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "studied",
+     "study",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "And the other part?",
+   "ko": "다른 한쪽은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "part",
+     "part",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Everyone I know is here. My family, you, my whole life.",
+   "ko": "내가 아는 사람이 다 여기 있잖아. 가족도, 너도, 내 삶 전부.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "family",
+     "family",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "life",
+     "life",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "We'd still be here. Five hours isn't the other side of the world.",
+   "ko": "우린 계속 여기 있을 거야. 다섯 시간이 지구 반대편은 아니잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hours",
+     "hour",
+     ""
+    ],
+    [
+     "side",
+     "side",
+     ""
+    ],
+    [
+     "world",
+     "world",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "So you think I should take it?",
+   "ko": "그럼 넌 내가 받아야 한다고 생각해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I think you'd always wonder \"what if\" if you didn't.",
+   "ko": "안 가면 평생 \"갔으면 어땠을까\" 할 것 같아.",
+   "note": "wonder \"what if\" = \"만약에\" 하고 계속 생각하다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "wonder",
+     "wonder",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "That's exactly what scares me. Either way, I lose something.",
+   "ko": "바로 그게 무서워. 어느 쪽이든 뭔가를 잃으니까.",
+   "note": "either way = 어느 쪽이든",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "exactly",
+     "exactly",
+     ""
+    ],
+    [
+     "scares",
+     "scare",
+     ""
+    ],
+    [
+     "Either",
+     "either",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "lose",
+     "lose",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Either way, you gain something too. Sleep on it. You don't have to decide tonight.",
+   "ko": "어느 쪽이든 얻는 것도 있어. 하룻밤 자면서 생각해 봐. 오늘 정할 필요 없어.",
+   "note": "either way = 어느 쪽이든",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Either",
+     "either",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "gain",
+     "gain",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "Sleep",
+     "sleep",
+     ""
+    ],
+    [
+     "decide",
+     "decide",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  }
+ ]
+}

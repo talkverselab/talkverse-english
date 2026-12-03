@@ -1,0 +1,225 @@
+{
+ "id": "l1_chat_35",
+ "written_by": "c",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "좋은 소식",
+ "emoji": "🎉",
+ "scene": "합격 소식을 전한다",
+ "where": "채팅",
+ "goal": "좋은 소식 전하기와 축하",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Guess what!",
+  "No way!",
+  "I'm so happy for you."
+ ],
+ "keys": [
+  {
+   "expr": "Guess what!",
+   "def": "you say this before big news",
+   "ko": "있잖아, 맞혀 봐"
+  },
+  {
+   "expr": "No way!",
+   "def": "you are very surprised and can't believe it",
+   "ko": "말도 안 돼!"
+  },
+  {
+   "expr": "I'm so happy for you.",
+   "def": "you feel good about someone's good news",
+   "ko": "정말 잘됐다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Guess what!",
+   "ko": "있잖아, 맞혀 봐!",
+   "note": "Guess what! = 있잖아, 맞혀 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Guess",
+     "guess",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "What? Tell me!",
+   "ko": "뭔데? 말해 줘!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Tell",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I got the job!",
+   "ko": "나 취직했어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "dict": true,
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "No way! Really?",
+   "ko": "말도 안 돼! 진짜?",
+   "note": "No way! = 말도 안 돼!",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "Really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Yes! They called me this morning.",
+   "ko": "응! 오늘 아침에 전화 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "called",
+     "call",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I'm so happy for you!",
+   "ko": "정말 잘됐다!",
+   "note": "I'm so happy for you. = 정말 잘됐다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "happy",
+     "happy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I still can't believe it.",
+   "ko": "아직도 안 믿겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "believe",
+     "believe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Believe it. And buy me dinner.",
+   "ko": "믿어. 그리고 저녁 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Believe",
+     "believe",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ]
+   ]
+  }
+ ]
+}

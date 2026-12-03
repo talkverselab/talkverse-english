@@ -63,6 +63,8 @@ def main():
     for f in glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')) + glob.glob(str(ROOT / 'assets/data/toeic/dialogues/T*/*/*.json')):
         ep = json.load(open(f, encoding='utf-8'))
         ep['_f'] = f
+        if re.match(r'l\d_', ep['id']):  # 새 회화(2026-12-03, tools/newconv/) — 규칙이 달라 이 검사 대상이 아니다
+            continue
         eps.append(ep)
     eps.sort(key=sort_key)
     seen, errs, warns = set(), 0, 0

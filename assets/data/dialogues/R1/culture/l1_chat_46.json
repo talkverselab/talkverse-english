@@ -1,0 +1,249 @@
+{
+ "id": "l1_chat_46",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "뉴스 봤어?",
+ "emoji": "📰",
+ "scene": "친구와 아침 뉴스 이야기를 한다",
+ "where": "채팅",
+ "goal": "소식 묻고 생각 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "have a point",
+  "Let's see the result first."
+ ],
+ "keys": [
+  {
+   "expr": "have a point",
+   "def": "to say something that is right and fair",
+   "ko": "일리가 있다"
+  },
+  {
+   "expr": "Let's see the result first.",
+   "def": "we should wait before we decide what we think",
+   "ko": "결과부터 보자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Did you see the news this morning?",
+   "ko": "오늘 아침 뉴스 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "About the new law? Yes.",
+   "ko": "새 법 얘기? 응.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "law",
+     "law",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "What do you think about it?",
+   "ko": "그거 어떻게 생각해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I don't know. Both sides have a point.",
+   "ko": "모르겠어. 양쪽 다 일리가 있어.",
+   "note": "have a point = 일리가 있다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "sides",
+     "side",
+     ""
+    ],
+    [
+     "point",
+     "point",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "The government says it will help.",
+   "ko": "정부는 도움이 될 거래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "government",
+     "government",
+     ""
+    ],
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "They always say that.",
+   "ko": "그 사람들은 늘 그렇게 말하지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "True. Let's see the result first.",
+   "ko": "맞아. 결과부터 보자.",
+   "note": "Let's see the result first. = 결과부터 보자",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "True",
+     "true",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "result",
+     "result",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Then we can talk again.",
+   "ko": "그때 다시 얘기하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  }
+ ]
+}

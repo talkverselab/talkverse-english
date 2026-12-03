@@ -1,0 +1,322 @@
+{
+ "id": "l2_chat_02",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "번호 받은 다음 날",
+ "emoji": "📲",
+ "scene": "어제 번호를 받은 사람에게 첫 문자를 보낸다",
+ "where": "채팅",
+ "goal": "첫 문자 보내기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ethan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I was hoping you would text.",
+  "nervous",
+  "I owe you one."
+ ],
+ "keys": [
+  {
+   "expr": "I was hoping you would text.",
+   "def": "you wanted this person to send a message",
+   "ko": "문자 주길 바랐어요"
+  },
+  {
+   "expr": "nervous",
+   "def": "worried and not calm before something important",
+   "ko": "떨리는, 긴장한"
+  },
+  {
+   "expr": "I owe you one.",
+   "def": "you did something nice for me, so I will do something for you",
+   "ko": "신세 졌어, 한 번 빚졌어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi, this is {name}. From the coffee place yesterday.",
+   "ko": "안녕하세요, {name}예요. 어제 카페에서 본.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "yesterday",
+     "yesterday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh, hi! I was hoping you would text.",
+   "ko": "아, 안녕하세요! 문자 주길 바라고 있었어요.",
+   "note": "I was hoping you would text. = 문자 주길 바랐어요",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "hoping",
+     "hope",
+     ""
+    ],
+    [
+     "text",
+     "text",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Really? I almost didn't. I was a little nervous.",
+   "ko": "정말요? 안 보낼 뻔했어요. 좀 떨려서요.",
+   "note": "nervous = 떨리는, 긴장한",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "almost",
+     "almost",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "nervous",
+     "nervous",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I'm glad you did. So, was the coffee good?",
+   "ko": "보내 줘서 다행이에요. 그래서 커피는 맛있었어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "glad",
+     "glad",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "The best. I owe you one.",
+   "ko": "최고였어요. 제가 한 번 신세 졌네요.",
+   "note": "I owe you one. = 신세 졌어, 한 번 빚졌어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "owe",
+     "owe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then pay me back. Are you free on Saturday?",
+   "ko": "그럼 갚으세요. 토요일에 시간 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "free",
+     "free",
+     ""
+    ],
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Saturday is good. Same place?",
+   "ko": "토요일 좋아요. 같은 데서요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Same place. But this time I pick the drink.",
+   "ko": "같은 데서. 근데 이번엔 음료는 제가 골라요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "pick",
+     "pick",
+     ""
+    ],
+    [
+     "drink",
+     "drink",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Should I be worried?",
+   "ko": "걱정해야 하는 건가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "worried",
+     "worry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "A little. See you at two.",
+   "ko": "조금은요. 두 시에 봐요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ]
+   ]
+  }
+ ]
+}

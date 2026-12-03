@@ -1,0 +1,235 @@
+{
+ "id": "l1_chat_23",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "커피 한잔 할래?",
+ "emoji": "☕",
+ "scene": "처음으로 만나자고 한다",
+ "where": "채팅",
+ "goal": "만나자고 하기와 장소 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "get coffee",
+  "I thought you would never ask.",
+  "I'll be there."
+ ],
+ "keys": [
+  {
+   "expr": "get coffee",
+   "def": "to meet and have coffee together",
+   "ko": "커피 한잔 하다"
+  },
+  {
+   "expr": "I thought you would never ask.",
+   "def": "you waited a long time for this question, and the answer is yes",
+   "ko": "안 물어보는 줄 알았어"
+  },
+  {
+   "expr": "I'll be there.",
+   "def": "you will come for sure",
+   "ko": "꼭 갈게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Do you want to get coffee some time?",
+   "ko": "언제 커피 한잔 할래?",
+   "note": "get coffee = 커피 한잔 하다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I thought you would never ask.",
+   "ko": "네가 영영 안 물어볼 줄 알았어.",
+   "note": "I thought you would never ask. = 안 물어보는 줄 알았어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Is that a yes?",
+   "ko": "그거 좋다는 뜻이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Yes. When?",
+   "ko": "응. 언제?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "How about this weekend?",
+   "ko": "이번 주말 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Okay. Where do you want to meet?",
+   "ko": "좋아. 어디서 만날까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "There's a small place near my school.",
+   "ko": "우리 학교 근처에 작은 가게가 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "school",
+     "school",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Send me the name. I'll be there.",
+   "ko": "이름 보내 줘. 갈게.",
+   "note": "I'll be there. = 꼭 갈게",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "Send",
+     "send",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ]
+   ]
+  }
+ ]
+}

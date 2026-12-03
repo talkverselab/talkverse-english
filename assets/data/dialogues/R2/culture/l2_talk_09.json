@@ -1,0 +1,305 @@
+{
+ "id": "l2_talk_09",
+ "written_by": "c",
+ "region": "R2",
+ "island": "culture",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "서점에서",
+ "emoji": "📚",
+ "scene": "같은 책을 집으려다 말을 튼다",
+ "where": "",
+ "goal": "같은 관심사로 말 걸기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Grace"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "only one left",
+  "That wouldn't be fair.",
+  "That was the idea.",
+  "Smooth."
+ ],
+ "keys": [
+  {
+   "expr": "only one left",
+   "def": "just one is still here",
+   "ko": "하나밖에 안 남은"
+  },
+  {
+   "expr": "That wouldn't be fair.",
+   "def": "it would not be right for both people",
+   "ko": "그건 공평하지 않아"
+  },
+  {
+   "expr": "That was the idea.",
+   "def": "yes, that is what I planned",
+   "ko": "그럴 생각이었어"
+  },
+  {
+   "expr": "Smooth.",
+   "def": "you say this when someone does something in a clever, easy way",
+   "ko": "능숙하네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Oh, sorry. Were you going to take that one?",
+   "ko": "아, 죄송해요. 그거 가져가려던 거였어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "It's okay. There's only one left, though.",
+   "ko": "괜찮아요. 근데 한 권밖에 안 남았네요.",
+   "note": "only one left = 하나밖에 안 남은",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "left",
+     "leave",
+     ""
+    ],
+    [
+     "though",
+     "though",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "You take it. You got here first.",
+   "ko": "가져가세요. 먼저 오셨잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Are you sure? Have you read her other books?",
+   "ko": "정말요? 이 사람 다른 책도 읽어 보셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "books",
+     "book",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "All of them. I've been waiting for this one for a year.",
+   "ko": "전부요. 이 책을 일 년이나 기다렸어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "waiting",
+     "wait",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then I can't take it. That wouldn't be fair.",
+   "ko": "그럼 제가 가져가면 안 되죠. 그건 공평하지 않아요.",
+   "note": "That wouldn't be fair. = 그건 공평하지 않아",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "fair",
+     "fair",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "How about this? You read it first, then give it to me.",
+   "ko": "이건 어때요? 먼저 읽고 저한테 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "give",
+     "give",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "So I would need your number for that.",
+   "ko": "그러려면 번호가 필요하겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "heart": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "That was the idea, yes.",
+   "ko": "네, 그럴 생각이었어요.",
+   "note": "That was the idea. = 그럴 생각이었어",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "idea",
+     "idea",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Smooth. Okay, give me your phone.",
+   "ko": "능숙하시네요. 좋아요, 폰 줘 봐요.",
+   "note": "Smooth. = 능숙하네",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Smooth",
+     "smooth",
+     ""
+    ],
+    [
+     "give",
+     "give",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ]
+   ]
+  }
+ ]
+}

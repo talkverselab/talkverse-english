@@ -1,0 +1,308 @@
+{
+ "id": "l2_chat_22",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "질투",
+ "emoji": "😶",
+ "scene": "다른 사람과 찍은 사진 때문에 마음이 쓰인다",
+ "where": "채팅",
+ "goal": "서운한 마음 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoey"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "look close",
+  "jealous",
+  "forget this ever happened"
+ ],
+ "keys": [
+  {
+   "expr": "look close",
+   "def": "to seem like good friends or more",
+   "ko": "가까워 보이다"
+  },
+  {
+   "expr": "jealous",
+   "def": "unhappy because someone you like is with another person",
+   "ko": "질투하는"
+  },
+  {
+   "expr": "forget this ever happened",
+   "def": "to act like it was never said or done",
+   "ko": "없었던 일로 하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Who was that in your picture yesterday?",
+   "ko": "어제 네 사진에 있던 사람 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "picture",
+     "picture",
+     ""
+    ],
+    [
+     "yesterday",
+     "yesterday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Which one? The one at the party?",
+   "ko": "어떤 거? 파티에서 찍은 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "party",
+     "party",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Yes. You two looked very close.",
+   "ko": "응. 둘이 아주 가까워 보이더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "stiff",
+   "key": true,
+   "lemmas": [
+    [
+     "looked",
+     "look",
+     ""
+    ],
+    [
+     "close",
+     "close",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Wait. Are you jealous?",
+   "ko": "잠깐. 너 질투해?",
+   "note": "jealous = 질투하는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "jealous",
+     "jealous",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "No. Maybe. A little.",
+   "ko": "아니. 글쎄. 조금.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "That's my brother. He's visiting this week.",
+   "ko": "우리 오빠야. 이번 주에 놀러 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "brother",
+     "brother",
+     ""
+    ],
+    [
+     "visiting",
+     "visit",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Oh. Now I feel really stupid.",
+   "ko": "아. 이제 내가 진짜 바보 같네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "stupid",
+     "stupid",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Don't. I think it's kind of sweet.",
+   "ko": "그러지 마. 좀 귀엽다고 생각해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "heart": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "sweet",
+     "sweet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Can we forget this talk ever happened?",
+   "ko": "이 대화 없었던 걸로 하면 안 될까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "forget",
+     "forget",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "happened",
+     "happen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Never. I'm telling my brother right now.",
+   "ko": "절대. 지금 오빠한테 말할 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "telling",
+     "tell",
+     ""
+    ],
+    [
+     "brother",
+     "brother",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  }
+ ]
+}

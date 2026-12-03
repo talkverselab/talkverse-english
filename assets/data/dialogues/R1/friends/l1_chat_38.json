@@ -1,0 +1,229 @@
+{
+ "id": "l1_chat_38",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "어느 쪽이 나아?",
+ "emoji": "👕",
+ "scene": "옷 두 벌 사진을 보내고 고른다",
+ "where": "채팅",
+ "goal": "둘 중 고르기와 의견 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "They look the same to me.",
+  "Why did you ask me?",
+  "Great choice."
+ ],
+ "keys": [
+  {
+   "expr": "They look the same to me.",
+   "def": "you can't see a difference",
+   "ko": "내 눈엔 똑같아 보여"
+  },
+  {
+   "expr": "Why did you ask me?",
+   "def": "you say this when someone asks but already decided",
+   "ko": "그럼 왜 물어봤어?"
+  },
+  {
+   "expr": "Great choice.",
+   "def": "you say someone chose well",
+   "ko": "잘 골랐네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Which one is better? One or two?",
+   "ko": "어느 쪽이 나아? 일 번, 이 번?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "better",
+     "good",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "They look the same to me.",
+   "ko": "내 눈엔 똑같은데.",
+   "note": "They look the same to me. = 내 눈엔 똑같아 보여",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "look",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "No! One is black. Two is… less black.",
+   "ko": "아니야! 일 번은 검은색. 이 번은… 덜 검은색.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "black",
+     "black",
+     ""
+    ],
+    [
+     "less",
+     "less",
+     ""
+    ],
+    [
+     "black",
+     "black",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Okay. Then two.",
+   "ko": "알았어. 그럼 이 번.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Really? I like one more.",
+   "ko": "진짜? 난 일 번이 더 좋은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then why did you ask me?",
+   "ko": "그럼 나한테 왜 물어봤어?",
+   "note": "Why did you ask me? = 그럼 왜 물어봤어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "tsukkomi",
+   "key": true,
+   "lemmas": [
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I just needed someone to agree.",
+   "ko": "그냥 맞장구쳐 줄 사람이 필요했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "needed",
+     "need",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "agree",
+     "agree",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Fine. One. Great choice.",
+   "ko": "그래. 일 번. 탁월한 선택이야.",
+   "note": "Great choice. = 잘 골랐네",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "Great",
+     "great",
+     ""
+    ],
+    [
+     "choice",
+     "choice",
+     ""
+    ]
+   ]
+  }
+ ]
+}

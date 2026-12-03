@@ -1,0 +1,245 @@
+{
+ "id": "l1_chat_39",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "모임에서",
+ "emoji": "🥳",
+ "scene": "모임에 먼저 온 친구에게 문자",
+ "where": "채팅",
+ "goal": "어디 있는지와 분위기 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are you coming or not?",
+  "I'm on my way.",
+  "Save me some."
+ ],
+ "keys": [
+  {
+   "expr": "Are you coming or not?",
+   "def": "you want a clear yes or no",
+   "ko": "오는 거야, 마는 거야?"
+  },
+  {
+   "expr": "I'm on my way.",
+   "def": "you already left and are coming",
+   "ko": "가는 중이야"
+  },
+  {
+   "expr": "Save me some.",
+   "def": "keep a little for me",
+   "ko": "내 것 좀 남겨 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Are you coming or not?",
+   "ko": "오는 거야, 마는 거야?",
+   "note": "Are you coming or not? = 오는 거야, 마는 거야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "coming",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I'm on my way. How is it?",
+   "ko": "가는 길이야. 분위기 어때?",
+   "note": "I'm on my way. = 가는 중이야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Good. But I don't know anyone.",
+   "ko": "좋아. 근데 아는 사람이 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "So what are you doing?",
+   "ko": "그래서 뭐 하고 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "doing",
+     "doing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Standing next to the food.",
+   "ko": "음식 옆에 서 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Standing",
+     "stand",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Good plan. Stay there.",
+   "ko": "좋은 계획이야. 거기 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "plan",
+     "plan",
+     ""
+    ],
+    [
+     "Stay",
+     "stay",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Please run.",
+   "ko": "제발 뛰어와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "run",
+     "run",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Five minutes. Save me some food.",
+   "ko": "오 분이면 돼. 먹을 거 좀 남겨 놔.",
+   "note": "Save me some. = 내 것 좀 남겨 줘",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "Save",
+     "save",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  }
+ ]
+}

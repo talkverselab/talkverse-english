@@ -1,0 +1,329 @@
+{
+ "id": "l2_talk_25",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "영화가 끝나고",
+ "emoji": "🍿",
+ "scene": "첫 영화 데이트 뒤 헤어지기 아쉽다",
+ "where": "",
+ "goal": "더 같이 있자고 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ellie"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What did you think of …?",
+  "get something to eat"
+ ],
+ "keys": [
+  {
+   "expr": "What did you think of …?",
+   "def": "you ask for someone's thought about something",
+   "ko": "… 어땠어?"
+  },
+  {
+   "expr": "get something to eat",
+   "def": "to go and have some food",
+   "ko": "뭐 좀 먹다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So, what did you think of the movie?",
+   "ko": "그래서 영화 어땠어?",
+   "note": "What did you think of …? = … 어땠어?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "movie",
+     "movie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Honestly? I wasn't really watching.",
+   "ko": "솔직히? 제대로 안 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Honestly",
+     "honest",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "watching",
+     "watch",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Why not? It was your idea.",
+   "ko": "왜? 네가 보자고 했잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "idea",
+     "idea",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I kept looking at you to see if you liked it.",
+   "ko": "네가 재밌어하는지 보려고 계속 널 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "kept",
+     "keep",
+     ""
+    ],
+    [
+     "looking",
+     "look",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "liked",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "So that's why you laughed at the wrong times.",
+   "ko": "그래서 이상한 데서 웃었구나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "laughed",
+     "laugh",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ],
+    [
+     "times",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "You saw that?",
+   "ko": "그걸 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "saw",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I was looking at you too.",
+   "ko": "나도 널 보고 있었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "heart": true,
+   "lemmas": [
+    [
+     "looking",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Then nobody watched the movie.",
+   "ko": "그럼 영화는 아무도 안 본 거네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "watched",
+     "watch",
+     ""
+    ],
+    [
+     "movie",
+     "movie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "We should see it again some time.",
+   "ko": "언제 다시 봐야겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Or we could just get something to eat right now.",
+   "ko": "아니면 그냥 지금 뭐 좀 먹으러 가도 되고.",
+   "note": "get something to eat = 뭐 좀 먹다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "I like that better. I'm not ready to go home yet.",
+   "ko": "그게 더 좋다. 아직 집에 가고 싶지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "ready",
+     "ready",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  }
+ ]
+}

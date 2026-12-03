@@ -1,0 +1,229 @@
+{
+ "id": "l1_chat_31",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비 오니까 집에",
+ "emoji": "☔",
+ "scene": "비 오는 주말, 집에 있기로 한다",
+ "where": "채팅",
+ "goal": "계획 취소와 대신 할 일",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "So much for …",
+  "Come over.",
+  "You had me at …"
+ ],
+ "keys": [
+  {
+   "expr": "So much for …",
+   "def": "a plan did not work, and you feel a little sad",
+   "ko": "…는 틀렸네"
+  },
+  {
+   "expr": "Come over.",
+   "def": "come to my house",
+   "ko": "우리 집에 와"
+  },
+  {
+   "expr": "You had me at …",
+   "def": "that one word was enough to make you say yes",
+   "ko": "…라는 말에 넘어갔어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "It's raining again.",
+   "ko": "또 비 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "raining",
+     "rain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I know. So much for the park.",
+   "ko": "알아. 공원은 물 건너갔네.",
+   "note": "So much for … = …는 틀렸네",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "park",
+     "park",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "What should we do now?",
+   "ko": "이제 뭐 하지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Stay home and watch something?",
+   "ko": "집에서 뭐 볼까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Stay",
+     "stay",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "watch",
+     "watch",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Together? Or each at home?",
+   "ko": "같이? 아니면 각자 집에서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Together",
+     "together",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Come over. I have food.",
+   "ko": "우리 집으로 와. 먹을 거 있어.",
+   "note": "Come over. = 우리 집에 와",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You had me at food.",
+   "ko": "먹을 거라는 말에 넘어갔어.",
+   "note": "You had me at … = …라는 말에 넘어갔어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I know you so well.",
+   "ko": "내가 널 너무 잘 알지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "well",
+     "well",
+     ""
+    ]
+   ]
+  }
+ ]
+}

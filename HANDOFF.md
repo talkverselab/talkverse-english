@@ -286,3 +286,10 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 ### 12-03 밤 전체 멈춤(uk 전달 사용자 지시 「언어세션에 지금 하던 작업 다 멈추고」)
 - 멈춘 시점: 돌던 작업 없음(하위 에이전트 0 · 뒤에서 도는 명령 0 · 음성 0). 마지막 커밋 a3b4c25, Zealot 빌드 https://apps.talkverse.uk/Eyi4j/940 까지 올라감. 커밋 안 된 변경 없음.
 - 다음 지시가 올 때까지 새 작업·하위 에이전트·빌드·올리기를 시작하지 않는다. 남은 일은 위 기록 그대로: 메뉴 다시 옮김 16개 언어(Fable 한도, 사용자 결정 대기) · 새 회화 쓰임새 · 결정 대기 항목.
+
+### 12-03 밤 새 회화 130편을 앱·서버에 넣음(공지 e30fdbf3, 사용자 「회화만 쓰고 마무리」)
+- `python3 tools/newconv/to_app.py`(저장본 → `assets/data/dialogues/R1~R3/<주제>/l?_*.json`, 주제는 제목·장면 낱말로 + 손으로 8편) → `add_lemmas.py` → `free_mark.py` → `script_publish.py --publish`(서버 rev 6, 파일 236 — 화면 문구 묶음 20개도 이때 올라감) · `version.json` db 8. 회화 196편(R0 14 · R1 81 · R2 47 · R3 53 · R4 1).
+- 새 편은 편 순서에서 옛 편 뒤(id 순). 형식: chat = 말풍선, talk = short, scene = long. 핵심 표현은 `expressions`·`keys`·그 줄 `note`(440줄 중 35줄은 표현이 대사에서 글자 그대로 안 잡혀 note 빔). `check_dialogues.py` 는 새 편을 건너뜀(옛 규칙용).
+- 무료: R1 81편 중 41(새 편 25 포함), R2·R3 는 이미 5편씩이라 새 편은 모두 이용권.
+- 음성: 새 편은 녹음 없음 → 기기 TTS(`DialogueAudio` 가 녹음 없으면 기기 음성). 녹음 대기 목록 `~/talkverse/train/moss_pending/en.tsv` 2,762줄(새 회화 2,310 · 토익 회화 448 · 미달 4) — 공지 58b2f1a1, 사용자가 말할 때까지 만들지 않음.
+- 그림(장면 컷)·뜻풀이 번역·사용자 리뷰는 없음. 사용자 알림은 보내지 않고 진행률 아티팩트 맨 위 두 줄 + `~/talkverse/CONV_DONE.tsv`·`BUILD_DONE.tsv`(공지 53757f4b).

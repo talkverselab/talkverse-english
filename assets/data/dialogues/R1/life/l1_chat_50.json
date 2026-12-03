@@ -1,0 +1,263 @@
+{
+ "id": "l1_chat_50",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "문 열었어?",
+ "emoji": "🏪",
+ "scene": "가게가 열었는지 친구에게 묻는다",
+ "where": "채팅",
+ "goal": "여는 시간 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Noah"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "open until nine",
+  "When is it due?"
+ ],
+ "keys": [
+  {
+   "expr": "open until nine",
+   "def": "it does not close before nine",
+   "ko": "아홉 시까지 여는"
+  },
+  {
+   "expr": "When is it due?",
+   "def": "you ask the last day or time to finish it",
+   "ko": "언제까지야?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Is the store still open?",
+   "ko": "그 가게 아직 열었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "store",
+     "store",
+     ""
+    ],
+    [
+     "open",
+     "open",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I think it's open until nine.",
+   "ko": "아홉 시까지 여는 것 같아.",
+   "note": "open until nine = 아홉 시까지 여는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "open",
+     "open",
+     ""
+    ],
+    [
+     "until",
+     "until",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Good. I need paper for my report.",
+   "ko": "다행이다. 보고서에 쓸 종이가 필요해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "paper",
+     "paper",
+     ""
+    ],
+    [
+     "report",
+     "report",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "At this hour? When is it due?",
+   "ko": "이 시간에? 언제까지인데?",
+   "note": "When is it due? = 언제까지야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "due",
+     "due",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Tomorrow morning. Don't say anything.",
+   "ko": "내일 아침. 아무 말도 하지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I didn't say a word.",
+   "ko": "한마디도 안 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "word",
+     "word",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I can hear you think.",
+   "ko": "네 생각하는 소리가 들려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Just go. It will close soon.",
+   "ko": "그냥 가. 곧 닫을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "close",
+     "close",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ]
+   ]
+  }
+ ]
+}

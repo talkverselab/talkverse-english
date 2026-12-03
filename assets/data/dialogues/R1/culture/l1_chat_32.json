@@ -1,0 +1,241 @@
+{
+ "id": "l1_chat_32",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "무슨 책 읽어?",
+ "emoji": "📚",
+ "scene": "책 읽는 친구에게 묻는다",
+ "where": "채팅",
+ "goal": "지금 하는 것과 느낌 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "these days",
+  "Is it any good?",
+  "See you next year."
+ ],
+ "keys": [
+  {
+   "expr": "these days",
+   "def": "in the days around now",
+   "ko": "요즘"
+  },
+  {
+   "expr": "Is it any good?",
+   "def": "you ask if something is good or not",
+   "ko": "그거 괜찮아?"
+  },
+  {
+   "expr": "See you next year.",
+   "def": "a joke: it will take a very long time",
+   "ko": "내년에 보자(오래 걸린다는 농담)"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "What are you reading these days?",
+   "ko": "요즘 뭐 읽어?",
+   "note": "these days = 요즘",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "reading",
+     "read",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "A book about money.",
+   "ko": "돈에 대한 책.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Is it any good?",
+   "ko": "괜찮아?",
+   "note": "Is it any good? = 그거 괜찮아?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I'm on page ten. For a month.",
+   "ko": "열 쪽 읽는 중이야. 한 달째.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "page",
+     "page",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "So, not good.",
+   "ko": "그럼 별로란 거네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "No, it's good. I'm just slow.",
+   "ko": "아니, 좋은 책이야. 내가 느린 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "slow",
+     "slow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Tell me how it ends.",
+   "ko": "끝이 어떻게 되는지 알려 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "ends",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Sure. See you next year.",
+   "ko": "그럼. 내년에 봐.",
+   "note": "See you next year. = 내년에 보자(오래 걸린다는 농담)",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  }
+ ]
+}

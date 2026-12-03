@@ -1,0 +1,287 @@
+{
+ "id": "l2_talk_11",
+ "written_by": "c",
+ "region": "R2",
+ "island": "study",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "수업 뒤에",
+ "emoji": "🎨",
+ "scene": "그림 수업에서 옆자리 사람과 친해진다",
+ "where": "",
+ "goal": "취미 모임에서 친구 사귀기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ben"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "so much better than mine",
+  "at first",
+  "That makes me feel better."
+ ],
+ "keys": [
+  {
+   "expr": "so much better than mine",
+   "def": "a lot better than my one",
+   "ko": "내 것보다 훨씬 나은"
+  },
+  {
+   "expr": "at first",
+   "def": "in the beginning",
+   "ko": "처음에는"
+  },
+  {
+   "expr": "That makes me feel better.",
+   "def": "your words help me feel less bad",
+   "ko": "그 말 들으니 기분이 낫네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Wow, yours looks so much better than mine.",
+   "ko": "와, 그쪽 그림이 제 것보다 훨씬 낫네요.",
+   "note": "so much better than mine = 내 것보다 훨씬 나은",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "mine",
+     "mine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "No way. I've been coming here for a year.",
+   "ko": "아니에요. 전 여기 일 년째 다니는걸요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "coming",
+     "come",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "A year? This is only my second class.",
+   "ko": "일 년요? 전 이번이 겨우 두 번째 수업이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "class",
+     "class",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Then you're doing great. Mine was terrible at first.",
+   "ko": "그럼 정말 잘하시는 거예요. 제 건 처음에 엉망이었어요.",
+   "note": "at first = 처음에는",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "doing",
+     "doing",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "Mine",
+     "mine",
+     ""
+    ],
+    [
+     "terrible",
+     "terrible",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That makes me feel better. I'm Ben.",
+   "ko": "그 말 들으니 좀 낫네요. 전 벤이에요.",
+   "note": "That makes me feel better. = 그 말 들으니 기분이 낫네",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "makes",
+     "make",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "Ben",
+     "ben",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "{name}. A few of us get food after class. Want to come?",
+   "ko": "{name}예요. 수업 끝나고 몇 명이 밥 먹는데, 같이 갈래요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "class",
+     "class",
+     ""
+    ],
+    [
+     "Want",
+     "want",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'd love to. I don't know anyone here yet.",
+   "ko": "좋아요. 아직 여기 아는 사람이 없거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "You do now.",
+   "ko": "이제 있잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ]
+}

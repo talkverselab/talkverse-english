@@ -1,0 +1,467 @@
+{
+ "id": "l3_scene_21",
+ "written_by": "c",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "택시에서",
+ "emoji": "🚕",
+ "scene": "공항 가는 택시에서 기사와 이야기한다",
+ "where": "",
+ "goal": "목적지 말하기와 가벼운 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Driver"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Where to?",
+  "if the road is clear",
+  "make it",
+  "a way around",
+  "That's a relief.",
+  "Keep the change."
+ ],
+ "keys": [
+  {
+   "expr": "Where to?",
+   "def": "what a driver asks: where do you want to go?",
+   "ko": "어디로 가세요?"
+  },
+  {
+   "expr": "if the road is clear",
+   "def": "if there are not many cars",
+   "ko": "길이 안 막히면"
+  },
+  {
+   "expr": "make it",
+   "def": "to get there on time",
+   "ko": "시간 맞춰 도착하다"
+  },
+  {
+   "expr": "a way around",
+   "def": "a different road that does not go through a place",
+   "ko": "돌아가는 길"
+  },
+  {
+   "expr": "That's a relief.",
+   "def": "you feel better because a worry is gone",
+   "ko": "다행이다"
+  },
+  {
+   "expr": "Keep the change.",
+   "def": "you don't need to give me back the small money",
+   "ko": "잔돈은 됐어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Where to?",
+   "ko": "어디로 모실까요?",
+   "note": "Where to? = 어디로 가세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "The airport, please. How long will it take?",
+   "ko": "공항으로 가 주세요. 얼마나 걸릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "airport",
+     "airport",
+     ""
+    ],
+    [
+     "please",
+     "please",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "About forty minutes, if the road is clear. What time is your flight?",
+   "ko": "길이 안 막히면 사십 분쯤요. 비행기가 몇 시예요?",
+   "note": "if the road is clear = 길이 안 막히면",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "forty",
+     "forty",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "road",
+     "road",
+     ""
+    ],
+    [
+     "clear",
+     "clear",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "flight",
+     "flight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Six thirty. Do you think we'll make it?",
+   "ko": "여섯 시 반요. 맞춰 갈 수 있을까요?",
+   "note": "make it = 시간 맞춰 도착하다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "thirty",
+     "thirty",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "We should be fine. I know a way around the busy part.",
+   "ko": "괜찮을 거예요. 막히는 데를 피해 가는 길을 알아요.",
+   "note": "a way around = 돌아가는 길",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ],
+    [
+     "busy",
+     "busy",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That's a relief. I already missed one flight this year.",
+   "ko": "다행이네요. 올해 비행기를 벌써 한 번 놓쳤거든요.",
+   "note": "That's a relief. = 다행이다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "relief",
+     "relief",
+     ""
+    ],
+    [
+     "missed",
+     "miss",
+     ""
+    ],
+    [
+     "flight",
+     "flight",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "What happened?",
+   "ko": "무슨 일이 있었는데요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "happened",
+     "happen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "I set my alarm for six at night, not six in the morning.",
+   "ko": "알람을 아침 여섯 시가 아니라 저녁 여섯 시로 맞췄어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "set",
+     "set",
+     ""
+    ],
+    [
+     "alarm",
+     "alarm",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Ha! My wife did the same thing once. Are you going on a trip?",
+   "ko": "하! 우리 집사람도 한번 그랬어요. 여행 가세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ha",
+     "ha",
+     ""
+    ],
+    [
+     "wife",
+     "wife",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "once",
+     "once",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "trip",
+     "trip",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "For work. But I'm staying two more days to look around.",
+   "ko": "출장이에요. 근데 이틀 더 있으면서 구경하려고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "staying",
+     "stay",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Good. Work is work, but you have to see something too.",
+   "ko": "잘하셨네요. 일은 일이고, 뭐라도 보긴 해야죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "Work",
+     "work",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "That's what I always say. Here is fine, thanks. Keep the change.",
+   "ko": "제가 늘 하는 말이에요. 여기서 내릴게요. 잔돈은 됐어요.",
+   "note": "Keep the change. = 잔돈은 됐어요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "thanks",
+     "thank",
+     ""
+    ],
+    [
+     "Keep",
+     "keep",
+     ""
+    ],
+    [
+     "change",
+     "change",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "l1_chat_57",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "긴 줄",
+ "emoji": "🧍",
+ "scene": "가게 앞 줄에 서서 친구에게 문자",
+ "where": "채팅",
+ "goal": "기다리는 중이라고 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "in line",
+  "worth the wait"
+ ],
+ "keys": [
+  {
+   "expr": "in line",
+   "def": "standing and waiting one after another",
+   "ko": "줄 서 있는"
+  },
+  {
+   "expr": "worth the wait",
+   "def": "so good that waiting is okay",
+   "ko": "기다릴 만한"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Where are you now?",
+   "ko": "지금 어디야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "In line. A very long line.",
+   "ko": "줄 서 있어. 아주 긴 줄.",
+   "note": "in line = 줄 서 있는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "line",
+     "line",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "line",
+     "line",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "For what?",
+   "ko": "뭐 때문에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "The new food place. It opened today.",
+   "ko": "새 음식점. 오늘 열었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "opened",
+     "open",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Is it worth the wait?",
+   "ko": "기다릴 만해?",
+   "note": "worth the wait = 기다릴 만한",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "worth",
+     "worth",
+     ""
+    ],
+    [
+     "wait",
+     "wait",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "People say so. I'll find out.",
+   "ko": "사람들은 그렇대. 곧 알게 되겠지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "People",
+     "person",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "find",
+     "find",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "How many people are in front of you?",
+   "ko": "네 앞에 몇 명 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "front",
+     "front",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "About forty. Send help.",
+   "ko": "사십 명쯤. 구해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "forty",
+     "forty",
+     ""
+    ],
+    [
+     "Send",
+     "send",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ]
+   ]
+  }
+ ]
+}

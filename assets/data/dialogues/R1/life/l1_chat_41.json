@@ -1,0 +1,248 @@
+{
+ "id": "l1_chat_41",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "차 샀어",
+ "emoji": "🚗",
+ "scene": "친구가 첫 차를 샀다",
+ "where": "채팅",
+ "goal": "새로 산 것 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "my own",
+  "Can you even …?"
+ ],
+ "keys": [
+  {
+   "expr": "my own",
+   "def": "it is mine, not another person's",
+   "ko": "내 것"
+  },
+  {
+   "expr": "Can you even …?",
+   "def": "you are not sure the person can do it",
+   "ko": "…은 할 줄 알아?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Guess what. I got a car!",
+   "ko": "있잖아. 나 차 샀어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "dict": true,
+   "lemmas": [
+    [
+     "Guess",
+     "guess",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "car",
+     "car",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "No way! What color is it?",
+   "ko": "말도 안 돼! 무슨 색이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "color",
+     "color",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Black. It's small, but it's my own.",
+   "ko": "검은색. 작지만 내 차야.",
+   "note": "my own = 내 것",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Black",
+     "black",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Did it cost a lot?",
+   "ko": "돈 많이 들었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "cost",
+     "cost",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Half of my money. Maybe more.",
+   "ko": "내 돈의 절반. 아니면 더.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Half",
+     "half",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Can you even drive?",
+   "ko": "운전은 할 줄 알아?",
+   "note": "Can you even …? = …은 할 줄 알아?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "drive",
+     "drive",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'm learning. Stay off the road.",
+   "ko": "배우는 중이야. 길에 나오지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "learning",
+     "learn",
+     ""
+    ],
+    [
+     "Stay",
+     "stay",
+     ""
+    ],
+    [
+     "road",
+     "road",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Thanks. I'll walk this week.",
+   "ko": "고마워. 이번 주는 걸어 다닐게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "walk",
+     "walk",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  }
+ ]
+}

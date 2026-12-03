@@ -1,0 +1,236 @@
+{
+ "id": "l1_chat_17",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "이건 뭐라고 해?",
+ "emoji": "📖",
+ "scene": "말을 배우다가 친구에게 묻는다",
+ "where": "채팅",
+ "goal": "모르는 말 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Can I ask you something?",
+  "Go ahead.",
+  "Don't tell anyone."
+ ],
+ "keys": [
+  {
+   "expr": "Can I ask you something?",
+   "def": "you say this before a question",
+   "ko": "뭐 하나 물어봐도 돼?"
+  },
+  {
+   "expr": "Go ahead.",
+   "def": "yes, you can do it or say it",
+   "ko": "그래, 해 봐"
+  },
+  {
+   "expr": "Don't tell anyone.",
+   "def": "keep it between us",
+   "ko": "아무한테도 말하지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Can I ask you something?",
+   "ko": "뭐 하나 물어봐도 돼?",
+   "note": "Can I ask you something? = 뭐 하나 물어봐도 돼?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Sure. Go ahead.",
+   "ko": "그럼. 말해 봐.",
+   "note": "Go ahead. = 그래, 해 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "Go",
+     "go",
+     ""
+    ],
+    [
+     "ahead",
+     "ahead",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "How do you say this word?",
+   "ko": "이 낱말은 어떻게 말해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "word",
+     "word",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Which one? Show me.",
+   "ko": "어떤 거? 보여 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Show",
+     "show",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "The long one in the picture.",
+   "ko": "사진에 있는 긴 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "picture",
+     "picture",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Oh. I don't know that one.",
+   "ko": "아. 그건 나도 모르겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "What? But it's your language!",
+   "ko": "뭐? 근데 네 나라 말이잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "language",
+     "language",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I know. Don't tell anyone.",
+   "ko": "알아. 아무한테도 말하지 마.",
+   "note": "Don't tell anyone. = 아무한테도 말하지 마",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ]
+   ]
+  }
+ ]
+}

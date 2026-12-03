@@ -1,0 +1,463 @@
+{
+ "id": "l3_scene_40",
+ "written_by": "c",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "작별 인사",
+ "emoji": "🌅",
+ "scene": "멀리 떠나는 친구를 역에서 배웅한다",
+ "where": "",
+ "goal": "헤어질 때 마음 전하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ray"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "This is it.",
+  "go by so fast",
+  "Take care of yourself.",
+  "come visit",
+  "I'll hold you to that."
+ ],
+ "keys": [
+  {
+   "expr": "This is it.",
+   "def": "the big moment is here now",
+   "ko": "이제 진짜네"
+  },
+  {
+   "expr": "go by so fast",
+   "def": "(time) to pass very quickly",
+   "ko": "너무 빨리 지나가다"
+  },
+  {
+   "expr": "Take care of yourself.",
+   "def": "a warm goodbye: stay well",
+   "ko": "몸 잘 챙겨"
+  },
+  {
+   "expr": "come visit",
+   "def": "to travel to see me",
+   "ko": "놀러 오다"
+  },
+  {
+   "expr": "I'll hold you to that.",
+   "def": "I will make sure you do what you promised",
+   "ko": "그 말 꼭 지키게 할 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Well, this is it. My train leaves in ten minutes.",
+   "ko": "자, 이제 진짜네. 기차가 십 분 뒤에 떠나.",
+   "note": "This is it. = 이제 진짜네",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "leaves",
+     "leave",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I can't believe you're really going. It feels like you just told me.",
+   "ko": "네가 진짜 간다니 안 믿겨. 방금 얘기 들은 것 같은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "believe",
+     "believe",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "feels",
+     "feel",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "told",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I know. These last few weeks went by so fast.",
+   "ko": "그러게. 지난 몇 주가 너무 빨리 지나갔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "weeks",
+     "week",
+     ""
+    ],
+    [
+     "went",
+     "go",
+     ""
+    ],
+    [
+     "fast",
+     "fast",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Do you have everything? Ticket, phone, the food I made you?",
+   "ko": "다 챙겼어? 표, 폰, 내가 만들어 준 음식?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "everything",
+     "everything",
+     ""
+    ],
+    [
+     "Ticket",
+     "ticket",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "made",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Yes, yes, and yes. You're worse than my mother.",
+   "ko": "응, 응, 그리고 응. 넌 우리 엄마보다 더하다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "worse",
+     "bad",
+     ""
+    ],
+    [
+     "mother",
+     "mother",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Someone has to worry about you.",
+   "ko": "누군가는 네 걱정을 해야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Someone",
+     "someone",
+     ""
+    ],
+    [
+     "worry",
+     "worry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'm going to miss this. I'm going to miss you.",
+   "ko": "이게 그리울 거야. 네가 보고 싶을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "miss",
+     "miss",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "miss",
+     "miss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Don't. If you start, I'll start, and then we're two people crying at a station.",
+   "ko": "그러지 마. 네가 시작하면 나도 시작하고, 그럼 역에서 우는 두 사람 되는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "start",
+     "start",
+     ""
+    ],
+    [
+     "start",
+     "start",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "crying",
+     "cry",
+     ""
+    ],
+    [
+     "station",
+     "station",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Would that be so bad?",
+   "ko": "그게 그렇게 나쁠까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "No. Come here. Take care of yourself, okay?",
+   "ko": "아니. 이리 와. 몸 잘 챙겨, 알았지?",
+   "note": "Take care of yourself. = 몸 잘 챙겨",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "Take",
+     "take",
+     ""
+    ],
+    [
+     "care",
+     "care",
+     ""
+    ],
+    [
+     "yourself",
+     "yourself",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "You too. And come visit. I mean it. Don't just say you will.",
+   "ko": "너도. 그리고 놀러 와. 진심이야. 말로만 온다고 하지 말고.",
+   "note": "come visit = 놀러 오다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "visit",
+     "visit",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I'll be there before you even finish opening your boxes.",
+   "ko": "네가 짐 다 풀기도 전에 갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "finish",
+     "finish",
+     ""
+    ],
+    [
+     "opening",
+     "open",
+     ""
+    ],
+    [
+     "boxes",
+     "box",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "I'll hold you to that.",
+   "ko": "그 말 꼭 지키게 할 거야.",
+   "note": "I'll hold you to that. = 그 말 꼭 지키게 할 거야",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "hold",
+     "hold",
+     ""
+    ]
+   ]
+  }
+ ]
+}

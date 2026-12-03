@@ -1,0 +1,269 @@
+{
+ "id": "l1_chat_59",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "놀러 와",
+ "emoji": "🏡",
+ "scene": "다른 도시에 사는 친구를 초대한다",
+ "where": "채팅",
+ "goal": "초대하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What is it like?",
+  "Everyone knows everyone."
+ ],
+ "keys": [
+  {
+   "expr": "What is it like?",
+   "def": "you ask someone to describe a place or thing",
+   "ko": "어떤 곳이야?"
+  },
+  {
+   "expr": "Everyone knows everyone.",
+   "def": "it is a small place where all people know each other",
+   "ko": "다들 서로 아는 사이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "You should visit my town some time.",
+   "ko": "언제 우리 동네에 놀러 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "visit",
+     "visit",
+     ""
+    ],
+    [
+     "town",
+     "town",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I'd love to. What is it like?",
+   "ko": "가고 싶다. 어떤 곳이야?",
+   "note": "What is it like? = 어떤 곳이야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Small. Everyone knows everyone.",
+   "ko": "작아. 다들 서로 알아.",
+   "note": "Everyone knows everyone. = 다들 서로 아는 사이야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Small",
+     "small",
+     ""
+    ],
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "knows",
+     "know",
+     ""
+    ],
+    [
+     "everyone",
+     "everyone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "That sounds nice. And safe.",
+   "ko": "좋겠다. 안전하기도 하고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sounds",
+     "sound",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "safe",
+     "safe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Too safe. Nothing ever happens.",
+   "ko": "너무 안전해. 아무 일도 안 일어나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "safe",
+     "safe",
+     ""
+    ],
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "happens",
+     "happen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I like that. My city never sleeps.",
+   "ko": "난 그게 좋은데. 우리 도시는 잠을 안 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "city",
+     "city",
+     ""
+    ],
+    [
+     "sleeps",
+     "sleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Then come and rest here.",
+   "ko": "그럼 여기 와서 쉬어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "rest",
+     "rest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "I will. Keep a room open.",
+   "ko": "그럴게. 방 하나 비워 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Keep",
+     "keep",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "open",
+     "open",
+     ""
+    ]
+   ]
+  }
+ ]
+}

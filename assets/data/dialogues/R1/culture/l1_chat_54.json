@@ -1,0 +1,273 @@
+{
+ "id": "l1_chat_54",
+ "written_by": "c",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "책 이야기",
+ "emoji": "📕",
+ "scene": "읽은 책을 권한다",
+ "where": "채팅",
+ "goal": "권하기와 까닭 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It reads like a story.",
+  "Wait until the end."
+ ],
+ "keys": [
+  {
+   "expr": "It reads like a story.",
+   "def": "it is easy and fun to read",
+   "ko": "이야기처럼 읽혀"
+  },
+  {
+   "expr": "Wait until the end.",
+   "def": "the best part comes last",
+   "ko": "끝까지 기다려 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Did you read the book I gave you?",
+   "ko": "내가 준 책 읽었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "gave",
+     "give",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I read the first part. It's about history, right?",
+   "ko": "앞부분은 읽었어. 역사 얘기지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "history",
+     "history",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Yes, but it reads like a story.",
+   "ko": "응, 근데 이야기처럼 읽혀.",
+   "note": "It reads like a story. = 이야기처럼 읽혀",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "reads",
+     "read",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "story",
+     "story",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That's true. It's quite easy to follow.",
+   "ko": "맞아. 따라가기 꽤 쉬워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "true",
+     "true",
+     ""
+    ],
+    [
+     "quite",
+     "quite",
+     ""
+    ],
+    [
+     "easy",
+     "easy",
+     ""
+    ],
+    [
+     "follow",
+     "follow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Wait until the end.",
+   "ko": "끝까지 가 봐.",
+   "note": "Wait until the end. = 끝까지 기다려 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "until",
+     "until",
+     ""
+    ],
+    [
+     "end",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Why? What happens?",
+   "ko": "왜? 무슨 일이 생겨?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "happens",
+     "happen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I can't say. Just keep reading.",
+   "ko": "말 못 해. 그냥 계속 읽어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "reading",
+     "read",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Now I have to. Thanks a lot.",
+   "ko": "이제 읽을 수밖에 없네. 참 고맙다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "l1_chat_26",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "내일 시험",
+ "emoji": "📝",
+ "scene": "시험 전날 친구와 문자",
+ "where": "채팅",
+ "goal": "걱정과 응원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "This time it's true.",
+  "I hope you are right.",
+  "Good luck."
+ ],
+ "keys": [
+  {
+   "expr": "This time it's true.",
+   "def": "before it was not real, but now it is",
+   "ko": "이번엔 진짜야"
+  },
+  {
+   "expr": "I hope you are right.",
+   "def": "you want to believe the other person",
+   "ko": "네 말이 맞길 바라"
+  },
+  {
+   "expr": "Good luck.",
+   "def": "you say this before a test or something hard",
+   "ko": "잘해, 행운을 빌어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I have a big test tomorrow.",
+   "ko": "내일 중요한 시험이 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "test",
+     "test",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Are you ready?",
+   "ko": "준비됐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ready",
+     "ready",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Not at all. I'm so worried.",
+   "ko": "전혀. 너무 걱정돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "worried",
+     "worry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "You always say that.",
+   "ko": "넌 항상 그렇게 말하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "This time it's true.",
+   "ko": "이번엔 진짜야.",
+   "note": "This time it's true. = 이번엔 진짜야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "true",
+     "true",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "And you always do well.",
+   "ko": "그리고 넌 항상 잘 보잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "well",
+     "well",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I hope you are right.",
+   "ko": "네 말이 맞았으면 좋겠다.",
+   "note": "I hope you are right. = 네 말이 맞길 바라",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I am. Good luck. Now go study.",
+   "ko": "맞아. 잘 봐. 이제 가서 공부해.",
+   "note": "Good luck. = 잘해, 행운을 빌어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "luck",
+     "luck",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "study",
+     "study",
+     ""
+    ]
+   ]
+  }
+ ]
+}

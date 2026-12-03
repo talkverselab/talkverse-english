@@ -1,0 +1,431 @@
+{
+ "id": "l3_scene_27",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "소음 문제",
+ "emoji": "🔊",
+ "scene": "밤마다 시끄러운 윗집에 찾아가 말한다",
+ "where": "",
+ "goal": "불편을 정중하게 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Victor"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Sorry to bother you.",
+  "I had no idea.",
+  "make a big thing out of it",
+  "from now on"
+ ],
+ "keys": [
+  {
+   "expr": "Sorry to bother you.",
+   "def": "a polite way to start when you take someone's time",
+   "ko": "방해해서 죄송해요"
+  },
+  {
+   "expr": "I had no idea.",
+   "def": "I did not know it at all",
+   "ko": "전혀 몰랐어요"
+  },
+  {
+   "expr": "make a big thing out of it",
+   "def": "to act like a small problem is very large",
+   "ko": "일을 크게 만들다"
+  },
+  {
+   "expr": "from now on",
+   "def": "starting now and in the future",
+   "ko": "이제부터"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi, sorry to bother you. I live in the apartment below.",
+   "ko": "안녕하세요, 방해해서 죄송해요. 아래층에 사는 사람이에요.",
+   "note": "Sorry to bother you. = 방해해서 죄송해요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "live",
+     "live",
+     ""
+    ],
+    [
+     "apartment",
+     "apartment",
+     ""
+    ],
+    [
+     "below",
+     "below",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh, hello. Is something wrong?",
+   "ko": "아, 안녕하세요. 무슨 문제 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "It's a small thing. I can hear music late at night, around one.",
+   "ko": "작은 일인데요. 밤늦게, 한 시쯤에 음악 소리가 들려서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "music",
+     "music",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Oh no. I had no idea it was that loud. I work nights, so that's when I get home.",
+   "ko": "이런. 그렇게 큰 줄은 전혀 몰랐어요. 밤에 일해서 그때 집에 오거든요.",
+   "note": "I had no idea. = 전혀 몰랐어요",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "idea",
+     "idea",
+     ""
+    ],
+    [
+     "loud",
+     "loud",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "nights",
+     "night",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "That makes sense. I don't want to make a big thing out of it.",
+   "ko": "그렇군요. 큰 문제로 만들고 싶진 않아요.",
+   "note": "make a big thing out of it = 일을 크게 만들다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "makes",
+     "make",
+     ""
+    ],
+    [
+     "sense",
+     "sense",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "No, I'm glad you told me. I'd want to know.",
+   "ko": "아니에요, 말해 주셔서 다행이에요. 저라도 알고 싶었을 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "glad",
+     "glad",
+     ""
+    ],
+    [
+     "told",
+     "tell",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I have to get up at six, so even a little sound wakes me.",
+   "ko": "제가 여섯 시에 일어나야 해서 작은 소리에도 깨거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "sound",
+     "sound",
+     ""
+    ],
+    [
+     "wakes",
+     "wake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I'll use headphones from now on. I'm really sorry.",
+   "ko": "이제부턴 헤드폰을 쓸게요. 정말 죄송해요.",
+   "note": "from now on = 이제부터",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "use",
+     "use",
+     ""
+    ],
+    [
+     "headphones",
+     "headphones",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "sorry",
+     "sorry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Thank you. That would help a lot.",
+   "ko": "감사합니다. 그럼 큰 도움이 될 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "And if it happens again, just knock. I mean it.",
+   "ko": "또 그러면 그냥 문 두드리세요. 진심이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "happens",
+     "happen",
+     ""
+    ],
+    [
+     "knock",
+     "knock",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "I will. It's nice to finally meet you, by the way.",
+   "ko": "그럴게요. 그나저나 드디어 인사하게 돼서 반가워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "finally",
+     "final",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  }
+ ]
+}

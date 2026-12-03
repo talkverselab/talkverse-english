@@ -1,0 +1,385 @@
+{
+ "id": "l3_scene_17",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "교환해 주세요",
+ "emoji": "🔁",
+ "scene": "산 물건이 작동하지 않아 가게에 간다",
+ "where": "",
+ "goal": "문제를 설명하고 교환·환불 요청하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Clerk"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It doesn't work.",
+  "What seems to be the problem?",
+  "turn on / turn off",
+  "exchange",
+  "We're out of …",
+  "get my money back"
+ ],
+ "keys": [
+  {
+   "expr": "It doesn't work.",
+   "def": "the machine or thing has a problem",
+   "ko": "작동이 안 돼요"
+  },
+  {
+   "expr": "What seems to be the problem?",
+   "def": "a polite way to ask what is wrong",
+   "ko": "어떤 문제가 있나요?"
+  },
+  {
+   "expr": "turn on / turn off",
+   "def": "to start / stop a machine or light",
+   "ko": "켜다 / 끄다"
+  },
+  {
+   "expr": "exchange",
+   "def": "to give something back and get another one",
+   "ko": "교환하다"
+  },
+  {
+   "expr": "We're out of …",
+   "def": "the store has no more of it",
+   "ko": "…가 다 떨어졌어요"
+  },
+  {
+   "expr": "get my money back",
+   "def": "to have the store return what I paid",
+   "ko": "환불받다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi. I bought this here last week, and it doesn't work.",
+   "ko": "안녕하세요. 지난주에 여기서 샀는데 작동을 안 해요.",
+   "note": "It doesn't work. = 작동이 안 돼요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "bought",
+     "buy",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I'm sorry to hear that. What seems to be the problem?",
+   "ko": "죄송합니다. 어떤 문제가 있나요?",
+   "note": "What seems to be the problem? = 어떤 문제가 있나요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "seems",
+     "seem",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "It turns on, but then it turns off after about a minute.",
+   "ko": "켜지긴 하는데 일 분쯤 지나면 꺼져요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "turns",
+     "turn",
+     ""
+    ],
+    [
+     "turns",
+     "turn",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "minute",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Hmm. Did you try a different battery?",
+   "ko": "음. 다른 배터리로 해 보셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "different",
+     "different",
+     ""
+    ],
+    [
+     "battery",
+     "battery",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Three different ones. It's the same every time.",
+   "ko": "세 개나 바꿔 봤어요. 매번 똑같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "different",
+     "different",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Okay. Do you have the receipt with you?",
+   "ko": "알겠습니다. 영수증 가지고 계세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "receipt",
+     "receipt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Yes, right here. I'd like to exchange it, if that's possible.",
+   "ko": "네, 여기요. 가능하면 교환하고 싶어요.",
+   "note": "exchange = 교환하다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "exchange",
+     "exchange",
+     ""
+    ],
+    [
+     "possible",
+     "possible",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Of course. Oh, I'm afraid we're out of this one.",
+   "ko": "물론이죠. 아, 죄송하지만 이 제품은 다 나갔네요.",
+   "note": "We're out of … = …가 다 떨어졌어요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "afraid",
+     "afraid",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Then can I get my money back instead?",
+   "ko": "그럼 대신 환불받을 수 있나요?",
+   "note": "get my money back = 환불받다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "instead",
+     "instead",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Yes, no problem. It will go back on your card in two or three days.",
+   "ko": "네, 문제없어요. 이삼 일 안에 카드로 들어갈 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "card",
+     "card",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "That's fine. Thanks for making it so easy.",
+   "ko": "괜찮아요. 쉽게 처리해 주셔서 감사해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "making",
+     "make",
+     ""
+    ],
+    [
+     "easy",
+     "easy",
+     ""
+    ]
+   ]
+  }
+ ]
+}

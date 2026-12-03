@@ -1,0 +1,218 @@
+{
+ "id": "l1_chat_24",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "어디야?",
+ "emoji": "📍",
+ "scene": "약속 장소에서 서로를 찾는다",
+ "where": "채팅",
+ "goal": "위치 묻고 알려 주기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "in front of",
+  "Turn around.",
+  "right behind me"
+ ],
+ "keys": [
+  {
+   "expr": "in front of",
+   "def": "at the face side of something",
+   "ko": "… 앞에"
+  },
+  {
+   "expr": "Turn around.",
+   "def": "move your body to look the other way",
+   "ko": "뒤돌아봐"
+  },
+  {
+   "expr": "right behind me",
+   "def": "very close at my back",
+   "ko": "바로 내 뒤에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Where are you?",
+   "ko": "어디야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I'm here. Where are you?",
+   "ko": "나 도착했어. 넌 어디야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I'm here too. I don't see you.",
+   "ko": "나도 왔는데. 네가 안 보여.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I'm in front of the big door.",
+   "ko": "큰 문 앞에 있어.",
+   "note": "in front of = … 앞에",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "front",
+     "front",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Which door? There are two.",
+   "ko": "어느 문? 두 개 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "door",
+     "door",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Oh. Wait. Turn around.",
+   "ko": "아. 잠깐. 뒤돌아봐.",
+   "note": "Turn around. = 뒤돌아봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "Turn",
+     "turn",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Ha! You were right behind me.",
+   "ko": "하! 바로 내 뒤에 있었네.",
+   "note": "right behind me = 바로 내 뒤에",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Ha",
+     "ha",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "behind",
+     "behind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "For five minutes.",
+   "ko": "오 분 동안이나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  }
+ ]
+}

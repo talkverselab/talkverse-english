@@ -1,0 +1,466 @@
+{
+ "id": "l3_scene_37",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "아이 돌보기",
+ "emoji": "🧸",
+ "scene": "이웃이 급한 일로 아이를 잠깐 맡긴다",
+ "where": "",
+ "goal": "부탁 받고 필요한 것 확인하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Helen"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I hate to ask, but …",
+  "Something came up.",
+  "Don't worry about anything.",
+  "be up all night",
+  "Take as long as you need.",
+  "I owe you big time."
+ ],
+ "keys": [
+  {
+   "expr": "I hate to ask, but …",
+   "def": "you feel bad about asking for help",
+   "ko": "부탁하기 미안한데"
+  },
+  {
+   "expr": "Something came up.",
+   "def": "something happened and I must go",
+   "ko": "일이 생겼어요"
+  },
+  {
+   "expr": "Don't worry about anything.",
+   "def": "I will take care of things",
+   "ko": "아무 걱정 마세요"
+  },
+  {
+   "expr": "be up all night",
+   "def": "to not sleep the whole night",
+   "ko": "밤새 안 자다"
+  },
+  {
+   "expr": "Take as long as you need.",
+   "def": "there is no hurry",
+   "ko": "필요한 만큼 계세요"
+  },
+  {
+   "expr": "I owe you big time.",
+   "def": "you helped me very much",
+   "ko": "큰 신세 졌어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I hate to ask, but could you watch Sam for an hour? Something came up.",
+   "ko": "부탁하기 미안한데, 한 시간만 샘 좀 봐 줄 수 있어요? 일이 생겨서요.",
+   "note": "I hate to ask, but … = 부탁하기 미안한데",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "hate",
+     "hate",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "watch",
+     "watch",
+     ""
+    ],
+    [
+     "Sam",
+     "sam",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "Something",
+     "something",
+     ""
+    ],
+    [
+     "came",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Sure, no problem. Is everything okay?",
+   "ko": "그럼요, 문제없어요. 별일 없으신 거죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "My mother fell, and I need to take her to the doctor. It's not serious, I think.",
+   "ko": "어머니가 넘어지셔서 병원에 모시고 가야 해요. 심각하진 않은 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mother",
+     "mother",
+     ""
+    ],
+    [
+     "fell",
+     "fall",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "doctor",
+     "doctor",
+     ""
+    ],
+    [
+     "serious",
+     "serious",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Go. Don't worry about anything here. What does he need?",
+   "ko": "가세요. 여긴 아무 걱정 마시고요. 샘한테 필요한 게 뭐예요?",
+   "note": "Don't worry about anything. = 아무 걱정 마세요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Go",
+     "go",
+     ""
+    ],
+    [
+     "worry",
+     "worry",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "He already ate. He can watch one show, but only one. He'll ask for two.",
+   "ko": "밥은 먹었어요. 만화 하나는 봐도 되는데 딱 하나만요. 두 개 보겠다고 할 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ate",
+     "eat",
+     ""
+    ],
+    [
+     "watch",
+     "watch",
+     ""
+    ],
+    [
+     "show",
+     "show",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "One show. Got it. Anything he can't have?",
+   "ko": "만화 하나. 알겠어요. 먹으면 안 되는 건요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "show",
+     "show",
+     ""
+    ],
+    [
+     "Got",
+     "get",
+     ""
+    ],
+    [
+     "Anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "No candy after six, or he'll be up all night.",
+   "ko": "여섯 시 이후엔 사탕 안 돼요, 안 그러면 밤새 안 자요.",
+   "note": "be up all night = 밤새 안 자다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "candy",
+     "candy",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "And if he cries?",
+   "ko": "울면요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "cries",
+     "cry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "He won't. But if he does, his blue rabbit fixes everything.",
+   "ko": "안 울 거예요. 근데 울면 파란 토끼 인형이면 다 해결돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "blue",
+     "blue",
+     ""
+    ],
+    [
+     "rabbit",
+     "rabbit",
+     ""
+    ],
+    [
+     "fixes",
+     "fix",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Blue rabbit. We'll be fine. Take as long as you need.",
+   "ko": "파란 토끼. 우린 괜찮을 거예요. 필요한 만큼 계시다 오세요.",
+   "note": "Take as long as you need. = 필요한 만큼 계세요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Blue",
+     "blue",
+     ""
+    ],
+    [
+     "rabbit",
+     "rabbit",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "Take",
+     "take",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "You're so kind. I owe you big time.",
+   "ko": "정말 친절하세요. 큰 신세 졌어요.",
+   "note": "I owe you big time. = 큰 신세 졌어요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "owe",
+     "owe",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "Just tell me how your mother is when you get back.",
+   "ko": "돌아오시면 어머님 어떠신지만 알려 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "mother",
+     "mother",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ]
+   ]
+  }
+ ]
+}

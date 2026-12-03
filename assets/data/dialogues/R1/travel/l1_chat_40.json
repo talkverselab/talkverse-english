@@ -1,0 +1,241 @@
+{
+ "id": "l1_chat_40",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "다음 주에 봐",
+ "emoji": "✈️",
+ "scene": "여행 가는 친구와 마지막 문자",
+ "where": "채팅",
+ "goal": "잘 다녀오라는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Noah"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Do you have everything?",
+  "Have a great time.",
+  "See you next week."
+ ],
+ "keys": [
+  {
+   "expr": "Do you have everything?",
+   "def": "you ask if someone forgot something",
+   "ko": "다 챙겼어?"
+  },
+  {
+   "expr": "Have a great time.",
+   "def": "you say this to someone who is going on a trip or to a party",
+   "ko": "좋은 시간 보내"
+  },
+  {
+   "expr": "See you next week.",
+   "def": "you say when you will meet again",
+   "ko": "다음 주에 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I leave in an hour.",
+   "ko": "한 시간 뒤에 떠나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "leave",
+     "leave",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Already? Do you have everything?",
+   "ko": "벌써? 다 챙겼어?",
+   "note": "Do you have everything? = 다 챙겼어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I think so. I hope so.",
+   "ko": "그런 것 같아. 그랬으면 좋겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "hope",
+     "hope",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Have a great time over there.",
+   "ko": "거기서 좋은 시간 보내.",
+   "note": "Have a great time. = 좋은 시간 보내",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I will. I'll send you pictures.",
+   "ko": "그럴게. 사진 보낼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "send",
+     "send",
+     ""
+    ],
+    [
+     "pictures",
+     "picture",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Every day, please.",
+   "ko": "매일 보내 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "please",
+     "please",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Even of my food?",
+   "ko": "음식 사진도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "That first. See you next week.",
+   "ko": "그게 제일 먼저지. 다음 주에 봐.",
+   "note": "See you next week. = 다음 주에 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  }
+ ]
+}

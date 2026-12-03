@@ -1,0 +1,294 @@
+{
+ "id": "l2_chat_06",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 다음",
+ "emoji": "💭",
+ "scene": "첫 데이트를 마치고 집에 와서 문자",
+ "where": "채팅",
+ "goal": "데이트 뒤 마음 전하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sophia"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I can't stop smiling.",
+  "the best part",
+  "Is tomorrow too soon?"
+ ],
+ "keys": [
+  {
+   "expr": "I can't stop smiling.",
+   "def": "you are so happy that you keep smiling",
+   "ko": "계속 웃음이 나"
+  },
+  {
+   "expr": "the best part",
+   "def": "the thing you liked most",
+   "ko": "제일 좋았던 부분"
+  },
+  {
+   "expr": "Is tomorrow too soon?",
+   "def": "you ask if it is too early to meet again",
+   "ko": "내일은 너무 이른가?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Did you get home safe?",
+   "ko": "집에 잘 들어갔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "safe",
+     "safe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Just now. I had a really good time tonight.",
+   "ko": "방금. 오늘 밤 정말 즐거웠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Me too. I can't stop smiling.",
+   "ko": "나도. 계속 웃음이 나.",
+   "note": "I can't stop smiling. = 계속 웃음이 나",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "smiling",
+     "smile",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Even after I dropped my food on the table?",
+   "ko": "내가 음식을 식탁에 떨어뜨렸는데도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "dropped",
+     "drop",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That was the best part. You turned so red.",
+   "ko": "그게 제일 좋았어. 얼굴이 빨개졌잖아.",
+   "note": "the best part = 제일 좋았던 부분",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "turned",
+     "turn",
+     ""
+    ],
+    [
+     "red",
+     "red",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Please forget that.",
+   "ko": "그건 제발 잊어 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "forget",
+     "forget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Never. So, when can I see you again?",
+   "ko": "절대. 그래서, 언제 또 볼 수 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Is tomorrow too soon?",
+   "ko": "내일은 너무 빨라?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Tomorrow is perfect.",
+   "ko": "내일 완벽해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "perfect",
+     "perfect",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "id": "l2_talk_13",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "파티에서",
+ "emoji": "🥂",
+ "scene": "친구의 파티에서 혼자 온 사람과 말한다",
+ "where": "",
+ "goal": "모임에서 처음 본 사람과 이야기 잇기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nora"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "How do you know …?",
+  "you must have",
+  "I won't say a word.",
+  "Me neither."
+ ],
+ "keys": [
+  {
+   "expr": "How do you know …?",
+   "def": "you ask how two people met",
+   "ko": "…는 어떻게 알아요?"
+  },
+  {
+   "expr": "you must have",
+   "def": "I am sure you have",
+   "ko": "분명 …가 있겠네요"
+  },
+  {
+   "expr": "I won't say a word.",
+   "def": "I will keep it secret",
+   "ko": "한마디도 안 할게"
+  },
+  {
+   "expr": "Me neither.",
+   "def": "the same \"not\" is true for me",
+   "ko": "나도 아니야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So how do you know Jen?",
+   "ko": "그래서 젠은 어떻게 알아요?",
+   "note": "How do you know …? = …는 어떻게 알아요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "Jen",
+     "jen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "We work together. And you?",
+   "ko": "같이 일해요. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "together",
+     "together",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "We went to school together. A long time ago.",
+   "ko": "학교를 같이 다녔어요. 아주 오래전에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "went",
+     "go",
+     ""
+    ],
+    [
+     "school",
+     "school",
+     ""
+    ],
+    [
+     "together",
+     "together",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Then you must have some good stories about her.",
+   "ko": "그럼 젠에 대한 재밌는 얘기 좀 아시겠네요.",
+   "note": "you must have = 분명 …가 있겠네요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "stories",
+     "story",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Oh, I have many. But she made me promise not to tell.",
+   "ko": "아, 많죠. 근데 말하지 않겠다고 약속했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "made",
+     "make",
+     ""
+    ],
+    [
+     "promise",
+     "promise",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Just one. I won't say a word at work.",
+   "ko": "딱 하나만요. 회사에선 한마디도 안 할게요.",
+   "note": "I won't say a word. = 한마디도 안 할게",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "word",
+     "word",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Okay, but I need a drink first. Do you want one?",
+   "ko": "좋아요, 근데 먼저 한 잔 해야겠어요. 한 잔 할래요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "drink",
+     "drink",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Sure. I'll come with you. I don't know anyone else here.",
+   "ko": "좋아요. 같이 가요. 여기 다른 사람은 모르거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ],
+    [
+     "else",
+     "else",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Good. Me neither. Let's be the two people in the corner.",
+   "ko": "잘됐네요. 저도요. 우리 구석에 있는 두 사람 해요.",
+   "note": "Me neither. = 나도 아니야",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "neither",
+     "neither",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "corner",
+     "corner",
+     ""
+    ]
+   ]
+  }
+ ]
+}

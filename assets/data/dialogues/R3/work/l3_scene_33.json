@@ -1,0 +1,480 @@
+{
+ "id": "l3_scene_33",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "비밀을 털어놓다",
+ "emoji": "🤐",
+ "scene": "회사를 그만둘 생각을 친구에게 처음 말한다",
+ "where": "",
+ "goal": "비밀 이야기 꺼내고 지켜 달라고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rose"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "keep a secret",
+  "at least",
+  "I used to.",
+  "have something lined up",
+  "look around",
+  "say it out loud",
+  "It stays right here."
+ ],
+ "keys": [
+  {
+   "expr": "keep a secret",
+   "def": "to not tell other people",
+   "ko": "비밀을 지키다"
+  },
+  {
+   "expr": "at least",
+   "def": "you say this to make what you said a little smaller",
+   "ko": "적어도"
+  },
+  {
+   "expr": "I used to.",
+   "def": "it was true before, but not now",
+   "ko": "예전엔 그랬어"
+  },
+  {
+   "expr": "have something lined up",
+   "def": "to have the next thing ready",
+   "ko": "다음 것을 마련해 두다"
+  },
+  {
+   "expr": "look around",
+   "def": "to see what other choices there are",
+   "ko": "알아보다, 둘러보다"
+  },
+  {
+   "expr": "say it out loud",
+   "def": "to speak it, not only think it",
+   "ko": "소리 내어 말하다"
+  },
+  {
+   "expr": "It stays right here.",
+   "def": "I won't tell anyone",
+   "ko": "이 얘긴 여기서 끝이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Can you keep a secret? I haven't told anyone yet.",
+   "ko": "비밀 지킬 수 있어? 아직 아무한테도 말 안 했어.",
+   "note": "keep a secret = 비밀을 지키다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "secret",
+     "secret",
+     ""
+    ],
+    [
+     "told",
+     "tell",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "You know I can. What's going on?",
+   "ko": "당연하지. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I'm thinking about quitting my job.",
+   "ko": "회사 그만둘까 생각 중이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "thinking",
+     "think",
+     ""
+    ],
+    [
+     "quitting",
+     "quit",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "What? But you love that place. At least, I thought you did.",
+   "ko": "뭐? 근데 너 거기 좋아하잖아. 적어도 난 그런 줄 알았는데.",
+   "note": "at least = 적어도",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "least",
+     "least",
+     ""
+    ],
+    [
+     "thought",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I used to. Then the new boss came, and everything changed.",
+   "ko": "예전엔 그랬지. 그러다 새 상사가 오고 모든 게 달라졌어.",
+   "note": "I used to. = 예전엔 그랬어",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "used",
+     "used",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "boss",
+     "boss",
+     ""
+    ],
+    [
+     "came",
+     "come",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ],
+    [
+     "changed",
+     "change",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Changed how?",
+   "ko": "어떻게 달라졌는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Changed",
+     "change",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Nothing I do is good enough. I go home tired and sad every day.",
+   "ko": "내가 뭘 해도 성에 안 차 해. 매일 지치고 우울해서 집에 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "tired",
+     "tire",
+     ""
+    ],
+    [
+     "sad",
+     "sad",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "That's no way to live. Do you have something else lined up?",
+   "ko": "그렇게 살 순 없지. 다른 데 정해 둔 곳은 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "live",
+     "live",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "else",
+     "else",
+     ""
+    ],
+    [
+     "lined",
+     "line",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Not yet. That's the scary part.",
+   "ko": "아직. 그게 무서운 부분이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "scary",
+     "scary",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Then don't quit yet. Look around first. Quietly.",
+   "ko": "그럼 아직 그만두지 마. 먼저 알아봐. 조용히.",
+   "note": "look around = 알아보다, 둘러보다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "quit",
+     "quit",
+     ""
+    ],
+    [
+     "Look",
+     "look",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "Quietly",
+     "quiet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "That's what I was thinking. I just needed to say it out loud to someone.",
+   "ko": "나도 그렇게 생각하고 있었어. 그냥 누군가한테 소리 내서 말하고 싶었어.",
+   "note": "say it out loud = 소리 내어 말하다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "thinking",
+     "think",
+     ""
+    ],
+    [
+     "needed",
+     "need",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "loud",
+     "loud",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Well, you said it. And it stays right here.",
+   "ko": "뭐, 이제 말했잖아. 그리고 이건 여기서 끝이야.",
+   "note": "It stays right here. = 이 얘긴 여기서 끝이야",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "stays",
+     "stay",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  }
+ ]
+}

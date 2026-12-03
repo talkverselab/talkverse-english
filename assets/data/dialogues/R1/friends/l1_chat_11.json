@@ -1,0 +1,224 @@
+{
+ "id": "l1_chat_11",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "지금 뭐 해?",
+ "emoji": "💬",
+ "scene": "심심한 친구가 문자를 보낸다",
+ "where": "채팅",
+ "goal": "지금 하는 일 묻고 답하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What are you up to?",
+  "I know that feeling.",
+  "Thanks a lot."
+ ],
+ "keys": [
+  {
+   "expr": "What are you up to?",
+   "def": "a friendly way to ask what someone is doing now",
+   "ko": "뭐 하고 있어?"
+  },
+  {
+   "expr": "I know that feeling.",
+   "def": "you had the same feeling before",
+   "ko": "그 기분 알아"
+  },
+  {
+   "expr": "Thanks a lot.",
+   "def": "a big thank-you; friends also say it as a joke when they are not happy",
+   "ko": "정말 고마워(농담으로도)"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hey. What are you up to?",
+   "ko": "야. 뭐 하고 있어?",
+   "note": "What are you up to? = 뭐 하고 있어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Nothing. Just watching something.",
+   "ko": "아무것도. 그냥 뭐 좀 보고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "watching",
+     "watch",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Is it good?",
+   "ko": "재밌어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Not really. But I can't stop.",
+   "ko": "딱히. 근데 멈출 수가 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "stop",
+     "stop",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I know that feeling.",
+   "ko": "그 기분 알지.",
+   "note": "I know that feeling. = 그 기분 알아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "feeling",
+     "feel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "And you? What are you doing?",
+   "ko": "넌? 넌 뭐 하는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "doing",
+     "doing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Nothing. So I'm talking to you.",
+   "ko": "아무것도. 그래서 너한테 말 거는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "talking",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Wow. Thanks a lot.",
+   "ko": "와. 참 고맙네.",
+   "note": "Thanks a lot. = 정말 고마워(농담으로도)",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  }
+ ]
+}

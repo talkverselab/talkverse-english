@@ -1,0 +1,236 @@
+{
+ "id": "l1_chat_12",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "오늘 밤 영화?",
+ "emoji": "🎬",
+ "scene": "친구에게 영화를 보자고 한다",
+ "where": "채팅",
+ "goal": "같이 하자고 하기와 시간 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are you free tonight?",
+  "You can pick.",
+  "See you at eight."
+ ],
+ "keys": [
+  {
+   "expr": "Are you free tonight?",
+   "def": "you ask if someone has time this evening",
+   "ko": "오늘 밤 시간 돼?"
+  },
+  {
+   "expr": "You can pick.",
+   "def": "the other person may choose",
+   "ko": "네가 골라"
+  },
+  {
+   "expr": "See you at eight.",
+   "def": "you say the time you will meet",
+   "ko": "여덟 시에 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Are you free tonight?",
+   "ko": "오늘 밤에 시간 돼?",
+   "note": "Are you free tonight? = 오늘 밤 시간 돼?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "free",
+     "free",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I think so. Why?",
+   "ko": "될 것 같아. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Do you want to see a movie?",
+   "ko": "영화 볼래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "movie",
+     "movie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Sure. What kind?",
+   "ko": "좋지. 어떤 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "kind",
+     "kind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Anything. You can pick.",
+   "ko": "아무거나. 네가 골라.",
+   "note": "You can pick. = 네가 골라",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "pick",
+     "pick",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Really? Even a sad one?",
+   "ko": "진짜? 슬픈 것도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "sad",
+     "sad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Okay, not a sad one.",
+   "ko": "알았어, 슬픈 건 빼고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sad",
+     "sad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Too late. See you at eight.",
+   "ko": "늦었어. 여덟 시에 봐.",
+   "note": "See you at eight. = 여덟 시에 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ]
+   ]
+  }
+ ]
+}

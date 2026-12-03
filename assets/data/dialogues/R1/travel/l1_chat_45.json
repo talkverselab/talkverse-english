@@ -1,0 +1,244 @@
+{
+ "id": "l1_chat_45",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "기차 놓쳤어",
+ "emoji": "🚆",
+ "scene": "기차를 놓쳐서 늦는다고 알린다",
+ "where": "채팅",
+ "goal": "늦는 까닭 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Start without me.",
+  "when you get here"
+ ],
+ "keys": [
+  {
+   "expr": "Start without me.",
+   "def": "don't wait for me",
+   "ko": "나 없이 시작해"
+  },
+  {
+   "expr": "when you get here",
+   "def": "at the time you come to this place",
+   "ko": "여기 도착하면"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Bad news. I just missed my train.",
+   "ko": "안 좋은 소식. 방금 기차 놓쳤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "Bad",
+     "worse",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ],
+    [
+     "missed",
+     "miss",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh no. When is the next one?",
+   "ko": "저런. 다음 건 언제야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "next",
+     "next",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "In half an hour.",
+   "ko": "삼십 분 뒤.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Should I move the meeting?",
+   "ko": "회의를 옮길까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "move",
+     "move",
+     ""
+    ],
+    [
+     "meeting",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "No. Start without me.",
+   "ko": "아니. 나 없이 시작해.",
+   "note": "Start without me. = 나 없이 시작해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Start",
+     "start",
+     ""
+    ],
+    [
+     "without",
+     "without",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Are you sure? It's your report.",
+   "ko": "정말? 네 보고서잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "report",
+     "report",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Just read the first page for me.",
+   "ko": "나 대신 첫 쪽만 읽어 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "page",
+     "page",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Okay. Run when you get here.",
+   "ko": "알았어. 도착하면 뛰어와.",
+   "note": "when you get here = 여기 도착하면",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Run",
+     "run",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ]
+   ]
+  }
+ ]
+}

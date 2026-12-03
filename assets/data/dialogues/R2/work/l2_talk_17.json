@@ -1,0 +1,316 @@
+{
+ "id": "l2_talk_17",
+ "written_by": "c",
+ "region": "R2",
+ "island": "work",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "저녁 사도 돼요?",
+ "emoji": "🍝",
+ "scene": "도와준 동료에게 저녁을 사겠다고 한다",
+ "where": "",
+ "goal": "고마움을 핑계로 다가가기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jack"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "saved my week",
+  "a dinner dinner"
+ ],
+ "keys": [
+  {
+   "expr": "saved my week",
+   "def": "helped so much that the whole week was okay",
+   "ko": "덕분에 한 주를 버텼다"
+  },
+  {
+   "expr": "a dinner dinner",
+   "def": "saying a word two times means \"the real kind\" — here, a date",
+   "ko": "진짜 (데이트) 저녁"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I never thanked you for last week.",
+   "ko": "지난주 일 고맙단 말도 못 했네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "thanked",
+     "thank",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "For what? I only stayed an hour late.",
+   "ko": "뭐가요? 한 시간 늦게 간 것뿐인데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "stayed",
+     "stay",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "That hour saved my whole week. Let me buy you dinner.",
+   "ko": "그 한 시간이 제 한 주를 살렸어요. 저녁 살게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "saved",
+     "save",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "You really don't have to.",
+   "ko": "정말 안 그러셔도 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I know. I want to.",
+   "ko": "알아요. 하고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Is this a thank-you dinner, or a dinner dinner?",
+   "ko": "이거 고마워서 사는 저녁이에요, 아니면 진짜 저녁이에요?",
+   "note": "a dinner dinner = 진짜 (데이트) 저녁",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "thank",
+     "thank",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Which one would you say yes to?",
+   "ko": "어느 쪽이면 좋다고 할 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Both. But I like the second one more.",
+   "ko": "둘 다요. 근데 두 번째가 더 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Then it's the second one. Friday?",
+   "ko": "그럼 두 번째로 해요. 금요일요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Friday. And I know a great place.",
+   "ko": "금요일. 그리고 제가 좋은 데 알아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Friday",
+     "friday",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ]
+   ]
+  }
+ ]
+}

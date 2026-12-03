@@ -1,0 +1,256 @@
+{
+ "id": "l1_chat_01",
+ "written_by": "cg",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "처음 인사",
+ "emoji": "👋",
+ "scene": "언어교류 앱에서 처음 말을 건다",
+ "where": "채팅",
+ "goal": "처음 말 트기와 반갑다는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Nice to meet you.",
+  "What brings you here?",
+  "You asked for it."
+ ],
+ "keys": [
+  {
+   "expr": "Nice to meet you.",
+   "def": "what you say when you meet someone for the first time",
+   "ko": "만나서 반가워"
+  },
+  {
+   "expr": "What brings you here?",
+   "def": "a friendly way to ask why someone came",
+   "ko": "여긴 어쩐 일이야?"
+  },
+  {
+   "expr": "You asked for it.",
+   "def": "you say this when someone gets what they wanted, good or bad",
+   "ko": "네가 자초한 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hello! Are you new?",
+   "ko": "안녕! 여기 처음이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes, I just started today.",
+   "ko": "응, 오늘이 첫날이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "started",
+     "start",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Hi there. Nice to meet you. I'm Maya.",
+   "ko": "만나서 반가워. 난 마야야.",
+   "note": "Nice to meet you. = 만나서 반가워",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "My name is {name}. Nice to meet you too.",
+   "ko": "난 {name}. 나도 반가워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "name",
+     "name",
+     ""
+    ],
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "So, tell me, what brings you here?",
+   "ko": "그래서 여긴 어쩐 일이야?",
+   "note": "What brings you here? = 여긴 어쩐 일이야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "brings",
+     "bring",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I want to speak more.",
+   "ko": "말을 더 많이 해 보고 싶어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "speak",
+     "speak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Good. Let's talk every day.",
+   "ko": "좋아. 그럼 매일 나한테 말 걸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Every day? Okay, if you want. You asked for it.",
+   "ko": "매일? 좋아, 네가 하라고 한 거야.",
+   "note": "You asked for it. = 네가 자초한 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "asked",
+     "ask",
+     ""
+    ]
+   ]
+  }
+ ]
+}

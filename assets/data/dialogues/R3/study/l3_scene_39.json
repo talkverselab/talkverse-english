@@ -1,0 +1,506 @@
+{
+ "id": "l3_scene_39",
+ "written_by": "c",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "공부 모임",
+ "emoji": "📓",
+ "scene": "시험 전 도서관에서 같은 수업 듣는 사람과",
+ "where": "",
+ "goal": "모르는 것 묻고 같이 공부하자고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emily"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm completely lost.",
+  "make no sense",
+  "the other way around",
+  "That's one way to look at it.",
+  "plenty"
+ ],
+ "keys": [
+  {
+   "expr": "I'm completely lost.",
+   "def": "I don't understand at all",
+   "ko": "하나도 모르겠어요"
+  },
+  {
+   "expr": "make no sense",
+   "def": "to be not possible to understand",
+   "ko": "말이 안 되다, 이해가 안 되다"
+  },
+  {
+   "expr": "the other way around",
+   "def": "the opposite",
+   "ko": "반대로"
+  },
+  {
+   "expr": "That's one way to look at it.",
+   "def": "it is one possible way to think about it",
+   "ko": "그렇게 볼 수도 있죠"
+  },
+  {
+   "expr": "plenty",
+   "def": "more than enough",
+   "ko": "충분한"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Sorry, are you in the Monday morning class?",
+   "ko": "죄송한데, 월요일 아침 수업 들으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Monday",
+     "monday",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "class",
+     "class",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Yes. You sit near the window, right?",
+   "ko": "네. 창가 쪽에 앉으시죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sit",
+     "sit",
+     ""
+    ],
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "window",
+     "window",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "That's me. Do you understand any of chapter five? I'm completely lost.",
+   "ko": "맞아요. 오 장 이해되는 거 있어요? 전 하나도 모르겠어요.",
+   "note": "I'm completely lost. = 하나도 모르겠어요",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "chapter",
+     "chapter",
+     ""
+    ],
+    [
+     "completely",
+     "complete",
+     ""
+    ],
+    [
+     "lost",
+     "lose",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Some of it. The first half is fine, but the second half makes no sense.",
+   "ko": "조금은요. 앞부분은 괜찮은데 뒷부분은 말이 안 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "makes",
+     "make",
+     ""
+    ],
+    [
+     "sense",
+     "sense",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I'm the other way around. I only get the second half.",
+   "ko": "전 반대예요. 뒷부분만 이해돼요.",
+   "note": "the other way around = 반대로",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then between the two of us, we understand the whole chapter.",
+   "ko": "그럼 우리 둘이 합치면 한 장을 다 이해하는 거네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "between",
+     "between",
+     ""
+    ],
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "chapter",
+     "chapter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "That's one way to look at it. Do you want to study together?",
+   "ko": "그렇게 볼 수도 있네요. 같이 공부할래요?",
+   "note": "That's one way to look at it. = 그렇게 볼 수도 있죠",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "study",
+     "study",
+     ""
+    ],
+    [
+     "together",
+     "together",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Sure. I'll explain the first half, and you take the second.",
+   "ko": "좋아요. 제가 앞부분을 설명하고, 뒷부분은 그쪽이 맡아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "explain",
+     "explain",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Deal. The test is on Friday, so we have three days.",
+   "ko": "좋아요. 시험이 금요일이니까 사흘 남았네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Deal",
+     "deal",
+     ""
+    ],
+    [
+     "test",
+     "test",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Three days is plenty. Well, it's enough. I hope it's enough.",
+   "ko": "사흘이면 충분해요. 음, 될 거예요. 됐으면 좋겠네요.",
+   "note": "plenty = 충분한",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "plenty",
+     "plenty",
+     ""
+    ],
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "That did not make me feel better.",
+   "ko": "그 말은 위로가 안 되는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Sorry. Let's start. I'll get us some coffee first.",
+   "ko": "미안해요. 시작해요. 먼저 커피 좀 사 올게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "start",
+     "start",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  }
+ ]
+}

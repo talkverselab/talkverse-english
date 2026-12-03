@@ -1,0 +1,351 @@
+{
+ "id": "l2_talk_29",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "같은 버스",
+ "emoji": "🚌",
+ "scene": "매일 같은 버스를 타는 사람과 처음 말한다",
+ "where": "",
+ "goal": "자주 마주치는 사람에게 말 걸기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wendy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "can't put it down",
+  "This is my stop."
+ ],
+ "keys": [
+  {
+   "expr": "can't put it down",
+   "def": "the book is so interesting that you can't stop reading",
+   "ko": "손에서 놓을 수 없다"
+  },
+  {
+   "expr": "This is my stop.",
+   "def": "you get off the bus or train here",
+   "ko": "저 여기서 내려요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I think we take the same bus every morning.",
+   "ko": "우리 매일 아침 같은 버스 타는 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "We do. You always sit in the third seat.",
+   "ko": "맞아요. 항상 세 번째 자리에 앉으시죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sit",
+     "sit",
+     ""
+    ],
+    [
+     "third",
+     "third",
+     ""
+    ],
+    [
+     "seat",
+     "seat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "You noticed? That's a little scary.",
+   "ko": "알고 있었어요? 좀 무서운데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "noticed",
+     "notice",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Sorry. And you always read. What's the book today?",
+   "ko": "죄송해요. 그리고 항상 책을 읽으시죠. 오늘은 무슨 책이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "A love story. It's really bad, but I can't put it down.",
+   "ko": "사랑 이야기요. 정말 별로인데 손에서 놓을 수가 없어요.",
+   "note": "can't put it down = 손에서 놓을 수 없다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "story",
+     "story",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "put",
+     "put",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Those are the best kind.",
+   "ko": "그런 게 제일 좋은 책이죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "kind",
+     "kind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Do you read on the bus too?",
+   "ko": "그쪽도 버스에서 책 읽어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No. I just look out the window and think about breakfast.",
+   "ko": "아니요. 그냥 창밖을 보면서 아침밥 생각을 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "window",
+     "window",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "breakfast",
+     "breakfast",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "That's honest. This is my stop. See you tomorrow?",
+   "ko": "솔직하네요. 저 여기서 내려요. 내일 봐요?",
+   "note": "This is my stop. = 저 여기서 내려요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "honest",
+     "honest",
+     ""
+    ],
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Third seat. I'll save the one next to it.",
+   "ko": "세 번째 자리. 그 옆자리 맡아 둘게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "heart": true,
+   "lemmas": [
+    [
+     "Third",
+     "third",
+     ""
+    ],
+    [
+     "seat",
+     "seat",
+     ""
+    ],
+    [
+     "save",
+     "save",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ]
+   ]
+  }
+ ]
+}

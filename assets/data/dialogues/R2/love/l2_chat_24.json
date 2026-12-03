@@ -1,0 +1,351 @@
+{
+ "id": "l2_chat_24",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "장거리 연애",
+ "emoji": "🌍",
+ "scene": "멀리 있는 연인과 시차 속에 문자",
+ "where": "채팅",
+ "goal": "보고 싶다는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Max"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I only get you for ten minutes.",
+  "I'm counting."
+ ],
+ "keys": [
+  {
+   "expr": "I only get you for ten minutes.",
+   "def": "I can be with you for just ten minutes",
+   "ko": "널 십 분밖에 못 봐"
+  },
+  {
+   "expr": "I'm counting.",
+   "def": "you count the days because you can't wait",
+   "ko": "날짜를 세고 있어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Good morning from the other side of the world.",
+   "ko": "지구 반대편에서 좋은 아침.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "side",
+     "side",
+     ""
+    ],
+    [
+     "world",
+     "world",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "It's almost midnight here. Good night from me.",
+   "ko": "여긴 거의 자정이야. 난 잘 자라고 할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "almost",
+     "almost",
+     ""
+    ],
+    [
+     "midnight",
+     "midnight",
+     ""
+    ],
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I hate this. I only get you for ten minutes a day.",
+   "ko": "이거 정말 싫다. 하루에 십 분만 널 볼 수 있잖아.",
+   "note": "I only get you for ten minutes. = 널 십 분밖에 못 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "hate",
+     "hate",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Twenty days left. I'm counting.",
+   "ko": "이십 일 남았어. 세고 있어.",
+   "note": "I'm counting. = 날짜를 세고 있어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Twenty",
+     "twenty",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "left",
+     "leave",
+     ""
+    ],
+    [
+     "counting",
+     "count",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Nineteen, for me. It's already tomorrow here.",
+   "ko": "난 십구 일. 여긴 벌써 내일이거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nineteen",
+     "nineteen",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "See? You're already one day closer.",
+   "ko": "봐. 넌 벌써 하루 더 가까워졌잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "heart": true,
+   "lemmas": [
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "closer",
+     "close",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "When you say it like that, it doesn't sound so bad.",
+   "ko": "그렇게 말하니까 그렇게 나쁘게 안 들리네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "sound",
+     "sound",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Go have a good day. I'll be here when you wake up.",
+   "ko": "가서 좋은 하루 보내. 네가 일어나면 난 여기 있을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Go",
+     "go",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "wake",
+     "wake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "You mean when you wake up.",
+   "ko": "네가 일어나면, 이겠지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "wake",
+     "wake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I never know what day it is anymore.",
+   "ko": "이제 오늘이 며칠인지도 모르겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "anymore",
+     "anymore",
+     ""
+    ]
+   ]
+  }
+ ]
+}

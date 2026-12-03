@@ -1,0 +1,244 @@
+{
+ "id": "l1_chat_37",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "오랜만이야",
+ "emoji": "🕰️",
+ "scene": "오랫동안 연락 없던 친구에게",
+ "where": "채팅",
+ "goal": "오랜만에 연락하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Long time no talk.",
+  "How long has it been?",
+  "That's all."
+ ],
+ "keys": [
+  {
+   "expr": "Long time no talk.",
+   "def": "you say this when you have not talked for a long time",
+   "ko": "오랜만이야"
+  },
+  {
+   "expr": "How long has it been?",
+   "def": "you ask how much time has passed",
+   "ko": "이게 얼마 만이야?"
+  },
+  {
+   "expr": "That's all.",
+   "def": "there is nothing more",
+   "ko": "그게 다야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hey! Long time no talk.",
+   "ko": "야! 오랜만이다.",
+   "note": "Long time no talk. = 오랜만이야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Long",
+     "long",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "{name}! How long has it been?",
+   "ko": "{name}! 이게 얼마 만이야?",
+   "note": "How long has it been? = 이게 얼마 만이야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Almost a year, I think.",
+   "ko": "거의 일 년 된 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Almost",
+     "almost",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That long? How have you been?",
+   "ko": "그렇게나? 어떻게 지냈어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Good. Same job, same house.",
+   "ko": "잘 지냈어. 직장도 집도 그대로야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ],
+    [
+     "house",
+     "house",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "And the same you?",
+   "ko": "너도 그대로고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "A little older. That's all.",
+   "ko": "좀 더 늙었지. 그게 다야.",
+   "note": "That's all. = 그게 다야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "older",
+     "older",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Let's meet soon. I mean it.",
+   "ko": "조만간 보자. 진심이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ]
+   ]
+  }
+ ]
+}

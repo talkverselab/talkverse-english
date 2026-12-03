@@ -1,0 +1,233 @@
+{
+ "id": "l1_chat_06",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "음식 사진",
+ "emoji": "🍜",
+ "scene": "친구가 저녁 사진을 보냈다",
+ "where": "채팅",
+ "goal": "음식 보고 하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It took two hours.",
+  "It looks so good."
+ ],
+ "keys": [
+  {
+   "expr": "It took two hours.",
+   "def": "you needed two hours to do it",
+   "ko": "두 시간 걸렸어"
+  },
+  {
+   "expr": "It looks so good.",
+   "def": "you say this about food or things you see and like",
+   "ko": "맛있어 보인다, 좋아 보인다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Look at what I made.",
+   "ko": "오늘 내가 만든 것 좀 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Look",
+     "look",
+     ""
+    ],
+    [
+     "made",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Wow, did you make that?",
+   "ko": "와, 그걸 네가 만들었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "make",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Yes. It took two hours to make.",
+   "ko": "응. 두 시간 걸렸어.",
+   "note": "It took two hours. = 두 시간 걸렸어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "took",
+     "take",
+     ""
+    ],
+    [
+     "hours",
+     "hour",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Wow. It looks so good.",
+   "ko": "진짜 맛있어 보인다.",
+   "note": "It looks so good. = 맛있어 보인다, 좋아 보인다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Thanks. But it tasted bad.",
+   "ko": "고마워. 근데 맛은 없었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "tasted",
+     "taste",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "What? Are you sure?",
+   "ko": "뭐? 진짜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "It only looks nice.",
+   "ko": "보기에만 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Then just send the photos.",
+   "ko": "그럼 나한텐 사진만 보내 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "send",
+     "send",
+     ""
+    ],
+    [
+     "photos",
+     "photo",
+     ""
+    ]
+   ]
+  }
+ ]
+}

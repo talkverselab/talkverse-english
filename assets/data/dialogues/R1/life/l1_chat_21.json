@@ -1,0 +1,223 @@
+{
+ "id": "l1_chat_21",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "우리 가족",
+ "emoji": "👨‍👩‍👧",
+ "scene": "가족 사진을 보여 준다",
+ "where": "채팅",
+ "goal": "가족 소개하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "He looks just like you.",
+  "Everyone says that."
+ ],
+ "keys": [
+  {
+   "expr": "He looks just like you.",
+   "def": "his face is the same as yours",
+   "ko": "너랑 똑같이 생겼어"
+  },
+  {
+   "expr": "Everyone says that.",
+   "def": "many people told you the same thing",
+   "ko": "다들 그렇게 말해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "This is my family.",
+   "ko": "여기가 우리 가족이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "family",
+     "family",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Wow, a big family!",
+   "ko": "와, 대가족이네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "family",
+     "family",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Yes. Five of us.",
+   "ko": "응. 다섯 명이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Who is the little one?",
+   "ko": "작은 애는 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "That's my little brother.",
+   "ko": "내 남동생이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "brother",
+     "brother",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "He looks just like you.",
+   "ko": "너랑 똑같이 생겼다.",
+   "note": "He looks just like you. = 너랑 똑같이 생겼어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Everyone says that. He hates it.",
+   "ko": "다들 그렇게 말해. 걔는 싫어하지만.",
+   "note": "Everyone says that. = 다들 그렇게 말해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "hates",
+     "hate",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Tell him it's a good thing.",
+   "ko": "좋은 거라고 전해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ]
+   ]
+  }
+ ]
+}

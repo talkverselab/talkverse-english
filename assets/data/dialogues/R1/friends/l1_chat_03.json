@@ -1,0 +1,215 @@
+{
+ "id": "l1_chat_03",
+ "written_by": "cg",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "거긴 몇 시야?",
+ "emoji": "🕙",
+ "scene": "시차가 있는 친구와 문자",
+ "where": "채팅",
+ "goal": "시간 묻기와 늦은 시간에 하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "still up",
+  "on my mind"
+ ],
+ "keys": [
+  {
+   "expr": "still up",
+   "def": "not sleeping yet, when it is late",
+   "ko": "아직 안 자고 있는"
+  },
+  {
+   "expr": "on my mind",
+   "def": "things you keep thinking about",
+   "ko": "마음에 걸리는, 계속 생각나는"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "What time is it over there?",
+   "ko": "거긴 지금 몇 시야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "It's two in the morning here.",
+   "ko": "새벽 두 시야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "What? You're not sleeping? Why are you still up?",
+   "ko": "뭐? 왜 아직 안 자?",
+   "note": "still up = 아직 안 자고 있는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "sleeping",
+     "sleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I can't sleep. I have too much on my mind.",
+   "ko": "잠이 안 와. 생각이 너무 많아.",
+   "note": "on my mind = 마음에 걸리는, 계속 생각나는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "sleep",
+     "sleep",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Do you want to talk?",
+   "ko": "얘기하고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "No, just stay here with me.",
+   "ko": "딱히. 그냥 같이 있어 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "stay",
+     "stay",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Okay. I'm right here.",
+   "ko": "알았어. 나 여기 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "heart": true,
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Thanks. That really helps.",
+   "ko": "고마워. 정말 도움이 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "helps",
+     "help",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "id": "l3_scene_10",
+ "written_by": "c",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "영화 취향",
+ "emoji": "🎞️",
+ "scene": "같이 볼 영화를 고르다가 취향이 갈린다",
+ "where": "",
+ "goal": "좋고 싫음을 말하고 양보하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Alan"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "your turn",
+  "Come on.",
+  "What are you in the mood for?",
+  "Food it is.",
+  "That's on you."
+ ],
+ "keys": [
+  {
+   "expr": "your turn",
+   "def": "now it is your time to do it",
+   "ko": "네 차례"
+  },
+  {
+   "expr": "Come on.",
+   "def": "you say this when you don't agree, in a friendly way",
+   "ko": "에이, 왜 그래"
+  },
+  {
+   "expr": "What are you in the mood for?",
+   "def": "you ask what someone feels like having or doing now",
+   "ko": "뭐가 당겨?"
+  },
+  {
+   "expr": "Food it is.",
+   "def": "we decided: food",
+   "ko": "음식으로 하자"
+  },
+  {
+   "expr": "That's on you.",
+   "def": "you are the reason, so you must fix it",
+   "ko": "그건 네 책임이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Okay, your turn to pick. But please, not another scary one.",
+   "ko": "좋아, 네가 고를 차례야. 근데 제발 무서운 건 또 안 돼.",
+   "note": "your turn = 네 차례",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "turn",
+     "turn",
+     ""
+    ],
+    [
+     "pick",
+     "pick",
+     ""
+    ],
+    [
+     "please",
+     "please",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Come on. The last one wasn't that scary.",
+   "ko": "에이. 지난번 건 그렇게 무섭지 않았잖아.",
+   "note": "Come on. = 에이, 왜 그래",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I slept with the light on for a week.",
+   "ko": "나 일주일 동안 불 켜고 잤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "slept",
+     "sleep",
+     ""
+    ],
+    [
+     "light",
+     "light",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Really? You should have told me.",
+   "ko": "진짜? 말하지 그랬어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "told",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I didn't want you to laugh at me. Like you're doing right now.",
+   "ko": "네가 날 비웃을까 봐 그랬지. 지금처럼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "dict": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "laugh",
+     "laugh",
+     ""
+    ],
+    [
+     "Like",
+     "like",
+     ""
+    ],
+    [
+     "doing",
+     "doing",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Sorry, sorry. Okay, no scary ones. What are you in the mood for?",
+   "ko": "미안, 미안. 좋아, 무서운 건 빼고. 뭐가 당겨?",
+   "note": "What are you in the mood for? = 뭐가 당겨?",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ],
+    [
+     "mood",
+     "mood",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Something light. Something where nobody dies.",
+   "ko": "가벼운 거. 아무도 안 죽는 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Something",
+     "something",
+     ""
+    ],
+    [
+     "light",
+     "light",
+     ""
+    ],
+    [
+     "Something",
+     "something",
+     ""
+    ],
+    [
+     "nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "dies",
+     "die",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "That leaves love stories and movies about food.",
+   "ko": "그럼 사랑 이야기랑 음식 영화만 남는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "leaves",
+     "leave",
+     ""
+    ],
+    [
+     "love",
+     "love",
+     ""
+    ],
+    [
+     "stories",
+     "story",
+     ""
+    ],
+    [
+     "movies",
+     "movie",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Perfect. Food it is.",
+   "ko": "완벽해. 음식 영화로 하자.",
+   "note": "Food it is. = 음식으로 하자",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Perfect",
+     "perfect",
+     ""
+    ],
+    [
+     "Food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Fine. But I'm going to get hungry, and that's on you.",
+   "ko": "좋아. 근데 나 배고파질 건데, 그건 네 책임이야.",
+   "note": "That's on you. = 그건 네 책임이야",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "hungry",
+     "hungry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "I'll order something before it starts.",
+   "ko": "시작하기 전에 뭐 시킬게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "order",
+     "order",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "starts",
+     "start",
+     ""
+    ]
+   ]
+  }
+ ]
+}

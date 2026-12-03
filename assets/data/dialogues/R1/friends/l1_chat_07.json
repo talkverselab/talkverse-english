@@ -1,0 +1,245 @@
+{
+ "id": "l1_chat_07",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비 오는 날",
+ "emoji": "🌧️",
+ "scene": "비가 와서 약속이 걱정된다",
+ "where": "채팅",
+ "goal": "날씨 얘기와 약속 바꾸기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are we still on?",
+  "another day",
+  "Works for me."
+ ],
+ "keys": [
+  {
+   "expr": "Are we still on?",
+   "def": "you ask if the plan has not changed",
+   "ko": "약속 그대로야?"
+  },
+  {
+   "expr": "another day",
+   "def": "not today, some other day",
+   "ko": "다른 날"
+  },
+  {
+   "expr": "Works for me.",
+   "def": "the plan is fine for you",
+   "ko": "난 괜찮아"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Is it raining there still?",
+   "ko": "거기 아직 비 와?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "raining",
+     "rain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes. It's not stopping.",
+   "ko": "응. 그칠 생각을 안 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "stopping",
+     "stop",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Are we still on for today, then?",
+   "ko": "그럼 오늘 약속 그대로 가는 거야?",
+   "note": "Are we still on? = 약속 그대로야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I'm not sure. What do you think?",
+   "ko": "모르겠어. 넌 어떻게 생각해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Let's pick another day.",
+   "ko": "다른 날 하자.",
+   "note": "another day = 다른 날",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "pick",
+     "pick",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That's a good idea. Next week?",
+   "ko": "좋은 생각이야. 다음 주 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "idea",
+     "idea",
+     ""
+    ],
+    [
+     "Next",
+     "next",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "That works for me.",
+   "ko": "난 좋아.",
+   "note": "Works for me. = 난 괜찮아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "works",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Okay. Stay inside and stay warm.",
+   "ko": "알았어. 집에서 따뜻하게 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Stay",
+     "stay",
+     ""
+    ],
+    [
+     "inside",
+     "inside",
+     ""
+    ],
+    [
+     "stay",
+     "stay",
+     ""
+    ],
+    [
+     "warm",
+     "warm",
+     ""
+    ]
+   ]
+  }
+ ]
+}

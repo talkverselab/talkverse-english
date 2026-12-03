@@ -1,0 +1,241 @@
+{
+ "id": "l1_chat_27",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "새 직장",
+ "emoji": "🏢",
+ "scene": "새 직장 첫 주를 묻는다",
+ "where": "채팅",
+ "goal": "새 일 어떠냐고 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "How is the new job?",
+  "So far, so good.",
+  "Ask me again next month."
+ ],
+ "keys": [
+  {
+   "expr": "How is the new job?",
+   "def": "you ask about something new in someone's life",
+   "ko": "새 직장은 어때?"
+  },
+  {
+   "expr": "So far, so good.",
+   "def": "until now, everything is okay",
+   "ko": "지금까지는 좋아"
+  },
+  {
+   "expr": "Ask me again next month.",
+   "def": "it is too early to know the answer",
+   "ko": "다음 달에 다시 물어봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So, how is the new job?",
+   "ko": "그래서, 새 직장은 어때?",
+   "note": "How is the new job? = 새 직장은 어때?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "So far, so good.",
+   "ko": "지금까지는 괜찮아.",
+   "note": "So far, so good. = 지금까지는 좋아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "far",
+     "further",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Are the people nice?",
+   "ko": "사람들은 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Yes. Everyone helps me a lot.",
+   "ko": "응. 다들 많이 도와줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "helps",
+     "help",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "And the work?",
+   "ko": "일은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I don't understand anything yet.",
+   "ko": "아직 아무것도 모르겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "That's okay. It's only week one.",
+   "ko": "괜찮아. 이제 첫 주잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Ask me again next month.",
+   "ko": "다음 달에 다시 물어봐 줘.",
+   "note": "Ask me again next month. = 다음 달에 다시 물어봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Ask",
+     "ask",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  }
+ ]
+}

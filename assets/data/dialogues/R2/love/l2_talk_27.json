@@ -1,0 +1,316 @@
+{
+ "id": "l2_talk_27",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "생일 선물",
+ "emoji": "🎁",
+ "scene": "사귄 뒤 첫 생일, 선물을 건넨다",
+ "where": "",
+ "goal": "선물 주고받을 때 하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Josh"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "You didn't have to.",
+  "notice"
+ ],
+ "keys": [
+  {
+   "expr": "You didn't have to.",
+   "def": "a polite thing to say when you get a present",
+   "ko": "안 그래도 됐는데"
+  },
+  {
+   "expr": "notice",
+   "def": "to see something small that other people miss",
+   "ko": "눈치채다, 알아차리다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Close your eyes. And no looking.",
+   "ko": "눈 감아. 보면 안 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Close",
+     "close",
+     ""
+    ],
+    [
+     "eyes",
+     "eye",
+     ""
+    ],
+    [
+     "looking",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "You didn't have to get me anything.",
+   "ko": "아무것도 안 사 줘도 됐는데.",
+   "note": "You didn't have to. = 안 그래도 됐는데",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "key": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I know. Okay, open them.",
+   "ko": "알아. 됐어, 눈 떠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "open",
+     "open",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Oh, wow. How did you know I wanted this?",
+   "ko": "와. 내가 이거 갖고 싶어 한 거 어떻게 알았어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You stopped in front of that store three times.",
+   "ko": "네가 그 가게 앞에서 세 번이나 멈췄잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "stopped",
+     "stop",
+     ""
+    ],
+    [
+     "front",
+     "front",
+     ""
+    ],
+    [
+     "store",
+     "store",
+     ""
+    ],
+    [
+     "times",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "You noticed that? I didn't say a word.",
+   "ko": "그걸 눈치챘어? 한마디도 안 했는데.",
+   "note": "notice = 눈치채다, 알아차리다",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "noticed",
+     "notice",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "word",
+     "word",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You didn't need to. Your face said everything.",
+   "ko": "말할 필요 없었어. 네 얼굴에 다 쓰여 있었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "This is the best birthday I've had in years.",
+   "ko": "몇 년 만에 최고의 생일이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Wait until you see the cake. I made it.",
+   "ko": "케이크 볼 때까지 기다려. 내가 만들었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "until",
+     "until",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "made",
+     "make",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Now I'm worried.",
+   "ko": "이제 걱정되네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "worried",
+     "worry",
+     ""
+    ]
+   ]
+  }
+ ]
+}

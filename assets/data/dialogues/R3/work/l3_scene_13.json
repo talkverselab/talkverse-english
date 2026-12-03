@@ -1,0 +1,458 @@
+{
+ "id": "l3_scene_13",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회의가 끝나고",
+ "emoji": "📊",
+ "scene": "발표를 망친 것 같아 동료에게 묻는다",
+ "where": "",
+ "goal": "걱정 털어놓고 솔직한 의견 듣기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diane"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "my hands were shaking",
+  "Nobody could tell.",
+  "I never thought about it that way.",
+  "One thing, though.",
+  "take a breath"
+ ],
+ "keys": [
+  {
+   "expr": "my hands were shaking",
+   "def": "my hands moved because I was so worried",
+   "ko": "손이 떨렸어"
+  },
+  {
+   "expr": "Nobody could tell.",
+   "def": "people did not see or know it",
+   "ko": "아무도 몰랐어"
+  },
+  {
+   "expr": "I never thought about it that way.",
+   "def": "your words gave me a new way to see it",
+   "ko": "그렇게는 생각 못 해 봤어"
+  },
+  {
+   "expr": "One thing, though.",
+   "def": "you say this before one small piece of advice",
+   "ko": "근데 한 가지만"
+  },
+  {
+   "expr": "take a breath",
+   "def": "to stop for a moment and calm down",
+   "ko": "숨 한 번 돌리다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Be honest with me. How bad was that?",
+   "ko": "솔직하게 말해 줘. 얼마나 엉망이었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "honest",
+     "honest",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "It wasn't bad at all. Why do you think it was bad?",
+   "ko": "전혀 엉망 아니었어. 왜 그렇게 생각해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I forgot half of what I wanted to say, and my hands were shaking.",
+   "ko": "하려던 말을 절반은 잊어버렸고 손도 떨렸어.",
+   "note": "my hands were shaking = 손이 떨렸어",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "forgot",
+     "forget",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "hands",
+     "hand",
+     ""
+    ],
+    [
+     "shaking",
+     "shake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Nobody could tell. You looked calm from where I was sitting.",
+   "ko": "아무도 몰랐어. 내 자리에서 보기엔 차분해 보였는데.",
+   "note": "Nobody could tell. = 아무도 몰랐어",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "looked",
+     "look",
+     ""
+    ],
+    [
+     "calm",
+     "calm",
+     ""
+    ],
+    [
+     "sitting",
+     "sit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Really? The boss didn't say a word after.",
+   "ko": "정말? 사장님은 끝나고 한마디도 안 하셨는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ],
+    [
+     "boss",
+     "boss",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "word",
+     "word",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "That's a good sign. When she doesn't like something, she says a lot.",
+   "ko": "그건 좋은 신호야. 마음에 안 들면 말이 많아지시거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "sign",
+     "sign",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I never thought about it that way.",
+   "ko": "그렇게는 생각 못 해 봤네.",
+   "note": "I never thought about it that way. = 그렇게는 생각 못 해 봤어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "One thing, though. You talked a little fast near the end.",
+   "ko": "근데 한 가지. 끝날 때쯤 말이 조금 빨랐어.",
+   "note": "One thing, though. = 근데 한 가지만",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "though",
+     "though",
+     ""
+    ],
+    [
+     "talked",
+     "talk",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "fast",
+     "fast",
+     ""
+    ],
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "end",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "I know. I just wanted it to be over.",
+   "ko": "알아. 그냥 빨리 끝내고 싶었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Next time, slow down and take a breath. You know this better than anyone.",
+   "ko": "다음엔 천천히 하고 숨 한 번 쉬어. 이건 네가 누구보다 잘 알잖아.",
+   "note": "take a breath = 숨 한 번 돌리다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Next",
+     "next",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "slow",
+     "slow",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "breath",
+     "breath",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Thanks. I needed to hear that from someone I trust.",
+   "ko": "고마워. 믿는 사람한테 그 말을 듣고 싶었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "needed",
+     "need",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "trust",
+     "trust",
+     ""
+    ]
+   ]
+  }
+ ]
+}

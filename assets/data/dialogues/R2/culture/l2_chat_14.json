@@ -1,0 +1,288 @@
+{
+ "id": "l2_chat_14",
+ "written_by": "c",
+ "region": "R2",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "사진에 댓글",
+ "emoji": "📸",
+ "scene": "SNS 사진에 답글을 달다가 대화가 길어진다",
+ "where": "채팅",
+ "goal": "SNS 에서 대화 잇기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Leo"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I didn't know that was real.",
+  "set an alarm"
+ ],
+ "keys": [
+  {
+   "expr": "I didn't know that was real.",
+   "def": "a joke: it is so strange that you can't believe it",
+   "ko": "그런 게 진짜 있는 줄 몰랐어"
+  },
+  {
+   "expr": "set an alarm",
+   "def": "to make your phone or clock wake you up",
+   "ko": "알람을 맞추다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Is that picture from this morning? It looks amazing.",
+   "ko": "그 사진 오늘 아침 거야? 정말 멋지다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "picture",
+     "picture",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "amazing",
+     "amaze",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Thanks! I got up at five to take it.",
+   "ko": "고마워! 그거 찍으려고 다섯 시에 일어났어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Five? I didn't know that hour was real.",
+   "ko": "다섯 시? 그런 시간이 진짜 있는 줄 몰랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "real",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "It's the best time. Nobody is around.",
+   "ko": "제일 좋은 시간이야. 주변에 아무도 없거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "Nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Where is it? I want to go there.",
+   "ko": "거기 어디야? 나도 가 보고 싶다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "It's a secret place. I can't just tell you.",
+   "ko": "비밀 장소야. 그냥은 못 알려 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "secret",
+     "secret",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Then show me.",
+   "ko": "그럼 보여 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "heart": true,
+   "lemmas": [
+    [
+     "show",
+     "show",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "At five in the morning?",
+   "ko": "아침 다섯 시에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "For that view? I'll set three alarms.",
+   "ko": "그 풍경이라면? 알람 세 개 맞출게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "view",
+     "view",
+     ""
+    ],
+    [
+     "set",
+     "set",
+     ""
+    ],
+    [
+     "alarms",
+     "alarm",
+     ""
+    ]
+   ]
+  }
+ ]
+}

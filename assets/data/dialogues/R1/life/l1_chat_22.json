@@ -1,0 +1,223 @@
+{
+ "id": "l1_chat_22",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "우리 집 개",
+ "emoji": "🐶",
+ "scene": "친구가 개 사진을 보냈다",
+ "where": "채팅",
+ "goal": "귀엽다는 말과 이름 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Oh my.",
+  "I can't decide."
+ ],
+ "keys": [
+  {
+   "expr": "Oh my.",
+   "def": "you say this when you are surprised",
+   "ko": "어머, 세상에"
+  },
+  {
+   "expr": "I can't decide.",
+   "def": "you don't know which one to choose",
+   "ko": "못 정하겠어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Look at this. My new dog.",
+   "ko": "이것 좀 봐. 우리 집 새 식구야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Look",
+     "look",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "dog",
+     "dog",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Oh my. So small!",
+   "ko": "세상에. 진짜 작다!",
+   "note": "Oh my. = 어머, 세상에",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "small",
+     "small",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "She is only two months old.",
+   "ko": "이제 겨우 두 달 됐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "months",
+     "month",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "What's her name?",
+   "ko": "이름이 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I can't decide. Help me.",
+   "ko": "못 정하겠어. 도와줘.",
+   "note": "I can't decide. = 못 정하겠어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "decide",
+     "decide",
+     ""
+    ],
+    [
+     "Help",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "How about \"Baby\"?",
+   "ko": "\"베이비\" 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Baby",
+     "baby",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "She won't be a baby next year.",
+   "ko": "내년엔 아기가 아닐 텐데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "baby",
+     "baby",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "To you, she always will.",
+   "ko": "너한텐 언제나 아기일걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ]
+}

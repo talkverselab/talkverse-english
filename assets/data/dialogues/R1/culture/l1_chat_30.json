@@ -1,0 +1,226 @@
+{
+ "id": "l1_chat_30",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "게임 한 판?",
+ "emoji": "🎮",
+ "scene": "친구가 게임을 하자고 한다",
+ "where": "채팅",
+ "goal": "하자고 하기와 한 번만 더",
+ "speakers": {
+  "A": "{name}",
+  "B": "Noah"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "get up early",
+  "I mean it.",
+  "a problem for tomorrow"
+ ],
+ "keys": [
+  {
+   "expr": "get up early",
+   "def": "to leave your bed early in the morning",
+   "ko": "일찍 일어나다"
+  },
+  {
+   "expr": "I mean it.",
+   "def": "you are not joking",
+   "ko": "진심이야"
+  },
+  {
+   "expr": "a problem for tomorrow",
+   "def": "something you don't want to think about now",
+   "ko": "내일 걱정할 일"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Do you have time for a game?",
+   "ko": "게임 한 판 할 시간 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "game",
+     "game",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Just one. I have to get up early.",
+   "ko": "딱 한 판만. 일찍 일어나야 해.",
+   "note": "get up early = 일찍 일어나다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Sure. Just one.",
+   "ko": "그럼. 딱 한 판.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I mean it this time.",
+   "ko": "이번엔 진심이야.",
+   "note": "I mean it. = 진심이야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I believe you.",
+   "ko": "믿어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "believe",
+     "believe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Okay, that was fun. One more?",
+   "ko": "좋아, 재밌었다. 한 판 더?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "fun",
+     "fun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "What about getting up early?",
+   "ko": "일찍 일어난다며?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "getting",
+     "get",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "That's a problem for tomorrow.",
+   "ko": "그건 내일 걱정할 일이야.",
+   "note": "a problem for tomorrow = 내일 걱정할 일",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

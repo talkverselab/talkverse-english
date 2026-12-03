@@ -1,0 +1,217 @@
+{
+ "id": "l1_chat_09",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "조금 늦어",
+ "emoji": "🏃",
+ "scene": "약속에 늦어서 문자를 보낸다",
+ "where": "채팅",
+ "goal": "늦는다고 알리기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm running late.",
+  "Take your time."
+ ],
+ "keys": [
+  {
+   "expr": "I'm running late.",
+   "def": "you will come later than the time you said",
+   "ko": "나 좀 늦어"
+  },
+  {
+   "expr": "Take your time.",
+   "def": "you don't need to hurry",
+   "ko": "천천히 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Sorry. I'm running late.",
+   "ko": "진짜 미안. 나 좀 늦어.",
+   "note": "I'm running late. = 나 좀 늦어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "running",
+     "run",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "How many minutes?",
+   "ko": "얼마나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Ten or fifteen minutes.",
+   "ko": "십 분. 아니면 십오 분.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "fifteen",
+     "fifteen",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "It's fine. Take your time.",
+   "ko": "괜찮아. 천천히 와.",
+   "note": "Take your time. = 천천히 해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "fine",
+     "fine",
+     ""
+    ],
+    [
+     "Take",
+     "take",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Are you there now?",
+   "ko": "벌써 도착했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Yes. But I have my book.",
+   "ko": "응. 근데 책 가져왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "book",
+     "book",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You always bring a book.",
+   "ko": "넌 항상 책이 있더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Because you are always late.",
+   "ko": "네가 항상 늦으니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  }
+ ]
+}

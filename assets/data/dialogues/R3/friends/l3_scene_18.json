@@ -1,0 +1,443 @@
+{
+ "id": "l3_scene_18",
+ "written_by": "c",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "병문안",
+ "emoji": "🏥",
+ "scene": "다리를 다친 친구의 집에 찾아간다",
+ "where": "",
+ "goal": "아픈 사람에게 안부 묻고 돕기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tony"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "by myself",
+  "That's something.",
+  "the worst part",
+  "Poor thing.",
+  "You're a lifesaver."
+ ],
+ "keys": [
+  {
+   "expr": "by myself",
+   "def": "with no help from other people",
+   "ko": "혼자서"
+  },
+  {
+   "expr": "That's something.",
+   "def": "it is not everything, but it is good news",
+   "ko": "그게 어디야"
+  },
+  {
+   "expr": "the worst part",
+   "def": "the thing that was most bad",
+   "ko": "제일 억울한/안 좋은 부분"
+  },
+  {
+   "expr": "Poor thing.",
+   "def": "you feel sorry for someone",
+   "ko": "불쌍해라"
+  },
+  {
+   "expr": "You're a lifesaver.",
+   "def": "you helped me when I really needed it",
+   "ko": "네 덕에 살았어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Look at you! How's the leg?",
+   "ko": "이게 무슨 꼴이야! 다리는 좀 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "Look",
+     "look",
+     ""
+    ],
+    [
+     "leg",
+     "leg",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Better than last week. I can get to the kitchen by myself now.",
+   "ko": "지난주보단 나아. 이제 혼자 부엌까진 갈 수 있어.",
+   "note": "by myself = 혼자서",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Better",
+     "good",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "kitchen",
+     "kitchen",
+     ""
+    ],
+    [
+     "myself",
+     "myself",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "That's something. How did it happen, anyway?",
+   "ko": "그게 어디야. 그나저나 어쩌다 그런 거야?",
+   "note": "That's something. = 그게 어디야",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "happen",
+     "happen",
+     ""
+    ],
+    [
+     "anyway",
+     "anyway",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "You'll laugh. I was running for the bus, and I fell on the stairs.",
+   "ko": "웃을 거야. 버스 잡으려고 뛰다가 계단에서 넘어졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "laugh",
+     "laugh",
+     ""
+    ],
+    [
+     "running",
+     "run",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "fell",
+     "fall",
+     ""
+    ],
+    [
+     "stairs",
+     "stairs",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I'm not laughing. Okay, I'm laughing a little. Did you catch the bus?",
+   "ko": "안 웃어. 그래, 조금 웃었다. 버스는 탔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "laughing",
+     "laugh",
+     ""
+    ],
+    [
+     "laughing",
+     "laugh",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "catch",
+     "catch",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "No! That's the worst part. It left while I was on the ground.",
+   "ko": "아니! 그게 제일 억울해. 내가 바닥에 있는 동안 떠났어.",
+   "note": "the worst part = 제일 억울한/안 좋은 부분",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "key": true,
+   "lemmas": [
+    [
+     "worst",
+     "bad",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "left",
+     "leave",
+     ""
+    ],
+    [
+     "ground",
+     "ground",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Poor thing. Here, I brought you some food. It's still warm.",
+   "ko": "불쌍해라. 자, 먹을 것 좀 가져왔어. 아직 따뜻해.",
+   "note": "Poor thing. = 불쌍해라",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Poor",
+     "poor",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "brought",
+     "bring",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "warm",
+     "warm",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "You're a lifesaver. I've been eating the same thing for four days.",
+   "ko": "네가 날 살렸다. 나흘째 똑같은 것만 먹고 있었어.",
+   "note": "You're a lifesaver. = 네 덕에 살았어",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "lifesaver",
+     "lifesaver",
+     ""
+    ],
+    [
+     "eating",
+     "eat",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Is there anything else you need? I can go to the store for you.",
+   "ko": "더 필요한 거 있어? 내가 가게 다녀올 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "else",
+     "else",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "store",
+     "store",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Could you take out the trash? I can't do the stairs yet.",
+   "ko": "쓰레기 좀 내다 줄래? 아직 계단은 못 다녀.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "trash",
+     "trash",
+     ""
+    ],
+    [
+     "stairs",
+     "stairs",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Sure. And next time, just wait for the next bus.",
+   "ko": "그럼. 그리고 다음엔 그냥 다음 버스를 기다려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "l1_chat_48",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "값이 올랐어",
+ "emoji": "💰",
+ "scene": "물가가 올랐다는 이야기",
+ "where": "채팅",
+ "goal": "값 이야기와 놀람 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "the third time this year",
+  "I'll pay anything."
+ ],
+ "keys": [
+  {
+   "expr": "the third time this year",
+   "def": "it happened three times in this year",
+   "ko": "올해 들어 세 번째"
+  },
+  {
+   "expr": "I'll pay anything.",
+   "def": "the price does not matter to me",
+   "ko": "얼마든 낼 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Did you see the price of coffee?",
+   "ko": "커피값 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "price",
+     "price",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "No. Did it change again?",
+   "ko": "아니. 또 바뀌었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "change",
+     "change",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Yes. Another increase.",
+   "ko": "응. 또 올랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "increase",
+     "increase",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "That's the third time this year.",
+   "ko": "올해만 세 번째잖아.",
+   "note": "the third time this year = 올해 들어 세 번째",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "third",
+     "third",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I may have to stop.",
+   "ko": "끊어야 할지도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "You? Stop coffee? Not possible.",
+   "ko": "네가? 커피를 끊어? 불가능해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "dict": true,
+   "lemmas": [
+    [
+     "Stop",
+     "stop",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "possible",
+     "possible",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "You're right. I'll pay anything.",
+   "ko": "네 말이 맞아. 얼마든 낼 거야.",
+   "note": "I'll pay anything. = 얼마든 낼 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "And they know it.",
+   "ko": "그 사람들도 그걸 아는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  }
+ ]
+}

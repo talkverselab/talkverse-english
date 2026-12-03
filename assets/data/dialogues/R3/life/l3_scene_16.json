@@ -1,0 +1,425 @@
+{
+ "id": "l3_scene_16",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "식당 추천",
+ "emoji": "🍲",
+ "scene": "처음 간 식당에서 직원에게 추천을 받는다",
+ "where": "",
+ "goal": "추천받고 주문하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Server"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are you ready to order?",
+  "What do you recommend?",
+  "I'm not great with …",
+  "I'll have that.",
+  "for now",
+  "in a hurry"
+ ],
+ "keys": [
+  {
+   "expr": "Are you ready to order?",
+   "def": "the question a server asks at your table",
+   "ko": "주문하시겠어요?"
+  },
+  {
+   "expr": "What do you recommend?",
+   "def": "you ask what the other person thinks is best",
+   "ko": "뭘 추천하세요?"
+  },
+  {
+   "expr": "I'm not great with …",
+   "def": "I can't do or eat it well",
+   "ko": "…는 잘 못해요"
+  },
+  {
+   "expr": "I'll have that.",
+   "def": "you choose that food or drink",
+   "ko": "그걸로 할게요"
+  },
+  {
+   "expr": "for now",
+   "def": "at this time; maybe it will change later",
+   "ko": "일단은"
+  },
+  {
+   "expr": "in a hurry",
+   "def": "needing to do something fast",
+   "ko": "급한"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Are you ready to order, or do you need a few more minutes?",
+   "ko": "주문하시겠어요, 아니면 시간이 좀 더 필요하세요?",
+   "note": "Are you ready to order? = 주문하시겠어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "ready",
+     "ready",
+     ""
+    ],
+    [
+     "order",
+     "order",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I can't decide. Everything looks good. What do you recommend?",
+   "ko": "못 고르겠어요. 다 맛있어 보여서요. 뭘 추천하세요?",
+   "note": "What do you recommend? = 뭘 추천하세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "decide",
+     "decide",
+     ""
+    ],
+    [
+     "Everything",
+     "everything",
+     ""
+    ],
+    [
+     "looks",
+     "look",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "recommend",
+     "recommend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "It's your first time here, right? Then you have to try the chicken.",
+   "ko": "여기 처음이시죠? 그럼 닭 요리는 꼭 드셔 보셔야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "chicken",
+     "chicken",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Is it very hot? I'm not great with hot food.",
+   "ko": "많이 매워요? 제가 매운 걸 잘 못 먹어서요.",
+   "note": "I'm not great with … = …는 잘 못해요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "hot",
+     "hot",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "hot",
+     "hot",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "A little, but we can make it mild for you.",
+   "ko": "조금요, 근데 순하게 해 드릴 수 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "mild",
+     "mild",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Perfect. I'll have that, then. And what comes with it?",
+   "ko": "좋아요. 그럼 그걸로 할게요. 같이 나오는 건 뭐예요?",
+   "note": "I'll have that. = 그걸로 할게요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Perfect",
+     "perfect",
+     ""
+    ],
+    [
+     "comes",
+     "come",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Rice and a small salad. Would you like anything to drink?",
+   "ko": "밥이랑 작은 샐러드요. 마실 건 뭘로 하시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Rice",
+     "rice",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "salad",
+     "salad",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "drink",
+     "drink",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Just water for now, thanks.",
+   "ko": "일단 물만 주세요, 감사합니다.",
+   "note": "for now = 일단은",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "water",
+     "water",
+     ""
+    ],
+    [
+     "thanks",
+     "thank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Sure. It'll be about fifteen minutes. We make everything fresh.",
+   "ko": "네. 십오 분쯤 걸려요. 전부 바로 만들거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "fifteen",
+     "fifteen",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ],
+    [
+     "fresh",
+     "fresh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "No problem. I'm not in a hurry.",
+   "ko": "괜찮아요. 급하지 않아요.",
+   "note": "in a hurry = 급한",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "hurry",
+     "hurry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Good. People who wait are always happy they did.",
+   "ko": "다행이네요. 기다리신 분들은 늘 기다리길 잘했다고 하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "People",
+     "person",
+     ""
+    ],
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "happy",
+     "happy",
+     ""
+    ]
+   ]
+  }
+ ]
+}

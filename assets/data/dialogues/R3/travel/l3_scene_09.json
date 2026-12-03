@@ -1,0 +1,450 @@
+{
+ "id": "l3_scene_09",
+ "written_by": "c",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여행 계획",
+ "emoji": "🧳",
+ "scene": "친구와 여름 여행지를 정한다",
+ "where": "",
+ "goal": "의견 내고 맞춰 가기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dana"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm leaning toward …",
+  "That's the point.",
+  "go crazy",
+  "Now you're talking.",
+  "change your mind"
+ ],
+ "keys": [
+  {
+   "expr": "I'm leaning toward …",
+   "def": "I think I will choose it, but I'm not sure yet",
+   "ko": "… 쪽으로 기울고 있어"
+  },
+  {
+   "expr": "That's the point.",
+   "def": "that is the real reason",
+   "ko": "그게 핵심이야"
+  },
+  {
+   "expr": "go crazy",
+   "def": "to feel very bad because you are bored or angry",
+   "ko": "미칠 것 같다"
+  },
+  {
+   "expr": "Now you're talking.",
+   "def": "now you are saying something I like",
+   "ko": "이제 말이 통하네"
+  },
+  {
+   "expr": "change your mind",
+   "def": "to decide something different",
+   "ko": "마음을 바꾸다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So, have you thought about where we should go this summer?",
+   "ko": "그래서 이번 여름에 어디 갈지 생각해 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "summer",
+     "summer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "A little. I'm leaning toward the beach. What about you?",
+   "ko": "조금. 난 바다 쪽으로 기울고 있어. 넌?",
+   "note": "I'm leaning toward … = … 쪽으로 기울고 있어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "leaning",
+     "lean",
+     ""
+    ],
+    [
+     "toward",
+     "toward",
+     ""
+    ],
+    [
+     "beach",
+     "beach",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I was thinking of the mountains. Fewer people, cooler air.",
+   "ko": "난 산을 생각했어. 사람도 적고 공기도 시원하고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "thinking",
+     "think",
+     ""
+    ],
+    [
+     "mountains",
+     "mountain",
+     ""
+    ],
+    [
+     "Fewer",
+     "fewer",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "cooler",
+     "cool",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "But there's nothing to do there after dark.",
+   "ko": "근데 거긴 해 지면 할 게 없잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "dark",
+     "dark",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "That's the point. We sit, we talk, we look at the sky.",
+   "ko": "그게 핵심이야. 앉아서 얘기하고 하늘 보는 거지.",
+   "note": "That's the point. = 그게 핵심이야",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "point",
+     "point",
+     ""
+    ],
+    [
+     "sit",
+     "sit",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "sky",
+     "sky",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "For five days? I'd go crazy by day three.",
+   "ko": "닷새 동안? 난 사흘째에 미칠 거야.",
+   "note": "go crazy = 미칠 것 같다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "crazy",
+     "crazy",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Okay, how about we split it? Three days at the beach, two in the mountains.",
+   "ko": "좋아, 나누는 건 어때? 바다 사흘, 산 이틀.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "split",
+     "split",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "beach",
+     "beach",
+     ""
+    ],
+    [
+     "mountains",
+     "mountain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Now you're talking. Can we afford both?",
+   "ko": "이제 말이 통하네. 둘 다 갈 돈이 될까?",
+   "note": "Now you're talking. = 이제 말이 통하네",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "talking",
+     "talk",
+     ""
+    ],
+    [
+     "afford",
+     "afford",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "If we book early and share a room, yes.",
+   "ko": "일찍 예약하고 방을 같이 쓰면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ],
+    [
+     "share",
+     "share",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Then let's do it tonight, before one of us changes our mind.",
+   "ko": "그럼 오늘 밤에 하자, 둘 중 하나가 마음 바꾸기 전에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "let's",
+     "let",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "changes",
+     "change",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "You mean before you change your mind.",
+   "ko": "네가 마음 바꾸기 전에, 겠지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "change",
+     "change",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "That's fair. Get your computer.",
+   "ko": "인정. 컴퓨터 가져와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fair",
+     "fair",
+     ""
+    ],
+    [
+     "Get",
+     "get",
+     ""
+    ],
+    [
+     "computer",
+     "computer",
+     ""
+    ]
+   ]
+  }
+ ]
+}

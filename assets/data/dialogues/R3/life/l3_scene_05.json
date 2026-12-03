@@ -1,0 +1,396 @@
+{
+ "id": "l3_scene_05",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "주운 지갑",
+ "emoji": "👛",
+ "scene": "카페에서 주운 지갑의 주인이 돌아온다",
+ "where": "",
+ "goal": "물건을 돌려주고 고마움 받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paul"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I've been looking everywhere.",
+  "I was about to …",
+  "I can't thank you enough.",
+  "It's no big deal.",
+  "I won't take no for an answer."
+ ],
+ "keys": [
+  {
+   "expr": "I've been looking everywhere.",
+   "def": "you looked in all places for a long time",
+   "ko": "사방을 찾아다녔어요"
+  },
+  {
+   "expr": "I was about to …",
+   "def": "I was going to do it in the next moment",
+   "ko": "막 …하려던 참이었어요"
+  },
+  {
+   "expr": "I can't thank you enough.",
+   "def": "a very strong thank-you",
+   "ko": "뭐라고 감사해야 할지"
+  },
+  {
+   "expr": "It's no big deal.",
+   "def": "it is not important; it was easy",
+   "ko": "별일 아니에요"
+  },
+  {
+   "expr": "I won't take no for an answer.",
+   "def": "you must say yes",
+   "ko": "거절은 안 받아요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Excuse me, is this yours? It was under the table.",
+   "ko": "저기요, 이거 손님 거예요? 탁자 밑에 있었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "Excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "under",
+     "under",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh, thank God. I've been looking everywhere for that.",
+   "ko": "아, 살았다. 그거 찾느라 사방을 뒤졌어요.",
+   "note": "I've been looking everywhere. = 사방을 찾아다녔어요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "lemmas": [
+    [
+     "thank",
+     "thank",
+     ""
+    ],
+    [
+     "God",
+     "god",
+     ""
+    ],
+    [
+     "looking",
+     "look",
+     ""
+    ],
+    [
+     "everywhere",
+     "everywhere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I was about to give it to the staff. Good timing.",
+   "ko": "직원한테 맡기려던 참이었어요. 딱 맞춰 오셨네요.",
+   "note": "I was about to … = 막 …하려던 참이었어요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "give",
+     "give",
+     ""
+    ],
+    [
+     "staff",
+     "staff",
+     ""
+    ],
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "timing",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Everything is in there. My cards, my money, my whole life.",
+   "ko": "거기 다 들어 있어요. 카드, 돈, 제 인생 전부요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Everything",
+     "everything",
+     ""
+    ],
+    [
+     "cards",
+     "card",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "life",
+     "life",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I didn't open it, so I hope it's all there.",
+   "ko": "안 열어 봤으니까 다 그대로 있을 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "open",
+     "open",
+     ""
+    ],
+    [
+     "hope",
+     "hope",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "It is. I can't thank you enough. Please, let me buy you a coffee.",
+   "ko": "그대로네요. 뭐라고 감사해야 할지 모르겠어요. 커피 한 잔 살게요.",
+   "note": "I can't thank you enough. = 뭐라고 감사해야 할지",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "thank",
+     "thank",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "let",
+     "let",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "That's kind, but really, it's no big deal.",
+   "ko": "감사하지만 정말 별일 아니에요.",
+   "note": "It's no big deal. = 별일 아니에요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "deal",
+     "deal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "It is to me. Last year I lost my phone, and nobody brought it back.",
+   "ko": "저한텐 큰일이에요. 작년엔 폰을 잃어버렸는데 아무도 안 돌려줬어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "Last",
+     "last",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "lost",
+     "lose",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "brought",
+     "bring",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "That's terrible. Okay, one coffee. But a small one.",
+   "ko": "그건 너무하네요. 좋아요, 커피 한 잔. 근데 작은 걸로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "terrible",
+     "terrible",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "A large one. And cake. I won't take no for an answer.",
+   "ko": "큰 걸로요. 그리고 케이크도요. 거절은 안 받아요.",
+   "note": "I won't take no for an answer. = 거절은 안 받아요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "large",
+     "large",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "answer",
+     "answer",
+     ""
+    ]
+   ]
+  }
+ ]
+}

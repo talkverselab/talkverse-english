@@ -1,0 +1,433 @@
+{
+ "id": "l3_scene_02",
+ "written_by": "c",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "길에서 만난 동창",
+ "emoji": "🚶",
+ "scene": "길에서 몇 년 만에 학교 친구를 마주친다",
+ "where": "",
+ "goal": "오랜만에 만난 사람과 근황 나누기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mark"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "right around the corner",
+  "You haven't changed a bit.",
+  "What have you been up to?",
+  "I have to run.",
+  "catch up"
+ ],
+ "keys": [
+  {
+   "expr": "right around the corner",
+   "def": "very near here",
+   "ko": "바로 요 근처에"
+  },
+  {
+   "expr": "You haven't changed a bit.",
+   "def": "you look the same as before",
+   "ko": "하나도 안 변했네"
+  },
+  {
+   "expr": "What have you been up to?",
+   "def": "you ask what someone did in the time you did not meet",
+   "ko": "그동안 뭐 하고 지냈어?"
+  },
+  {
+   "expr": "I have to run.",
+   "def": "you must leave now",
+   "ko": "나 가 봐야 해"
+  },
+  {
+   "expr": "catch up",
+   "def": "to meet and talk about what happened in each other's lives",
+   "ko": "만나서 밀린 얘기를 하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "{name}? Is that really you?",
+   "ko": "{name}? 진짜 너야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Mark! I don't believe it. What are you doing here?",
+   "ko": "마크! 믿을 수가 없네. 여기서 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Mark",
+     "mark",
+     ""
+    ],
+    [
+     "believe",
+     "believe",
+     ""
+    ],
+    [
+     "doing",
+     "doing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I work right around the corner. It's been, what, five years?",
+   "ko": "바로 요 앞에서 일해. 이게, 뭐야, 오 년 만인가?",
+   "note": "right around the corner = 바로 요 근처에",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ],
+    [
+     "corner",
+     "corner",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "At least. You haven't changed a bit.",
+   "ko": "적어도. 넌 하나도 안 변했다.",
+   "note": "You haven't changed a bit. = 하나도 안 변했네",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "least",
+     "least",
+     ""
+    ],
+    [
+     "changed",
+     "change",
+     ""
+    ],
+    [
+     "bit",
+     "bit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "You're too kind. I have less hair and more work.",
+   "ko": "말만이라도 고맙다. 머리는 줄고 일은 늘었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "less",
+     "less",
+     ""
+    ],
+    [
+     "hair",
+     "hair",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Same here. So, what have you been up to?",
+   "ko": "나도 그래. 그래서 그동안 어떻게 지냈어?",
+   "note": "What have you been up to? = 그동안 뭐 하고 지냈어?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I got married two years ago, and we just had a baby.",
+   "ko": "이 년 전에 결혼했고, 얼마 전에 아기가 태어났어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "married",
+     "marry",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ],
+    [
+     "baby",
+     "baby",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No way! You always said you would never get married.",
+   "ko": "말도 안 돼! 넌 절대 결혼 안 한다고 했잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "married",
+     "marry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I know. Then I met someone who laughs at my bad jokes.",
+   "ko": "알아. 그러다 내 썰렁한 농담에 웃어 주는 사람을 만났지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "met",
+     "meet",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "laughs",
+     "laugh",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "jokes",
+     "joke",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Then she's the one. Listen, I have to run, but let's catch up soon.",
+   "ko": "그럼 그 사람이 운명이네. 저기, 나 가 봐야 하는데 조만간 만나서 얘기하자.",
+   "note": "I have to run. = 나 가 봐야 해",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Listen",
+     "listen",
+     ""
+    ],
+    [
+     "run",
+     "run",
+     ""
+    ],
+    [
+     "let's",
+     "let",
+     ""
+    ],
+    [
+     "catch",
+     "catch",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "For sure. Here, put your number in my phone.",
+   "ko": "당연하지. 자, 내 폰에 번호 찍어 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "put",
+     "put",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "Done. And this time, let's not wait five years.",
+   "ko": "됐어. 그리고 이번엔 오 년씩 기다리지 말자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "let's",
+     "let",
+     ""
+    ],
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  }
+ ]
+}

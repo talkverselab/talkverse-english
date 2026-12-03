@@ -67,6 +67,9 @@ nep = lambda l: sum(len(DLG.get(r, [])) for r in APP.get(l, []))
 sys.path.insert(0, 'tools/newconv'); import nclib as NCL
 NCE = NCL.episodes(); PARA = {os.path.basename(f)[:-5] for f in glob.glob('data/review/newconv/para/*.json')}
 DONE = {e['id'] for f in glob.glob('data/review/newconv/out/l*.json') for e in json.load(open(f))['episodes']}
+NEWIN = {}
+for f in glob.glob('assets/data/dialogues/*/*/l[0-9]_*.json'): NEWIN[os.path.basename(f)[:2].upper()] = NEWIN.get(os.path.basename(f)[:2].upper(), 0) + 1
+new_ = lambda l: NEWIN.get(l, 0)
 ncn = lambda l, S=None: sum(1 for e in NCE if e['level'] == l and (S is None or e['id'] in S))
 import subprocess
 curl = lambda u: json.loads(subprocess.run(['curl', '-s', '--max-time', '30', u], capture_output=True, text=True).stdout)
@@ -78,19 +81,19 @@ MEAN = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장
 GOAL = {'L1': 40, 'L2': 30, 'L3': 40}
 dr = ''
 for l, c, _, _ in LV5:
-    have = f'문장 {len(L0S)}개' if l == 'L0' else f'{nep(l)}편<span class="sub">모두 옛 회화</span>'
+    have = f'문장 {len(L0S)}개' if l == 'L0' else f'{nep(l)}편<span class="sub">옛 {nep(l) - new_(l)} · 새 {new_(l)}</span>'
     new = meter(c, ncn(l), GOAL[l]) if l in GOAL else '<td class="m">—</td>'
-    aud = f'문장 {L0REC}개 녹음 · {len(L0S) - L0REC}개 기기 음성' if l == 'L0' else f'{nep(l)}편 모두 녹음'
+    aud = f'문장 {L0REC}개 녹음 · {len(L0S) - L0REC}개 기기 음성' if l == 'L0' else f'옛 {nep(l) - new_(l)}편 녹음' + (f' · 새 {new_(l)}편 기기 음성' if new_(l) else '')
     dr += f'<tr>{dot(c, l)}<td class="tx">{MEAN[l][0]}</td><td class="tx">{MEAN[l][1]}</td><td>{have}</td>{new}<td class="tx">{aud}</td></tr>'
 # 새 회화 리뷰 진행
-rv = f'<tr>{dot("c0", "L0")}<td>문장 {len(L0S)}/{len(L0S)}</td><td>—</td><td>검수 없이 게시(12월 2일)</td><td>문장 {len(L0S)}</td></tr>' + ''.join(f'<tr>{dot(c, l)}<td>{ncn(l)}/{GOAL[l]}</td><td>{ncn(l, DONE)}/{ncn(l)}</td><td>0</td><td>0</td></tr>' for l, c, _, _ in LV5 if l in GOAL)
+rv = f'<tr>{dot("c0", "L0")}<td>문장 {len(L0S)}/{len(L0S)}</td><td>—</td><td>검수 없이 게시(12월 2일)</td><td>문장 {len(L0S)}</td></tr>' + ''.join(f'<tr>{dot(c, l)}<td>{ncn(l)}/{GOAL[l]}</td><td>{ncn(l, DONE)}/{ncn(l)}</td><td>0</td><td>{new_(l)}</td></tr>' for l, c, _, _ in LV5 if l in GOAL)
 # ② 레벨별 낱말 목표
 wr = ''; cum_seen = set(seen_l0)
 for l, c, s, e in LV5:
     for r in APP.get(l, []): cum_seen |= seen_by.get(r, set())
     n = e - s; goal = round(n * .95); met = sum(1 for k in cum_seen if s < k <= e); anyw = sum(1 for k in (seen_all | seen_l0) if s < k <= e)
     now = f'문장 {len(L0S)}개' if l == 'L0' else f'{nep(l)}편'
-    plan = now if l in ('L0', 'L4') else f'{nep(l) + GOAL[l]}편<span class="sub">옛 {nep(l)} + 새 {GOAL[l]}</span>'
+    plan = now if l in ('L0', 'L4') else f'{nep(l)}편<span class="sub">옛 {nep(l) - new_(l)} + 새 {new_(l)}</span>'
     if l == 'L4': wr += f'<tr>{dot(c, l)}<td>{now}</td><td>{plan}<span class="sub">그대로</span></td><td>{n:,}</td><td>0</td><td>—</td><td class="m"><span class="mv">{met}개 · 목표 없음</span></td><td>—</td>{meter(c, anyw, n)}</tr>'
     else: wr += f'<tr>{dot(c, l)}<td>{now}</td><td>{plan}</td><td>{n:,}</td><td>0</td><td>{goal:,}</td>{meter(c, met, goal)}<td>{max(0, goal - met):,}</td>{meter(c, anyw, n)}</tr>'
 # ③ 구간 표
@@ -166,7 +169,7 @@ for n, c, k in (('L0', 'c0', 'R1'), ('L1', 'c2', 'R3'), ('L2', 'c3', 'R4'), ('L3
 ah = sum(r['word'].lower() in ART for r in WL)
 BUILD = os.environ.get('BUILD_NOTE', '')
 DEC = ['L0 「자주 쓰는 문장」 과정을 베트남어앱 방식으로 다시 만들지', '말하기(음성 인식으로 따라 말하기) 기능을 넣을지', '영어 iOS 빌드를 다시 시작할지', '로그인을 넣을지',
-       'L2 낱말 목표와 지금 계획한 편 수의 차이를 어떻게 메울지', '반전 있는 회화의 비율(30%)을 지킬지', '토익 앱 회화의 목소리 배정', '화면 언어 뜻풀이를 나머지 14개 언어로도 옮길지', '새 회화를 어디에 어떻게 쓸지(리뷰 방식 포함)']
+       'L2 낱말 목표와 지금 계획한 편 수의 차이를 어떻게 메울지', '반전 있는 회화의 비율(30%)을 지킬지', '토익 앱 회화의 목소리 배정', '화면 언어 뜻풀이를 나머지 14개 언어로도 옮길지', '화면 문구 다시 옮기기 남은 16개 언어(모델 한도로 멈춤)를 언제·무엇으로 이을지']
 status = f'''<section><h2>앱 상태</h2>
 <h2 style="margin-top:6px">무료 범위</h2>
 <div class="tw"><table><thead><tr><th>단계</th><th>이용권 없이 열리는 회화</th></tr></thead><tbody><tr><th>L0</th><td>문장 {len(L0S)}개 전부</td></tr>{frow_}</tbody></table></div>
@@ -182,7 +185,7 @@ status = f'''<section><h2>앱 상태</h2>
 <tr><th>L0 문장</th><td>{len(L0S)}</td>{meter('c0', L0REC, len(L0S))}<td>{len(L0S) - L0REC}</td><td>0</td></tr>
 <tr><th>회화 {NEP}편</th><td>{len(DL)}</td>{meter('c2', DREC, len(DL))}<td>{len(DL) - DREC}</td><td>0</td></tr>
 <tr><th>토익 앱 회화</th><td>{TQ}</td>{meter('c5', 0, max(TQ, 1))}<td>{TQ}</td><td>{TQ}<span class="sub">목소리 배정을 기다림</span></td></tr></tbody></table></div>
-<p class="mut" style="margin-top:10px">회화는 줄마다 남자 학습자판 · 여자 학습자판 두 가지를 녹음했습니다. 여자 학습자 이름이 나오는 15줄은 12월 3일에 새 이름으로 다시 녹음했습니다. L0 문장 {len(L0S) - L0REC}개는 녹음이 고르게 나오지 않아 기기 음성으로 둡니다. 새 회화는 아직 녹음하지 않았습니다.</p>
+<p class="mut" style="margin-top:10px">회화는 줄마다 남자 학습자판 · 여자 학습자판 두 가지를 녹음했습니다. 여자 학습자 이름이 나오는 15줄은 12월 3일에 새 이름으로 다시 녹음했습니다. L0 문장 {len(L0S) - L0REC}개는 녹음이 고르게 나오지 않아 기기 음성으로 둡니다. 새 회화는 녹음 대기 목록에 올려 두었고 그때까지 기기 음성으로 읽습니다.</p>
 <h2 style="margin-top:22px">낱말 그림</h2>
 <div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th style="text-align:left">그림 있는 낱말</th><th>그림 없음</th></tr></thead><tbody>{arow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">학습 범위 낱말 {len(WL):,}개 가운데 {ah:,}개에 그림이 있습니다. 서버의 그림은 모두 {len(ART):,}장이고, 나머지는 예전 단어장 낱말의 그림입니다. 그림이 없는 낱말은 이모지 카드로 보입니다. L0 「자주 쓰는 문장」에는 사용자 지시가 있을 때까지 그림을 붙이지 않습니다.</p>
@@ -201,15 +204,16 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {css}<main>
 <header><h1>영어 절벽구간과 진행률</h1>
+<p><b>회화: {os.environ.get('CONV_NOTE', '')}</b><br><b>빌드: {os.environ.get('BUILD_LINE', '아직')}</b></p>
 <p class="mut">{datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{b}위 · L1 ~{l1} · L2 ~{l2:,} · L3 ~{l3:,} · L4 ~{l4:,}위, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {NEP}편입니다. 앱의 절벽 단어 화면과 단어장도 이 구간을 씁니다(12월 3일에 L0A · L0B를 L0 하나로 합침).</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{dr}</tbody></table></div>
-<p class="mut" style="margin-top:10px">회화 {NEP}편은 모두 옛 방식(장면을 먼저 정하고 쓴 것)이고, 위 표에는 지금 앱에 보이는 단계 그대로 적었습니다. L1 줄에는 「왕초보」 {len(DLG.get('R0', []))}편이 들어 있습니다. 어느 편을 L1~L3에 남기고 어느 편을 L4로 넘길지는 아직 나누지 않았습니다. 절벽구간 낱말에 맞춰 새로 쓰는 회화는 밑글 {len(NCE)}편이 있고 아직 앱에는 넣지 않았습니다(아래 표). 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다.</p>
+<p class="mut" style="margin-top:10px">회화는 {NEP}편입니다. 옛 회화 {NEP - sum(NEWIN.values())}편(장면을 먼저 정하고 쓴 것)에 절벽구간 낱말에 맞춰 새로 쓴 회화 {sum(NEWIN.values())}편을 12월 3일에 더했습니다. 새 회화는 각 단계의 주제 목록에서 옛 편 뒤에 나옵니다. L1 줄에는 「왕초보」 {len(DLG.get("R0", []))}편이 들어 있습니다. 옛 편을 L1~L3에 남길지 L4로 넘길지는 아직 나누지 않았습니다.</p>
 <p class="mut" style="margin-top:6px">앱은 녹음이 있는 줄은 녹음을 틀고, 없는 줄만 기기 음성으로 읽습니다(12월 3일 빌드부터).</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>밑글을 쓴 편 / 목표</th><th>밑글 확정</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
-<p style="margin-top:10px"><b>리뷰 페이지 없음 — 밑글 확정 {len(DONE)}/{len(NCE)}편, 사용자 리뷰 전</b></p>
-<p class="mut" style="margin-top:6px">순서는 밑글 → 한 번 더 읽어 어색한 줄만 고쳐 확정 → 사용자 리뷰 → 앱입니다. 바꿔쓰기 모델은 12월 3일 밤부터 쓰지 않습니다(먼저 거친 10편은 그대로). 새 회화를 어디에 어떻게 쓸지는 사용자가 정합니다. L0 「자주 쓰는 문장」은 사용자 지시로 검수 없이 12월 2일에 앱에 넣었습니다.</p></section>
+<p style="margin-top:10px"><b>밑글 확정 {len(DONE)}/{len(NCE)}편 · 앱에 넣음 {sum(NEWIN.values())}편 · 사용자 리뷰는 거치지 않음</b></p>
+<p class="mut" style="margin-top:6px">밑글을 한 번 더 읽어 어색한 줄만 고쳐 확정한 뒤 사용자 지시로 바로 앱에 넣었습니다. 바꿔쓰기 모델은 12월 3일 밤부터 쓰지 않습니다(먼저 거친 10편은 그대로). L0 「자주 쓰는 문장」은 사용자 지시로 검수 없이 12월 2일에 앱에 넣었습니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {l1 - b}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장이나 앱의 어느 회화에든 나오는 낱말 수입니다. 회화의 낱말은 규칙으로 원형을 찾아 맞춘 것이라 몇 개는 어긋날 수 있습니다. 가르치지 않을 낱말(제외)은 아직 고르지 않았습니다. 뜻풀이는 L4까지 {l4:,}개 모두에 붙어 있고, 그중 304개는 새로 쓴 것이라 검수 전입니다.</p></section>

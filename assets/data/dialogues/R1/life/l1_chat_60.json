@@ -1,0 +1,222 @@
+{
+ "id": "l1_chat_60",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "비밀번호",
+ "emoji": "🔐",
+ "scene": "컴퓨터가 안 켜져서 친구에게 묻는다",
+ "where": "채팅",
+ "goal": "문제 생겼을 때 도움 구하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Noah"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "turn it off and on",
+  "Forget I asked."
+ ],
+ "keys": [
+  {
+   "expr": "turn it off and on",
+   "def": "to stop the machine and start it again",
+   "ko": "껐다 켜다"
+  },
+  {
+   "expr": "Forget I asked.",
+   "def": "please act like I did not ask",
+   "ko": "물어본 건 잊어 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Help. My computer won't start.",
+   "ko": "도와줘. 컴퓨터가 안 켜져.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "dict": true,
+   "lemmas": [
+    [
+     "Help",
+     "help",
+     ""
+    ],
+    [
+     "computer",
+     "computer",
+     ""
+    ],
+    [
+     "start",
+     "start",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Did you turn it off and on?",
+   "ko": "껐다 켜 봤어?",
+   "note": "turn it off and on = 껐다 켜다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "turn",
+     "turn",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Three times. Same result.",
+   "ko": "세 번. 결과는 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "times",
+     "time",
+     ""
+    ],
+    [
+     "result",
+     "result",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Is the power on?",
+   "ko": "전원은 들어와 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "power",
+     "power",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Of course the power is… oh.",
+   "ko": "당연히 전원은… 아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "power",
+     "power",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Oh?",
+   "ko": "아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "It works now. Forget I asked.",
+   "ko": "이제 돼. 물어본 건 잊어 줘.",
+   "note": "Forget I asked. = 물어본 건 잊어 줘",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "works",
+     "work",
+     ""
+    ],
+    [
+     "Forget",
+     "forget",
+     ""
+    ],
+    [
+     "asked",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Never. This is a great story.",
+   "ko": "절대. 이거 정말 좋은 얘깃거리야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "story",
+     "story",
+     ""
+    ]
+   ]
+  }
+ ]
+}

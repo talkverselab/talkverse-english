@@ -1,0 +1,247 @@
+{
+ "id": "l1_chat_52",
+ "written_by": "c",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "영화 어땠어?",
+ "emoji": "🎥",
+ "scene": "어제 본 영화 이야기를 한다",
+ "where": "채팅",
+ "goal": "본 것에 대한 느낌 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "fall asleep",
+  "I'll let you know."
+ ],
+ "keys": [
+  {
+   "expr": "fall asleep",
+   "def": "to start to sleep",
+   "ko": "잠들다"
+  },
+  {
+   "expr": "I'll let you know.",
+   "def": "I will tell you when I know",
+   "ko": "알게 되면 말해 줄게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "How was the film last night?",
+   "ko": "어젯밤 영화 어땠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "The first half was great.",
+   "ko": "앞 절반은 훌륭했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "And the second half?",
+   "ko": "뒤 절반은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I don't know. I fell asleep.",
+   "ko": "몰라. 잠들었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "fell",
+     "fall",
+     ""
+    ],
+    [
+     "asleep",
+     "asleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You always do that.",
+   "ko": "넌 맨날 그러더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "It was a war film. Very long.",
+   "ko": "전쟁 영화였어. 엄청 길어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "war",
+     "war",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "So how does it end?",
+   "ko": "그래서 끝은 어떻게 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "end",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I'll let you know next time.",
+   "ko": "다음에 알려 줄게.",
+   "note": "I'll let you know. = 알게 되면 말해 줄게",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "let",
+     "let",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  }
+ ]
+}

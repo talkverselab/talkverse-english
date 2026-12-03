@@ -1,0 +1,448 @@
+{
+ "id": "l3_scene_30",
+ "written_by": "c",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구의 새 연인",
+ "emoji": "🫢",
+ "scene": "친구가 새로 사귀는 사람 이야기를 한다",
+ "where": "",
+ "goal": "궁금한 것 묻고 반응하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tina"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Tell me everything.",
+  "a low bar",
+  "Is there anything wrong with him?",
+  "When do I get to meet him?",
+  "scare him off"
+ ],
+ "keys": [
+  {
+   "expr": "Tell me everything.",
+   "def": "you want to hear the whole story",
+   "ko": "다 말해 봐"
+  },
+  {
+   "expr": "a low bar",
+   "def": "it is easy to be better than that",
+   "ko": "낮은 기준"
+  },
+  {
+   "expr": "Is there anything wrong with him?",
+   "def": "you ask if he has any bad points",
+   "ko": "단점은 없어?"
+  },
+  {
+   "expr": "When do I get to meet him?",
+   "def": "you ask when you will have the chance",
+   "ko": "난 언제 만나 볼 수 있어?"
+  },
+  {
+   "expr": "scare him off",
+   "def": "to make him afraid so he goes away",
+   "ko": "겁줘서 쫓아 버리다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Okay, I've waited long enough. Tell me everything.",
+   "ko": "좋아, 기다릴 만큼 기다렸어. 다 말해 봐.",
+   "note": "Tell me everything. = 다 말해 봐",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "waited",
+     "wait",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "There's not much to tell. We've only been out three times.",
+   "ko": "말할 게 별로 없어. 세 번밖에 안 만났어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "times",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Three times in one week. That's not \"not much.\"",
+   "ko": "일주일에 세 번이잖아. 그게 \"별로\"는 아니지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "times",
+     "time",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Fine. He's nice. He listens. He remembers things I say.",
+   "ko": "알았어. 좋은 사람이야. 잘 들어 줘. 내가 한 말을 기억해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "dict": true,
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "listens",
+     "listen",
+     ""
+    ],
+    [
+     "remembers",
+     "remember",
+     ""
+    ],
+    [
+     "things",
+     "thing",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "That's a low bar, but go on.",
+   "ko": "기준이 낮긴 한데, 계속해 봐.",
+   "note": "a low bar = 낮은 기준",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "low",
+     "low",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "After the last one, it feels like a lot.",
+   "ko": "지난번 사람 생각하면 그것도 대단하게 느껴져.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "After",
+     "after",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "feels",
+     "feel",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "True. So what does he do?",
+   "ko": "그건 그래. 그래서 무슨 일 하는 사람이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "True",
+     "true",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "He teaches little kids. He showed me pictures they drew of him.",
+   "ko": "어린애들을 가르쳐. 애들이 그려 준 자기 그림을 보여 줬어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "teaches",
+     "teach",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "kids",
+     "kid",
+     ""
+    ],
+    [
+     "showed",
+     "show",
+     ""
+    ],
+    [
+     "pictures",
+     "picture",
+     ""
+    ],
+    [
+     "drew",
+     "draw",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Stop. That's too sweet. Is there anything wrong with him?",
+   "ko": "그만. 너무 달달하잖아. 그 사람 단점은 없어?",
+   "note": "Is there anything wrong with him? = 단점은 없어?",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Stop",
+     "stop",
+     ""
+    ],
+    [
+     "sweet",
+     "sweet",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "He's always ten minutes late. Always.",
+   "ko": "항상 십 분씩 늦어. 항상.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "I can live with that. When do I get to meet him?",
+   "ko": "그 정도는 봐줄 수 있지. 난 언제 만나 볼 수 있어?",
+   "note": "When do I get to meet him? = 난 언제 만나 볼 수 있어?",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "live",
+     "live",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Not yet. I don't want to scare him off.",
+   "ko": "아직은 안 돼. 겁먹고 도망가게 하고 싶지 않아.",
+   "note": "scare him off = 겁줘서 쫓아 버리다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "scare",
+     "scare",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "en": "Me? I'm lovely. I only have forty questions.",
+   "ko": "내가? 난 사랑스럽잖아. 질문도 마흔 개뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "lovely",
+     "love",
+     ""
+    ],
+    [
+     "forty",
+     "forty",
+     ""
+    ],
+    [
+     "questions",
+     "question",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "id": "l3_scene_22",
+ "written_by": "c",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "숙소 체크인",
+ "emoji": "🏨",
+ "scene": "예약한 방에 문제가 있어 직원에게 말한다",
+ "where": "",
+ "goal": "예약 확인과 문제 해결 요청",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agent"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "booked under …",
+  "Actually, …",
+  "Let me see what I can do.",
+  "We don't mind.",
+  "Enjoy your stay."
+ ],
+ "keys": [
+  {
+   "expr": "booked under …",
+   "def": "reserved with this name",
+   "ko": "… 이름으로 예약한"
+  },
+  {
+   "expr": "Actually, …",
+   "def": "you say this to correct something in a polite way",
+   "ko": "사실은 …"
+  },
+  {
+   "expr": "Let me see what I can do.",
+   "def": "I will try to find a way to help",
+   "ko": "방법이 있는지 볼게요"
+  },
+  {
+   "expr": "We don't mind.",
+   "def": "it is okay for us",
+   "ko": "우린 괜찮아요"
+  },
+  {
+   "expr": "Enjoy your stay.",
+   "def": "what hotel staff say to a guest",
+   "ko": "편히 쉬다 가세요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi, I have a room booked under {name}.",
+   "ko": "안녕하세요, {name} 이름으로 예약한 방이 있어요.",
+   "note": "booked under … = … 이름으로 예약한",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "booked",
+     "book",
+     ""
+    ],
+    [
+     "under",
+     "under",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Welcome. Let me see. Yes, two nights, one bed. Is that right?",
+   "ko": "어서 오세요. 볼게요. 네, 이틀 밤, 침대 하나. 맞으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Welcome",
+     "welcome",
+     ""
+    ],
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "nights",
+     "night",
+     ""
+    ],
+    [
+     "bed",
+     "bed",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Actually, I asked for two beds. My friend is coming later.",
+   "ko": "사실 침대 두 개로 부탁했는데요. 친구가 이따 오거든요.",
+   "note": "Actually, … = 사실은 …",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "Actually",
+     "actual",
+     ""
+    ],
+    [
+     "asked",
+     "ask",
+     ""
+    ],
+    [
+     "beds",
+     "bed",
+     ""
+    ],
+    [
+     "friend",
+     "friend",
+     ""
+    ],
+    [
+     "coming",
+     "come",
+     ""
+    ],
+    [
+     "later",
+     "later",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Oh, I'm sorry about that. Let me see what I can do.",
+   "ko": "아, 죄송합니다. 방법이 있는지 볼게요.",
+   "note": "Let me see what I can do. = 방법이 있는지 볼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Thank you. We don't mind a smaller room, if that helps.",
+   "ko": "감사합니다. 도움이 된다면 더 작은 방도 괜찮아요.",
+   "note": "We don't mind. = 우린 괜찮아요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ],
+    [
+     "smaller",
+     "small",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "helps",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I have a room with two beds on the fourth floor. It's the same price.",
+   "ko": "사 층에 침대 두 개짜리 방이 있어요. 가격은 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "beds",
+     "bed",
+     ""
+    ],
+    [
+     "fourth",
+     "fourth",
+     ""
+    ],
+    [
+     "floor",
+     "floor",
+     ""
+    ],
+    [
+     "price",
+     "price",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "That works. Does it have a view?",
+   "ko": "그걸로 할게요. 전망이 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "works",
+     "work",
+     ""
+    ],
+    [
+     "view",
+     "view",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Of the parking lot, I'm afraid. But it's very quiet.",
+   "ko": "죄송하지만 주차장 쪽이에요. 대신 아주 조용해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "parking",
+     "park",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ],
+    [
+     "afraid",
+     "afraid",
+     ""
+    ],
+    [
+     "quiet",
+     "quiet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Quiet is good. What time is breakfast?",
+   "ko": "조용하면 좋죠. 아침 식사는 몇 시예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Quiet",
+     "quiet",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "breakfast",
+     "breakfast",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "From seven to ten, on the first floor. Here's your key.",
+   "ko": "일곱 시부터 열 시까지, 일 층에서요. 열쇠 여기 있습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "floor",
+     "floor",
+     ""
+    ],
+    [
+     "key",
+     "key",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Great. Thanks for fixing that so fast.",
+   "ko": "좋아요. 빨리 해결해 주셔서 감사해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Great",
+     "great",
+     ""
+    ],
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "fixing",
+     "fix",
+     ""
+    ],
+    [
+     "fast",
+     "fast",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "My pleasure. Enjoy your stay.",
+   "ko": "별말씀을요. 편히 쉬다 가세요.",
+   "note": "Enjoy your stay. = 편히 쉬다 가세요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "pleasure",
+     "pleasure",
+     ""
+    ],
+    [
+     "Enjoy",
+     "enjoy",
+     ""
+    ],
+    [
+     "stay",
+     "stay",
+     ""
+    ]
+   ]
+  }
+ ]
+}

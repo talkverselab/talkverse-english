@@ -1,0 +1,237 @@
+{
+ "id": "l1_chat_47",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "이야기 하나 해 줘",
+ "emoji": "📖",
+ "scene": "잠이 안 오는 밤, 친구와 문자",
+ "where": "채팅",
+ "goal": "이야기 들려 달라고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chloe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "run away from home",
+  "And then?"
+ ],
+ "keys": [
+  {
+   "expr": "run away from home",
+   "def": "to leave your house because you are angry or sad",
+   "ko": "집을 나가다"
+  },
+  {
+   "expr": "And then?",
+   "def": "you ask what happened next",
+   "ko": "그래서 그다음엔?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I can't sleep. Tell me a story.",
+   "ko": "잠이 안 와. 이야기 하나 해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "sleep",
+     "sleep",
+     ""
+    ],
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "story",
+     "story",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "A true one or not?",
+   "ko": "진짜 얘기, 아니면 지어낸 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "true",
+     "true",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "A true one. From when you were small.",
+   "ko": "진짜 얘기. 너 어렸을 때 걸로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "true",
+     "true",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Okay. Once, I ran away from home.",
+   "ko": "좋아. 한번은 내가 집을 나갔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Once",
+     "once",
+     ""
+    ],
+    [
+     "ran",
+     "run",
+     ""
+    ],
+    [
+     "away",
+     "away",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "What? How far did you go?",
+   "ko": "뭐? 어디까지 갔는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "dict": true,
+   "lemmas": [
+    [
+     "far",
+     "further",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "To the end of the road.",
+   "ko": "길 끝까지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "end",
+     "end",
+     ""
+    ],
+    [
+     "road",
+     "road",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "And then?",
+   "ko": "그다음엔?",
+   "note": "And then? = 그래서 그다음엔?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I got hungry and walked back.",
+   "ko": "배고파서 걸어 돌아왔지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "hungry",
+     "hungry",
+     ""
+    ],
+    [
+     "walked",
+     "walk",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "id": "l2_talk_01",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "옆자리 비었어요?",
+ "emoji": "☕",
+ "scene": "카페에서 호감 가는 사람 옆에 앉는다",
+ "where": "",
+ "goal": "낯선 사람에게 자연스럽게 말 걸기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Olivia"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Is anyone sitting here?",
+  "It's all yours.",
+  "Trust me.",
+  "by the way"
+ ],
+ "keys": [
+  {
+   "expr": "Is anyone sitting here?",
+   "def": "a polite way to ask if a seat is free",
+   "ko": "여기 자리 있어요?"
+  },
+  {
+   "expr": "It's all yours.",
+   "def": "you can have it or use it",
+   "ko": "다 쓰세요, 당신 거예요"
+  },
+  {
+   "expr": "Trust me.",
+   "def": "believe me, I know this well",
+   "ko": "날 믿어 봐"
+  },
+  {
+   "expr": "by the way",
+   "def": "you say this to add something new to the talk",
+   "ko": "그나저나"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Excuse me, is anyone sitting here?",
+   "ko": "저기요, 여기 자리 있어요?",
+   "note": "Is anyone sitting here? = 여기 자리 있어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "anyone",
+     "anyone",
+     ""
+    ],
+    [
+     "sitting",
+     "sit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "No, go ahead. It's all yours.",
+   "ko": "아니요, 앉으세요. 비어 있어요.",
+   "note": "It's all yours. = 다 쓰세요, 당신 거예요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "ahead",
+     "ahead",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Thanks. Every other seat is taken.",
+   "ko": "고마워요. 다른 자리는 다 찼네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "seat",
+     "seat",
+     ""
+    ],
+    [
+     "taken",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Yeah, it gets really busy around this time.",
+   "ko": "네, 이 시간쯤엔 정말 붐벼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "gets",
+     "get",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "busy",
+     "busy",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Do you come here a lot?",
+   "ko": "여기 자주 오세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Almost every day. The coffee is great, and it's close to my office.",
+   "ko": "거의 매일요. 커피가 맛있고 사무실에서 가까워서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Almost",
+     "almost",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "close",
+     "close",
+     ""
+    ],
+    [
+     "office",
+     "office",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Then you can tell me what's good. I can never decide.",
+   "ko": "그럼 뭐가 맛있는지 알려 주세요. 전 늘 못 고르거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "what's",
+     "what",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "decide",
+     "decide",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Try the one with the long name. Trust me.",
+   "ko": "이름 긴 걸로 드셔 보세요. 믿어 보세요.",
+   "note": "Trust me. = 날 믿어 봐",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Try",
+     "try",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ],
+    [
+     "Trust",
+     "trust",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Okay. But if it's bad, you're buying the next one.",
+   "ko": "좋아요. 근데 맛없으면 다음 건 그쪽이 사는 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "heart": true,
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "buying",
+     "buy",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Deal. I'm {name}, by the way.",
+   "ko": "좋아요. 그나저나 전 {name}예요.",
+   "note": "by the way = 그나저나",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Deal",
+     "deal",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "id": "l3_scene_38",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "물건 잘못 배달",
+ "emoji": "📦",
+ "scene": "옆집 택배가 잘못 와서 가져다준다",
+ "where": "",
+ "goal": "처음 보는 이웃과 인사하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Oscar"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "by mistake",
+  "That happens all the time.",
+  "I had to eat it.",
+  "If you ever need anything",
+  "I can't promise that."
+ ],
+ "keys": [
+  {
+   "expr": "by mistake",
+   "def": "not on purpose; it was an error",
+   "ko": "실수로"
+  },
+  {
+   "expr": "That happens all the time.",
+   "def": "it is very common",
+   "ko": "그런 일은 늘 있어요"
+  },
+  {
+   "expr": "I had to eat it.",
+   "def": "there was no other choice (a joke)",
+   "ko": "먹을 수밖에 없었어요"
+  },
+  {
+   "expr": "If you ever need anything",
+   "def": "at any time in the future when you need help",
+   "ko": "언제든 필요한 게 있으면"
+  },
+  {
+   "expr": "I can't promise that.",
+   "def": "maybe I will, maybe I won't",
+   "ko": "그건 약속 못 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi, I think this is yours. It came to my door by mistake.",
+   "ko": "안녕하세요, 이거 그쪽 건 것 같아요. 실수로 저희 집에 왔네요.",
+   "note": "by mistake = 실수로",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "came",
+     "come",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ],
+    [
+     "mistake",
+     "mistake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh, thank you! I've been waiting for that all week.",
+   "ko": "아, 감사합니다! 그거 일주일 내내 기다렸어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "thank",
+     "thank",
+     ""
+    ],
+    [
+     "waiting",
+     "wait",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "It has your name, but my number on it. Four B, not four D.",
+   "ko": "이름은 그쪽인데 호수는 저희 집이에요. 사 디가 아니라 사 비로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "name",
+     "name",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "That happens all the time. Last month I got someone's pizza.",
+   "ko": "그런 일이 맨날 있어요. 지난달엔 누가 시킨 피자가 왔어요.",
+   "note": "That happens all the time. = 그런 일은 늘 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "happens",
+     "happen",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "Last",
+     "last",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "someone's",
+     "someone",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Did you give it back?",
+   "ko": "돌려줬어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "give",
+     "give",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I tried. Nobody answered, so I had to eat it. It was a hard night.",
+   "ko": "그러려고 했죠. 아무도 안 나와서 제가 먹을 수밖에 없었어요. 힘든 밤이었어요.",
+   "note": "I had to eat it. = 먹을 수밖에 없었어요",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "tried",
+     "try",
+     ""
+    ],
+    [
+     "Nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "answered",
+     "answer",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ],
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I'm sure it was. I'm {name}. I moved in two months ago.",
+   "ko": "그랬겠네요. 전 {name}예요. 두 달 전에 이사 왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "moved",
+     "move",
+     ""
+    ],
+    [
+     "months",
+     "month",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Oscar. Two months, and this is the first time we've met?",
+   "ko": "오스카예요. 두 달인데 이제야 처음 만난 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Oscar",
+     "oscar",
+     ""
+    ],
+    [
+     "months",
+     "month",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "met",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "I leave early and come back late. I only see my door.",
+   "ko": "일찍 나가고 늦게 들어와서요. 제 문밖에 못 봐요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "leave",
+     "leave",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Well, now you know someone. If you ever need anything, just knock.",
+   "ko": "뭐, 이제 아는 사람이 생겼네요. 필요한 게 있으면 그냥 문 두드리세요.",
+   "note": "If you ever need anything = 언제든 필요한 게 있으면",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "knock",
+     "knock",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "I will. And if a pizza comes for me, please don't eat it.",
+   "ko": "그럴게요. 그리고 제 피자가 오면 먹지 말아 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "comes",
+     "come",
+     ""
+    ],
+    [
+     "please",
+     "please",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I can't promise that.",
+   "ko": "그건 약속 못 해요.",
+   "note": "I can't promise that. = 그건 약속 못 해",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "promise",
+     "promise",
+     ""
+    ]
+   ]
+  }
+ ]
+}

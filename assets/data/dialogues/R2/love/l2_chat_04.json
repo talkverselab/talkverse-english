@@ -1,0 +1,308 @@
+{
+ "id": "l2_chat_04",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "주말에 뭐 해요?",
+ "emoji": "🎟️",
+ "scene": "좋아하는 사람에게 데이트를 신청한다",
+ "where": "채팅",
+ "goal": "데이트 신청하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ava"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "That's why I'm asking you.",
+  "ask someone out",
+  "It's a date."
+ ],
+ "keys": [
+  {
+   "expr": "That's why I'm asking you.",
+   "def": "this is the reason for my question",
+   "ko": "그래서 너한테 묻는 거야"
+  },
+  {
+   "expr": "ask someone out",
+   "def": "to ask someone to go on a date",
+   "ko": "데이트 신청하다"
+  },
+  {
+   "expr": "It's a date.",
+   "def": "the plan is set; also used for a real date",
+   "ko": "약속한 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So, do you have any plans this weekend?",
+   "ko": "그래서, 이번 주말에 계획 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "plans",
+     "plan",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Not really. Why do you ask?",
+   "ko": "딱히. 왜 물어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "There's a new movie I want to see.",
+   "ko": "보고 싶은 새 영화가 있거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "movie",
+     "movie",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Oh, nice. Who are you going with?",
+   "ko": "아, 좋네. 누구랑 가는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Well, that's why I'm asking you.",
+   "ko": "음, 그래서 너한테 묻는 거야.",
+   "note": "That's why I'm asking you. = 그래서 너한테 묻는 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "Well",
+     "well",
+     ""
+    ],
+    [
+     "asking",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Wait. Are you asking me out?",
+   "ko": "잠깐. 지금 데이트 신청하는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "asking",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Maybe. Is that okay?",
+   "ko": "아마도. 괜찮아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "It's more than okay. I was going to ask you first.",
+   "ko": "괜찮은 정도가 아니야. 내가 먼저 물어보려고 했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Too slow. So, Saturday night?",
+   "ko": "너무 느렸네. 그럼 토요일 밤?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "slow",
+     "slow",
+     ""
+    ],
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Saturday night. It's a date.",
+   "ko": "토요일 밤. 약속한 거다.",
+   "note": "It's a date. = 약속한 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "date",
+     "date",
+     ""
+    ]
+   ]
+  }
+ ]
+}

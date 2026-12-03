@@ -1,0 +1,372 @@
+{
+ "id": "l2_chat_28",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "바람맞은 날",
+ "emoji": "🕗",
+ "scene": "약속에 못 간 걸 사과한다",
+ "where": "채팅",
+ "goal": "크게 사과하고 만회하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Eva"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "kept me late",
+  "You have every right to be mad.",
+  "make it up to you"
+ ],
+ "keys": [
+  {
+   "expr": "kept me late",
+   "def": "made me stay at work longer",
+   "ko": "늦게까지 붙잡았다"
+  },
+  {
+   "expr": "You have every right to be mad.",
+   "def": "it is fair for you to be angry",
+   "ko": "화낼 만해"
+  },
+  {
+   "expr": "make it up to you",
+   "def": "to do something nice because I did something bad",
+   "ko": "만회하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I'm so, so sorry about tonight.",
+   "ko": "오늘 밤 일 정말 정말 미안해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I waited for forty minutes, {name}.",
+   "ko": "사십 분을 기다렸어, {name}.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "waited",
+     "wait",
+     ""
+    ],
+    [
+     "forty",
+     "forty",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I know. My boss kept me late, and I couldn't get to my phone.",
+   "ko": "알아. 상사가 늦게까지 붙잡아서 폰을 볼 수가 없었어.",
+   "note": "kept me late = 늦게까지 붙잡았다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "boss",
+     "boss",
+     ""
+    ],
+    [
+     "kept",
+     "keep",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I understand work. But I felt really stupid sitting there alone.",
+   "ko": "일은 이해해. 근데 혼자 앉아 있으니 진짜 바보 같았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "felt",
+     "feel",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "stupid",
+     "stupid",
+     ""
+    ],
+    [
+     "sitting",
+     "sit",
+     ""
+    ],
+    [
+     "alone",
+     "alone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You have every right to be mad.",
+   "ko": "화낼 만해.",
+   "note": "You have every right to be mad. = 화낼 만해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "mad",
+     "mad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I'm not mad. I'm just sad. That's worse.",
+   "ko": "화난 게 아니야. 그냥 슬퍼. 그게 더 나쁘지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "mad",
+     "mad",
+     ""
+    ],
+    [
+     "sad",
+     "sad",
+     ""
+    ],
+    [
+     "worse",
+     "bad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Let me make it up to you. Tomorrow, any place you want.",
+   "ko": "내가 만회할게. 내일, 네가 원하는 어디든.",
+   "note": "make it up to you = 만회하다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Any place? Even the really expensive one?",
+   "ko": "어디든? 진짜 비싼 데도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "expensive",
+     "expensive",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Even that one. I'll be there an hour early.",
+   "ko": "거기도. 한 시간 일찍 가 있을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Thirty minutes is enough. Don't be late.",
+   "ko": "삼십 분이면 충분해. 늦지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Thirty",
+     "thirty",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "enough",
+     "enough",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  }
+ ]
+}

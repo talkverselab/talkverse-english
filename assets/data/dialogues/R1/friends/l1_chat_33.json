@@ -1,0 +1,246 @@
+{
+ "id": "l1_chat_33",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "전화해도 돼?",
+ "emoji": "📞",
+ "scene": "글보다 전화로 말하고 싶다",
+ "where": "채팅",
+ "goal": "통화해도 되는지 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Is something wrong?",
+  "Give me two minutes.",
+  "I can't wait."
+ ],
+ "keys": [
+  {
+   "expr": "Is something wrong?",
+   "def": "you ask if there is a problem",
+   "ko": "무슨 일 있어?"
+  },
+  {
+   "expr": "Give me two minutes.",
+   "def": "you ask someone to wait a short time",
+   "ko": "이 분만 줘"
+  },
+  {
+   "expr": "I can't wait.",
+   "def": "you want something very much, right now",
+   "ko": "못 기다리겠어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Can I call you now?",
+   "ko": "지금 전화해도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "call",
+     "call",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Now? Is something wrong?",
+   "ko": "지금? 무슨 일 있어?",
+   "note": "Is something wrong? = 무슨 일 있어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "No, nothing. It's good news.",
+   "ko": "아니, 아무 일도. 좋은 소식이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "nothing",
+     "nothing",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Then just tell me here!",
+   "ko": "그럼 그냥 여기서 말해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "No. I want to hear your voice.",
+   "ko": "싫어. 네 목소리 듣고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "voice",
+     "voice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Okay. Give me two minutes.",
+   "ko": "알았어. 이 분만 줘.",
+   "note": "Give me two minutes. = 이 분만 줘",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Give",
+     "give",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I can't wait that long.",
+   "ko": "그렇게 오래는 못 기다려.",
+   "note": "I can't wait. = 못 기다리겠어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Two minutes! Don't go anywhere.",
+   "ko": "이 분이야! 어디 가지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "anywhere",
+     "anywhere",
+     ""
+    ]
+   ]
+  }
+ ]
+}

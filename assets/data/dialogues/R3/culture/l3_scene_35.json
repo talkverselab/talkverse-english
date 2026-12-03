@@ -1,0 +1,405 @@
+{
+ "id": "l3_scene_35",
+ "written_by": "c",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "노래 모임",
+ "emoji": "🎤",
+ "scene": "친구에게 끌려 처음 노래 모임에 간다",
+ "where": "",
+ "goal": "망설임 말하고 격려받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm not being modest.",
+  "That's the whole point.",
+  "laugh with you, not at you",
+  "I'm not going up there alone.",
+  "never again"
+ ],
+ "keys": [
+  {
+   "expr": "I'm not being modest.",
+   "def": "I'm not saying it to be polite; it is true",
+   "ko": "겸손 떠는 게 아니야"
+  },
+  {
+   "expr": "That's the whole point.",
+   "def": "that is the real reason we do it",
+   "ko": "그게 핵심이야"
+  },
+  {
+   "expr": "laugh with you, not at you",
+   "def": "to enjoy the fun together, not to make you feel bad",
+   "ko": "비웃는 게 아니라 같이 웃다"
+  },
+  {
+   "expr": "I'm not going up there alone.",
+   "def": "I won't do it without you",
+   "ko": "혼자는 안 올라가"
+  },
+  {
+   "expr": "never again",
+   "def": "not one more time",
+   "ko": "다시는 안 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Come on, it's your turn. Pick a song.",
+   "ko": "자, 네 차례야. 노래 골라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "turn",
+     "turn",
+     ""
+    ],
+    [
+     "Pick",
+     "pick",
+     ""
+    ],
+    [
+     "song",
+     "song",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I can't. I really can't sing. I'm not being modest.",
+   "ko": "못 해. 나 진짜 노래 못해. 겸손 떠는 게 아니야.",
+   "note": "I'm not being modest. = 겸손 떠는 게 아니야",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "sing",
+     "sing",
+     ""
+    ],
+    [
+     "modest",
+     "modest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Nobody here can sing. That's the whole point.",
+   "ko": "여기 노래 잘하는 사람 없어. 그게 핵심이야.",
+   "note": "That's the whole point. = 그게 핵심이야",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Nobody",
+     "nobody",
+     ""
+    ],
+    [
+     "sing",
+     "sing",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "point",
+     "point",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Did you hear the last guy? He was really good.",
+   "ko": "방금 그 사람 들었어? 진짜 잘하던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "guy",
+     "guy",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "He does this every week. Don't look at him. Look at me.",
+   "ko": "그 사람은 매주 와. 그 사람 보지 마. 날 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "Look",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "What if everyone laughs?",
+   "ko": "다들 웃으면 어떡해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "everyone",
+     "everyone",
+     ""
+    ],
+    [
+     "laughs",
+     "laugh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Then they laugh with you, not at you. There's a difference.",
+   "ko": "그럼 널 비웃는 게 아니라 너랑 같이 웃는 거야. 그건 달라.",
+   "note": "laugh with you, not at you = 비웃는 게 아니라 같이 웃다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "laugh",
+     "laugh",
+     ""
+    ],
+    [
+     "difference",
+     "difference",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Okay. But you have to sing with me. I'm not going up there alone.",
+   "ko": "알았어. 근데 너도 같이 불러야 해. 저기 혼자는 안 올라가.",
+   "note": "I'm not going up there alone. = 혼자는 안 올라가",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "sing",
+     "sing",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "alone",
+     "alone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Deal. What song?",
+   "ko": "좋아. 무슨 노래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Deal",
+     "deal",
+     ""
+    ],
+    [
+     "song",
+     "song",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Something slow. And short. Very short.",
+   "ko": "느린 거. 그리고 짧은 거. 아주 짧은 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Something",
+     "something",
+     ""
+    ],
+    [
+     "slow",
+     "slow",
+     ""
+    ],
+    [
+     "short",
+     "short",
+     ""
+    ],
+    [
+     "short",
+     "short",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Too late. I picked the long one. Let's go!",
+   "ko": "늦었어. 긴 걸로 골랐어. 가자!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "picked",
+     "pick",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I'm never coming out with you again.",
+   "ko": "다신 너랑 안 나올 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "key": true,
+   "lemmas": [
+    [
+     "coming",
+     "come",
+     ""
+    ]
+   ]
+  }
+ ]
+}

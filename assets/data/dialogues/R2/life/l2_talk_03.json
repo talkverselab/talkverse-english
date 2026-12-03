@@ -1,0 +1,327 @@
+{
+ "id": "l2_talk_03",
+ "written_by": "c",
+ "region": "R2",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "헬스장에서",
+ "emoji": "🏋️",
+ "scene": "운동하다가 자주 보던 사람에게 말을 건다",
+ "where": "",
+ "goal": "자주 보는 사람에게 말 트기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are you still using this?",
+  "Some days my bed wins.",
+  "I know what you mean."
+ ],
+ "keys": [
+  {
+   "expr": "Are you still using this?",
+   "def": "you ask if someone has finished with a thing",
+   "ko": "이거 아직 쓰세요?"
+  },
+  {
+   "expr": "Some days my bed wins.",
+   "def": "a joke: some mornings you can't get up",
+   "ko": "침대한테 지는 날도 있어요"
+  },
+  {
+   "expr": "I know what you mean.",
+   "def": "you understand because you feel the same",
+   "ko": "무슨 말인지 알아요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Sorry, are you still using this?",
+   "ko": "죄송한데, 이거 아직 쓰세요?",
+   "note": "Are you still using this? = 이거 아직 쓰세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "using",
+     "using",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "No, I'm done. It's all yours.",
+   "ko": "아니요, 다 썼어요. 쓰세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Thanks. I think I see you here every morning.",
+   "ko": "고마워요. 매일 아침 여기서 뵙는 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Yeah, I come before work. You too, right?",
+   "ko": "네, 출근 전에 와요. 그쪽도 그렇죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I try. Some days my bed wins.",
+   "ko": "노력은 해요. 어떤 날은 침대가 이기지만요.",
+   "note": "Some days my bed wins. = 침대한테 지는 날도 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "bed",
+     "bed",
+     ""
+    ],
+    [
+     "wins",
+     "win",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Ha! I know what you mean. Monday is the worst.",
+   "ko": "하! 무슨 말인지 알아요. 월요일이 제일 힘들죠.",
+   "note": "I know what you mean. = 무슨 말인지 알아요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Ha",
+     "ha",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "Monday",
+     "monday",
+     ""
+    ],
+    [
+     "worst",
+     "bad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I'm {name}. Since we're here every day anyway.",
+   "ko": "전 {name}예요. 어차피 매일 보니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Since",
+     "since",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "anyway",
+     "anyway",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "I'm Mia. Nice to finally meet you.",
+   "ko": "전 미아예요. 드디어 인사하네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Mia",
+     "mia",
+     ""
+    ],
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "finally",
+     "final",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "So, same time tomorrow?",
+   "ko": "그럼 내일 같은 시간에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "If your bed doesn't win.",
+   "ko": "침대한테 안 지면요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "heart": true,
+   "lemmas": [
+    [
+     "bed",
+     "bed",
+     ""
+    ],
+    [
+     "win",
+     "win",
+     ""
+    ]
+   ]
+  }
+ ]
+}

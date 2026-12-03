@@ -1,0 +1,229 @@
+{
+ "id": "l1_chat_28",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "번호 바꿨어",
+ "emoji": "🔢",
+ "scene": "새 번호로 친구에게 문자를 보낸다",
+ "where": "채팅",
+ "goal": "자기를 밝히기와 번호 알리기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It's me.",
+  "Who's counting?",
+  "save the number"
+ ],
+ "keys": [
+  {
+   "expr": "It's me.",
+   "def": "you say who you are on the phone or in a message",
+   "ko": "나야"
+  },
+  {
+   "expr": "Who's counting?",
+   "def": "a joke: the number is not important (but it is)",
+   "ko": "누가 세고 있대?"
+  },
+  {
+   "expr": "save the number",
+   "def": "to keep a phone number in your phone",
+   "ko": "번호를 저장하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi. It's me, {name}.",
+   "ko": "안녕. 나야, {name}.",
+   "note": "It's me. = 나야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh! Is this a new number?",
+   "ko": "아! 이거 새 번호야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Yes. I lost my old phone.",
+   "ko": "응. 전에 쓰던 폰을 잃어버렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "lost",
+     "lose",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Again? That's two this year.",
+   "ko": "또? 올해만 두 번째잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Three. But who's counting?",
+   "ko": "세 번째야. 근데 누가 세고 있나?",
+   "note": "Who's counting? = 누가 세고 있대?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "counting",
+     "count",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Okay. I'll save this one.",
+   "ko": "알았어. 이 번호 저장할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "save",
+     "save",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Thanks. Please don't call the old one.",
+   "ko": "고마워. 옛날 번호로는 전화하지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "call",
+     "call",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Why? Did someone find it?",
+   "ko": "왜? 누가 주웠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "find",
+     "find",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "id": "l3_scene_34",
+ "written_by": "c",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "주말 캠핑",
+ "emoji": "⛺",
+ "scene": "처음 캠핑을 가자는 친구와 준비를 나눈다",
+ "where": "",
+ "goal": "계획 세우고 할 일 나누기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pete"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It's decided.",
+  "You're in charge.",
+  "It gets cold at night.",
+  "things like that",
+  "not the answer I was hoping for"
+ ],
+ "keys": [
+  {
+   "expr": "It's decided.",
+   "def": "we made the choice; no more changes",
+   "ko": "정해졌어"
+  },
+  {
+   "expr": "You're in charge.",
+   "def": "you are the leader for this",
+   "ko": "네가 책임자야"
+  },
+  {
+   "expr": "It gets cold at night.",
+   "def": "the night becomes cold",
+   "ko": "밤엔 추워져"
+  },
+  {
+   "expr": "things like that",
+   "def": "other things of the same kind",
+   "ko": "그런 것들"
+  },
+  {
+   "expr": "not the answer I was hoping for",
+   "def": "I wanted to hear something different",
+   "ko": "바라던 대답이 아닌데"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "So it's decided? We're really going camping this weekend?",
+   "ko": "그럼 정해진 거지? 우리 이번 주말에 진짜 캠핑 가는 거야?",
+   "note": "It's decided. = 정해졌어",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "decided",
+     "decide",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "camping",
+     "camp",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "It's decided. But I've never done it before, so you're in charge.",
+   "ko": "정해졌어. 근데 난 한 번도 안 해 봐서 네가 책임자야.",
+   "note": "It's decided. = 정해졌어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "decided",
+     "decide",
+     ""
+    ],
+    [
+     "before",
+     "before",
+     ""
+    ],
+    [
+     "charge",
+     "charge",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "No problem. I'll bring the tent and the stuff for cooking.",
+   "ko": "문제없어. 텐트랑 요리 도구는 내가 가져갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "tent",
+     "tent",
+     ""
+    ],
+    [
+     "stuff",
+     "stuff",
+     ""
+    ],
+    [
+     "cooking",
+     "cook",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "What should I bring? I don't own anything for camping.",
+   "ko": "난 뭘 가져가? 캠핑용품은 하나도 없는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "camping",
+     "camp",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Just warm clothes and food. It gets cold at night, even in summer.",
+   "ko": "따뜻한 옷이랑 먹을 것만. 여름에도 밤엔 추워져.",
+   "note": "It gets cold at night. = 밤엔 추워져",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "warm",
+     "warm",
+     ""
+    ],
+    [
+     "clothes",
+     "clothes",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ],
+    [
+     "gets",
+     "get",
+     ""
+    ],
+    [
+     "cold",
+     "cold",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "summer",
+     "summer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "What kind of food?",
+   "ko": "어떤 음식?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Anything we can cook on a fire. Meat, bread, things like that.",
+   "ko": "불에 구울 수 있는 건 뭐든. 고기, 빵, 그런 거.",
+   "note": "things like that = 그런 것들",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Anything",
+     "anything",
+     ""
+    ],
+    [
+     "cook",
+     "cook",
+     ""
+    ],
+    [
+     "fire",
+     "fire",
+     ""
+    ],
+    [
+     "Meat",
+     "meat",
+     ""
+    ],
+    [
+     "bread",
+     "bread",
+     ""
+    ],
+    [
+     "things",
+     "thing",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "I can do that. What if it rains?",
+   "ko": "그건 할 수 있어. 비 오면 어떡해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "rains",
+     "rain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Then we get wet, and we have a good story.",
+   "ko": "그럼 젖는 거고, 재밌는 얘깃거리가 생기는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "wet",
+     "wet",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "story",
+     "story",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "That's not the answer I was hoping for.",
+   "ko": "내가 바라던 대답은 아닌데.",
+   "note": "not the answer I was hoping for = 바라던 대답이 아닌데",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "key": true,
+   "lemmas": [
+    [
+     "answer",
+     "answer",
+     ""
+    ],
+    [
+     "hoping",
+     "hope",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Don't worry. I checked. It's going to be clear all weekend.",
+   "ko": "걱정 마. 확인했어. 주말 내내 맑대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "worry",
+     "worry",
+     ""
+    ],
+    [
+     "checked",
+     "check",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "clear",
+     "clear",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "Okay. But if I see a bear, I'm sleeping in the car.",
+   "ko": "좋아. 근데 곰이 보이면 난 차에서 잘 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "bear",
+     "bear",
+     ""
+    ],
+    [
+     "sleeping",
+     "sleep",
+     ""
+    ],
+    [
+     "car",
+     "car",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "l1_chat_58",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "아직 결정 못 했어",
+ "emoji": "🤔",
+ "scene": "이사를 갈지 고민하는 친구",
+ "where": "채팅",
+ "goal": "고민을 짧게 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ryan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "You could visit it first.",
+  "come along"
+ ],
+ "keys": [
+  {
+   "expr": "You could visit it first.",
+   "def": "a soft way to give an idea",
+   "ko": "먼저 가 볼 수도 있잖아"
+  },
+  {
+   "expr": "come along",
+   "def": "to go together with someone",
+   "ko": "같이 가다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Did you decide? Stay or go?",
+   "ko": "정했어? 남을 거야, 갈 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "decide",
+     "decide",
+     ""
+    ],
+    [
+     "Stay",
+     "stay",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Not yet. I need more information.",
+   "ko": "아직. 정보가 더 필요해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "information",
+     "information",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "What's the problem?",
+   "ko": "문제가 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "The cost. And I don't know the area.",
+   "ko": "비용. 그리고 그 동네를 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "cost",
+     "cost",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "area",
+     "area",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You could visit it first.",
+   "ko": "먼저 가 볼 수도 있잖아.",
+   "note": "You could visit it first. = 먼저 가 볼 수도 있잖아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "visit",
+     "visit",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Good idea. Maybe next week.",
+   "ko": "좋은 생각이야. 다음 주쯤.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "idea",
+     "idea",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Do you want me to come along?",
+   "ko": "내가 같이 가 줄까?",
+   "note": "come along = 같이 가다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "along",
+     "along",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Would you? That would help a lot.",
+   "ko": "그래 줄래? 큰 도움이 될 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "help",
+     "help",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  }
+ ]
+}

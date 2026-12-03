@@ -1,0 +1,472 @@
+{
+ "id": "l3_scene_32",
+ "written_by": "c",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "서운했던 일",
+ "emoji": "🥀",
+ "scene": "생일을 잊은 친구에게 서운함을 털어놓는다",
+ "where": "",
+ "goal": "서운함을 말하고 풀기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paula"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "It's been on my mind.",
+  "feel hurt",
+  "have a lot going on",
+  "That's no excuse.",
+  "keep it inside",
+  "take you out"
+ ],
+ "keys": [
+  {
+   "expr": "It's been on my mind.",
+   "def": "I keep thinking about it",
+   "ko": "계속 마음에 걸렸어"
+  },
+  {
+   "expr": "feel hurt",
+   "def": "to feel sad because of what someone did or didn't do",
+   "ko": "서운하다, 상처받다"
+  },
+  {
+   "expr": "have a lot going on",
+   "def": "to be very busy with many things",
+   "ko": "일이 많아 정신없다"
+  },
+  {
+   "expr": "That's no excuse.",
+   "def": "that is not a good enough reason",
+   "ko": "그건 핑계가 안 돼"
+  },
+  {
+   "expr": "keep it inside",
+   "def": "to not tell anyone how you feel",
+   "ko": "속에 담아 두다"
+  },
+  {
+   "expr": "take you out",
+   "def": "to bring you to a restaurant and pay",
+   "ko": "데리고 나가서 대접하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Can I be honest about something? It's been on my mind.",
+   "ko": "솔직하게 말해도 돼? 계속 마음에 걸려서.",
+   "note": "It's been on my mind. = 계속 마음에 걸렸어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "honest",
+     "honest",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Of course. What is it?",
+   "ko": "그럼. 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "My birthday was last week. You didn't say anything.",
+   "ko": "지난주가 내 생일이었어. 넌 아무 말도 안 했고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "birthday",
+     "birthday",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Oh no. Oh, {name}. I completely forgot.",
+   "ko": "아, 이런. 아, {name}. 완전히 잊어버렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "completely",
+     "complete",
+     ""
+    ],
+    [
+     "forgot",
+     "forget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "It's okay. I just felt a little hurt, that's all.",
+   "ko": "괜찮아. 그냥 좀 서운했어, 그게 다야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "felt",
+     "feel",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "hurt",
+     "hurt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "It's not okay. You always remember mine. You even made me a cake last year.",
+   "ko": "안 괜찮아. 넌 내 생일은 늘 기억하잖아. 작년엔 케이크도 만들어 줬고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "remember",
+     "remember",
+     ""
+    ],
+    [
+     "mine",
+     "mine",
+     ""
+    ],
+    [
+     "made",
+     "make",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I know you've had a lot going on with the new job.",
+   "ko": "새 직장 때문에 정신없었던 거 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "That's no excuse. I'm really sorry. I feel terrible.",
+   "ko": "그건 핑계가 안 돼. 정말 미안해. 마음이 너무 안 좋다.",
+   "note": "That's no excuse. = 그건 핑계가 안 돼",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "terrible",
+     "terrible",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "I didn't tell you to make you feel bad. I just didn't want to keep it inside.",
+   "ko": "미안하라고 말한 게 아니야. 그냥 속에 담아 두기 싫었어.",
+   "note": "keep it inside = 속에 담아 두다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "inside",
+     "inside",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "I'm glad you told me. Let me take you out this weekend. A late birthday.",
+   "ko": "말해 줘서 다행이야. 이번 주말에 내가 한턱낼게. 늦은 생일로.",
+   "note": "take you out = 데리고 나가서 대접하다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "glad",
+     "glad",
+     ""
+    ],
+    [
+     "told",
+     "tell",
+     ""
+    ],
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "You don't have to do that.",
+   "ko": "그럴 필요 없는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I want to. And I'm putting it in my phone for next year. With three alarms.",
+   "ko": "하고 싶어. 그리고 내년 건 폰에 넣어 둘게. 알람 세 개로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "putting",
+     "put",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "alarms",
+     "alarm",
+     ""
+    ]
+   ]
+  }
+ ]
+}

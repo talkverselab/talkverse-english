@@ -1,0 +1,325 @@
+{
+ "id": "l2_talk_23",
+ "written_by": "c",
+ "region": "R2",
+ "island": "work",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "같이 점심 먹을래요?",
+ "emoji": "🥗",
+ "scene": "새로 온 동료에게 점심을 권한다",
+ "where": "",
+ "goal": "새 동료와 친해지기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ivy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "get in the way",
+  "the same three stories",
+  "Welcome to the team."
+ ],
+ "keys": [
+  {
+   "expr": "get in the way",
+   "def": "to make things harder for other people",
+   "ko": "방해가 되다"
+  },
+  {
+   "expr": "the same three stories",
+   "def": "a joke: people who talk about the same things again and again",
+   "ko": "맨날 하는 그 얘기"
+  },
+  {
+   "expr": "Welcome to the team.",
+   "def": "a warm thing to say to a new person at work",
+   "ko": "우리 팀에 온 걸 환영해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Have you had lunch yet?",
+   "ko": "점심 드셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "lunch",
+     "lunch",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Not yet. I don't really know where people eat.",
+   "ko": "아직요. 다들 어디서 먹는지 잘 몰라서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "people",
+     "person",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Come with us. We go to the same place every Friday.",
+   "ko": "우리랑 가요. 금요일마다 같은 데 가거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Are you sure? I don't want to get in the way.",
+   "ko": "정말요? 방해되고 싶진 않은데.",
+   "note": "get in the way = 방해가 되다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "sure",
+     "sure",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "You won't. We need someone new to talk to.",
+   "ko": "방해 아니에요. 우리도 새로운 얘기 상대가 필요해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Why? What's wrong with the old ones?",
+   "ko": "왜요? 원래 있던 사람들이 어때서요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "wrong",
+     "wrong",
+     ""
+    ],
+    [
+     "old",
+     "old",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "We've told the same three stories for two years.",
+   "ko": "이 년째 똑같은 얘기 세 개만 하고 있거든요.",
+   "note": "the same three stories = 맨날 하는 그 얘기",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "told",
+     "tell",
+     ""
+    ],
+    [
+     "stories",
+     "story",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Then I'll bring some new ones. Give me one minute.",
+   "ko": "그럼 제가 새 얘기를 가져갈게요. 일 분만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "Give",
+     "give",
+     ""
+    ],
+    [
+     "minute",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Take your time. Welcome to the team, by the way.",
+   "ko": "천천히 하세요. 그나저나 우리 팀에 온 거 환영해요.",
+   "note": "Welcome to the team. = 우리 팀에 온 걸 환영해요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Take",
+     "take",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "Welcome",
+     "welcome",
+     ""
+    ],
+    [
+     "team",
+     "team",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  }
+ ]
+}

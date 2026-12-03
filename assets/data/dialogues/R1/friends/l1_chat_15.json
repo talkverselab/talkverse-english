@@ -1,0 +1,240 @@
+{
+ "id": "l1_chat_15",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "답이 늦었어",
+ "emoji": "⌛",
+ "scene": "며칠 만에 답장을 한다",
+ "where": "채팅",
+ "goal": "늦은 답장에 사과하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Sorry for the late reply.",
+  "Poor you.",
+  "I'm all yours."
+ ],
+ "keys": [
+  {
+   "expr": "Sorry for the late reply.",
+   "def": "you say this when you answer a message after a long time",
+   "ko": "답이 늦어서 미안"
+  },
+  {
+   "expr": "Poor you.",
+   "def": "you feel sorry for someone",
+   "ko": "불쌍해라, 안됐다"
+  },
+  {
+   "expr": "I'm all yours.",
+   "def": "you have time only for this person now",
+   "ko": "지금은 너한테만 시간 낼게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Sorry for the late reply.",
+   "ko": "답이 늦어서 미안.",
+   "note": "Sorry for the late reply. = 답이 늦어서 미안",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "reply",
+     "reply",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "I thought you forgot me.",
+   "ko": "날 잊은 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "forgot",
+     "forget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Never. It was a long week.",
+   "ko": "절대 아니야. 긴 한 주였어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Work again?",
+   "ko": "또 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Work, work, and more work.",
+   "ko": "일, 일, 그리고 또 일.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Work",
+     "work",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Poor you. Are you okay now?",
+   "ko": "불쌍해라. 이제 괜찮아?",
+   "note": "Poor you. = 불쌍해라, 안됐다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Poor",
+     "poor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Yes. I'm all yours today.",
+   "ko": "응. 오늘은 너한테만 시간 쓸게.",
+   "note": "I'm all yours. = 지금은 너한테만 시간 낼게",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Good. I have a lot to tell you.",
+   "ko": "좋아. 너한테 할 말 많아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ]
+   ]
+  }
+ ]
+}

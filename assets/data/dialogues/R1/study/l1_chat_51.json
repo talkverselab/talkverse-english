@@ -1,0 +1,244 @@
+{
+ "id": "l1_chat_51",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "새 학생",
+ "emoji": "🎒",
+ "scene": "반에 새로 온 학생 이야기",
+ "where": "채팅",
+ "goal": "사람 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What are they like?",
+  "That must be hard."
+ ],
+ "keys": [
+  {
+   "expr": "What are they like?",
+   "def": "you ask about someone's character",
+   "ko": "어떤 사람이야?"
+  },
+  {
+   "expr": "That must be hard.",
+   "def": "I think it is surely difficult",
+   "ko": "힘들겠다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "There's a new student in my class.",
+   "ko": "우리 반에 새 학생이 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "student",
+     "student",
+     ""
+    ],
+    [
+     "class",
+     "class",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Oh? What are they like?",
+   "ko": "그래? 어떤 사람이야?",
+   "note": "What are they like? = 어떤 사람이야?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Quite shy. From another country.",
+   "ko": "꽤 수줍어해. 다른 나라에서 왔대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Quite",
+     "quite",
+     ""
+    ],
+    [
+     "shy",
+     "shy",
+     ""
+    ],
+    [
+     "country",
+     "country",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Did you speak to them?",
+   "ko": "말 걸어 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "speak",
+     "speak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "A little. We share a table now.",
+   "ko": "조금. 이제 같은 책상을 써.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "share",
+     "share",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That must be hard, to be new.",
+   "ko": "새로 오면 힘들겠다.",
+   "note": "That must be hard. = 힘들겠다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "hard",
+     "hard",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Yes. So I showed them around.",
+   "ko": "응. 그래서 여기저기 안내해 줬어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "showed",
+     "show",
+     ""
+    ],
+    [
+     "around",
+     "around",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "See? You are a good person.",
+   "ko": "봐. 넌 좋은 사람이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "person",
+     "person",
+     ""
+    ]
+   ]
+  }
+ ]
+}

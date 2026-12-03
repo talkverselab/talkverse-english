@@ -1,0 +1,234 @@
+{
+ "id": "l1_chat_05",
+ "written_by": "cg",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "오늘 어땠어?",
+ "emoji": "🌆",
+ "scene": "하루 끝에 친구에게 문자",
+ "where": "채팅",
+ "goal": "하루를 묻고 짧게 답하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "What happened?",
+  "I just got home."
+ ],
+ "keys": [
+  {
+   "expr": "What happened?",
+   "def": "you ask this when something seems wrong",
+   "ko": "무슨 일 있었어?"
+  },
+  {
+   "expr": "I just got home.",
+   "def": "you came home a very short time ago",
+   "ko": "방금 집에 왔어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "How did your day go?",
+   "ko": "오늘 하루 어땠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Long. So long.",
+   "ko": "길었어. 엄청 길었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Long",
+     "long",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Oh no. What happened today?",
+   "ko": "저런. 무슨 일 있었어?",
+   "note": "What happened? = 무슨 일 있었어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "happened",
+     "happen",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Too much work, no time.",
+   "ko": "일은 너무 많고 시간은 모자랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Did you eat yet?",
+   "ko": "뭐 좀 먹었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "eat",
+     "eat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "No, not yet. I just got home.",
+   "ko": "아직. 방금 집에 왔어.",
+   "note": "I just got home. = 방금 집에 왔어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Eat first. Talk after.",
+   "ko": "그럼 먼저 먹어. 얘긴 나중에 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Eat",
+     "eat",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "Talk",
+     "talk",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Okay, mom.",
+   "ko": "네, 엄마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mom",
+     "mom",
+     ""
+    ]
+   ]
+  }
+ ]
+}

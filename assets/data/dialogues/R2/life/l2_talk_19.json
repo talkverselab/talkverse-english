@@ -1,0 +1,305 @@
+{
+ "id": "l2_talk_19",
+ "written_by": "c",
+ "region": "R2",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "달리기 모임",
+ "emoji": "🏃",
+ "scene": "달리기 모임 첫날, 옆 사람과 말한다",
+ "where": "",
+ "goal": "운동 모임에서 말 트기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kate"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Is it that easy to tell?",
+  "the best news I've heard all day",
+  "at the back"
+ ],
+ "keys": [
+  {
+   "expr": "Is it that easy to tell?",
+   "def": "you ask if people can see it so easily",
+   "ko": "그렇게 티 나요?"
+  },
+  {
+   "expr": "the best news I've heard all day",
+   "def": "you are very glad to hear it",
+   "ko": "오늘 들은 최고의 소식"
+  },
+  {
+   "expr": "at the back",
+   "def": "behind the other people",
+   "ko": "맨 뒤에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Is this your first time with the group?",
+   "ko": "이 모임은 처음이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "group",
+     "group",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes. Is it that easy to tell?",
+   "ko": "네. 그렇게 티 나요?",
+   "note": "Is it that easy to tell? = 그렇게 티 나요?",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "easy",
+     "easy",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "A little. You have new shoes, and you look worried.",
+   "ko": "조금요. 신발이 새 거고, 걱정스러워 보여서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "shoes",
+     "shoe",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "worried",
+     "worry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I haven't run in years. I might die today.",
+   "ko": "몇 년 동안 안 뛰었어요. 오늘 죽을지도 몰라요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "run",
+     "run",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ],
+    [
+     "die",
+     "die",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "You won't. We go slow, and we stop a lot.",
+   "ko": "안 죽어요. 천천히 가고 많이 쉬어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "slow",
+     "slow",
+     ""
+    ],
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That's the best news I've heard all day.",
+   "ko": "오늘 들은 것 중 제일 좋은 소식이네요.",
+   "note": "the best news I've heard all day = 오늘 들은 최고의 소식",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ],
+    [
+     "heard",
+     "hear",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Stay with me. I'm always at the back.",
+   "ko": "저랑 같이 가요. 전 늘 맨 뒤에 있어요.",
+   "note": "at the back = 맨 뒤에",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Stay",
+     "stay",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Perfect. Then we can talk and not run.",
+   "ko": "완벽해요. 그럼 얘기만 하고 안 뛰어도 되겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Perfect",
+     "perfect",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "run",
+     "run",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Now you understand this group.",
+   "ko": "이제 이 모임을 이해하셨네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "group",
+     "group",
+     ""
+    ]
+   ]
+  }
+ ]
+}

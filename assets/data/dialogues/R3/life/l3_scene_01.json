@@ -1,0 +1,406 @@
+{
+ "id": "l3_scene_01",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "엘리베이터에서 만난 이웃",
+ "emoji": "🛗",
+ "scene": "아침에 엘리베이터에서 위층 이웃을 만난다",
+ "where": "",
+ "goal": "이웃과 가벼운 안부 나누기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Helen"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "sleep in",
+  "That's too bad.",
+  "have people over",
+  "come by",
+  "Have a good one!"
+ ],
+ "keys": [
+  {
+   "expr": "sleep in",
+   "def": "to stay in bed later than usual in the morning",
+   "ko": "늦잠 자다"
+  },
+  {
+   "expr": "That's too bad.",
+   "def": "you feel sorry about someone's small problem",
+   "ko": "저런, 안됐네요"
+  },
+  {
+   "expr": "have people over",
+   "def": "to have friends or family come to your home",
+   "ko": "집에 손님을 부르다"
+  },
+  {
+   "expr": "come by",
+   "def": "to visit for a short time",
+   "ko": "들르다"
+  },
+  {
+   "expr": "Have a good one!",
+   "def": "a friendly way to say goodbye, like \"have a good day\"",
+   "ko": "좋은 하루 보내요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Morning! You're up early today.",
+   "ko": "좋은 아침이에요! 오늘 일찍 나오셨네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Morning",
+     "morning",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Morning. I have an early meeting, so I couldn't sleep in.",
+   "ko": "안녕하세요. 아침 일찍 회의가 있어서 늦잠을 못 잤어요.",
+   "note": "sleep in = 늦잠 자다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Morning",
+     "morning",
+     ""
+    ],
+    [
+     "early",
+     "early",
+     ""
+    ],
+    [
+     "meeting",
+     "meet",
+     ""
+    ],
+    [
+     "sleep",
+     "sleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "That's too bad. I hope we weren't too loud last night.",
+   "ko": "저런. 어젯밤에 우리 집이 너무 시끄럽진 않았나 모르겠어요.",
+   "note": "That's too bad. = 저런, 안됐네요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "loud",
+     "loud",
+     ""
+    ],
+    [
+     "last",
+     "last",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Not at all. Did you have people over?",
+   "ko": "전혀요. 손님이 오셨어요?",
+   "note": "have people over = 집에 손님을 부르다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "people",
+     "person",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "My son's birthday. Ten kids in a small room. I'm still tired.",
+   "ko": "아들 생일이었어요. 작은 방에 애들이 열 명. 아직도 피곤해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "son's",
+     "son",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ],
+    [
+     "kids",
+     "kid",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "tired",
+     "tire",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Ten? You should get a prize for that.",
+   "ko": "열 명요? 상 받으셔야겠는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "prize",
+     "prize",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'll take a quiet weekend. By the way, how's the new job going?",
+   "ko": "조용한 주말이면 돼요. 그나저나 새 직장은 어때요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "quiet",
+     "quiet",
+     ""
+    ],
+    [
+     "weekend",
+     "weekend",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Busy, but good. I'm still learning everyone's name.",
+   "ko": "바쁘지만 좋아요. 아직 사람들 이름 외우는 중이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Busy",
+     "busy",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "learning",
+     "learn",
+     ""
+    ],
+    [
+     "everyone's",
+     "everyone",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "It takes time. Oh, this is my floor. There's cake left, so come by later.",
+   "ko": "시간이 걸리죠. 아, 저 여기서 내려요. 케이크가 남았으니 나중에 들르세요.",
+   "note": "come by = 들르다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "takes",
+     "take",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "floor",
+     "floor",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "left",
+     "leave",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "later",
+     "later",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I never say no to cake. Have a good one!",
+   "ko": "케이크는 거절 못 하죠. 좋은 하루 보내세요!",
+   "note": "Have a good one! = 좋은 하루 보내요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "l1_chat_55",
+ "written_by": "c",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "발표 준비",
+ "emoji": "🗣️",
+ "scene": "내일 발표를 앞둔 친구",
+ "where": "채팅",
+ "goal": "긴장하는 친구 응원하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "My mind goes blank.",
+  "sit in the front"
+ ],
+ "keys": [
+  {
+   "expr": "My mind goes blank.",
+   "def": "I can't think or remember",
+   "ko": "머릿속이 하얘져"
+  },
+  {
+   "expr": "sit in the front",
+   "def": "to take a seat close to the speaker",
+   "ko": "앞쪽에 앉다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I have to speak to the whole group tomorrow.",
+   "ko": "내일 모두 앞에서 말해야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "dict": true,
+   "lemmas": [
+    [
+     "speak",
+     "speak",
+     ""
+    ],
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "group",
+     "group",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "About what?",
+   "ko": "뭐에 대해서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Our research. Ten minutes, no notes.",
+   "ko": "우리 연구. 십 분, 메모 없이.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "research",
+     "research",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "notes",
+     "note",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "You know the subject well.",
+   "ko": "넌 그 주제를 잘 알잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "subject",
+     "subject",
+     ""
+    ],
+    [
+     "well",
+     "well",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Yes, but my mind goes blank.",
+   "ko": "응, 근데 머릿속이 하얘져.",
+   "note": "My mind goes blank. = 머릿속이 하얘져",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "mind",
+     "mind",
+     ""
+    ],
+    [
+     "goes",
+     "go",
+     ""
+    ],
+    [
+     "blank",
+     "blank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Then look at one face.",
+   "ko": "그럼 한 사람 얼굴만 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Whose face?",
+   "ko": "누구 얼굴?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "face",
+     "face",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Mine. I'll sit in the front.",
+   "ko": "내 얼굴. 내가 앞줄에 앉을게.",
+   "note": "sit in the front = 앞쪽에 앉다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "Mine",
+     "mine",
+     ""
+    ],
+    [
+     "sit",
+     "sit",
+     ""
+    ],
+    [
+     "front",
+     "front",
+     ""
+    ]
+   ]
+  }
+ ]
+}

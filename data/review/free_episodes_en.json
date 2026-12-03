@@ -12,8 +12,33 @@
   ]
  },
  "R1": {
-  "all": 21,
+  "all": 81,
   "free": [
+   "l1_chat_01",
+   "l1_chat_02",
+   "l1_chat_03",
+   "l1_chat_04",
+   "l1_chat_05",
+   "l1_chat_12",
+   "l1_chat_16",
+   "l1_chat_17",
+   "l1_chat_19",
+   "l1_chat_20",
+   "l1_chat_21",
+   "l1_chat_22",
+   "l1_chat_23",
+   "l1_chat_26",
+   "l1_chat_27",
+   "l1_chat_29",
+   "l1_chat_30",
+   "l1_chat_32",
+   "l1_chat_34",
+   "l1_chat_40",
+   "l1_chat_42",
+   "l1_chat_45",
+   "l1_chat_46",
+   "l1_chat_51",
+   "l1_chat_59",
    "r1_culture_a1",
    "r1_culture_a2",
    "r1_friends_c1",
@@ -21,14 +46,19 @@
    "r1_life_a1",
    "r1_life_a2",
    "r1_love_a1",
+   "r1_love_a2",
+   "r1_love_a3",
    "r1_study_a1",
    "r1_survival_s1",
+   "r1_survival_s2",
+   "r1_survival_s3",
+   "r1_survival_s4",
    "r1_travel_a1",
    "r1_work_a1"
   ]
  },
  "R2": {
-  "all": 17,
+  "all": 47,
   "free": [
    "r2_culture_b1",
    "r2_friends_b1",
@@ -38,7 +68,7 @@
   ]
  },
  "R3": {
-  "all": 13,
+  "all": 53,
   "free": [
    "r3_culture_c1",
    "r3_friends_c1",

@@ -1,0 +1,453 @@
+{
+ "id": "l3_scene_25",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "좋은 소식을 전하다",
+ "emoji": "🥳",
+ "scene": "승진 소식을 가장 먼저 친구에게 말한다",
+ "where": "",
+ "goal": "기쁜 소식 전하고 축하받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carl"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Are you sitting down?",
+  "get a promotion",
+  "They finally saw that.",
+  "It doesn't feel real.",
+  "You earned it.",
+  "Dinner is on me."
+ ],
+ "keys": [
+  {
+   "expr": "Are you sitting down?",
+   "def": "you say this before very big news",
+   "ko": "앉아 있어?(놀랄 소식이야)"
+  },
+  {
+   "expr": "get a promotion",
+   "def": "to move up to a higher job at work",
+   "ko": "승진하다"
+  },
+  {
+   "expr": "They finally saw that.",
+   "def": "after a long time, they understood it",
+   "ko": "드디어 알아봤네"
+  },
+  {
+   "expr": "It doesn't feel real.",
+   "def": "it is hard to believe it is true",
+   "ko": "실감이 안 나"
+  },
+  {
+   "expr": "You earned it.",
+   "def": "you got it because you worked hard",
+   "ko": "네가 노력해서 얻은 거야"
+  },
+  {
+   "expr": "Dinner is on me.",
+   "def": "I will pay for dinner",
+   "ko": "저녁은 내가 살게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Are you sitting down? I have news.",
+   "ko": "앉아 있어? 소식이 있어.",
+   "note": "Are you sitting down? = 앉아 있어?(놀랄 소식이야)",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "sitting",
+     "sit",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Good news or bad news? Your face isn't helping.",
+   "ko": "좋은 소식이야, 나쁜 소식이야? 네 표정으론 모르겠는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "news",
+     "new",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "helping",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Good. Very good. I got the promotion.",
+   "ko": "좋은 거. 아주 좋은 거. 나 승진했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "promotion",
+     "promotion",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "You did? That's amazing! I knew you would.",
+   "ko": "진짜? 대단하다! 될 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "dict": true,
+   "lemmas": [
+    [
+     "amazing",
+     "amaze",
+     ""
+    ],
+    [
+     "knew",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I didn't. I thought they would give it to Dave.",
+   "ko": "난 몰랐어. 데이브한테 줄 줄 알았거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "give",
+     "give",
+     ""
+    ],
+    [
+     "Dave",
+     "dave",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Dave? He's been there for two years. You've been there for six.",
+   "ko": "데이브? 걘 이 년 됐잖아. 넌 육 년이고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Dave",
+     "dave",
+     ""
+    ],
+    [
+     "years",
+     "year",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "I know, but he's better at talking in meetings.",
+   "ko": "알아, 근데 걘 회의에서 말을 더 잘하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "talking",
+     "talk",
+     ""
+    ],
+    [
+     "meetings",
+     "meeting",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "And you're better at the real work. They finally saw that.",
+   "ko": "그리고 넌 진짜 일을 더 잘하지. 드디어 그걸 알아본 거야.",
+   "note": "They finally saw that. = 드디어 알아봤네",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "better",
+     "good",
+     ""
+    ],
+    [
+     "real",
+     "real",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ],
+    [
+     "finally",
+     "final",
+     ""
+    ],
+    [
+     "saw",
+     "see",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "It still doesn't feel real. I keep reading the email.",
+   "ko": "아직도 실감이 안 나. 메일을 계속 다시 읽고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "real",
+     "real",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "reading",
+     "read",
+     ""
+    ],
+    [
+     "email",
+     "email",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "It's real. You earned it. So, how are we celebrating?",
+   "ko": "진짜야. 네가 얻어 낸 거야. 그래서 어떻게 축하할까?",
+   "note": "You earned it. = 네가 노력해서 얻은 거야",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "real",
+     "real",
+     ""
+    ],
+    [
+     "earned",
+     "earn",
+     ""
+    ],
+    [
+     "celebrating",
+     "celebrate",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Dinner is on me tonight. Pick any place you want.",
+   "ko": "오늘 저녁은 내가 살게. 가고 싶은 데 아무 데나 골라.",
+   "note": "Dinner is on me. = 저녁은 내가 살게",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Dinner",
+     "dinner",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ],
+    [
+     "Pick",
+     "pick",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Any place? You may lose that new money very fast.",
+   "ko": "아무 데나? 새로 생긴 돈이 금방 사라질 수도 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "lose",
+     "lose",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "fast",
+     "fast",
+     ""
+    ]
+   ]
+  }
+ ]
+}

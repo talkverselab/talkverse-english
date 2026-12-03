@@ -1,0 +1,240 @@
+{
+ "id": "l1_chat_19",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "오늘 아파",
+ "emoji": "🤒",
+ "scene": "아파서 약속을 못 지킨다",
+ "where": "채팅",
+ "goal": "아프다고 알리기와 걱정하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zoe"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Do you need anything?",
+  "Get some rest."
+ ],
+ "keys": [
+  {
+   "expr": "Do you need anything?",
+   "def": "you offer help to someone who is sick or busy",
+   "ko": "필요한 거 있어?"
+  },
+  {
+   "expr": "Get some rest.",
+   "def": "you tell a tired or sick person to stop and sleep",
+   "ko": "좀 쉬어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "I can't come today. I'm sick.",
+   "ko": "오늘 못 가. 아파.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ],
+    [
+     "sick",
+     "sick",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh no. Is it bad?",
+   "ko": "저런. 많이 안 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Not too bad. I just need to sleep.",
+   "ko": "심하진 않아. 그냥 자야 할 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "sleep",
+     "sleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Do you need anything?",
+   "ko": "필요한 거 있어?",
+   "note": "Do you need anything? = 필요한 거 있어?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "No, I'm okay. Thanks.",
+   "ko": "아니, 괜찮아. 고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I can bring you some food.",
+   "ko": "먹을 거 좀 가져다줄 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Really? You would do that?",
+   "ko": "진짜? 그렇게 해 줄 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Sure. Get some rest. I'll be there soon.",
+   "ko": "그럼. 좀 쉬어. 금방 갈게.",
+   "note": "Get some rest. = 좀 쉬어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "Get",
+     "get",
+     ""
+    ],
+    [
+     "rest",
+     "rest",
+     ""
+    ],
+    [
+     "soon",
+     "soon",
+     ""
+    ]
+   ]
+  }
+ ]
+}

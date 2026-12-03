@@ -1,0 +1,224 @@
+{
+ "id": "l1_chat_36",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "안 좋은 하루",
+ "emoji": "😞",
+ "scene": "힘든 하루를 보낸 친구를 달랜다",
+ "where": "채팅",
+ "goal": "위로하는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "You don't sound okay.",
+  "I'm here if you need me.",
+  "Tomorrow will be better."
+ ],
+ "keys": [
+  {
+   "expr": "You don't sound okay.",
+   "def": "you can hear or feel that someone is not well",
+   "ko": "괜찮지 않은 것 같네"
+  },
+  {
+   "expr": "I'm here if you need me.",
+   "def": "you offer help but do not push",
+   "ko": "필요하면 나 여기 있어"
+  },
+  {
+   "expr": "Tomorrow will be better.",
+   "def": "words of hope after a bad day",
+   "ko": "내일은 나아질 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "You don't sound okay.",
+   "ko": "목소리가 안 좋네.",
+   "note": "You don't sound okay. = 괜찮지 않은 것 같네",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "sound",
+     "sound",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "I had a really bad day.",
+   "ko": "오늘 정말 안 좋은 하루였어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Do you want to talk, or not?",
+   "ko": "얘기할래, 말래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Not now. Maybe later.",
+   "ko": "지금은 말고. 나중에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "later",
+     "later",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Okay. I'm here if you need me.",
+   "ko": "알았어. 필요하면 나 여기 있어.",
+   "note": "I'm here if you need me. = 필요하면 나 여기 있어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I know. Thank you.",
+   "ko": "알아. 고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "Thank",
+     "thank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Tomorrow will be better.",
+   "ko": "내일은 더 나을 거야.",
+   "note": "Tomorrow will be better. = 내일은 나아질 거야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "It has to be.",
+   "ko": "그래야만 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

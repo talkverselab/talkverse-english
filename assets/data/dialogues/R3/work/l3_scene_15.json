@@ -1,0 +1,462 @@
+{
+ "id": "l3_scene_15",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "옷 가게에서",
+ "emoji": "👔",
+ "scene": "면접에 입을 옷을 고른다",
+ "where": "",
+ "goal": "원하는 것 설명하고 추천받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Clerk"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Can I help you find anything?",
+  "I'm looking for …",
+  "Do you have it in a smaller size?",
+  "Here you go.",
+  "It fits you well.",
+  "I'll take it."
+ ],
+ "keys": [
+  {
+   "expr": "Can I help you find anything?",
+   "def": "what a store worker says to a customer",
+   "ko": "찾으시는 거 있으세요?"
+  },
+  {
+   "expr": "I'm looking for …",
+   "def": "you say what you want to find or buy",
+   "ko": "…를 찾고 있어요"
+  },
+  {
+   "expr": "Do you have it in a smaller size?",
+   "def": "you ask for the same thing, but smaller",
+   "ko": "더 작은 치수 있어요?"
+  },
+  {
+   "expr": "Here you go.",
+   "def": "you say this when you give something to someone",
+   "ko": "여기 있어요"
+  },
+  {
+   "expr": "It fits you well.",
+   "def": "the size and shape are right for your body",
+   "ko": "잘 맞아요"
+  },
+  {
+   "expr": "I'll take it.",
+   "def": "you decide to buy it",
+   "ko": "이걸로 할게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hi there. Can I help you find anything?",
+   "ko": "안녕하세요. 찾으시는 거 도와드릴까요?",
+   "note": "Can I help you find anything? = 찾으시는 거 있으세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "help",
+     "help",
+     ""
+    ],
+    [
+     "find",
+     "find",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes, please. I'm looking for something to wear to a job interview.",
+   "ko": "네. 면접에 입고 갈 옷을 찾고 있어요.",
+   "note": "I'm looking for … = …를 찾고 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "please",
+     "please",
+     ""
+    ],
+    [
+     "looking",
+     "look",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "wear",
+     "wear",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ],
+    [
+     "interview",
+     "interview",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Great. What kind of company is it?",
+   "ko": "좋네요. 어떤 회사예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Great",
+     "great",
+     ""
+    ],
+    [
+     "kind",
+     "kind",
+     ""
+    ],
+    [
+     "company",
+     "company",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "A small one. Not too serious, but I still want to look good.",
+   "ko": "작은 회사요. 너무 딱딱하진 않은데 그래도 잘 보이고 싶어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "serious",
+     "serious",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Then you don't need a full suit. How about this jacket?",
+   "ko": "그럼 정장 한 벌까진 필요 없어요. 이 재킷은 어때요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "full",
+     "full",
+     ""
+    ],
+    [
+     "suit",
+     "suit",
+     ""
+    ],
+    [
+     "jacket",
+     "jacket",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I like the color. Do you have it in a smaller size?",
+   "ko": "색이 마음에 드네요. 더 작은 치수 있어요?",
+   "note": "Do you have it in a smaller size? = 더 작은 치수 있어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "color",
+     "color",
+     ""
+    ],
+    [
+     "smaller",
+     "small",
+     ""
+    ],
+    [
+     "size",
+     "size",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Let me check. Here you go. The fitting room is in the back.",
+   "ko": "확인해 볼게요. 여기요. 탈의실은 안쪽에 있어요.",
+   "note": "Here you go. = 여기 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "check",
+     "check",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "fitting",
+     "fit",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Thanks. So, how does it look?",
+   "ko": "감사해요. 그래서, 어때 보여요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "It fits you really well. You look like you already have the job.",
+   "ko": "정말 잘 맞아요. 벌써 합격한 사람 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "fits",
+     "fit",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "well",
+     "well",
+     ""
+    ],
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "job",
+     "job",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I hope they think so too. How much is it?",
+   "ko": "그쪽도 그렇게 생각해 주면 좋겠네요. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "It's on sale this week, so it's thirty percent off.",
+   "ko": "이번 주 할인이라 삼십 퍼센트 깎아 드려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sale",
+     "sale",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "thirty",
+     "thirty",
+     ""
+    ],
+    [
+     "percent",
+     "percent",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "Then I'll take it. Today is my lucky day.",
+   "ko": "그럼 이걸로 할게요. 오늘 운이 좋네요.",
+   "note": "I'll take it. = 이걸로 할게요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "Today",
+     "today",
+     ""
+    ],
+    [
+     "lucky",
+     "lucky",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  }
+ ]
+}

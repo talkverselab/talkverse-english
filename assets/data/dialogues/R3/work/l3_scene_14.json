@@ -1,0 +1,426 @@
+{
+ "id": "l3_scene_14",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "퇴근길",
+ "emoji": "🌇",
+ "scene": "같은 방향 동료와 역까지 걸으며 이야기한다",
+ "where": "",
+ "goal": "하루 이야기와 일 밖의 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Greg"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "head to",
+  "What a day.",
+  "Tell me about it.",
+  "I honestly don't know.",
+  "figure it out"
+ ],
+ "keys": [
+  {
+   "expr": "head to",
+   "def": "to go in the direction of a place",
+   "ko": "…로 가다"
+  },
+  {
+   "expr": "What a day.",
+   "def": "you say this after a long, hard day",
+   "ko": "무슨 하루가 이래"
+  },
+  {
+   "expr": "Tell me about it.",
+   "def": "I feel the same; I know it very well",
+   "ko": "내 말이"
+  },
+  {
+   "expr": "I honestly don't know.",
+   "def": "I really have no answer",
+   "ko": "솔직히 모르겠어"
+  },
+  {
+   "expr": "figure it out",
+   "def": "to find the answer after thinking",
+   "ko": "알아내다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Are you heading to the station? I'll walk with you.",
+   "ko": "역으로 가? 같이 걷자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "heading",
+     "head",
+     ""
+    ],
+    [
+     "station",
+     "station",
+     ""
+    ],
+    [
+     "walk",
+     "walk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Sure. What a day. I thought it would never end.",
+   "ko": "좋아. 무슨 하루가 이래. 영영 안 끝나는 줄 알았어.",
+   "note": "What a day. = 무슨 하루가 이래",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Sure",
+     "sure",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "end",
+     "end",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Tell me about it. I had four meetings, and I can't remember any of them.",
+   "ko": "내 말이. 회의가 네 개였는데 하나도 기억이 안 나.",
+   "note": "Tell me about it. = 내 말이",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "meetings",
+     "meeting",
+     ""
+    ],
+    [
+     "remember",
+     "remember",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Do you ever think about doing something else?",
+   "ko": "다른 일 해 볼 생각 해 본 적 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "doing",
+     "doing",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "else",
+     "else",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Every Monday. Then Friday comes, and I forget.",
+   "ko": "월요일마다. 그러다 금요일이 오면 잊어버려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Monday",
+     "monday",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ],
+    [
+     "comes",
+     "come",
+     ""
+    ],
+    [
+     "forget",
+     "forget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "What would you do, if money didn't matter?",
+   "ko": "돈이 상관없다면 뭘 하고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "matter",
+     "matter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I'd open a small place by the water. Just coffee and books.",
+   "ko": "물가에 작은 가게를 열 거야. 커피랑 책만 있는.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "open",
+     "open",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "water",
+     "water",
+     ""
+    ],
+    [
+     "coffee",
+     "coffee",
+     ""
+    ],
+    [
+     "books",
+     "book",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "That sounds perfect. I'd be there every day.",
+   "ko": "완벽하네. 난 매일 갈 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sounds",
+     "sound",
+     ""
+    ],
+    [
+     "perfect",
+     "perfect",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Good, because you'd be my only customer. What about you?",
+   "ko": "다행이다, 손님이 너 하나뿐일 테니까. 넌?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "customer",
+     "customer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I honestly don't know. Maybe that's my problem.",
+   "ko": "솔직히 모르겠어. 그게 내 문제일지도.",
+   "note": "I honestly don't know. = 솔직히 모르겠어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "honestly",
+     "honest",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "It's not a problem. You have time to figure it out.",
+   "ko": "문제 아니야. 알아낼 시간은 있어.",
+   "note": "figure it out = 알아내다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "figure",
+     "figure",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I hope so. Oh, here's my train. See you tomorrow.",
+   "ko": "그랬으면 좋겠다. 아, 내 기차 왔네. 내일 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "hope",
+     "hope",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

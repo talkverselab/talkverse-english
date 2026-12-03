@@ -1,0 +1,327 @@
+{
+ "id": "l2_chat_30",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "일 주년",
+ "emoji": "🥂",
+ "scene": "사귄 지 일 년 되는 날 아침",
+ "where": "채팅",
+ "goal": "기념일에 마음 전하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jay"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "I'm joking.",
+  "take back",
+  "in trouble"
+ ],
+ "keys": [
+  {
+   "expr": "I'm joking.",
+   "def": "it was not true; I said it for fun",
+   "ko": "농담이야"
+  },
+  {
+   "expr": "take back",
+   "def": "to take again something you gave",
+   "ko": "도로 가져가다"
+  },
+  {
+   "expr": "in trouble",
+   "def": "in a bad situation, often because of something you did",
+   "ko": "큰일 난"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Do you know what day it is today?",
+   "ko": "오늘이 무슨 날인지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Friday?",
+   "ko": "금요일?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "{name}.",
+   "ko": "{name}.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I'm joking. One year. Of course I remember.",
+   "ko": "농담이야. 일 년. 당연히 기억하지.",
+   "note": "I'm joking. = 농담이야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "joking",
+     "joke",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "remember",
+     "remember",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "You scared me. I almost took back your present.",
+   "ko": "놀랐잖아. 선물 도로 가져갈 뻔했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "scared",
+     "scared",
+     ""
+    ],
+    [
+     "almost",
+     "almost",
+     ""
+    ],
+    [
+     "took",
+     "take",
+     ""
+    ],
+    [
+     "present",
+     "present",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "You got me a present? Now I'm really in trouble.",
+   "ko": "선물 샀어? 이제 나 진짜 큰일 났네.",
+   "note": "in trouble = 큰일 난",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "present",
+     "present",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "trouble",
+     "trouble",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "You forgot to get one?",
+   "ko": "선물 사는 거 잊었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "forgot",
+     "forget",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "I didn't forget. Look outside your door.",
+   "ko": "안 잊었어. 문밖을 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "forget",
+     "forget",
+     ""
+    ],
+    [
+     "Look",
+     "look",
+     ""
+    ],
+    [
+     "outside",
+     "outside",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "You're here? Right now?",
+   "ko": "여기 왔어? 지금?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Happy one year. Open the door. It's cold.",
+   "ko": "일 주년 축하해. 문 열어 줘. 추워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Happy",
+     "happy",
+     ""
+    ],
+    [
+     "year",
+     "year",
+     ""
+    ],
+    [
+     "Open",
+     "open",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ],
+    [
+     "cold",
+     "cold",
+     ""
+    ]
+   ]
+  }
+ ]
+}

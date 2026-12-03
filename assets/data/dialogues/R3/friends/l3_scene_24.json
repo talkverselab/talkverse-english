@@ -1,0 +1,466 @@
+{
+ "id": "l3_scene_24",
+ "written_by": "c",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "약속을 잊다",
+ "emoji": "🫣",
+ "scene": "친구와의 약속을 까맣게 잊었다",
+ "where": "",
+ "goal": "실수를 인정하고 사과하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Beth"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Tell me you're joking.",
+  "It slipped my mind.",
+  "I have no excuse.",
+  "on thin ice",
+  "make it up to you"
+ ],
+ "keys": [
+  {
+   "expr": "Tell me you're joking.",
+   "def": "I hope this is not true",
+   "ko": "농담이라고 해 줘"
+  },
+  {
+   "expr": "It slipped my mind.",
+   "def": "I forgot it",
+   "ko": "깜빡했어"
+  },
+  {
+   "expr": "I have no excuse.",
+   "def": "I can't give a good reason; it is my fault",
+   "ko": "변명의 여지가 없어"
+  },
+  {
+   "expr": "on thin ice",
+   "def": "in a situation where one more mistake will bring trouble",
+   "ko": "아슬아슬한 처지인"
+  },
+  {
+   "expr": "make it up to you",
+   "def": "to do something nice because I did something bad",
+   "ko": "만회하다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Where are you? I've been waiting for half an hour.",
+   "ko": "어디야? 삼십 분째 기다리고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "dict": true,
+   "lemmas": [
+    [
+     "waiting",
+     "wait",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Waiting? Wait. Was that today?",
+   "ko": "기다려? 잠깐. 그게 오늘이었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Waiting",
+     "wait",
+     ""
+    ],
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Please tell me you're joking.",
+   "ko": "농담이라고 해 줘.",
+   "note": "Tell me you're joking. = 농담이라고 해 줘",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "key": true,
+   "lemmas": [
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "joking",
+     "joke",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I'm so sorry. It completely slipped my mind. I thought it was next week.",
+   "ko": "정말 미안해. 완전히 깜빡했어. 다음 주인 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "completely",
+     "complete",
+     ""
+    ],
+    [
+     "slipped",
+     "slip",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ],
+    [
+     "thought",
+     "think",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "We talked about it two days ago!",
+   "ko": "이틀 전에 얘기했잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "talked",
+     "talk",
+     ""
+    ],
+    [
+     "days",
+     "day",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I know. I have no excuse. I can be there in twenty minutes.",
+   "ko": "알아. 변명의 여지가 없어. 이십 분이면 갈 수 있어.",
+   "note": "I have no excuse. = 변명의 여지가 없어",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "twenty",
+     "twenty",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "I already ordered. I'm eating alone like a sad person.",
+   "ko": "벌써 주문했어. 불쌍한 사람처럼 혼자 먹고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "ordered",
+     "order",
+     ""
+    ],
+    [
+     "eating",
+     "eat",
+     ""
+    ],
+    [
+     "alone",
+     "alone",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "sad",
+     "sad",
+     ""
+    ],
+    [
+     "person",
+     "person",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Don't finish. Order something for me, and I'll pay for everything.",
+   "ko": "다 먹지 마. 내 것도 시켜 줘, 내가 전부 낼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "finish",
+     "finish",
+     ""
+    ],
+    [
+     "Order",
+     "order",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "pay",
+     "pay",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Everything? The most expensive thing here is forty dollars.",
+   "ko": "전부? 여기서 제일 비싼 게 사십 달러인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Everything",
+     "everything",
+     ""
+    ],
+    [
+     "expensive",
+     "expensive",
+     ""
+    ],
+    [
+     "thing",
+     "thing",
+     ""
+    ],
+    [
+     "forty",
+     "forty",
+     ""
+    ],
+    [
+     "dollars",
+     "dollar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Order two. I'm putting my shoes on right now.",
+   "ko": "두 개 시켜. 지금 신발 신고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Order",
+     "order",
+     ""
+    ],
+    [
+     "putting",
+     "put",
+     ""
+    ],
+    [
+     "shoes",
+     "shoe",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Fine. But you're on thin ice, {name}.",
+   "ko": "좋아. 근데 너 지금 아슬아슬해, {name}.",
+   "note": "on thin ice = 아슬아슬한 처지인",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "key": true,
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "thin",
+     "thin",
+     ""
+    ],
+    [
+     "ice",
+     "ice",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I'll make it up to you. Starting in nineteen minutes.",
+   "ko": "만회할게. 십구 분 뒤부터.",
+   "note": "make it up to you = 만회하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "Starting",
+     "start",
+     ""
+    ],
+    [
+     "nineteen",
+     "nineteen",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  }
+ ]
+}

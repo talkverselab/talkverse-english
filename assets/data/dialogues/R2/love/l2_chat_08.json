@@ -1,0 +1,305 @@
+{
+ "id": "l2_chat_08",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "답이 늦은 이유",
+ "emoji": "🔕",
+ "scene": "답이 없어서 서운했던 걸 푼다",
+ "where": "채팅",
+ "goal": "오해 풀기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucas"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "mad at me",
+  "My phone died.",
+  "You could have told me."
+ ],
+ "keys": [
+  {
+   "expr": "mad at me",
+   "def": "angry with me",
+   "ko": "나한테 화난"
+  },
+  {
+   "expr": "My phone died.",
+   "def": "the phone has no power left",
+   "ko": "폰이 꺼졌어"
+  },
+  {
+   "expr": "You could have told me.",
+   "def": "it was possible to tell me, but you didn't",
+   "ko": "말해 줄 수도 있었잖아"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Are you mad at me?",
+   "ko": "나한테 화났어?",
+   "note": "mad at me = 나한테 화난",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "mad",
+     "mad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "No. Why would I be mad?",
+   "ko": "아니. 내가 왜 화가 나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "mad",
+     "mad",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Because I didn't answer all day yesterday.",
+   "ko": "어제 하루 종일 답을 안 해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "answer",
+     "answer",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "yesterday",
+     "yesterday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Okay, maybe a little. I was worried about you.",
+   "ko": "그래, 조금은. 걱정했단 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "worried",
+     "worry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I'm sorry. My phone died, and I got home really late.",
+   "ko": "미안해. 폰이 꺼졌는데 집에 진짜 늦게 들어갔어.",
+   "note": "My phone died. = 폰이 꺼졌어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "key": true,
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "died",
+     "died",
+     ""
+    ],
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "late",
+     "late",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "You could have told me this morning.",
+   "ko": "오늘 아침에 말해 줄 수도 있었잖아.",
+   "note": "You could have told me. = 말해 줄 수도 있었잖아",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "annoyed",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "told",
+     "tell",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "You're right. I should have. It won't happen again.",
+   "ko": "네 말이 맞아. 그랬어야 했어. 다신 안 그럴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "happen",
+     "happen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Fine. But you owe me a long call tonight.",
+   "ko": "좋아. 대신 오늘 밤 길게 통화해야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "owe",
+     "owe",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "call",
+     "call",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "As long as you want.",
+   "ko": "네가 원하는 만큼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "heart": true,
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  }
+ ]
+}

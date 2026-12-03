@@ -1,0 +1,214 @@
+{
+ "id": "l1_chat_13",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "집에 잘 갔어?",
+ "emoji": "🏠",
+ "scene": "헤어진 뒤 잘 도착했는지 묻는다",
+ "where": "채팅",
+ "goal": "도착 알리기와 오늘 좋았다는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "get home okay",
+  "I had a great time.",
+  "Not at all."
+ ],
+ "keys": [
+  {
+   "expr": "get home okay",
+   "def": "come home with no problem",
+   "ko": "집에 잘 들어가다"
+  },
+  {
+   "expr": "I had a great time.",
+   "def": "you say this after a good day or night with someone",
+   "ko": "정말 즐거웠어"
+  },
+  {
+   "expr": "Not at all.",
+   "def": "a strong but soft way to say no",
+   "ko": "전혀 아니야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Did you get home okay?",
+   "ko": "집에 잘 들어갔어?",
+   "note": "get home okay = 집에 잘 들어가다",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "home",
+     "home",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes, I just got in.",
+   "ko": "응, 방금 들어왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Good. I had a great time today.",
+   "ko": "다행이다. 오늘 정말 즐거웠어.",
+   "note": "I had a great time. = 정말 즐거웠어",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Me too. We should do it again.",
+   "ko": "나도. 우리 또 하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "How about next week?",
+   "ko": "다음 주 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "So soon?",
+   "ko": "그렇게 빨리?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "soon",
+     "soon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Is that a problem?",
+   "ko": "그게 문제야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No. Not at all.",
+   "ko": "아니. 전혀.",
+   "note": "Not at all. = 전혀 아니야",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "heart": true,
+   "lemmas": []
+  }
+ ]
+}

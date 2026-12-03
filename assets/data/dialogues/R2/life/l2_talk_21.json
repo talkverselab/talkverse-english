@@ -1,0 +1,310 @@
+{
+ "id": "l2_talk_21",
+ "written_by": "c",
+ "region": "R2",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이사 온 이웃",
+ "emoji": "📦",
+ "scene": "옆집에 새로 이사 온 사람을 돕는다",
+ "where": "",
+ "goal": "이웃과 친구 되기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tom"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "need a hand",
+  "way too many",
+  "since"
+ ],
+ "keys": [
+  {
+   "expr": "need a hand",
+   "def": "need some help",
+   "ko": "도움이 필요하다"
+  },
+  {
+   "expr": "way too many",
+   "def": "a lot more than is good",
+   "ko": "너무너무 많은"
+  },
+  {
+   "expr": "since",
+   "def": "because",
+   "ko": "…니까"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Do you need a hand with those boxes?",
+   "ko": "그 상자들 좀 도와드릴까요?",
+   "note": "need a hand = 도움이 필요하다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "hand",
+     "hand",
+     ""
+    ],
+    [
+     "boxes",
+     "box",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "That would be great. I have way too many.",
+   "ko": "그럼 정말 좋죠. 너무 많아서요.",
+   "note": "way too many = 너무너무 많은",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "way",
+     "way",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I'm {name}. I live right next door.",
+   "ko": "전 {name}예요. 바로 옆집에 살아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "live",
+     "live",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ],
+    [
+     "door",
+     "door",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Tom. I just moved here for work.",
+   "ko": "톰이에요. 일 때문에 막 이사 왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "Tom",
+     "tom",
+     ""
+    ],
+    [
+     "moved",
+     "move",
+     ""
+    ],
+    [
+     "work",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Then you don't know the area yet.",
+   "ko": "그럼 아직 이 동네는 잘 모르시겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "area",
+     "area",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Not at all. I can't even find a place to eat.",
+   "ko": "전혀요. 밥 먹을 데도 못 찾겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "find",
+     "find",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "eat",
+     "eat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "There's a great place down the street. I can show you.",
+   "ko": "길 아래쪽에 좋은 집이 있어요. 알려 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "great",
+     "great",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "street",
+     "street",
+     ""
+    ],
+    [
+     "show",
+     "show",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Tonight? I'll buy, since you carried half my house.",
+   "ko": "오늘 밤에요? 제가 살게요, 우리 집 절반을 옮겨 주셨으니.",
+   "note": "since = …니까",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Tonight",
+     "tonight",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "since",
+     "since",
+     ""
+    ],
+    [
+     "carried",
+     "carry",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ],
+    [
+     "house",
+     "house",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Then I'll carry the other half too.",
+   "ko": "그럼 나머지 절반도 옮겨 드리죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "carry",
+     "carry",
+     ""
+    ],
+    [
+     "half",
+     "half",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "id": "l2_chat_20",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "고백",
+ "emoji": "💗",
+ "scene": "오랜 친구에게 마음을 털어놓는다",
+ "where": "채팅",
+ "goal": "마음 고백하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dylan"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Go on.",
+  "more than a friend"
+ ],
+ "keys": [
+  {
+   "expr": "Go on.",
+   "def": "please continue",
+   "ko": "계속 말해 봐"
+  },
+  {
+   "expr": "more than a friend",
+   "def": "not only a friend; someone you love",
+   "ko": "친구 이상으로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Can I tell you something a little scary?",
+   "ko": "좀 무서운 얘기 하나 해도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "dict": true,
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Scary? Now I'm scared. Go on.",
+   "ko": "무서운 얘기? 벌써 무섭네. 말해 봐.",
+   "note": "Go on. = 계속 말해 봐",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Scary",
+     "scary",
+     ""
+    ],
+    [
+     "scared",
+     "scared",
+     ""
+    ],
+    [
+     "Go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I think I like you. More than a friend.",
+   "ko": "나 너 좋아하는 것 같아. 친구 이상으로.",
+   "note": "more than a friend = 친구 이상으로",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "friend",
+     "friend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Hold on. Give me a second.",
+   "ko": "잠깐만. 조금만 시간을 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Hold",
+     "hold",
+     ""
+    ],
+    [
+     "Give",
+     "give",
+     ""
+    ],
+    [
+     "second",
+     "second",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Please say something. Anything.",
+   "ko": "뭐라도 말해 줘. 아무 말이나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Please",
+     "please",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "something",
+     "something",
+     ""
+    ],
+    [
+     "Anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Sorry. I was just reading it again. And again.",
+   "ko": "미안. 그냥 다시 읽고 있었어. 또 읽고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "reading",
+     "read",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Is that good or bad?",
+   "ko": "그건 좋은 거야, 나쁜 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "It's good. I've been waiting for you to say that.",
+   "ko": "좋은 거야. 네가 그 말 하길 기다리고 있었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "waiting",
+     "wait",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "You have? For how long?",
+   "ko": "그랬어? 얼마나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "long",
+     "long",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "About two years. You're really slow.",
+   "ko": "한 이 년쯤. 넌 진짜 느려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "years",
+     "year",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "slow",
+     "slow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

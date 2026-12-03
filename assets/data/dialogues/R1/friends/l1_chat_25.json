@@ -1,0 +1,266 @@
+{
+ "id": "l1_chat_25",
+ "written_by": "c",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "잘 자",
+ "emoji": "🌙",
+ "scene": "자기 전 마지막 문자",
+ "where": "채팅",
+ "goal": "밤 인사",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lily"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "Five more minutes.",
+  "Good one.",
+  "Sweet dreams."
+ ],
+ "keys": [
+  {
+   "expr": "Five more minutes.",
+   "def": "you ask for a little more time",
+   "ko": "오 분만 더"
+  },
+  {
+   "expr": "Good one.",
+   "def": "you say this when someone says something funny or smart",
+   "ko": "말 잘하네, 재밌네"
+  },
+  {
+   "expr": "Sweet dreams.",
+   "def": "a warm thing to say at night",
+   "ko": "좋은 꿈 꿔"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "It's late. You should go to bed.",
+   "ko": "늦었어. 이제 자야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "late",
+     "late",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "bed",
+     "bed",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Five more minutes.",
+   "ko": "오 분만 더.",
+   "note": "Five more minutes. = 오 분만 더",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "You said that an hour ago.",
+   "ko": "한 시간 전에도 그랬잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "said",
+     "say",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "Did I? Time goes so fast with you.",
+   "ko": "내가? 너랑 있으면 시간이 너무 빨리 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "heart": true,
+   "lemmas": [
+    [
+     "Time",
+     "time",
+     ""
+    ],
+    [
+     "goes",
+     "go",
+     ""
+    ],
+    [
+     "fast",
+     "fast",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Good one. Now go to sleep.",
+   "ko": "말은 잘해. 이제 자.",
+   "note": "Good one. = 말 잘하네, 재밌네",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "sleep",
+     "sleep",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Okay, okay. Good night.",
+   "ko": "알았어, 알았어. 잘 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "dict": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Good night. Sweet dreams.",
+   "ko": "잘 자. 좋은 꿈 꿔.",
+   "note": "Sweet dreams. = 좋은 꿈 꿔",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "Sweet",
+     "sweet",
+     ""
+    ],
+    [
+     "dreams",
+     "dream",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Talk to you tomorrow.",
+   "ko": "내일 얘기하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Talk",
+     "talk",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

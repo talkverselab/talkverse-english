@@ -1,0 +1,465 @@
+{
+ "id": "l3_scene_29",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "병원 예약",
+ "emoji": "🩺",
+ "scene": "전화로 진료 예약을 잡는다",
+ "where": "",
+ "goal": "증상 말하고 시간 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agent"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "make an appointment",
+  "It's not getting any better.",
+  "The doctor can see you at ten.",
+  "feel worse",
+  "drink a lot of water"
+ ],
+ "keys": [
+  {
+   "expr": "make an appointment",
+   "def": "to set a day and time to see a doctor",
+   "ko": "예약을 잡다"
+  },
+  {
+   "expr": "It's not getting any better.",
+   "def": "it stays the same or bad",
+   "ko": "나아지질 않아요"
+  },
+  {
+   "expr": "The doctor can see you at ten.",
+   "def": "ten is the time you can meet the doctor",
+   "ko": "열 시에 진료 가능해요"
+  },
+  {
+   "expr": "feel worse",
+   "def": "to feel more sick than before",
+   "ko": "더 안 좋아지다"
+  },
+  {
+   "expr": "drink a lot of water",
+   "def": "what people tell you when you are sick",
+   "ko": "물을 많이 마시다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Good morning, doctor's office. How can I help?",
+   "ko": "안녕하세요, 병원입니다. 무엇을 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ],
+    [
+     "doctor's",
+     "doctor",
+     ""
+    ],
+    [
+     "office",
+     "office",
+     ""
+    ],
+    [
+     "help",
+     "help",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Hi, I'd like to make an appointment, please.",
+   "ko": "안녕하세요, 예약을 하고 싶은데요.",
+   "note": "make an appointment = 예약을 잡다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "appointment",
+     "appointment",
+     ""
+    ],
+    [
+     "please",
+     "please",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Of course. What seems to be the problem?",
+   "ko": "네. 어디가 불편하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "course",
+     "course",
+     ""
+    ],
+    [
+     "seems",
+     "seem",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I've had a bad cough for about a week, and it's not getting any better.",
+   "ko": "일주일쯤 기침이 심한데 전혀 나아지질 않아요.",
+   "note": "It's not getting any better. = 나아지질 않아요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "bad",
+     "worse",
+     ""
+    ],
+    [
+     "cough",
+     "cough",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "getting",
+     "get",
+     ""
+    ],
+    [
+     "better",
+     "good",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Do you have a fever?",
+   "ko": "열은 있으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "fever",
+     "fever",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "A little, at night. And I feel tired all the time.",
+   "ko": "조금요, 밤에. 그리고 늘 피곤해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "night",
+     "night",
+     ""
+    ],
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "tired",
+     "tire",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "The doctor can see you tomorrow at ten, or Thursday at three.",
+   "ko": "선생님은 내일 열 시나 목요일 세 시에 진료 가능하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "doctor",
+     "doctor",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "Thursday",
+     "thursday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Tomorrow at ten works. Do I need to bring anything?",
+   "ko": "내일 열 시가 좋겠어요. 가져가야 할 게 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "dict": true,
+   "lemmas": [
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "works",
+     "work",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "bring",
+     "bring",
+     ""
+    ],
+    [
+     "anything",
+     "anything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Just your ID and a list of any medicine you're taking.",
+   "ko": "신분증이랑 드시는 약 목록만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ID",
+     "id",
+     ""
+    ],
+    [
+     "list",
+     "list",
+     ""
+    ],
+    [
+     "medicine",
+     "medicine",
+     ""
+    ],
+    [
+     "taking",
+     "take",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Okay. And if I feel worse tonight?",
+   "ko": "알겠습니다. 오늘 밤에 더 안 좋아지면요?",
+   "note": "feel worse = 더 안 좋아지다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "feel",
+     "feel",
+     ""
+    ],
+    [
+     "worse",
+     "bad",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Then don't wait. Go to the hospital. But try to rest and drink a lot of water.",
+   "ko": "그럼 기다리지 마시고 큰 병원으로 가세요. 그래도 푹 쉬고 물 많이 드세요.",
+   "note": "drink a lot of water = 물을 많이 마시다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "Go",
+     "go",
+     ""
+    ],
+    [
+     "hospital",
+     "hospital",
+     ""
+    ],
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "rest",
+     "rest",
+     ""
+    ],
+    [
+     "drink",
+     "drink",
+     ""
+    ],
+    [
+     "lot",
+     "lot",
+     ""
+    ],
+    [
+     "water",
+     "water",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I will. Thank you. See you tomorrow.",
+   "ko": "그럴게요. 감사합니다. 내일 뵐게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Thank",
+     "thank",
+     ""
+    ],
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  }
+ ]
+}

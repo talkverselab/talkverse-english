@@ -1,0 +1,407 @@
+{
+ "id": "l3_scene_12",
+ "written_by": "c",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "부탁을 거절하다",
+ "emoji": "🗓️",
+ "scene": "동료가 주말 근무를 바꿔 달라고 한다",
+ "where": "",
+ "goal": "미안해하며 거절하고 다른 길 찾기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Brian"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "a favor to ask",
+  "cover for me",
+  "I wish I could.",
+  "I'm afraid not.",
+  "You're the best."
+ ],
+ "keys": [
+  {
+   "expr": "a favor to ask",
+   "def": "something I want you to do for me",
+   "ko": "부탁할 일"
+  },
+  {
+   "expr": "cover for me",
+   "def": "to do my work when I can't be there",
+   "ko": "나 대신 일해 주다"
+  },
+  {
+   "expr": "I wish I could.",
+   "def": "I want to, but I can't",
+   "ko": "그러고 싶지만 못 해"
+  },
+  {
+   "expr": "I'm afraid not.",
+   "def": "a polite, soft \"no\"",
+   "ko": "미안하지만 안 돼"
+  },
+  {
+   "expr": "You're the best.",
+   "def": "a warm thank-you to a friend",
+   "ko": "네가 최고야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hey, I have a big favor to ask. Are you working this Saturday?",
+   "ko": "저기, 큰 부탁이 하나 있어. 이번 토요일에 일해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "favor",
+     "favor",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "working",
+     "work",
+     ""
+    ],
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "No, I'm off. Why?",
+   "ko": "아니, 쉬는 날이야. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Could you cover for me? My sister is getting married.",
+   "ko": "나 대신 일해 줄 수 있어? 여동생이 결혼하거든.",
+   "note": "cover for me = 나 대신 일해 주다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "key": true,
+   "lemmas": [
+    [
+     "cover",
+     "cover",
+     ""
+    ],
+    [
+     "sister",
+     "sister",
+     ""
+    ],
+    [
+     "getting",
+     "get",
+     ""
+    ],
+    [
+     "married",
+     "marry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "This Saturday? Oh, I wish I could, but I already have plans.",
+   "ko": "이번 토요일? 아, 그러고 싶은데 이미 약속이 있어.",
+   "note": "I wish I could. = 그러고 싶지만 못 해",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "Saturday",
+     "saturday",
+     ""
+    ],
+    [
+     "wish",
+     "wish",
+     ""
+    ],
+    [
+     "plans",
+     "plan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Is there any way you could move them?",
+   "ko": "혹시 옮길 방법은 없을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "way",
+     "way",
+     ""
+    ],
+    [
+     "move",
+     "move",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "I'm afraid not. My parents are coming to visit. They booked it months ago.",
+   "ko": "미안하지만 안 돼. 부모님이 오시거든. 몇 달 전에 잡으신 거야.",
+   "note": "I'm afraid not. = 미안하지만 안 돼",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "key": true,
+   "lemmas": [
+    [
+     "afraid",
+     "afraid",
+     ""
+    ],
+    [
+     "parents",
+     "parent",
+     ""
+    ],
+    [
+     "coming",
+     "come",
+     ""
+    ],
+    [
+     "visit",
+     "visit",
+     ""
+    ],
+    [
+     "booked",
+     "book",
+     ""
+    ],
+    [
+     "months",
+     "month",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "No, I understand. Family comes first.",
+   "ko": "아니야, 이해해. 가족이 먼저지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "understand",
+     "understand",
+     ""
+    ],
+    [
+     "Family",
+     "family",
+     ""
+    ],
+    [
+     "comes",
+     "come",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Did you ask Tina? I think she wanted more hours this month.",
+   "ko": "티나한테 물어봤어? 이번 달에 더 일하고 싶어 했던 것 같은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "Tina",
+     "tina",
+     ""
+    ],
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ],
+    [
+     "hours",
+     "hour",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I didn't think of that. I'll ask her right now.",
+   "ko": "그 생각은 못 했네. 지금 바로 물어볼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "think",
+     "think",
+     ""
+    ],
+    [
+     "ask",
+     "ask",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "And if she can't, come back to me. Maybe I can do the morning.",
+   "ko": "그리고 티나가 안 되면 다시 말해. 오전은 될지도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "You're the best. I'll save you some cake from the party.",
+   "ko": "네가 최고다. 잔치에서 케이크 좀 챙겨 올게.",
+   "note": "You're the best. = 네가 최고야",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "save",
+     "save",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "party",
+     "party",
+     ""
+    ]
+   ]
+  }
+ ]
+}

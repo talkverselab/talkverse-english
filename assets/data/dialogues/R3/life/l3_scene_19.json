@@ -1,0 +1,465 @@
+{
+ "id": "l3_scene_19",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "운동을 시작하다",
+ "emoji": "💪",
+ "scene": "운동을 시작한 친구와 서로 근황을 말한다",
+ "where": "",
+ "goal": "새 습관 이야기와 같이 하자고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lisa"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "work out",
+  "Good for you!",
+  "How often …?",
+  "quit",
+  "keep each other honest",
+  "go easy on me"
+ ],
+ "keys": [
+  {
+   "expr": "work out",
+   "def": "to exercise your body",
+   "ko": "운동하다"
+  },
+  {
+   "expr": "Good for you!",
+   "def": "you are glad about something good the other person did",
+   "ko": "잘했네!"
+  },
+  {
+   "expr": "How often …?",
+   "def": "you ask how many times something happens",
+   "ko": "얼마나 자주 …?"
+  },
+  {
+   "expr": "quit",
+   "def": "to stop doing something",
+   "ko": "그만두다"
+  },
+  {
+   "expr": "keep each other honest",
+   "def": "to help each other not to be lazy or break a promise",
+   "ko": "서로 꾀부리지 않게 하다"
+  },
+  {
+   "expr": "go easy on me",
+   "def": "don't be too hard on me",
+   "ko": "살살 해 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "You look different. Have you been working out?",
+   "ko": "뭔가 달라 보인다. 운동해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "look",
+     "look",
+     ""
+    ],
+    [
+     "different",
+     "different",
+     ""
+    ],
+    [
+     "working",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "You can tell? I started going to the gym a month ago.",
+   "ko": "티 나? 한 달 전부터 헬스장 다니기 시작했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tell",
+     "tell",
+     ""
+    ],
+    [
+     "started",
+     "start",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "gym",
+     "gym",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "ago",
+     "ago",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Good for you! What made you start?",
+   "ko": "잘했다! 왜 시작하게 됐어?",
+   "note": "Good for you! = 잘했네!",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "made",
+     "make",
+     ""
+    ],
+    [
+     "start",
+     "start",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "I got tired just walking up the stairs. That scared me.",
+   "ko": "계단만 올라가도 지쳤거든. 그게 무서웠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "got",
+     "get",
+     ""
+    ],
+    [
+     "tired",
+     "tire",
+     ""
+    ],
+    [
+     "walking",
+     "walk",
+     ""
+    ],
+    [
+     "stairs",
+     "stairs",
+     ""
+    ],
+    [
+     "scared",
+     "scared",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I know that feeling. How often do you go?",
+   "ko": "그 기분 알아. 얼마나 자주 가?",
+   "note": "How often …? = 얼마나 자주 …?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "feeling",
+     "feel",
+     ""
+    ],
+    [
+     "go",
+     "go",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Three times a week. I wanted to quit after the first day, though.",
+   "ko": "일주일에 세 번. 근데 첫날 하고 그만두고 싶었어.",
+   "note": "quit = 그만두다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "times",
+     "time",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "wanted",
+     "want",
+     ""
+    ],
+    [
+     "quit",
+     "quit",
+     ""
+    ],
+    [
+     "after",
+     "after",
+     ""
+    ],
+    [
+     "first",
+     "first",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ],
+    [
+     "though",
+     "though",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "What changed your mind?",
+   "ko": "뭐 때문에 마음이 바뀌었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "changed",
+     "change",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "I already paid for three months. I hate wasting money more than I hate running.",
+   "ko": "석 달 치를 이미 냈거든. 뛰는 것보다 돈 버리는 게 더 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "paid",
+     "pay",
+     ""
+    ],
+    [
+     "months",
+     "month",
+     ""
+    ],
+    [
+     "hate",
+     "hate",
+     ""
+    ],
+    [
+     "wasting",
+     "waste",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "hate",
+     "hate",
+     ""
+    ],
+    [
+     "running",
+     "run",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "That's the best reason I've ever heard. Maybe I should join too.",
+   "ko": "내가 들어 본 것 중 최고의 이유네. 나도 등록해야 하나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "best",
+     "good",
+     ""
+    ],
+    [
+     "reason",
+     "reason",
+     ""
+    ],
+    [
+     "heard",
+     "hear",
+     ""
+    ],
+    [
+     "Maybe",
+     "maybe",
+     ""
+    ],
+    [
+     "join",
+     "join",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "You should. It's easier with a friend. We can keep each other honest.",
+   "ko": "해. 친구랑 하면 더 쉬워. 서로 땡땡이 못 치게 할 수 있고.",
+   "note": "keep each other honest = 서로 꾀부리지 않게 하다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "key": true,
+   "lemmas": [
+    [
+     "easier",
+     "easy",
+     ""
+    ],
+    [
+     "friend",
+     "friend",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "honest",
+     "honest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Okay, but go easy on me. I haven't run since school.",
+   "ko": "좋아, 근데 살살 해 줘. 학교 졸업하고 한 번도 안 뛰었어.",
+   "note": "go easy on me = 살살 해 줘",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "key": true,
+   "lemmas": [
+    [
+     "go",
+     "go",
+     ""
+    ],
+    [
+     "easy",
+     "easy",
+     ""
+    ],
+    [
+     "run",
+     "run",
+     ""
+    ],
+    [
+     "since",
+     "since",
+     ""
+    ],
+    [
+     "school",
+     "school",
+     ""
+    ]
+   ]
+  }
+ ]
+}

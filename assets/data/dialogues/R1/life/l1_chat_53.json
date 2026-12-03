@@ -1,0 +1,242 @@
+{
+ "id": "l1_chat_53",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "돈을 너무 썼어",
+ "emoji": "🧾",
+ "scene": "이번 달에 돈을 많이 쓴 친구",
+ "where": "채팅",
+ "goal": "쓴 돈 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "on sale",
+  "Kind of."
+ ],
+ "keys": [
+  {
+   "expr": "on sale",
+   "def": "sold at a lower price for a short time",
+   "ko": "할인 중인"
+  },
+  {
+   "expr": "Kind of.",
+   "def": "a little; not really",
+   "ko": "어느 정도는"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I spent too much this month.",
+   "ko": "이번 달에 돈을 너무 많이 썼어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "sad",
+   "dict": true,
+   "lemmas": [
+    [
+     "spent",
+     "spend",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "On what?",
+   "ko": "어디에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Food, mostly. And one large TV.",
+   "ko": "주로 먹는 데. 그리고 큰 티브이 하나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Food",
+     "food",
+     ""
+    ],
+    [
+     "large",
+     "large",
+     ""
+    ],
+    [
+     "TV",
+     "tv",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "A large TV is not food.",
+   "ko": "큰 티브이는 음식이 아닌데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "large",
+     "large",
+     ""
+    ],
+    [
+     "TV",
+     "tv",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "It was on sale. Half price!",
+   "ko": "할인 중이었어. 반값!",
+   "note": "on sale = 할인 중인",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "excited",
+   "key": true,
+   "lemmas": [
+    [
+     "sale",
+     "sale",
+     ""
+    ],
+    [
+     "Half",
+     "half",
+     ""
+    ],
+    [
+     "price",
+     "price",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Then you saved money. Kind of.",
+   "ko": "그럼 돈을 아낀 거네. 어느 정도는.",
+   "note": "Kind of. = 어느 정도는",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "saved",
+     "save",
+     ""
+    ],
+    [
+     "money",
+     "money",
+     ""
+    ],
+    [
+     "Kind",
+     "kind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "See? You understand me.",
+   "ko": "봐. 넌 날 이해하네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "understand",
+     "understand",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No. But I want to watch it.",
+   "ko": "아니. 근데 그거 보고 싶긴 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "watch",
+     "watch",
+     ""
+    ]
+   ]
+  }
+ ]
+}

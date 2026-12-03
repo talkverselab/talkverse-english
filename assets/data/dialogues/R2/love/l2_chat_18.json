@@ -1,0 +1,280 @@
+{
+ "id": "l2_chat_18",
+ "written_by": "c",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "부모님께 소개",
+ "emoji": "🏡",
+ "scene": "사귄 지 석 달, 부모님을 만나자고 한다",
+ "where": "채팅",
+ "goal": "중요한 부탁을 꺼내기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Amy"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "all the time",
+  "What if …?",
+  "Just be yourself."
+ ],
+ "keys": [
+  {
+   "expr": "all the time",
+   "def": "very often",
+   "ko": "맨날, 늘"
+  },
+  {
+   "expr": "What if …?",
+   "def": "you ask about something that may happen",
+   "ko": "…하면 어떡해?"
+  },
+  {
+   "expr": "Just be yourself.",
+   "def": "don't try to be a different person",
+   "ko": "평소대로 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "My parents want to meet you.",
+   "ko": "우리 부모님이 널 만나고 싶어 하셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "parents",
+     "parent",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Already? It's only been three months.",
+   "ko": "벌써? 이제 석 달밖에 안 됐는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "months",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "I know. But I talk about you all the time.",
+   "ko": "알아. 근데 내가 맨날 네 얘기를 하거든.",
+   "note": "all the time = 맨날, 늘",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "shy",
+   "key": true,
+   "heart": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "What do you say about me?",
+   "ko": "나에 대해 뭐라고 하는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "Only good things. So now they have big hopes.",
+   "ko": "좋은 것만. 그래서 지금 기대가 크셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "things",
+     "thing",
+     ""
+    ],
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "hopes",
+     "hope",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "That makes it worse. What if they don't like me?",
+   "ko": "그럼 더 안 좋은데. 날 안 좋아하시면 어떡해?",
+   "note": "What if …? = …하면 어떡해?",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "makes",
+     "make",
+     ""
+    ],
+    [
+     "worse",
+     "bad",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "They will. Just be yourself.",
+   "ko": "좋아하실 거야. 그냥 평소대로 해.",
+   "note": "Just be yourself. = 평소대로 해",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "yourself",
+     "yourself",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "And if \"myself\" drops the food again?",
+   "ko": "그 \"평소의 나\"가 또 음식을 떨어뜨리면?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "myself",
+     "myself",
+     ""
+    ],
+    [
+     "drops",
+     "drop",
+     ""
+    ],
+    [
+     "food",
+     "food",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Then my dad will love you. He does it too.",
+   "ko": "그럼 우리 아빠가 널 엄청 좋아하실걸. 아빠도 그러시거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dad",
+     "dad",
+     ""
+    ],
+    [
+     "love",
+     "love",
+     ""
+    ]
+   ]
+  }
+ ]
+}

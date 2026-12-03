@@ -1,0 +1,406 @@
+{
+ "id": "l3_scene_06",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "설거지는 누가?",
+ "emoji": "🍽️",
+ "scene": "룸메이트와 집안일 문제로 이야기한다",
+ "where": "",
+ "goal": "불만을 부드럽게 꺼내고 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nick"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "since Monday",
+  "I keep meaning to …",
+  "I get that.",
+  "That's fair.",
+  "I walked right into that."
+ ],
+ "keys": [
+  {
+   "expr": "since Monday",
+   "def": "from Monday until now",
+   "ko": "월요일부터 쭉"
+  },
+  {
+   "expr": "I keep meaning to …",
+   "def": "I want to do it, but I still haven't",
+   "ko": "계속 …하려고는 했는데"
+  },
+  {
+   "expr": "I get that.",
+   "def": "I understand your situation",
+   "ko": "그건 이해해"
+  },
+  {
+   "expr": "That's fair.",
+   "def": "I agree that it is right for both of us",
+   "ko": "그건 공평하네"
+  },
+  {
+   "expr": "I walked right into that.",
+   "def": "I made it easy for you to joke about me",
+   "ko": "내가 제 발로 걸려들었네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hey, do you have a second? I want to talk about the kitchen.",
+   "ko": "저기, 잠깐 시간 돼? 부엌 얘기 좀 하고 싶어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "dict": true,
+   "lemmas": [
+    [
+     "second",
+     "second",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "talk",
+     "talk",
+     ""
+    ],
+    [
+     "kitchen",
+     "kitchen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Uh-oh. Is this about the dishes?",
+   "ko": "어, 이거 설거지 얘기야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dishes",
+     "dish",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Kind of. They've been in the sink since Monday.",
+   "ko": "비슷해. 월요일부터 싱크대에 그대로 있어.",
+   "note": "since Monday = 월요일부터 쭉",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "key": true,
+   "lemmas": [
+    [
+     "Kind",
+     "kind",
+     ""
+    ],
+    [
+     "sink",
+     "sink",
+     ""
+    ],
+    [
+     "since",
+     "since",
+     ""
+    ],
+    [
+     "Monday",
+     "monday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "I know, I know. I've been so busy this week. I keep meaning to do them.",
+   "ko": "알아, 알아. 이번 주에 너무 바빴어. 계속 하려고는 했는데.",
+   "note": "I keep meaning to … = 계속 …하려고는 했는데",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "busy",
+     "busy",
+     ""
+    ],
+    [
+     "week",
+     "week",
+     ""
+    ],
+    [
+     "keep",
+     "keep",
+     ""
+    ],
+    [
+     "meaning",
+     "mean",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "I get that. I'm not mad. I just don't want it to become a problem.",
+   "ko": "이해해. 화난 건 아니야. 그냥 이게 문제가 되는 건 싫어서.",
+   "note": "I get that. = 그건 이해해",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "mad",
+     "mad",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "become",
+     "become",
+     ""
+    ],
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "You're right. It's not fair to you.",
+   "ko": "네 말이 맞아. 너한테 불공평하지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "fair",
+     "fair",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "How about this? Whoever cooks doesn't have to clean.",
+   "ko": "이건 어때? 요리한 사람은 설거지 안 하기.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "dict": true,
+   "lemmas": [
+    [
+     "Whoever",
+     "whoever",
+     ""
+    ],
+    [
+     "cooks",
+     "cook",
+     ""
+    ],
+    [
+     "clean",
+     "clean",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "But you cook almost every day.",
+   "ko": "근데 요리는 거의 매일 네가 하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "cook",
+     "cook",
+     ""
+    ],
+    [
+     "almost",
+     "almost",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Yes. That's the idea.",
+   "ko": "응. 그게 핵심이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "idea",
+     "idea",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Okay, okay. That's fair. I'll do them right now.",
+   "ko": "알았어, 알았어. 공평하네. 지금 바로 할게.",
+   "note": "That's fair. = 그건 공평하네",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "fair",
+     "fair",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Thanks. And I'll make dinner, so you'll have more to wash later.",
+   "ko": "고마워. 그리고 내가 저녁 할 테니까 이따 씻을 게 더 생길 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Thanks",
+     "thank",
+     ""
+    ],
+    [
+     "make",
+     "make",
+     ""
+    ],
+    [
+     "dinner",
+     "dinner",
+     ""
+    ],
+    [
+     "wash",
+     "wash",
+     ""
+    ],
+    [
+     "later",
+     "later",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "I walked right into that one.",
+   "ko": "내가 제 발로 걸려들었네.",
+   "note": "I walked right into that. = 내가 제 발로 걸려들었네",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "walked",
+     "walk",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ]
+   ]
+  }
+ ]
+}

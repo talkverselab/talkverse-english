@@ -1,0 +1,245 @@
+{
+ "id": "l1_chat_34",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "새 방",
+ "emoji": "🛋️",
+ "scene": "이사한 친구가 방 사진을 보낸다",
+ "where": "채팅",
+ "goal": "새집 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "chat",
+ "twist": 0,
+ "twist_type": "none",
+ "flags": [],
+ "expressions": [
+  "move in",
+  "Good question.",
+  "my place"
+ ],
+ "keys": [
+  {
+   "expr": "move in",
+   "def": "to start to live in a new house or room",
+   "ko": "이사 들어오다"
+  },
+  {
+   "expr": "Good question.",
+   "def": "you say this when you don't know the answer",
+   "ko": "좋은 질문이네(나도 모르겠다)"
+  },
+  {
+   "expr": "my place",
+   "def": "my house or room",
+   "ko": "우리 집"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "I moved in today. Look.",
+   "ko": "오늘 이사했어. 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "key": true,
+   "dict": true,
+   "lemmas": [
+    [
+     "moved",
+     "move",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ],
+    [
+     "Look",
+     "look",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Nice room! Lots of light.",
+   "ko": "방 좋다! 빛이 잘 드네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "room",
+     "room",
+     ""
+    ],
+    [
+     "Lots",
+     "lot",
+     ""
+    ],
+    [
+     "light",
+     "light",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Yes. But there's one problem.",
+   "ko": "응. 근데 문제가 하나 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "problem",
+     "problem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "What is it?",
+   "ko": "뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "I have no bed yet.",
+   "ko": "아직 침대가 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "dict": true,
+   "lemmas": [
+    [
+     "bed",
+     "bed",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "So where will you sleep tonight?",
+   "ko": "그럼 오늘 밤엔 어디서 자?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sleep",
+     "sleep",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Good question. On my books?",
+   "ko": "좋은 질문이야. 책 위에서?",
+   "note": "Good question. = 좋은 질문이네(나도 모르겠다)",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "amused",
+   "key": true,
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ],
+    [
+     "books",
+     "book",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Come stay at my place.",
+   "ko": "우리 집에 와서 자.",
+   "note": "my place = 우리 집",
+   "tags": [],
+   "new": [],
+   "ui": "bubble",
+   "emotion": "gentle",
+   "key": true,
+   "lemmas": [
+    [
+     "Come",
+     "come",
+     ""
+    ],
+    [
+     "stay",
+     "stay",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ]
+   ]
+  }
+ ]
+}
