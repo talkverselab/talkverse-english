@@ -276,3 +276,9 @@ _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자
 - 편 파일 맨 위 `written_by`: c = Claude 가 쓴 그대로 · cg = Claude 밑글 + 다른 모델 손질 · x = 다른 모델이 대사를 쓴 옛 회화. 앱은 이 칸을 읽지 않는다(화면·공개 페이지에 드러내지 않음).
 - 앱 회화 66편: x 59(뼈대만 Claude, 대사는 다른 모델 — `data/review/grok/queue_en.txt`) · cg 7(11-07 Claude 샘플을 11-09 다른 모델이 구어 손질, 커밋 71c9cb6). 토익 회화 18편 x. L0 문장 220 = c(`en_l0_sentences.json` 맨 위). 언어감각 10급 = c(`sense_course.json` 맨 위). 새 회화 130편 = c 120 · cg 10(`out/l*.json`, `review.py` 가 붙임). 시험 연습 문장은 따로 없고 회화 줄을 쓴다.
 - 편 목록 `~/talkverse/train/written_by/en.tsv`(225줄, 저장소 밖 — 공개 저장소라 커밋하지 않음).
+
+### 12-03 밤 메뉴 다시 옮김(공지 e4801da1, 사용자 「메뉴전부다시」) — 4/20 에서 Fable 한도로 멈춤
+- 화면 문구 네 글자 이상 528개를 Fable 하위 에이전트(동시 2개)가 처음부터 다시 옮긴다. 지침 `data/i18n/fable/BRIEF.md`, 원본 `data/i18n/fable/src.json`, 결과 `data/i18n/fable/<코드>.json` → 검사(자리표·줄바꿈·한글 0) 뒤 `data/i18n/tr/<코드>.json` 에 합치고 `pack_ui.py`.
+- **끝난 언어: ja · zh-Hant · vi · es**(앱 묶음에 합침). **남은 16개: th · id · fr · de · pt · it · nl · ms · fil · hi · kk · mn · uz · km · lo · my** — 12-03 밤 「Fable 한도, 12월 8일 09:00 풀림」(429)으로 멈춤. 한도가 풀리거나 사용자가 다른 방법을 정하면 같은 지침으로 2개씩 잇는다. 그때까지 16개 언어는 haiku 번역(세 글자 이하만 Fable 검토) 그대로.
+- 끝나면 볼 것: 「절벽 단어」 이름이 글자 그대로 옮겨짐(崖の単語·懸崖單字·Palabras del acantilado·Từ vựng dốc đứng) — 20개 언어를 한꺼번에 살핀다. vi 는 천 단위 구분을 1.626 식으로 바꿈.
+- 세 글자 이하 소리 표기(쉬·아이·에이 등)에 남아 있던 한글은 로마자로 바꿈(10개 언어).
