@@ -7,6 +7,7 @@ import '../core/prefs.dart';
 import '../core/level_label.dart';
 import 'curriculum_plan.dart';
 import 'dialogue_service.dart';
+import 'entitlement.dart';
 import 'learner_prefs.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22).
@@ -364,12 +365,13 @@ class CurriculumService {
   /// 단계 설명(없으면 빈 값).
   String levelDesc(String lv) => CurriculumPlan.instance.stages.where((s) => s.n == lv).firstOrNull?.desc ?? '';
 
-  /// 단계의 편 — 서버 목록 순서, 앱에 없는 편 id 는 건너뜀. R 코드를 넘기면(오답 보기 풀 등) 회화 레벨 목록.
+  /// 단계의 편 — 서버 목록 순서, 앱에 없는 편 id 와 잠긴 편은 건너뜀. R 코드를 넘기면(오답 보기 풀 등) 회화 레벨 목록.
   List<Dialogue> levelList([String? level]) {
     final lv = level ?? state.level;
     final st = CurriculumPlan.instance.stages.where((s) => s.n == lv).firstOrNull;
     if (st == null) return DialogueService.instance.list(region: lv);
-    return [for (final id in st.dialogueIds) ?DialogueService.instance.byId(id)];
+    // 잠긴 편은 뺀다(2026-12-03) — 이용권이 없으면 열 수 있는 편만으로 코스를 고르고 단계를 마친다. 사면 전편이 들어온다.
+    return [for (final id in st.dialogueIds) ?DialogueService.instance.byId(id)].where(Entitlement.episodeOpen).toList();
   }
 
   /// 레벨의 편을 모두 통과했나.
