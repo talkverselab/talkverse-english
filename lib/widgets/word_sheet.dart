@@ -56,7 +56,7 @@ class WordSheet extends StatelessWidget {
                   Padding(padding: const EdgeInsets.only(bottom: 4), child: Text(w.pos, style: const TextStyle(fontSize: 12, color: AppColors.muted, fontStyle: FontStyle.italic))),
                 ]),
                 const SizedBox(height: 6),
-                Text(tr(w.ko), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.4)),
+                Text(trWord(w.ko), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.4)),
                 const SizedBox(height: 8),
                 Row(children: [
                   Container(

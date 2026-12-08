@@ -379,7 +379,7 @@ class _LearnTabState extends State<LearnTab> {
             ),
             const SizedBox(height: 2),
             Text(
-              tr('한국 학습자, 오늘도 시작해요'),
+              tr('오늘도 시작해요'),
               style: const TextStyle(
                 fontSize: 13,
                 color: AppColors.sumiLight,

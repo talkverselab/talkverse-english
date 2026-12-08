@@ -33,4 +33,12 @@ void main() {
       }
     }
   });
+
+  test('낱말 뜻은 화면 문구와 한국어가 같아도 낱말 칸을 먼저 본다', () {
+    UiLang.debugSet('ja', const {'나': 'マイページ', '친구': '友だち'}, const {'나': '私'});
+    expect(UiLang.tr('나'), 'マイページ');
+    expect(UiLang.trWord('나'), '私');
+    expect(UiLang.trWord('친구'), '友だち');
+    expect(UiLang.parse('{"s":{"가":"a"},"c":{"나":"b"}}', 'c'), {'나': 'b'});
+  });
 }

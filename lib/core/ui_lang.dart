@@ -52,6 +52,7 @@ class UiLang {
 
   static const _key = '${storePrefix}ui_lang';
   static Map<String, String> _s = const {};
+  static Map<String, String> _w = const {}; // 화면 문구와 열쇠가 겹치는 낱말 뜻(묶음의 "c" 칸)
   static final _hangul = RegExp('[가-힣ㄱ-ㅎ]');
 
   static String nameOf(String c) => c == 'en' ? 'English' : langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
@@ -104,17 +105,25 @@ class UiLang {
 
   static Future<void> _load({bool fetch = true}) async {
     _s = const {};
+    _w = const {};
     if (code == 'ko') return;
     final s = <String, String>{};
+    var w = const <String, String>{};
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     try {
       s.addAll(parse(await ScriptSync.instance.load('i18n/$code.json')));
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     try {
       final f = await _contentFile(code);
-      if (f.existsSync()) s.addAll(parse(await f.readAsString()));
+      if (f.existsSync()) {
+        final text = await f.readAsString();
+        w = parse(text, 'c');
+        final ui = Map<String, String>.of(s);
+        s..addAll(parse(text))..addAll({for (final e in ui.entries) if (w.containsKey(e.key)) e.key: e.value});
+      }
     } catch (_) {}
     _s = s;
+    _w = w;
     if (fetch && code != 'en' && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
   }
 
@@ -141,15 +150,16 @@ class UiLang {
   }
 
   @visibleForTesting
-  static Map<String, String> parse(String text) => {
-        for (final e in ((json.decode(text) as Map<String, dynamic>)['s'] as Map<String, dynamic>? ?? const {}).entries)
+  static Map<String, String> parse(String text, [String part = 's']) => {
+        for (final e in ((json.decode(text) as Map<String, dynamic>)[part] as Map<String, dynamic>? ?? const {}).entries)
           if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
       };
 
   @visibleForTesting
-  static void debugSet(String c, Map<String, String> s) {
+  static void debugSet(String c, Map<String, String> s, [Map<String, String> w = const {}]) {
     code = c;
     _s = s;
+    _w = w;
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
@@ -161,4 +171,7 @@ class UiLang {
     final h2 = t.length != ko.length ? _s[t] : null;
     return h2 == null ? ko : ko.replaceFirst(t, h2);
   }
+
+  /// 낱말 뜻 — 화면 문구와 한국어가 같은 낱말(「나」·「강」 등)은 낱말 뜻 칸을 먼저 본다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_w[ko] ?? _w[ko.trim()] ?? tr(ko));
 }
