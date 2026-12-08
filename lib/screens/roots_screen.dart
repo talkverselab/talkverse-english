@@ -122,7 +122,7 @@ class _RootsScreenState extends State<RootsScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('뿌리 단어 패밀리'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 2),
-          const Text('LATIN · GREEK ROOTS', style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
+          Text(tr('라틴 · 그리스 어근'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
         ]),
       ),
       body: _loading

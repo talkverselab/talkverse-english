@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/english_decor.dart';
+import '../core/ui_lang.dart';
 import '../services/entitlement.dart';
 import '../widgets/today_mission.dart';
 import 'about_screen.dart';
@@ -327,7 +328,19 @@ class _LearnTabState extends State<LearnTab> {
   @override
   void initState() {
     super.initState();
+    UiLang.contentRev.addListener(_redraw);
     _load();
+  }
+
+  @override
+  void dispose() {
+    UiLang.contentRev.removeListener(_redraw);
+    super.dispose();
+  }
+
+  /// 뜻풀이 묶음을 받은 뒤 — 오늘의 편 제목이 고른 화면 언어로 바뀌게 다시 그린다.
+  void _redraw() {
+    if (mounted) setState(() {});
   }
 
   Future<void> _load() async {

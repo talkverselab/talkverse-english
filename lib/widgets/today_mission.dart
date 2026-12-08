@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import 'english_decor.dart';
 
 /// 오늘의 학습 카드 — 현재 진행 중인 에피소드 (후지산 일러스트 + progress).
 class TodayMissionCard extends StatelessWidget {
@@ -49,7 +48,7 @@ class TodayMissionCard extends StatelessWidget {
               bottom: 0,
               child: CustomPaint(
                 size: const Size(170, 100),
-                painter: _FujiPainter(),
+                painter: _DecorPainter(),
               ),
             ),
             Padding(
@@ -75,8 +74,6 @@ class TodayMissionCard extends StatelessWidget {
                           ),
                         ),
                       ),
-                      const SizedBox(width: 8),
-                      const SealStamp(text: '今', size: 24, color: AppColors.sumi),
                     ],
                   ),
                   const SizedBox(height: 10),
@@ -134,78 +131,16 @@ class TodayMissionCard extends StatelessWidget {
   }
 }
 
-/// 富士山 — 설산 실루엣 + 붉은 태양
-class _FujiPainter extends CustomPainter {
+/// 카드 오른쪽 아래 꾸밈 — 겹친 동그라미 둘(뜻 없는 무늬)
+class _DecorPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final w = size.width;
     final h = size.height;
-    // 태양
-    canvas.drawCircle(
-      Offset(w * 0.28, h * 0.32),
-      h * 0.16,
-      Paint()..color = AppColors.kinBright.withValues(alpha: 0.9),
-    );
-    // 산 몸체
-    final body = Paint()..color = AppColors.beniDeep;
-    final mountain = Path()
-      ..moveTo(0, h)
-      ..lineTo(w * 0.62, h * 0.18)
-      ..lineTo(w * 0.7, h * 0.18)
-      ..lineTo(w, h * 0.55)
-      ..lineTo(w, h)
-      ..close();
-    canvas.drawPath(mountain, body);
-    // 설관 (雪冠)
-    final snow = Paint()..color = AppColors.washi.withValues(alpha: 0.9);
-    final cap = Path()
-      ..moveTo(w * 0.52, h * 0.34)
-      ..lineTo(w * 0.62, h * 0.18)
-      ..lineTo(w * 0.7, h * 0.18)
-      ..lineTo(w * 0.8, h * 0.34)
-      ..lineTo(w * 0.75, h * 0.38)
-      ..lineTo(w * 0.7, h * 0.32)
-      ..lineTo(w * 0.66, h * 0.4)
-      ..lineTo(w * 0.61, h * 0.33)
-      ..lineTo(w * 0.57, h * 0.39)
-      ..close();
-    canvas.drawPath(cap, snow);
+    canvas.drawCircle(Offset(w * 0.78, h * 0.9), h * 0.62, Paint()..color = AppColors.washi.withValues(alpha: 0.07));
+    canvas.drawCircle(Offset(w * 0.42, h * 1.05), h * 0.42, Paint()..color = AppColors.kinBright.withValues(alpha: 0.16));
   }
 
   @override
-  bool shouldRepaint(_) => false;
-}
-
-/// 🔥 연속 학습 칩
-class StreakChip extends StatelessWidget {
-  final int days;
-  const StreakChip({super.key, required this.days});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-      decoration: BoxDecoration(
-        color: AppColors.beniDeep,
-        border: Border.all(color: AppColors.kinBright, width: 1),
-        borderRadius: BorderRadius.circular(20),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const Text('🔥', style: TextStyle(fontSize: 14)),
-          const SizedBox(width: 4),
-          Text(
-            '$days',
-            style: const TextStyle(
-              color: AppColors.kinBright,
-              fontWeight: FontWeight.w900,
-              fontSize: 13,
-              letterSpacing: 1,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }

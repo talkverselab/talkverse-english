@@ -97,7 +97,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             _SettingItem(
               icon: Icons.workspace_premium_outlined,
               title: tr('이용권'),
-              subtitle: Purchase.active ? tr('이용 중 — 모든 단계·회화가 열려 있어요') : tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 S6 이상'),
+              subtitle: Purchase.active ? tr('이용 중 — 모든 단계·회화가 열려 있어요') : tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 6단계부터'),
               onTap: () => PaywallScreen.show(context),
             ),
           ]),

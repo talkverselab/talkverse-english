@@ -50,6 +50,9 @@ class UiLang {
   /// 바뀌면 앱 전체를 다시 그린다(embed.dart 가 듣는다).
   static final ValueNotifier<String> notifier = ValueNotifier<String>('ko');
 
+  /// 뜻풀이 묶음을 새로 받아 읽을 때마다 오른다 — 이미 떠 있는 화면(홈)이 듣고 다시 그린다.
+  static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
+
   static const _key = '${storePrefix}ui_lang';
   static Map<String, String> _s = const {};
   static Map<String, String> _w = const {}; // 화면 문구와 열쇠가 겹치는 낱말 뜻(묶음의 "c" 칸)
@@ -124,7 +127,8 @@ class UiLang {
     } catch (_) {}
     _s = s;
     _w = w;
-    if (fetch && code != 'en' && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
+    // 영어 화면도 받는다 — 회화 제목·줄거리만 영어로(대사 뜻·메모·낱말 뜻은 한국어 그대로).
+    if (fetch && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
   }
 
   /// 학습 자료 뜻풀이 묶음(문장 뜻·낱말 뜻) — 크므로 고른 언어 것만, 서버 자리 `script/en/i18n_content/<코드>.json` 에서 받는다
@@ -145,7 +149,10 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load(fetch: false);
+      if (c == code) {
+        await _load(fetch: false);
+        contentRev.value++; // 떠 있는 홈이 새 뜻풀이로 다시 그리게
+      }
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 

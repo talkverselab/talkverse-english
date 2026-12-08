@@ -1143,7 +1143,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1142,excite,,신나게 하다,excite,verb,R5,N
 1143,reader,,"읽는 사람, 독자",reader,noun,R5,N
 1144,importance,,중요함,importance,noun,R5,N
-1145,distance,,거리,distance,noun,R5,N
+1145,distance,,거리 (떨어진 정도),distance,noun,R5,N
 1146,guide,,안내(하다)/안내원,guide,noun,R5,Y
 1147,grant,,허락하다/보조금,grant,verb,R5,N
 1148,taxi,,택시,taxi,noun,R5,Y
@@ -1544,7 +1544,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1543,export,,수출하다; 수출,export,verb,R6,N
 1544,entirely,,완전히,entirely,adv,R6,N
 1545,strongly,,강하게,strongly,adv,R6,N
-1546,bridge,,다리,bridge,noun,R6,Y
+1546,bridge,,다리 (건너는),bridge,noun,R6,Y
 1547,consist,,~로 이루어지다,consist,verb,R6,N
 1548,graduate,,졸업하다; 졸업생,graduate,verb,R6,N
 1549,brand,,상표,brand,noun,R6,N

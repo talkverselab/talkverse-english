@@ -22,7 +22,8 @@ const _kDoneKey = 'sense_course_done';
 const _kAsset = 'assets/data/grammar/sense_course.json';
 
 /// 화면 이름: 언어감각 급은 S1~S10(S = 세션) — 커리큘럼·회화의 L 과 헷갈리지 않게(VI_STANDARD §2). 내부 id·영상 주소는 `L<n>` 그대로.
-String senseLabel(String id) => id.replaceFirst(RegExp(r'^L(?=\d)'), 'S');
+/// 화면에 보이는 단계 이름 — 「6단계」(내부 id L6 은 그대로).
+String senseLabel(String id) => trf('{0}단계', [id.replaceFirst(RegExp(r'^L(?=\d)'), '')]);
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;

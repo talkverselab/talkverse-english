@@ -14,7 +14,7 @@
  ],
  "title": "재채기 한 번에 Bless you",
  "emoji": "🤧",
- "scene": "지하철에서 학습자가 재채기를 하자 옆 사람이 \"Bless you\" 하고, 고맙다고 하는 사이 칸 전체가 따라 한다",
+ "scene": "지하철에서 내가 재채기를 하자 옆 사람이 \"Bless you\" 하고, 고맙다고 하는 사이 칸 전체가 따라 한다",
  "where": "지하철 안",
  "goal": "Bless you 에 답하기",
  "speakers": {
@@ -34,7 +34,7 @@
    "num": 1,
    "speaker": "B",
    "en": "Bless you. Take care.",
-   "ko": "블레스 유. 몸조심하세요.",
+   "ko": "(재채기했을 때) 괜찮으세요? 몸조심하세요.",
    "note": "Bless you = 재채기 인사",
    "tags": [],
    "new": [],
