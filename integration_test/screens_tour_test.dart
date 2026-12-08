@@ -16,6 +16,7 @@ import 'package:english_universe/screens/sync_screen.dart';
 import 'package:english_universe/screens/word_freq_screen.dart';
 import 'package:english_universe/screens/word_quiz_screen.dart';
 import 'package:english_universe/services/dialogue_service.dart';
+import 'package:english_universe/widgets/word_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -175,5 +176,67 @@ void main() {
     await UiLang.set('en');
     await wait(t, 3000);
     await tour('en', full: false);
+    // 영어 화면에서 설명이 한국어로만 남는 곳을 보려고 몇 장 더
+    await tab(t, UiLang.tr('프로필'), '24_profile_tab_en');
+    await tab(t, UiLang.tr('탐색'), '25_explore_tab_en');
+    await open(t, '26_l0_day1_en', const L0DayScreen(day: 1));
+    await open(t, '27_sound_chart_en', const SoundChartScreen());
+    await open(t, '28_sense_course_en', const SenseCourseScreen(), ms: 4000);
+    await open(t, '29_roots_en', const RootsScreen(), ms: 4000);
+    await open(t, '30_curriculum_en', const CurriculumScreen(), ms: 4000);
+    // 이용권 두 길: 프로필 → 이용권 / 잠긴 편 → 이용권 보기
+    await step('31_paywall_from_profile', () async {
+      await t.tap(find.descendant(of: find.byType(NavigationBar), matching: find.text(UiLang.tr('프로필'))));
+      await wait(t, 1200);
+      await t.tap(find.text(UiLang.tr('이용권')).first);
+      await wait(t, 4000);
+      await shot(t, '31_paywall_from_profile_en');
+      await t.drag(find.byType(PaywallScreen), const Offset(0, -500));
+      await wait(t, 800);
+      await shot(t, '31b_paywall_from_profile_lower_en');
+    });
+    await step('31-back', () async {
+      while (nav(t).canPop()) {
+        nav(t).pop();
+        await wait(t, 500);
+      }
+    });
+    await step('32_paywall_from_locked', () async {
+      nav(t).push(MaterialPageRoute<void>(builder: (_) => DialogueScreen(dialogue: locked)));
+      await wait(t, 3000);
+      await t.tap(find.byKey(const Key('unlock')));
+      await wait(t, 4000);
+      await shot(t, '32_paywall_from_locked_en');
+      await t.drag(find.byType(PaywallScreen), const Offset(0, -500));
+      await wait(t, 800);
+      await shot(t, '32b_paywall_from_locked_lower_en');
+    });
+    await step('32-back', () async {
+      while (nav(t).canPop()) {
+        nav(t).pop();
+        await wait(t, 500);
+      }
+    });
+    // 확인 컷: 뜻풀이가 번역되는 화면 언어(일본어)로 — 낱말 「나」·요일, 회화 뜻·메모
+    await UiLang.set('ja');
+    await wait(t, 12000);
+    final words = await WordList.load();
+    for (final w in ['i', 'friday']) {
+      await step('33_word_$w', () async {
+        showWordSheet(t.element(find.byType(NavigationBar)), words.firstWhere((x) => x.word == w)).ignore();
+        await wait(t, 2500);
+        await shot(t, '33_word_${w}_ja');
+      });
+      await step('33-back', () async {
+        while (nav(t).canPop()) {
+          nav(t).pop();
+          await wait(t, 500);
+        }
+      });
+    }
+    await open(t, '34_dialogue_home_ja', const DialogueHomeScreen());
+    await open(t, '35_episode_${oldFree.id}_ja', DialogueScreen(dialogue: oldFree), ms: 4000);
+    await open(t, '36_episode_${newEp.id}_ja', DialogueScreen(dialogue: newEp), ms: 4000);
+    await open(t, '37_l0_day1_ja', const L0DayScreen(day: 1));
   });
 }
