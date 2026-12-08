@@ -570,7 +570,7 @@
 "kind": "note"
 },
 {
-"ko": "별로. 붙어 서야 돼.",
+"ko": "알았어… 붙어 서야 돼.",
 "en": "Okay... we stay close.",
 "kind": "line"
 },
@@ -4310,7 +4310,7 @@
 "kind": "line"
 },
 {
-"ko": "비밀번호",
+"ko": "전원부터 확인",
 "en": "Help. My computer won't start. / Did you turn it off and on? / Three times. Same result.",
 "kind": "title"
 },
@@ -5550,7 +5550,7 @@
 "kind": "line"
 },
 {
-"ko": "Can I have ~? = ~ 주실래요",
+"ko": "Napkin, please? = 냅킨 주실래요?",
 "en": "Cool. Napkin for my tears, please?",
 "kind": "note"
 },
@@ -9330,7 +9330,7 @@
 "kind": "note"
 },
 {
-"ko": "가져. 그럼 나 또 봐야 하잖아.",
+"ko": "가져. 그럼 널 또 볼 수 있잖아.",
 "en": "Take it. Then I get to see you again.",
 "kind": "line"
 },
@@ -10110,7 +10110,7 @@
 "kind": "line"
 },
 {
-"ko": "included = 포함",
+"ko": "from seven to ten = 7시부터 10시까지",
 "en": "Yes, from seven to ten.",
 "kind": "note"
 },
@@ -11380,7 +11380,7 @@
 "kind": "note"
 },
 {
-"ko": "좋아. 다른 사람 올 사람?",
+"ko": "좋아. 또 누구 와?",
 "en": "Cool. Anyone else coming?",
 "kind": "line"
 },
@@ -11460,7 +11460,7 @@
 "kind": "title"
 },
 {
-"ko": "제이크에게 빌려준 후드티를 돌려받으려는데, 메이야가 그 후드티를 입고 나타난다",
+"ko": "제이크에게 빌려준 후드티를 돌려받으려는데, 마야가 그 후드티를 입고 나타난다",
 "en": "Hey, by the way, have you seen my gray hoodie? / Gray hoodie? Not sure. / I lent it to Jake last week.",
 "kind": "scene"
 },
@@ -13080,7 +13080,7 @@
 "kind": "line"
 },
 {
-"ko": "free shoes = 공짜 신발",
+"ko": "free bowling shoes = 공짜 볼링화",
 "en": "Free bowling shoes almost make up for it.",
 "kind": "note"
 },
@@ -13990,7 +13990,7 @@
 "kind": "note"
 },
 {
-"ko": "잠깐. 너 방금 \"고마워\" 했잖아. 완벽하게.",
+"ko": "잠깐. 너 방금 \"감사합니다\" 완벽하게 했잖아.",
 "en": "Wait. You just said \"gamsahamnida\" perfectly.",
 "kind": "line"
 },
