@@ -2,6 +2,12 @@
 
 _최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-08 뜻풀이 20개 언어 끝 · 빌드 52 (uk 12-08 재개 지시)
+- **끝**: 뜻풀이(문장 220·낱말 1,584·회화 3,226 = 언어마다 5,030) 20/20 을 `data/i18n/content_tr/<code>/` 에 두고 서버에 올림(`tools/i18n/pack_content.py --upload`). 빌드 52(2c163d3) Zealot https://apps.talkverse.uk/Eyi4j/1023, `~/talkverse/TR_DONE.tsv`·`BUILD_DONE.tsv`·`READY/en.md` 기록. 단독 iOS 빌드는 멈춤 그대로(uk 11-23).
+- 회화 대사의 한국어 뜻을 영어와 전수 대조해 9곳 고침(영어 대사 그대로 → 녹음 영향 없음, 서버 원고 rev 8, db 10). 남긴 것: `r3_life_c1` 11·12번 줄이 볼링화 얘기를 겹쳐 함(영어 대사를 바꿔야 함 — 녹음·새 회화 결정 때 같이).
+- 라오어는 「사 주다」 낱말 16줄을 고쳤다(4476aaa). 낮은 자원 언어(lo·km·my·kk·mn·uz)는 원어민 검수 없음.
+- **남은 것**: 화면 찍기(uk 12-08 ③) — `integration_test/screens_tour_test.dart` 를 `tools/pane_shots.py` 로 돌려 `~/talkverse/READY/shots/en/raw` 에 받은 뒤 JPG(긴 변 1600)·모음판·README 를 만들고 uk 에 한 줄. `~/talkverse/READY/shots/.lock` 차례 대기(다른 언어 세션들이 잇달아 씀). 시뮬레이터는 자기 것 `en-shots-17`(iPhone 17 Pro, iOS 27.1).
+
 ## 2026-12-01 VI_STANDARD 맞춤(uk 전달 사용자 지시)
 - §1 단계 이름(4483c85): `lib/core/level_label.dart` — 절벽구간 R1~R4 → L0A·L0B·L1·L2(영어 목록에 R5=L3 은 없음), 회화 R1~R4 → L1~L4. 회화 R0(14편)은 번호 없이 「왕초보」로만 보인다(회화 단계가 L1~L4 뿐이라) — 옮길지는 사용자 확정 뒤. 내부 키·경로·편 id 그대로. 비즈니스도 같음(924f341).
 - §2 언어감각 급 이름 S1~S10(45c461e, 비즈니스 d25d194) — id `L<n>`·영상 주소 그대로.
