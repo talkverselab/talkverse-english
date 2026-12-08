@@ -16,6 +16,7 @@ import 'package:english_universe/screens/sync_screen.dart';
 import 'package:english_universe/screens/word_freq_screen.dart';
 import 'package:english_universe/screens/word_quiz_screen.dart';
 import 'package:english_universe/services/dialogue_service.dart';
+import 'package:english_universe/widgets/flashcards.dart';
 import 'package:english_universe/widgets/word_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -121,10 +122,10 @@ void main() {
       await open(t, '11_episode_new_${newEp.id}_$lang', DialogueScreen(dialogue: newEp), ms: 4000);
       await open(t, '12_words_$lang', const WordFreqScreen(), ms: 4000);
       if (full) {
+        final all = await WordList.load();
         await step('13_word_sheet', () async {
-          nav(t).push(MaterialPageRoute<void>(builder: (_) => const WordFreqScreen()));
-          await wait(t, 4000);
-          await t.tap(find.byType(WordTile).first);
+          // 낱말 타일을 누르면 소리만 난다 — 시트는 직접 띄운다(33번 컷과 같은 길).
+          showWordSheet(nav(t).overlay!.context, all.firstWhere((x) => x.word == 'friday')).ignore();
           await wait(t, 2000);
           await shot(t, '13_word_sheet_$lang');
         });
@@ -134,18 +135,9 @@ void main() {
             await wait(t, 500);
           }
         });
-        await step('14_flashcards', () async {
-          await t.scrollUntilVisible(find.text('단어 플래시카드').first, 300, scrollable: find.byType(Scrollable).first);
-          await t.tap(find.text('단어 플래시카드').first);
-          await wait(t, 3000);
-          await shot(t, '14_flashcards_$lang');
-        });
-        await step('14-back', () async {
-          while (nav(t).canPop()) {
-            nav(t).pop();
-            await wait(t, 500);
-          }
-        });
+        await open(t, '14_flashcards_$lang',
+            FlashcardDeck(title: UiLang.tr('단어 플래시카드'), deckId: 'cliff', loader: () async => all.where((w) => w.rank <= kWordCap).toList()),
+            ms: 3000);
         await open(t, '15_sound_chart_$lang', const SoundChartScreen());
         await open(t, '16_sense_course_$lang', const SenseCourseScreen(), ms: 4000);
         await open(t, '17_roots_$lang', const RootsScreen(), ms: 4000);
