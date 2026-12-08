@@ -113,7 +113,7 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
   @override
   Widget build(BuildContext context) {
     // 첫 실행 순서(공통 2026-12-08): 내려받기 → 화면 언어 고르기 → 홈. 고르면 앱이 다시 그려지며(key) 홈으로 간다.
-    Widget first() => UiLang.askFirst && !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : _home;
+    Widget first() => UiLang.askFirst && !UiLang.chosen ? UiLangSelectScreen(onDone: () => setState(() {})) : _home;
     final home = syncFirst && !_synced ? SyncScreen(next: Builder(builder: (_) { _synced = true; return first(); })) : first();
     return MaterialApp(
       key: ValueKey('app-${UiLang.code}-${UiLang.chosen}'), // 화면 언어가 바뀌면 처음부터 다시 그린다
