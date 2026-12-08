@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 
 import 'core/app_flavor.dart';
@@ -59,6 +61,7 @@ Future<void> embedInit({bool standalone = false}) async {
   // 화면 언어(번역 묶음은 서버 원고에서도 오므로 원고 확인 뒤에 읽는다). 단독 앱은 처음 열 때 고르기 화면부터.
   await UiLang.init();
   UiLang.askFirst = standalone;
+  if (standalone && !Platform.environment.containsKey('FLUTTER_TEST')) await UiLang.previewDevice();
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -108,7 +111,9 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
 
   @override
   Widget build(BuildContext context) {
-    final home = syncFirst && !_synced ? SyncScreen(next: Builder(builder: (_) { _synced = true; return _home; })) : _home;
+    // 첫 실행 순서(공통 2026-12-08): 내려받기 → 화면 언어 고르기 → 홈. 고르면 앱이 다시 그려지며(key) 홈으로 간다.
+    Widget first() => UiLang.askFirst && !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : _home;
+    final home = syncFirst && !_synced ? SyncScreen(next: Builder(builder: (_) { _synced = true; return first(); })) : first();
     return MaterialApp(
       key: ValueKey('app-${UiLang.code}-${UiLang.chosen}'), // 화면 언어가 바뀌면 처음부터 다시 그린다
       title: tr(AppFlavor.current.nameKo),
@@ -116,7 +121,7 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.light,
-      home: UiLang.askFirst && !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : home,
+      home: home,
       // 아이폰 Dynamic Type·갤럭시 글자 크기 설정이 커도 타일이 깨지지 않게 1.2배까지만
       builder: (context, child) {
         final mq = MediaQuery.of(context);

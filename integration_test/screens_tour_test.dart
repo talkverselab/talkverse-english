@@ -12,6 +12,7 @@ import 'package:english_universe/screens/paywall_screen.dart';
 import 'package:english_universe/screens/roots_screen.dart';
 import 'package:english_universe/screens/sense_course_screen.dart';
 import 'package:english_universe/screens/sound_chart_screen.dart';
+import 'package:english_universe/screens/sync_screen.dart';
 import 'package:english_universe/screens/word_freq_screen.dart';
 import 'package:english_universe/screens/word_quiz_screen.dart';
 import 'package:english_universe/services/dialogue_service.dart';
@@ -75,17 +76,22 @@ void main() {
     await embedInit(standalone: true);
     await t.pumpWidget(embedApp());
     await wait(t, 3000);
-    await step('later', () async {
-      if (find.textContaining('나중에').evaluate().isNotEmpty) {
-        await t.tap(find.textContaining('나중에').first);
+    // 첫 실행: 내려받기 → 화면 언어 고르기 → 홈
+    await step('00_first_download', () async {
+      if (find.byType(SyncScreen).evaluate().isNotEmpty) {
+        await shot(t, '00_first_download_device');
+        await t.tap(find.descendant(of: find.byType(SyncScreen), matching: find.byType(OutlinedButton)));
         await wait(t, 1500);
+      } else {
+        // ignore: avoid_print
+        print('SKIP:00_first_download 내려받기 화면이 뜨지 않음(이미 받은 기기)');
       }
     });
     await shot(t, '01_ui_lang_select_ko');
     await step('pick-ko', () async {
-      await t.tap(find.text('한국어').first);
+      await t.tap(find.byKey(const ValueKey('ui-lang-ko')));
       await wait(t, 500);
-      await t.tap(find.textContaining('OK'));
+      await t.tap(find.byKey(const ValueKey('ui-lang-ok')));
       await wait(t, 3000);
     });
 
@@ -146,7 +152,21 @@ void main() {
         await open(t, '20_custom_script_$lang', const CustomScriptScreen());
         await open(t, '21_about_$lang', const AboutScreen());
       }
-      await open(t, '22_paywall_$lang', const PaywallScreen(), ms: 4000);
+      // 이용권은 앱에서 여는 그대로 시트로
+      await step('22_paywall', () async {
+        PaywallScreen.show(t.element(find.byType(NavigationBar))).ignore();
+        await wait(t, 4000);
+        await shot(t, '22_paywall_$lang');
+        await t.drag(find.byType(PaywallScreen), const Offset(0, -500));
+        await wait(t, 800);
+        await shot(t, '22b_paywall_lower_$lang');
+      });
+      await step('22-back', () async {
+        while (nav(t).canPop()) {
+          nav(t).pop();
+          await wait(t, 500);
+        }
+      });
       await open(t, '23_locked_episode_${locked.id}_$lang', DialogueScreen(dialogue: locked), ms: 3000);
     }
 

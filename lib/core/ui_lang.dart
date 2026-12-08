@@ -74,6 +74,17 @@ class UiLang {
     notifier.value = code;
   }
 
+  /// 단독 앱 첫 실행: 고르기 전에 뜨는 내려받기 화면을 기기 언어로 보인다(고른 것으로 저장하지는 않는다).
+  /// 기기가 영어면 영어 화면 문구, 목록에 있는 말이면 그 말, 아니면 한국어.
+  static Future<void> previewDevice() async {
+    if (chosen) return;
+    final c = PlatformDispatcher.instance.locale.languageCode == 'en' ? 'en' : guess();
+    if (c == code) return;
+    code = c;
+    await _load(fetch: false);
+    notifier.value = code;
+  }
+
   /// 기기 언어에서 짐작한 첫 제안(목록에 없는 말이면 한국어).
   static String guess() {
     final l = PlatformDispatcher.instance.locale;
