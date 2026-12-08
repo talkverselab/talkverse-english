@@ -49,7 +49,8 @@ void main() {
     }
   }
 
-  NavigatorState nav(WidgetTester t) => Navigator.of(t.element(find.byType(NavigationBar)));
+  // 화면을 하나 올리면 아래 화면의 NavigationBar 는 찾기에서 빠진다 — 뿌리 Navigator 를 직접 잡는다
+  NavigatorState nav(WidgetTester t) => t.state<NavigatorState>(find.byType(Navigator).first);
 
   Future<void> open(WidgetTester t, String name, Widget w, {int ms = 2500}) async {
     await step(name, () async {
@@ -155,7 +156,7 @@ void main() {
       }
       // 이용권은 앱에서 여는 그대로 시트로
       await step('22_paywall', () async {
-        PaywallScreen.show(t.element(find.byType(NavigationBar))).ignore();
+        PaywallScreen.show(nav(t).overlay!.context).ignore();
         await wait(t, 4000);
         await shot(t, '22_paywall_$lang');
         await t.drag(find.byType(PaywallScreen), const Offset(0, -500));
@@ -223,7 +224,7 @@ void main() {
     final words = await WordList.load();
     for (final w in ['i', 'friday']) {
       await step('33_word_$w', () async {
-        showWordSheet(t.element(find.byType(NavigationBar)), words.firstWhere((x) => x.word == w)).ignore();
+        showWordSheet(nav(t).overlay!.context, words.firstWhere((x) => x.word == w)).ignore();
         await wait(t, 2500);
         await shot(t, '33_word_${w}_ja');
       });
