@@ -396,9 +396,9 @@ class _LearnTabState extends State<LearnTab> {
               )
             else
               TodayMissionCard(
-                level: DialogueService.levelKo[today.region] ?? today.region,
+                level: tr(DialogueService.levelKo[today.region] ?? today.region),
                 lessonTitle: '${today.emoji} ${today.title}',
-                lessonSubtitle: DialogueService.islandKo[today.island] ?? today.island,
+                lessonSubtitle: tr(DialogueService.islandKo[today.island] ?? today.island),
                 progress: 0,
                 total: today.turns.length,
                 onTap: () async {

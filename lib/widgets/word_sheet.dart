@@ -79,7 +79,7 @@ class WordSheet extends StatelessWidget {
               builder: (_, a, _) => FilledButton.icon(
                 onPressed: () => TtsService.instance.speak(w.word),
                 icon: const Icon(Icons.volume_up, size: 18),
-                label: Text(trf('{0} 발음 듣기', [a.label])),
+                label: Text(trf('{0} 발음 듣기', [tr(a.label)])),
                 style: FilledButton.styleFrom(backgroundColor: AppColors.beni),
               ),
             ),

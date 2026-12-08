@@ -113,7 +113,7 @@ class _WeekDots extends StatelessWidget {
                   margin: const EdgeInsets.symmetric(horizontal: 3),
                   alignment: Alignment.center,
                   decoration: BoxDecoration(color: n > 0 ? AppColors.beni.withValues(alpha: 0.14) : AppColors.washi, border: Border.all(color: n > 0 ? AppColors.beni : AppColors.line), borderRadius: BorderRadius.circular(8)),
-                  child: Text(_dayName(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Padding(padding: const EdgeInsets.symmetric(horizontal: 2), child: FittedBox(fit: BoxFit.scaleDown, child: Text(_dayName(names[DateTime.parse(d).weekday - 1]), maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)))),
                 ),
                 const SizedBox(height: 3),
                 Text(n > 0 ? trf('{0}편', [n]) : ' ', style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w800, color: AppColors.beni)),
@@ -155,7 +155,8 @@ class _IslandGrid extends StatelessWidget {
           rows.add(Padding(
             padding: const EdgeInsets.only(bottom: 6),
             child: Row(children: [
-              SizedBox(width: 38, child: Text(tr(DialogueService.levelKo[r] ?? r), style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted))),
+              // 번역된 레벨 이름이 길어도 한 줄(줄이 바뀌면 카드 아래로 넘친다)
+              SizedBox(width: 38, child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(tr(DialogueService.levelKo[r] ?? r), maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted)))),
               Expanded(
                 child: Stack(children: [
                   Container(height: 7, decoration: BoxDecoration(color: AppColors.line, borderRadius: BorderRadius.circular(4))),
@@ -172,8 +173,7 @@ class _IslandGrid extends StatelessWidget {
             Text('${DialogueService.islandEmoji[isl]} ${tr(DialogueService.islandKo[isl] ?? isl)}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
             const SizedBox(height: 8),
             ...rows,
-            const Spacer(),
-            Text(exprTotal > 0 ? trf('핵심 표현 {0}/{1} 기억', [exprRight, exprTotal]) : tr('그림 카드로 표현을 확인해 보세요'), style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: AppColors.ai)),
+            Expanded(child: Align(alignment: Alignment.bottomLeft, child: Text(exprTotal > 0 ? trf('핵심 표현 {0}/{1} 기억', [exprRight, exprTotal]) : tr('그림 카드로 표현을 확인해 보세요'), style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: AppColors.ai), maxLines: 2, overflow: TextOverflow.ellipsis))),
           ]),
         );
       },
@@ -272,5 +272,7 @@ class _EpisodeDoneOverlayState extends State<EpisodeDoneOverlay> with SingleTick
 /// 요일 약자 — 번역 묶음에 「월요일」 키가 있으면 그 값(그 언어의 약자), 없으면(한국어) 첫 글자.
 String _dayName(String key) {
   final v = tr(key);
-  return v == key ? key.substring(0, 1) : v;
+  if (v == key) return key.substring(0, 1);
+  // 라틴 글자 요일(Monday 등)은 앞 세 글자만 — 칸이 좁다
+  return RegExp(r'^[A-Za-z]{5,}$').hasMatch(v) ? v.substring(0, 3) : v;
 }

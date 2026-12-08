@@ -112,15 +112,16 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           ? const SizedBox(width: 22, height: 22, child: CircularProgressIndicator(strokeWidth: 2.5, color: Colors.white))
                           : Text(sel == null || selPrice == null ? tr('이용권을 골라 주세요') : '${tr('구매')} · $selPrice'),
                     ),
-                    const SizedBox(height: 8),
-                    Text(
-                      _ios
-                          ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
-                          : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.4),
-                    ),
                   ],
+                  // 해지 방법은 상품을 못 불러왔을 때도 보인다(스토어 3.1.2)
+                  const SizedBox(height: 8),
+                  Text(
+                    _ios
+                        ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
+                        : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.4),
+                  ),
                   const SizedBox(height: 6),
                   OutlinedButton(
                     key: const Key('paywall-restore'),

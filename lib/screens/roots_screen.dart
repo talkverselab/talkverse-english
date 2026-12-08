@@ -187,7 +187,7 @@ class _RootsScreenState extends State<RootsScreen> {
                       crossAxisCount: (c.maxWidth / 250).floor().clamp(1, 4),
                       mainAxisSpacing: 8,
                       crossAxisSpacing: 8,
-                      mainAxisExtent: 78,
+                      mainAxisExtent: 82,
                     ),
                     itemCount: list.length,
                     itemBuilder: (context, i) => _RootCard(root: list[i], onTap: () => _openFamily(list[i])),

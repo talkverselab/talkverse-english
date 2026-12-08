@@ -228,7 +228,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                     valueListenable: AccentPrefs.accent,
                     builder: (_, a, _) => ActionChip(
                       avatar: const Icon(Icons.record_voice_over, size: 16, color: AppColors.beni),
-                      label: Text(trf('{0} 발음', [a.label])),
+                      label: Text(trf('{0} 발음', [tr(a.label)])),
                       onPressed: AccentPrefs.next,
                       visualDensity: VisualDensity.compact,
                       labelStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
