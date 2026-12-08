@@ -1,4 +1,5 @@
 import '../core/app_flavor.dart';
+import '../core/review_build.dart';
 import 'curriculum_plan.dart';
 import 'dialogue_service.dart';
 import 'purchase.dart';
@@ -11,7 +12,7 @@ class Entitlement {
   Entitlement._();
 
   static bool get sells => AppFlavor.current == AppFlavor.english;
-  static bool get premium => !sells || Purchase.active;
+  static bool get premium => kReviewOpen || !sells || Purchase.active; // kReviewOpen = 리뷰 전용 빌드(기본 꺼짐)
 
   /// 커리큘럼 단계(1~5, 또는 서버 목록이 없을 때의 R 코드).
   static bool stageOpen(String n) {

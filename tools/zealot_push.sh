@@ -20,6 +20,15 @@ REPO="talkverselab/talkverse-english"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
+# --review: 사용자 리뷰 전용 빌드(전부 열림, review.yml 의 `review` 릴리스) — Zealot 앱이름을 달리해 제출 후보와 섞이지 않게
+if [ "${1:-}" = "--review" ]; then
+  shift
+  mkdir -p build/zealot/review
+  curl -sfL -o build/zealot/review/app-review.apk "https://github.com/$REPO/releases/download/review/app-review.apk"
+  NOTE="${1:-$(git log -1 --pretty=%s)}"
+  exec "$HOME/bin/zealot-upload" build/zealot/review/app-review.apk "영어 유니버스 리뷰용" -c "$NOTE"
+fi
+
 if [ "${1:-}" = "--ci" ]; then
   shift
   mkdir -p build/zealot

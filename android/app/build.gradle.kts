@@ -48,8 +48,15 @@ android {
         create("english") {
             dimension = "app"
             applicationId = "com.talkverse.english_universe"
-            resValue("string", "app_name", "English Universe")
-            manifestPlaceholders["appScheme"] = "talkverse-english"
+            // 리뷰 전용 빌드(-PreviewBuild=true, .github/workflows/review.yml 만): 앱 ID·이름·스킴을 달리해 제출 후보와 나란히 깔린다
+            if (project.hasProperty("reviewBuild")) {
+                applicationIdSuffix = ".review"
+                resValue("string", "app_name", "English Universe (Review)")
+                manifestPlaceholders["appScheme"] = "talkverse-english-review"
+            } else {
+                resValue("string", "app_name", "English Universe")
+                manifestPlaceholders["appScheme"] = "talkverse-english"
+            }
         }
         create("toeic") {
             dimension = "app"

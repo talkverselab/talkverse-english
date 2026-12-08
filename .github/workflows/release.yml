@@ -53,6 +53,12 @@ jobs:
 
       - run: flutter pub get
 
+      # 리뷰 전용 「전부 열기」 값이 제출 빌드 경로에 섞이면 여기서 멈춘다
+      - name: Guard — no review flag in release builds
+        run: |
+          if grep -nE 'REVIEW_OPEN|reviewBuild' tools/apk_build.sh tools/ios_release.sh tools/select_app.sh; then echo "릴리스 스크립트에 리뷰 전용 값이 있습니다"; exit 1; fi
+          if grep -nE 'dart-define=REVIEW_OPEN|android-project-arg' .github/workflows/release.yml | grep -v 'grep -nE'; then echo "release.yml 에 리뷰 전용 값이 있습니다"; exit 1; fi
+
       # 빌드 번호 = 워크플로 실행 번호 → 앱이 자기 빌드와 견주어 새 빌드를 판단한다
       - name: Build APK
         run: flutter build apk --release --flavor ${{ matrix.app }} --dart-define=APP=${{ matrix.app }} --build-number=${{ github.run_number }}

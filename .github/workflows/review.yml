@@ -1,0 +1,48 @@
+name: Review APK (all open)
+
+# 사용자 리뷰 전용 — 이용권 없이 모든 편이 열리는 빌드. 손으로만 돌린다(푸시로는 안 돈다).
+# 제출 후보(release.yml 의 latest)와 섞이지 않게 앱 ID(.review)·릴리스 태그(review)·Zealot 앱이름이 다르다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.7
+          cache: true
+      - name: Restore signing key
+        run: |
+          printf '%s' "${{ secrets.ANDROID_DEBUG_KEYSTORE_BASE64 }}" | tr -cd 'A-Za-z0-9+/=' | base64 -d > android/app/signing-key.jks
+          cat > android/key.properties <<EOF
+          storePassword=android
+          keyPassword=android
+          keyAlias=androiddebugkey
+          storeFile=signing-key.jks
+          EOF
+      - run: flutter pub get
+      - name: Build review APK
+        run: flutter build apk --release --flavor english --dart-define=APP=english --dart-define=REVIEW_OPEN=true --android-project-arg=reviewBuild=true --build-number=${{ github.run_number }}
+      - name: Collect
+        run: cp build/app/outputs/flutter-apk/app-english-release.apk app-review.apk
+      - name: Update "review" release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: review
+          name: 리뷰용 빌드(전부 열림)
+          prerelease: true
+          make_latest: false
+          body: |
+            사용자 리뷰 전용 — 이용권 없이 모든 편이 열린다. 제출 빌드가 아니다. 리뷰 빌드 ${{ github.run_number }} · ${{ github.sha }}
+          files: app-review.apk

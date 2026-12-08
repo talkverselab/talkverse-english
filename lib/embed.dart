@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'core/app_flavor.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
+import 'core/review_build.dart';
 import 'core/theme.dart';
 import 'core/ui_lang.dart';
 import 'screens/main_screen.dart';
@@ -126,10 +127,12 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
       builder: (context, child) {
         final mq = MediaQuery.of(context);
         if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
-        return MediaQuery(
+        final body = MediaQuery(
           data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
           child: child ?? const SizedBox.shrink(),
         );
+        // 리뷰 전용 빌드(이용권 없이 전부 열림)는 늘 띠로 알린다
+        return kReviewOpen ? Banner(message: '리뷰용', location: BannerLocation.topEnd, color: const Color(0xFFD32F2F), child: body) : body;
       },
     );
   }

@@ -7,6 +7,7 @@ import 'package:english_universe/services/dialogue_service.dart';
 import 'package:english_universe/services/entitlement.dart';
 import 'package:english_universe/services/purchase.dart';
 import 'package:flutter/material.dart';
+import 'package:english_universe/core/review_build.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -77,5 +78,9 @@ void main() {
     expect(find.byKey(const Key('paywall-restore')), findsOneWidget);
     expect(find.text('이용약관'), findsOneWidget);
     expect(t.takeException(), isNull);
+  });
+
+  test('리뷰 전용 「전부 열기」는 기본 빌드에서 꺼져 있다', () {
+    expect(kReviewOpen, isFalse);
   });
 }
