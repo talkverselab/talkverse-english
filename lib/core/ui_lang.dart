@@ -54,7 +54,11 @@ class UiLang {
   static Map<String, String> _s = const {};
   static final _hangul = RegExp('[가-힣ㄱ-ㅎ]');
 
-  static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
+  static String nameOf(String c) => c == 'en' ? 'English' : langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
+
+  /// 영어 화면 문구 — 고르기 목록에는 없다(가르치는 말). 통합 앱 안에서 고른 적이 없고 기기 언어가 영어면 메뉴만 영어로
+  /// 따라간다(심사자가 영어 화면으로 들어와도 읽을 수 있게, uk 2026-12-08). 뜻풀이는 영어로 옮기지 않아 한국어 그대로.
+  static bool _followEnglish() => embedded && PlatformDispatcher.instance.locale.languageCode == 'en';
 
   static Future<void> init() async {
     final p = await SharedPreferences.getInstance();
@@ -62,6 +66,9 @@ class UiLang {
     chosen = c != null;
     if (c != null && langs.any((l) => l.$1 == c)) {
       code = c;
+      await _load();
+    } else if (c == null && _followEnglish()) {
+      code = 'en';
       await _load();
     }
     notifier.value = code;
@@ -97,7 +104,7 @@ class UiLang {
       if (f.existsSync()) s.addAll(parse(await f.readAsString()));
     } catch (_) {}
     _s = s;
-    if (fetch && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
+    if (fetch && code != 'en' && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
   }
 
   /// 학습 자료 뜻풀이 묶음(문장 뜻·낱말 뜻) — 크므로 고른 언어 것만, 서버 자리 `script/en/i18n_content/<코드>.json` 에서 받는다

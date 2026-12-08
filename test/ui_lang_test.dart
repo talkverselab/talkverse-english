@@ -19,7 +19,7 @@ void main() {
     expect(trf('{0}편', [3]), '3話');
   });
 
-  test('화면 언어 목록 21개 — 한국어 + 20개, 가르치는 말(영어)은 없음 · 묶음 파일은 목록의 언어뿐이고 자리표가 원문과 같음', () {
+  test('화면 언어 목록 21개 — 한국어 + 20개, 가르치는 말(영어)은 없음 · 묶음 파일은 목록의 언어 + 숨은 영어(통합 앱이 영어 기기일 때 메뉴만)이고 자리표가 원문과 같음', () {
     expect(UiLang.langs.length, 21);
     expect(UiLang.langs.any((l) => l.$1 == 'en'), isFalse);
     final ph = RegExp(r'\{\d+\}');
@@ -27,7 +27,7 @@ void main() {
     final dir = Directory('assets/data/i18n');
     for (final f in dir.existsSync() ? dir.listSync().whereType<File>().where((f) => f.path.endsWith('.json')) : <File>[]) {
       final code = f.uri.pathSegments.last.replaceAll('.json', '');
-      expect(UiLang.langs.any((l) => l.$1 == code), isTrue, reason: code);
+      expect(code == 'en' || UiLang.langs.any((l) => l.$1 == code), isTrue, reason: code);
       for (final e in ((jsonDecode(f.readAsStringSync()) as Map)['s'] as Map).entries) {
         expect(phs(e.value as String), phs(e.key as String), reason: '$code ${e.key}');
       }
