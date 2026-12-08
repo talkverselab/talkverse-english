@@ -9770,13 +9770,13 @@
 "kind": "note"
 },
 {
-"ko": "이 선생님이요? 무슨 말씀이세요?",
-"en": "This one? What do you mean?",
+"ko": "저요? 무슨 말씀이세요?",
+"en": "Me? What do you mean?",
 "kind": "line"
 },
 {
 "ko": "what do you mean = 무슨 말씀이세요",
-"en": "This one? What do you mean?",
+"en": "Me? What do you mean?",
 "kind": "note"
 },
 {
@@ -10397,11 +10397,6 @@
 {
 "ko": "update = 업데이트",
 "en": "No problem. Let's start the update.",
-"kind": "note"
-},
-{
-"ko": "sounds = 좋다",
-"en": "Sounds good.",
 "kind": "note"
 },
 {
@@ -13950,13 +13945,13 @@
 "kind": "note"
 },
 {
-"ko": "감사합니다? 망치고 있는 것 같아.",
-"en": "Gamsahamnida? I feel like I'm messing it up.",
+"ko": "감사합니다? 너무 딱딱하게 들려.",
+"en": "Gamsahamnida? It sounds so stiff.",
 "kind": "line"
 },
 {
-"ko": "messing it up = 망치다",
-"en": "Gamsahamnida? I feel like I'm messing it up.",
+"ko": "stiff = 딱딱한",
+"en": "Gamsahamnida? It sounds so stiff.",
 "kind": "note"
 },
 {
