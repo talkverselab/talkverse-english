@@ -1,6 +1,17 @@
 # HANDOFF — 영어유니버스 (talkverselab/talkverse-english, M6 `~/talkverse/english`)
 
-_최종 2026-11-09 11:4x KST. 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
+_최종 2026-12-08 22:3x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
+
+## 2026-12-08 밤 빌드 53~57 · 리뷰용 빌드 · 화면 컷 2차 (uk 12-08 지시, 12-21 제출 준비)
+- **제출 후보 = 빌드 57**(894b7a2) Zealot https://apps.talkverse.uk/Eyi4j/1078. 53~55 는 한국어 폰에서 첫 실행 언어 고르기에 멈춘다(56 에서 고침, `test/first_run_test.dart`) — 쓰지 말 것.
+- **리뷰용 빌드(이용권 없이 전부 열림)**: Zealot 「영어 유니버스 리뷰용」 빌드 3 https://apps.talkverse.uk/p4c3s/1146. `lib/core/review_build.dart` `kReviewOpen`(`--dart-define=REVIEW_OPEN=true`), 앱 ID 끝 `.review`, 「리뷰용」 띠. 손으로만 돌림: `gh workflow run review.yml --ref master` → `bash tools/zealot_push.sh --review "<한 줄>"`. `release.yml` 은 그 값이 섞이면 멈춘다.
+- **낱말 뜻과 화면 문구가 같은 열쇠 13개**(나·아이·이름…): 묶음 「c」 칸 + `UiLang.trWord()`(낱말 화면·말하는 사람 「나」). 새 낱말 화면을 만들면 `tr` 이 아니라 `trWord`.
+- **화면 찍기**: 자기 시뮬레이터는 없어져서 공용 iPhone Duo 를 쓴다(`SHOT_DISPLAY=1`, `tools/pane_shots.py`). 차례 = `~/talkverse/READY/shots/wait_turn.sh en` → `integration_test/screens_tour_test.dart` → `wait_turn.sh en done`. 결과 `~/talkverse/READY/shots/en/`(JPG 51·모음판 6·README, 커밋 안 함). 2차 컷은 빌드 57 코드, 넘침 0줄.
+  - 못 찍는 컷: 13(낱말 시트 ko — 시트가 안 열림), 14(그림 카드 — 화면을 못 엶). 찍기 테스트 쪽 문제.
+  - 작게 남은 것: 영어 화면에서 「Session 1」·레벨 이름 글씨가 줄어 작다(28·24), 화면 언어를 바꾼 직후 홈 「오늘의 학습」 제목이 앞 언어로 남을 수 있다.
+- **다음**: uk 가 `READY/shots/en/REVIEW.md` 를 쓰면 묻지 않고 고침 → 새 빌드 → 컷 다시 → uk 한 줄. 스토어 문구 초안 `docs/store/STORE.md` §4(숫자 「단어 2,800개」 확인 필요). 출시에 걸린 것 표 = `~/talkverse/READY/en.md` 맨 위.
+- **사용자 답 대기(uk 경유)**: 독립 앱인지 통합 앱인지, 스토어 상품, iOS 빌드 재개(11-23 멈춤), 로그인.
+- **사용자 지시 12-08**: 하위 에이전트 멈춤, Fable 세션이 직접 하는 빌드만.
 
 ## 2026-12-08 뜻풀이 20개 언어 끝 · 빌드 52 (uk 12-08 재개 지시)
 - **끝**: 뜻풀이(문장 220·낱말 1,584·회화 3,226 = 언어마다 5,030) 20/20 을 `data/i18n/content_tr/<code>/` 에 두고 서버에 올림(`tools/i18n/pack_content.py --upload`). 빌드 52(2c163d3) Zealot https://apps.talkverse.uk/Eyi4j/1023, `~/talkverse/TR_DONE.tsv`·`BUILD_DONE.tsv`·`READY/en.md` 기록. 단독 iOS 빌드는 멈춤 그대로(uk 11-23).
