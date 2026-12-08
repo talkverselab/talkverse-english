@@ -1,269 +1,269 @@
 {
- "id": "r2_work_b1",
- "written_by": "x",
- "region": "R2",
- "island": "work",
- "kind": "long",
- "draft": true,
- "purpose": [
-  "work"
- ],
- "domain": [
-  "work"
- ],
- "title": "화상 회의 음소거",
- "emoji": "💻",
- "scene": "첫 화상 회의에서 음소거를 켠 줄 알고 혼잣말을 했는데, 다 들렸다",
- "where": "집에서 화상 회의",
- "goal": "회의 기본 말과 실수 수습",
- "speakers": {
-  "A": "{name}",
-  "B": "Manager"
- },
- "register": "mixed",
- "twist": 6,
- "twist_type": "slip",
- "flags": [],
- "expressions": [
-  "can you hear me",
-  "that's on me",
-  "anyway"
- ],
- "turns": [
-  {
-   "num": 1,
-   "speaker": "B",
-   "en": "Hello everyone. {name}, can you hear me?",
-   "ko": "안녕하세요 여러분. {name} 씨, 제 말 들려요?",
-   "note": "can you hear me = 제 말 들려요",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "everyone",
-     "everyone",
-     ""
-    ],
-    [
-     "hear",
-     "hear",
-     ""
-    ]
-   ]
+  "id": "r2_work_b1",
+  "written_by": "x",
+  "region": "R2",
+  "island": "work",
+  "kind": "long",
+  "draft": true,
+  "purpose": [
+    "work"
+  ],
+  "domain": [
+    "work"
+  ],
+  "title": "화상 회의 음소거",
+  "emoji": "💻",
+  "scene": "첫 화상 회의에서 음소거를 켠 줄 알고 혼잣말을 했는데, 다 들렸다",
+  "where": "집에서 화상 회의",
+  "goal": "회의 기본 말과 실수 수습",
+  "speakers": {
+    "A": "{name}",
+    "B": "Manager"
   },
-  {
-   "num": 2,
-   "speaker": "A",
-   "en": "Yes, I can. Sorry I'm late.",
-   "ko": "네, 들려요. 늦어서 죄송해요.",
-   "note": "late = 늦은",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "Sorry",
-     "sorry",
-     ""
-    ],
-    [
-     "late",
-     "late",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "en": "No problem. Let's start the update.",
-   "ko": "괜찮아요. 업데이트 시작하죠.",
-   "note": "update = 업데이트",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "problem",
-     "problem",
-     ""
-    ],
-    [
-     "Let's",
-     "let",
-     ""
-    ],
-    [
-     "start",
-     "start",
-     ""
-    ],
-    [
-     "update",
-     "update",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "en": "Sounds good.",
-   "ko": "좋아요.",
-   "note": "sounds = 좋다",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Sounds",
-     "sound",
-     ""
-    ],
-    [
-     "good",
-     "better",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "en": "Friday's the deadline for the report.",
-   "ko": "금요일 보고서 마감이에요.",
-   "note": "deadline = 마감",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Friday's",
-     "friday",
-     ""
-    ],
-    [
-     "deadline",
-     "deadline",
-     ""
-    ],
-    [
-     "report",
-     "report",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "en": "Friday? I'm gonna need so much coffee.",
-   "ko": "금요일? 커피 엄청 필요하겠네.",
-   "note": "coffee = 커피",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Friday",
-     "friday",
-     ""
-    ],
-    [
-     "gonna",
-     "go",
-     ""
-    ],
-    [
-     "need",
-     "need",
-     ""
-    ],
-    [
-     "coffee",
-     "coffee",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "en": "{name}, you're not on mute.",
-   "ko": "{name} 씨, 음소거 안 돼 있어요.",
-   "note": "mute = 음소거",
-   "tags": [],
-   "new": [],
-   "emotion": "surprised",
-   "lemmas": [
-    [
-     "mute",
-     "mute",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "en": "Oh no. Sorry. That's on me.",
-   "ko": "헉. 죄송해요. 제 잘못이에요.",
-   "note": "that's on me = 제 잘못이에요",
-   "tags": [],
-   "new": [],
-   "emotion": "flustered",
-   "lemmas": [
-    [
-     "Sorry",
-     "sorry",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "en": "It's okay. Happens to everyone.",
-   "ko": "괜찮아요. 다 그래요.",
-   "note": "happens = 일어나다",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "Happens",
-     "happen",
-     ""
-    ],
-    [
-     "everyone",
-     "everyone",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "en": "Anyway, no more questions from me.",
-   "ko": "아무튼, 질문 더 없습니다.",
-   "note": "anyway = 아무튼",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Anyway",
-     "anyway",
-     ""
-    ],
-    [
-     "questions",
-     "question",
-     ""
-    ]
-   ]
-  }
- ]
+  "register": "mixed",
+  "twist": 6,
+  "twist_type": "slip",
+  "flags": [],
+  "expressions": [
+    "can you hear me",
+    "that's on me",
+    "anyway"
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "B",
+      "en": "Hello everyone. {name}, can you hear me?",
+      "ko": "안녕하세요 여러분. {name} 씨, 제 말 들려요?",
+      "note": "can you hear me = 제 말 들려요",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "everyone",
+          "everyone",
+          ""
+        ],
+        [
+          "hear",
+          "hear",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "A",
+      "en": "Yes, I can. Sorry I'm late.",
+      "ko": "네, 들려요. 늦어서 죄송해요.",
+      "note": "late = 늦은",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "Sorry",
+          "sorry",
+          ""
+        ],
+        [
+          "late",
+          "late",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "B",
+      "en": "No problem. Let's start the update.",
+      "ko": "괜찮아요. 업데이트 시작하죠.",
+      "note": "update = 업데이트",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "problem",
+          "problem",
+          ""
+        ],
+        [
+          "Let's",
+          "let",
+          ""
+        ],
+        [
+          "start",
+          "start",
+          ""
+        ],
+        [
+          "update",
+          "update",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "A",
+      "en": "Sounds good.",
+      "ko": "좋아요.",
+      "note": "sounds good = 좋아요",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "Sounds",
+          "sound",
+          ""
+        ],
+        [
+          "good",
+          "better",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "B",
+      "en": "Friday's the deadline for the report.",
+      "ko": "금요일 보고서 마감이에요.",
+      "note": "deadline = 마감",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "Friday's",
+          "friday",
+          ""
+        ],
+        [
+          "deadline",
+          "deadline",
+          ""
+        ],
+        [
+          "report",
+          "report",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "A",
+      "en": "Friday? I'm gonna need so much coffee.",
+      "ko": "금요일? 커피 엄청 필요하겠네.",
+      "note": "coffee = 커피",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "Friday",
+          "friday",
+          ""
+        ],
+        [
+          "gonna",
+          "go",
+          ""
+        ],
+        [
+          "need",
+          "need",
+          ""
+        ],
+        [
+          "coffee",
+          "coffee",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "B",
+      "en": "{name}, you're not on mute.",
+      "ko": "{name} 씨, 음소거 안 돼 있어요.",
+      "note": "mute = 음소거",
+      "tags": [],
+      "new": [],
+      "emotion": "surprised",
+      "lemmas": [
+        [
+          "mute",
+          "mute",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "A",
+      "en": "Oh no. Sorry. That's on me.",
+      "ko": "헉. 죄송해요. 제 잘못이에요.",
+      "note": "that's on me = 제 잘못이에요",
+      "tags": [],
+      "new": [],
+      "emotion": "flustered",
+      "lemmas": [
+        [
+          "Sorry",
+          "sorry",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "B",
+      "en": "It's okay. Happens to everyone.",
+      "ko": "괜찮아요. 다 그래요.",
+      "note": "happens = 일어나다",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "Happens",
+          "happen",
+          ""
+        ],
+        [
+          "everyone",
+          "everyone",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "A",
+      "en": "Anyway, no more questions from me.",
+      "ko": "아무튼, 질문 더 없습니다.",
+      "note": "anyway = 아무튼",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "Anyway",
+          "anyway",
+          ""
+        ],
+        [
+          "questions",
+          "question",
+          ""
+        ]
+      ]
+    }
+  ]
 }

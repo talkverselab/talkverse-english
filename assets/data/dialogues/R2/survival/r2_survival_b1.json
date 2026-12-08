@@ -1,294 +1,294 @@
 {
- "id": "r2_survival_b1",
- "written_by": "x",
- "region": "R2",
- "island": "survival",
- "kind": "survival",
- "draft": true,
- "purpose": [
-  "survival"
- ],
- "domain": [
-  "survival"
- ],
- "title": "약국에서 \"Same as usual\"",
- "emoji": "💊",
- "scene": "약국에서 감기약을 찾는데, 약사가 단골로 착각하고 남의 처방을 건넨다",
- "where": "동네 약국 카운터",
- "goal": "증상 말하기와 착각 바로잡기",
- "speakers": {
-  "A": "{name}",
-  "B": "Pharmacist"
- },
- "register": "polite",
- "twist": 6,
- "twist_type": "chaos",
- "flags": [],
- "expressions": [
-  "excuse me",
-  "what do you mean",
-  "just to confirm"
- ],
- "turns": [
-  {
-   "num": 1,
-   "speaker": "A",
-   "en": "Excuse me. Something for a sore throat?",
-   "ko": "저기요. 목 아픈 데 먹는 거 있어요?",
-   "note": "excuse me = 저기요",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "Excuse",
-     "excuse",
-     ""
-    ],
-    [
-     "Something",
-     "something",
-     ""
-    ],
-    [
-     "sore",
-     "sore",
-     ""
-    ],
-    [
-     "throat",
-     "throat",
-     ""
-    ]
-   ]
+  "id": "r2_survival_b1",
+  "written_by": "x",
+  "region": "R2",
+  "island": "survival",
+  "kind": "survival",
+  "draft": true,
+  "purpose": [
+    "survival"
+  ],
+  "domain": [
+    "survival"
+  ],
+  "title": "약국에서 \"Same as usual\"",
+  "emoji": "💊",
+  "scene": "약국에서 감기약을 찾는데, 약사가 단골로 착각하고 남의 처방을 건넨다",
+  "where": "동네 약국 카운터",
+  "goal": "증상 말하기와 착각 바로잡기",
+  "speakers": {
+    "A": "{name}",
+    "B": "Pharmacist"
   },
-  {
-   "num": 2,
-   "speaker": "B",
-   "en": "Yes, we have lozenges right here.",
-   "ko": "네, 여기 목캔디 있어요.",
-   "note": "lozenges = 목캔디",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "lozenges",
-     "lozenges",
-     ""
-    ],
-    [
-     "right",
-     "right",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 3,
-   "speaker": "A",
-   "en": "My throat really hurts today.",
-   "ko": "오늘 목이 정말 아파요.",
-   "note": "throat = 목",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "throat",
-     "throat",
-     ""
-    ],
-    [
-     "really",
-     "real",
-     ""
-    ],
-    [
-     "hurts",
-     "hurt",
-     ""
-    ],
-    [
-     "today",
-     "today",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "en": "Are you the regular from last week?",
-   "ko": "지난주 단골 손님이세요?",
-   "note": "regular = 단골",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "regular",
-     "regular",
-     ""
-    ],
-    [
-     "last",
-     "last",
-     ""
-    ],
-    [
-     "week",
-     "week",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "en": "This one? What do you mean?",
-   "ko": "이 선생님이요? 무슨 말씀이세요?",
-   "note": "what do you mean = 무슨 말씀이세요",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "mean",
-     "mean",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "en": "Same as usual? Here's his sleeping pills.",
-   "ko": "늘 하던 거죠? 여기 그분 수면제요.",
-   "note": "usual = 늘 하던",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "usual",
-     "usual",
-     ""
-    ],
-    [
-     "sleeping",
-     "sleep",
-     ""
-    ],
-    [
-     "pills",
-     "pills",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "en": "No, I just need throat medicine.",
-   "ko": "아니요, 저는 목 약만 필요해요.",
-   "note": "need = 필요하다",
-   "tags": [],
-   "new": [],
-   "emotion": "worried",
-   "lemmas": [
-    [
-     "need",
-     "need",
-     ""
-    ],
-    [
-     "throat",
-     "throat",
-     ""
-    ],
-    [
-     "medicine",
-     "medicine",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "en": "Oh sorry, wrong one. Here's yours.",
-   "ko": "아 죄송해요, 잘못 줬네요. 여기요.",
-   "note": "wrong = 잘못된",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "sorry",
-     "sorry",
-     ""
-    ],
-    [
-     "wrong",
-     "wrong",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "en": "Just to confirm, this is for my throat?",
-   "ko": "확인 차 여쭤요, 목 약은 제 거죠?",
-   "note": "just to confirm = 확인 차",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "confirm",
-     "confirm",
-     ""
-    ],
-    [
-     "throat",
-     "throat",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 10,
-   "speaker": "B",
-   "en": "Yes. Two a day. And get a new jacket.",
-   "ko": "네. 하루 두 알이요. 그리고 재킷 하나 새로 사세요.",
-   "note": "two a day = 하루 두 알",
-   "tags": [],
-   "new": [],
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "day",
-     "day",
-     ""
-    ],
-    [
-     "get",
-     "get",
-     ""
-    ],
-    [
-     "new",
-     "new",
-     ""
-    ],
-    [
-     "jacket",
-     "jacket",
-     ""
-    ]
-   ]
-  }
- ]
+  "register": "polite",
+  "twist": 6,
+  "twist_type": "chaos",
+  "flags": [],
+  "expressions": [
+    "excuse me",
+    "what do you mean",
+    "just to confirm"
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "en": "Excuse me. Something for a sore throat?",
+      "ko": "저기요. 목 아픈 데 먹는 거 있어요?",
+      "note": "excuse me = 저기요",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "Excuse",
+          "excuse",
+          ""
+        ],
+        [
+          "Something",
+          "something",
+          ""
+        ],
+        [
+          "sore",
+          "sore",
+          ""
+        ],
+        [
+          "throat",
+          "throat",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "en": "Yes, we have lozenges right here.",
+      "ko": "네, 여기 목캔디 있어요.",
+      "note": "lozenges = 목캔디",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "lozenges",
+          "lozenges",
+          ""
+        ],
+        [
+          "right",
+          "right",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "en": "My throat really hurts today.",
+      "ko": "오늘 목이 정말 아파요.",
+      "note": "throat = 목",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "throat",
+          "throat",
+          ""
+        ],
+        [
+          "really",
+          "real",
+          ""
+        ],
+        [
+          "hurts",
+          "hurt",
+          ""
+        ],
+        [
+          "today",
+          "today",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "en": "Are you the regular from last week?",
+      "ko": "지난주 단골 손님이세요?",
+      "note": "regular = 단골",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "regular",
+          "regular",
+          ""
+        ],
+        [
+          "last",
+          "last",
+          ""
+        ],
+        [
+          "week",
+          "week",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "en": "Me? What do you mean?",
+      "ko": "저요? 무슨 말씀이세요?",
+      "note": "what do you mean = 무슨 말씀이세요",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "mean",
+          "mean",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "en": "Same as usual? Here's his sleeping pills.",
+      "ko": "늘 하던 거죠? 여기 그분 수면제요.",
+      "note": "usual = 늘 하던",
+      "tags": [],
+      "new": [],
+      "emotion": "neutral",
+      "lemmas": [
+        [
+          "usual",
+          "usual",
+          ""
+        ],
+        [
+          "sleeping",
+          "sleep",
+          ""
+        ],
+        [
+          "pills",
+          "pills",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "en": "No, I just need throat medicine.",
+      "ko": "아니요, 저는 목 약만 필요해요.",
+      "note": "need = 필요하다",
+      "tags": [],
+      "new": [],
+      "emotion": "worried",
+      "lemmas": [
+        [
+          "need",
+          "need",
+          ""
+        ],
+        [
+          "throat",
+          "throat",
+          ""
+        ],
+        [
+          "medicine",
+          "medicine",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "B",
+      "en": "Oh sorry, wrong one. Here's yours.",
+      "ko": "아 죄송해요, 잘못 줬네요. 여기요.",
+      "note": "wrong = 잘못된",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "sorry",
+          "sorry",
+          ""
+        ],
+        [
+          "wrong",
+          "wrong",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "en": "Just to confirm, this is for my throat?",
+      "ko": "확인 차 여쭤요, 목 약은 제 거죠?",
+      "note": "just to confirm = 확인 차",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "confirm",
+          "confirm",
+          ""
+        ],
+        [
+          "throat",
+          "throat",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "en": "Yes. Two a day. And get a new jacket.",
+      "ko": "네. 하루 두 알이요. 그리고 재킷 하나 새로 사세요.",
+      "note": "two a day = 하루 두 알",
+      "tags": [],
+      "new": [],
+      "emotion": "polite",
+      "lemmas": [
+        [
+          "day",
+          "day",
+          ""
+        ],
+        [
+          "get",
+          "get",
+          ""
+        ],
+        [
+          "new",
+          "new",
+          ""
+        ],
+        [
+          "jacket",
+          "jacket",
+          ""
+        ]
+      ]
+    }
+  ]
 }

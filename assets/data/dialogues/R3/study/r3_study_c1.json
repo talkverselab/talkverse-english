@@ -125,9 +125,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "en": "Gamsahamnida? I feel like I'm messing it up.",
-   "ko": "감사합니다? 망치고 있는 것 같아.",
-   "note": "messing it up = 망치다",
+   "en": "Gamsahamnida? It sounds so stiff.",
+   "ko": "감사합니다? 너무 딱딱하게 들려.",
+   "note": "stiff = 딱딱한",
    "tags": [],
    "new": [],
    "emotion": "neutral",
@@ -138,18 +138,13 @@
      ""
     ],
     [
-     "feel",
-     "feel",
+     "sounds",
+     "sound",
      ""
     ],
     [
-     "like",
-     "like",
-     ""
-    ],
-    [
-     "messing",
-     "mess",
+     "stiff",
+     "stiff",
      ""
     ]
    ]
