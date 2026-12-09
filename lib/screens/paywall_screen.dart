@@ -76,7 +76,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
-                  _row(Icons.check_circle, tr('언어감각 익히기 6단계부터')),
+                  _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
                   _row(Icons.check_circle_outline, tr('자주 쓰는 문장 전부·회화 L1 절반·L2~L4 다섯 편씩·단어·발음은 계속 무료'), muted: true),
                   const SizedBox(height: 10),
                   if (load == 'fail')
