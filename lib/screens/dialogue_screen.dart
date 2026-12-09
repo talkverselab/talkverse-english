@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/ui_lang.dart';
 import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/level_label.dart';
@@ -388,8 +389,8 @@ class _Bubble extends StatelessWidget {
                 if (t.reading.isNotEmpty && t.reading != t.tl) Text(LearnerPrefs.fill(t.reading), style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w700)),
                 if (t.rd.isNotEmpty) Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                 const SizedBox(height: 3),
-                Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.35)),
-                if (t.note.isNotEmpty) ...[
+                if (UiLang.gloss) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.35)),
+                if (UiLang.gloss && t.note.isNotEmpty) ...[
                   const SizedBox(height: 4),
                   Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35)),
                 ],

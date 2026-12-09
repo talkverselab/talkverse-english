@@ -167,8 +167,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(_svc.levelName(lv), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                  if (_svc.levelDesc(lv).isNotEmpty) Text(_svc.levelDesc(lv), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                  Text(_stageName(_svc.levelName(lv)), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  if (_svc.levelDesc(lv).isNotEmpty) Text(tr(_svc.levelDesc(lv)), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
                     trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
@@ -770,4 +770,10 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
       ]),
     );
   }
+}
+
+/// 단계 이름 「3단계」 → 화면 언어(「Stage 3」). 서버 원고가 다른 이름을 주면 그 문장을 옮긴다(uk 3차 리뷰 ①).
+String _stageName(String t) {
+  final m = RegExp(r'^(\d+)단계$').firstMatch(t);
+  return m == null ? tr(t) : trf('{0}단계', [m.group(1)!]);
 }

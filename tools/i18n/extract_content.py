@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """학습 자료 뜻풀이 뽑기 — 자주 쓰는 문장(L0)의 뜻, 절벽 단어(학습 범위 + 수)의 뜻, 회화의 뜻을 번역 원본으로.
 
-  python3 tools/i18n/extract_content.py   → data/i18n/content_src/{sentences,words,dialogues}.json  [{"ko": 한국어, "en": 영어 원문}]
+  python3 tools/i18n/extract_content.py   → data/i18n/content_src/{sentences,words,dialogues,screens}.json  [{"ko": 한국어, "en": 영어 원문}]
 
 dialogues 는 영어앱 회화의 대사 뜻·메모·제목·장면(kind 칸). 화면에 안 나오는 where·goal 과 토익 회화는 넣지 않는다.
 화면 문구(ui_src.json)와 같은 문장은 뺀다 — 메뉴 번역표가 우선.
@@ -45,6 +45,12 @@ def main():
             rows.append((t.get('ko', ''), t['en'], 'line'))
             rows.append((t.get('note', ''), t['en'], 'note'))
     put('dialogues', rows, seen | first)
+    # 화면 제목(언어감각 급·회차 제목, 커리큘럼 단계 설명) — 영어 화면에 한국어로 남던 것(uk 12-09 3차 리뷰 ①)
+    sc = json.loads((ROOT / 'assets/data/grammar/sense_course.json').read_text(encoding='utf-8'))
+    cur = json.loads((ROOT / 'assets/curriculum_en.json').read_text(encoding='utf-8'))
+    put('screens', [(t, '', k) for t, k in
+                    [(lv['title'], 'sense') for lv in sc['levels']] + [(x['title'], 'sense') for lv in sc['levels'] for x in lv['lessons']] +
+                    [(st.get('desc', ''), 'stage') for st in cur['stages']]], seen | first)
 
 
 if __name__ == '__main__':

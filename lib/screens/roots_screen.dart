@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../core/ui_lang.dart';
 import '../core/l10n.dart';
 import '../core/level_label.dart';
 import '../core/platform.dart';
@@ -54,7 +55,7 @@ class RootFamily {
         best: j['best'] ?? 99999,
       );
   int get inside => words.where((w) => !w.outside).length;
-  String get originKo => origin == 'G' ? '그리스' : '라틴';
+  String get originKo => origin == 'G' ? tr('그리스') : tr('라틴');
 }
 
 const Map<String, Color> _levelColors = {'R1': AppColors.beni, 'R2': AppColors.kinDeep, 'R3': AppColors.matcha, 'R4': AppColors.sakuraDeep, 'R5': AppColors.aiDeep, 'R6': AppColors.ai, 'X': AppColors.muted};
@@ -238,7 +239,7 @@ class _RootCard extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text('${root.ko} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
+                  Text(UiLang.code == 'en' ? root.meaning : '${root.ko} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
                   const SizedBox(height: 2),
                   Text(root.forms.join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.sumiLight)),
                   const SizedBox(height: 4),

@@ -51,7 +51,7 @@ class WordSheet extends StatelessWidget {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                  Flexible(child: GradText(w.word, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, height: 1.1))),
+                  Flexible(child: GradText(w.shown, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, height: 1.1))),
                   const SizedBox(width: 8),
                   Padding(padding: const EdgeInsets.only(bottom: 4), child: Text(w.pos, style: const TextStyle(fontSize: 12, color: AppColors.muted, fontStyle: FontStyle.italic))),
                 ]),

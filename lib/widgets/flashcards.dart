@@ -188,7 +188,7 @@ class _Card extends StatelessWidget {
           padding: const EdgeInsets.all(24),
           child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
             Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
-              Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: GradText(word.word, style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w900, height: 1.1)))),
+              Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: GradText(word.shown, style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w900, height: 1.1)))),
               const SizedBox(width: 6),
               IconButton(icon: const Icon(Icons.volume_up, color: AppColors.beni), onPressed: () => TtsService.instance.speak(word.word)),
             ]),

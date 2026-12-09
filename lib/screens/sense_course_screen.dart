@@ -143,7 +143,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
         child: Row(children: [
           Expanded(
-            child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
+            child: Text('${senseLabel(lv['id'] as String)}  ${tr(lv['title'] as String)}',
                 style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           ),
           if (!Entitlement.senseOpen((d['levels'] as List).indexOf(lv))) const LockBadge(),
@@ -169,17 +169,17 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  SizedBox(
-                    width: 44,
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerLeft,
+                  // 꼬리표는 줄이지 않고 제목과 띄운다(영어 「Session 1」·「Reference」가 작아져 제목에 붙던 것 — uk 3차 리뷰 ④)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 10),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(minWidth: 34),
                       child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
                           maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
                     ),
                   ),
                   Expanded(
-                    child: Text(ls['title'] as String,
+                    child: Text(tr(ls['title'] as String),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ),
                   if (isDone)
@@ -261,7 +261,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),

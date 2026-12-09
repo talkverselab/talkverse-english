@@ -45,6 +45,7 @@ class _SoundChartScreenState extends State<SoundChartScreen> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Wrap(spacing: 8, runSpacing: 8, children: [
               for (final g in _groups)
+                if (g != 'hard' || UiLang.code == 'ko') // 「한국인이 어려운 소리」·한글 근사는 한국어 화면에서만(NOTICES 12-08 22:50 ②, uk 3차 리뷰 ①)
                 ChoiceChip(
                   label: Text(tr(_label[g]!)),
                   selected: _group == g,

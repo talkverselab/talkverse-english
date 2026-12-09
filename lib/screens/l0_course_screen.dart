@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import '../core/ui_lang.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/prefs.dart';
@@ -392,8 +393,8 @@ class L0Card extends StatelessWidget {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(item.en, style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.3)),
-                    const SizedBox(height: 2),
-                    Text(trWord(item.ko), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.sumiLight, height: 1.35)),
+                    if (UiLang.gloss) const SizedBox(height: 2),
+                    if (UiLang.gloss) Text(trWord(item.ko), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.sumiLight, height: 1.35)),
                   ]),
                 ),
                 const Padding(padding: EdgeInsets.only(left: 6, top: 2), child: Icon(Icons.volume_up_rounded, size: 18, color: AppColors.muted)),

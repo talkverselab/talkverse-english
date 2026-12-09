@@ -185,8 +185,17 @@ class Dialogue {
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
     if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : UiLang.trWord('나');
-    return raw.replaceAll(RegExp(r'[{}]'), '');
+    final name = raw.replaceAll(RegExp(r'[{}]'), '');
+    final ko = _roleKo[name];   // 역할 이름(Stranger·Clerk…)은 화면 언어로, 사람 이름(Maya…)은 그대로 — uk 3차 리뷰 ⑤
+    return ko == null || UiLang.code == 'en' ? name : UiLang.tr(ko);
   }
+
+  static const _roleKo = {
+    'Stranger': '낯선 사람', 'Cashier': '계산원', 'Clerk': '점원', 'Barista': '바리스타', 'Driver': '운전기사',
+    'Old Lady': '할머니', 'Server': '종업원', 'Tourist': '관광객', 'Guard': '경비원', 'Kid': '꼬마', 'Neighbor': '이웃 사람',
+    'Teacher': '선생님', 'Station worker': '역무원', 'Agent': '안내 직원', 'Manager': '매니저', 'Owner': '사장님',
+    'Pharmacist': '약사', 'Officer': '보안 요원', 'Mom': '엄마', 'Passenger': '승객', 'Flight attendant': '승무원',
+  };
   /// 편 순서 키: survival → a → b → c, 번호 순.
   String get orderKey {
     final m = RegExp(r'_([abcsg])(\d+)$').firstMatch(id);

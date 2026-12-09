@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../core/ui_lang.dart';
 import '../core/l10n.dart';
 import '../core/level_label.dart';
 import '../core/pane.dart';
@@ -38,7 +39,19 @@ class EnWord {
   final String level;
   final bool picturable;
   const EnWord({required this.rank, required this.word, required this.ko, required this.pos, required this.level, required this.picturable});
+
+  /// 화면에 보일 표제어 — 단어장은 소문자 원형이지만 I·요일·달 이름은 대문자로 쓴다(uk 3차 리뷰 ③). 찾기·그림·소리는 [word] 그대로.
+  String get shown => properCase(word);
 }
+
+const _proper = {
+  'i', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday',
+  'january', 'february', 'april', 'june', 'july', 'august', 'september', 'october', 'november', 'december',
+  'english', 'christmas', 'halloween', 'thanksgiving', 'internet',
+};
+
+/// I·요일·달·고유 이름 낱말만 첫 글자를 대문자로. may·march 는 흔한 뜻(~일지도·행진)이 있어 소문자 그대로.
+String properCase(String w) => _proper.contains(w) ? (w == 'i' ? 'I' : w[0].toUpperCase() + w.substring(1)) : w;
 
 /// CSV 한 줄 → 칸(따옴표 안 쉼표 처리).
 List<String> parseCsvLine(String line) {
@@ -345,8 +358,8 @@ class WordTile extends StatelessWidget {
             Expanded(
               child: Center(child: FittedBox(child: WordArtThumb(word: w.word, rank: w.rank, size: 46, fallback: const SizedBox(width: 46, height: 8)))),
             ),
-            FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, maxLines: 1, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
-            Text(trWord(w.ko).split(RegExp(r'[,;·/，、；・]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
+            FittedBox(fit: BoxFit.scaleDown, child: Text(w.shown, maxLines: 1, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+            if (UiLang.gloss) Text(trWord(w.ko).split(RegExp(r'[,;·/，、；・]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
           ]),
         ),
       ),

@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../core/ui_lang.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -44,7 +45,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   double _rate = 1.0; // 0.75 / 1.0 / 1.25
   bool _showKana = true;
   bool _showRd = true;
-  bool _showKo = true;
+  bool _showKo = UiLang.gloss; // 영어 화면은 뜻 줄을 숨긴 채 시작(단추로 켤 수 있음)
   int _session = 0; // 재생 루프 세대(중단 판별)
   bool _done = false; // 완주 연출 표시
   bool _firstDone = false;
@@ -257,7 +258,7 @@ class _Script extends StatelessWidget {
                         if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.35)),
                         if (on) GramNote(t.gram, size: 11),
-                        if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
+                        if (on && showKo && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
                       ]),
                     ),
                     IconButton(

@@ -51,6 +51,9 @@ class UiLang {
   static final ValueNotifier<String> notifier = ValueNotifier<String>('ko');
 
   /// 뜻풀이 묶음을 새로 받아 읽을 때마다 오른다 — 이미 떠 있는 화면(홈)이 듣고 다시 그린다.
+  /// 대사·낱말 밑 한국어 뜻풀이 줄을 보일지 — 영어 화면에서는 숨긴다(uk 3차 리뷰 ②: 영어 화면에 한국어 줄이 남지 않게). 다른 화면 언어는 번역된 뜻풀이.
+  static bool get gloss => code != 'en';
+
   static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
 
   static const _key = '${storePrefix}ui_lang';

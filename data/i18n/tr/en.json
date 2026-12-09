@@ -612,6 +612,27 @@
 "언어감각 익히기 6단계부터": "Language Sense stage 6 and up",
 "예: 호스텔에 늦게 도착해서 체크인": "e.g. Checking in after arriving late at a hostel",
 "라틴 · 그리스 어근": "LATIN · GREEK ROOTS",
-"{0}단계": "Stage {0}"
+"{0}단계": "Stage {0}",
+"낯선 사람": "Stranger",
+"계산원": "Cashier",
+"점원": "Clerk",
+"바리스타": "Barista",
+"운전기사": "Driver",
+"할머니": "Old lady",
+"종업원": "Server",
+"관광객": "Tourist",
+"경비원": "Guard",
+"꼬마": "Kid",
+"이웃 사람": "Neighbor",
+"선생님": "Teacher",
+"역무원": "Station worker",
+"안내 직원": "Agent",
+"매니저": "Manager",
+"사장님": "Owner",
+"약사": "Pharmacist",
+"보안 요원": "Officer",
+"엄마": "Mom",
+"승객": "Passenger",
+"승무원": "Flight attendant"
 }
 }
