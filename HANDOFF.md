@@ -2,6 +2,14 @@
 
 _최종 2026-12-08 22:3x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-10 새벽 화면 리뷰 통과 · 빌드 58~61 · 회화 음성 196편 모두
+- **uk 화면 리뷰 4차 통과**(12-10). 제출 후보 = **빌드 61**(0bce8d1) https://apps.talkverse.uk/Eyi4j/1206. 리뷰용 빌드 4(58 코드) https://apps.talkverse.uk/p4c3s/1187 — 61 코드로 다시 만들려면 `gh workflow run review.yml` → `tools/zealot_push.sh --review`.
+- 영어 화면: 회화 제목·줄거리만 영어(`data/i18n/content_tr/en/` — dialogues 378줄·screens 34줄, `pack_content.py --upload`), 대사·낱말 밑 한국어 뜻 줄은 숨김(`UiLang.gloss`), 받은 뒤 홈은 `UiLang.contentRev` 로 다시 그림.
+- 언어감각 급 이름은 **S1~S10**(VI_STANDARD §2) — 「6단계」로 바꿨다가 uk 정정으로 되돌림. 커리큘럼 단계는 「Stage N」.
+- 역할 이름(Stranger 등 21개)은 `DialogueService._roleKo` → 화면 언어. I·요일·달은 `properCase`.
+- **회화 음성**: 새 130편을 2060 VoxCPM2 로(`TTS_ENGINE=vox TTS_EPS=… run_all.py`, 작업 폴더 `~/tts_work/en4`, 참고 음성 `ref_en3`), 받아쓰기 통과 89.8%·미달 189조각은 가장 나은 판. 받아쓰기 검사는 숫자를 읽기 후보로 견준다(qa.py `best`). 새 인물 목소리는 이름으로 남녀만 골랐다(cast.json) — 들어 보고 바꿀 수 있음.
+- 남은 확인 컷: 이용권 창 위(「언어감각 S6부터」) 한 장 — 다음 찍기 때.
+
 ## 2026-12-08 밤 빌드 53~57 · 리뷰용 빌드 · 화면 컷 2차 (uk 12-08 지시, 12-21 제출 준비)
 - **제출 후보 = 빌드 57**(894b7a2) Zealot https://apps.talkverse.uk/Eyi4j/1078. 53~55 는 한국어 폰에서 첫 실행 언어 고르기에 멈춘다(56 에서 고침, `test/first_run_test.dart`) — 쓰지 말 것.
 - **리뷰용 빌드(이용권 없이 전부 열림)**: Zealot 「영어 유니버스 리뷰용」 빌드 3 https://apps.talkverse.uk/p4c3s/1146. `lib/core/review_build.dart` `kReviewOpen`(`--dart-define=REVIEW_OPEN=true`), 앱 ID 끝 `.review`, 「리뷰용」 띠. 손으로만 돌림: `gh workflow run review.yml --ref master` → `bash tools/zealot_push.sh --review "<한 줄>"`. `release.yml` 은 그 값이 섞이면 멈춘다.
