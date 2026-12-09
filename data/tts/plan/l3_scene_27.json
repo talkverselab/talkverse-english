@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_27",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hi, sorry to bother you. I live in the apartment below."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Oh, hello. Is something wrong?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "It's a small thing. I can hear music late at night, around one."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Oh no. I had no idea it was that loud. I work nights, so that's when I get home."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "That makes sense. I don't want to make a big thing out of it."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "No, I'm glad you told me. I'd want to know."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "I have to get up at six, so even a little sound wakes me."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "I'll use headphones from now on. I'm really sorry."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Thank you. That would help a lot."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "And if it happens again, just knock. I mean it."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "I will. It's nice to finally meet you, by the way."
+    ]
+   ]
+  }
+ }
+}

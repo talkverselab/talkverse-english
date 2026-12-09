@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_34",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "So it's decided? We're really going camping this weekend?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "It's decided. But I've never done it before, so you're in charge."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "No problem. I'll bring the tent and the stuff for cooking."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "What should I bring? I don't own anything for camping."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Just warm clothes and food. It gets cold at night, even in summer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "What kind of food?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Anything we can cook on a fire. Meat, bread, things like that."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "I can do that. What if it rains?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Then we get wet, and we have a good story."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "That's not the answer I was hoping for."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Don't worry. I checked. It's going to be clear all weekend."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Okay. But if I see a bear, I'm sleeping in the car."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_24",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Where are you? I've been waiting for half an hour."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Waiting? Wait. Was that today?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Please tell me you're joking."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "I'm so sorry. It completely slipped my mind. I thought it was next week."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "We talked about it two days ago!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "I know. I have no excuse. I can be there in twenty minutes."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "I already ordered. I'm eating alone like a sad person."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Don't finish. Order something for me, and I'll pay for everything."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Everything? The most expensive thing here is forty dollars."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Order two. I'm putting my shoes on right now."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Fine. But you're on thin ice, {name}."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "I'll make it up to you. Starting in nineteen minutes."
+    ]
+   ]
+  }
+ }
+}

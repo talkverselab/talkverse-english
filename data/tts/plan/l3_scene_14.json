@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_14",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Are you heading to the station? I'll walk with you."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sure. What a day. I thought it would never end."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Tell me about it. I had four meetings, and I can't remember any of them."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Do you ever think about doing something else?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Every Monday. Then Friday comes, and I forget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "What would you do, if money didn't matter?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "I'd open a small place by the water. Just coffee and books."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "That sounds perfect. I'd be there every day."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Good, because you'd be my only customer. What about you?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "I honestly don't know. Maybe that's my problem."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "It's not a problem. You have time to figure it out."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "I hope so. Oh, here's my train. See you tomorrow."
+    ]
+   ]
+  }
+ }
+}

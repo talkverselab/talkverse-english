@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_16",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Are you ready to order, or do you need a few more minutes?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "I can't decide. Everything looks good. What do you recommend?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "It's your first time here, right? Then you have to try the chicken."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Is it very hot? I'm not great with hot food."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "A little, but we can make it mild for you."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Perfect. I'll have that, then. And what comes with it?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Rice and a small salad. Would you like anything to drink?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Just water for now, thanks."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sure. It'll be about fifteen minutes. We make everything fresh."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "No problem. I'm not in a hurry."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Good. People who wait are always happy they did."
+    ]
+   ]
+  }
+ }
+}

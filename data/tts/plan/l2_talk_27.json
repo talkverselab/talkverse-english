@@ -1,0 +1,88 @@
+{
+ "ep": "l2_talk_27",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Close your eyes. And no looking."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "You didn't have to get me anything."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "I know. Okay, open them."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Oh, wow. How did you know I wanted this?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "You stopped in front of that store three times."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "You noticed that? I didn't say a word."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "You didn't need to. Your face said everything."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "This is the best birthday I've had in years."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Wait until you see the cake. I made it."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Now I'm worried."
+    ]
+   ]
+  }
+ }
+}

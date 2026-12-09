@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_22",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hi, I have a room booked under {name}."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Welcome. Let me see. Yes, two nights, one bed. Is that right?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Actually, I asked for two beds. My friend is coming later."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Oh, I'm sorry about that. Let me see what I can do."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Thank you. We don't mind a smaller room, if that helps."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "I have a room with two beds on the fourth floor. It's the same price."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "That works. Does it have a view?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Of the parking lot, I'm afraid. But it's very quiet."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Quiet is good. What time is breakfast?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "From seven to ten, on the first floor. Here's your key."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Great. Thanks for fixing that so fast."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "My pleasure. Enjoy your stay."
+    ]
+   ]
+  }
+ }
+}

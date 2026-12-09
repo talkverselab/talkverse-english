@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_04",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "You made it! Come in, come in."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Sorry I'm late. I got off at the wrong stop."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Everyone does the first time. Did you find the place okay after that?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Yes. Here, this is for you. It's just a little something."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "You didn't have to! Oh, a plant. I love it."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "The man at the store said it's very hard to kill."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "He doesn't know me. I've killed four this year."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Then this one is a test. Wow, look at this room. So much light!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "That's why I took it. The kitchen is small, but I can live with that."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "It feels like you already. I'm happy for you."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Thanks. Make yourself at home. What can I get you to drink?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Anything cold. That walk from the wrong stop was long."
+    ]
+   ]
+  }
+ }
+}

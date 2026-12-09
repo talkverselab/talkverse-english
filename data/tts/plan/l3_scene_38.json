@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_38",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hi, I think this is yours. It came to my door by mistake."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oh, thank you! I've been waiting for that all week."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "It has your name, but my number on it. Four B, not four D."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "That happens all the time. Last month I got someone's pizza."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Did you give it back?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "I tried. Nobody answered, so I had to eat it. It was a hard night."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "I'm sure it was. I'm {name}. I moved in two months ago."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Oscar. Two months, and this is the first time we've met?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "I leave early and come back late. I only see my door."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Well, now you know someone. If you ever need anything, just knock."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "I will. And if a pizza comes for me, please don't eat it."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "I can't promise that."
+    ]
+   ]
+  }
+ }
+}

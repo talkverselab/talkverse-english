@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_32",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Can I be honest about something? It's been on my mind."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Of course. What is it?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "My birthday was last week. You didn't say anything."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Oh no. Oh, {name}. I completely forgot."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "It's okay. I just felt a little hurt, that's all."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "It's not okay. You always remember mine. You even made me a cake last year."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "I know you've had a lot going on with the new job."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "That's no excuse. I'm really sorry. I feel terrible."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "I didn't tell you to make you feel bad. I just didn't want to keep it inside."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "I'm glad you told me. Let me take you out this weekend. A late birthday."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "You don't have to do that."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "I want to. And I'm putting it in my phone for next year. With three alarms."
+    ]
+   ]
+  }
+ }
+}

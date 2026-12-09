@@ -1,0 +1,88 @@
+{
+ "ep": "l3_scene_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Morning! You're up early today."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Morning. I have an early meeting, so I couldn't sleep in."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "That's too bad. I hope we weren't too loud last night."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Not at all. Did you have people over?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "My son's birthday. Ten kids in a small room. I'm still tired."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ten? You should get a prize for that."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "I'll take a quiet weekend. By the way, how's the new job going?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Busy, but good. I'm still learning everyone's name."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "It takes time. Oh, this is my floor. There's cake left, so come by later."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "I never say no to cake. Have a good one!"
+    ]
+   ]
+  }
+ }
+}

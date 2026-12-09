@@ -1,0 +1,112 @@
+{
+ "ep": "l3_scene_26",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "You've been quiet all night. What's on your mind?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "I got a job offer. A good one. But it's in another city."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Wow. How far are we talking?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Five hours by train. I'd have to move by next month."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "That's fast. Do you want it?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Part of me does. The pay is better, and it's what I studied for."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "And the other part?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Everyone I know is here. My family, you, my whole life."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "We'd still be here. Five hours isn't the other side of the world."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "So you think I should take it?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "I think you'd always wonder \"what if\" if you didn't."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "sad",
+     "That's exactly what scares me. Either way, I lose something."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Either way, you gain something too. Sleep on it. You don't have to decide tonight."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_07",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Can I ask you something? It's a little hard to say."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Of course. You can tell me anything."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "I'm a little short on money this month. My car broke down last week."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Oh no. How much do you need?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Two hundred. I'll pay you back as soon as I get paid, I promise."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "That's fine. I can send it to you tonight."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Really? Just like that? You're not going to ask any questions?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "You helped me move twice. I think I can trust you with two hundred."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "I feel bad for asking. I hate this."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Don't. Everyone has a bad month. Next time it could be me."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Then I'll be there for you. With interest."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "No interest. Just help me move a third time."
+    ]
+   ]
+  }
+ }
+}

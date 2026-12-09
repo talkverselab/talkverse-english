@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_19",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "You look different. Have you been working out?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "You can tell? I started going to the gym a month ago."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Good for you! What made you start?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "I got tired just walking up the stairs. That scared me."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "I know that feeling. How often do you go?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Three times a week. I wanted to quit after the first day, though."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "What changed your mind?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "I already paid for three months. I hate wasting money more than I hate running."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "That's the best reason I've ever heard. Maybe I should join too."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "You should. It's easier with a friend. We can keep each other honest."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Okay, but go easy on me. I haven't run since school."
+    ]
+   ]
+  }
+ }
+}

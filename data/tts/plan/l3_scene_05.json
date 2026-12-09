@@ -1,0 +1,88 @@
+{
+ "ep": "l3_scene_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excuse me, is this yours? It was under the table."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Oh, thank God. I've been looking everywhere for that."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "I was about to give it to the staff. Good timing."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Everything is in there. My cards, my money, my whole life."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "I didn't open it, so I hope it's all there."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "It is. I can't thank you enough. Please, let me buy you a coffee."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "That's kind, but really, it's no big deal."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "It is to me. Last year I lost my phone, and nobody brought it back."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "That's terrible. Okay, one coffee. But a small one."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "A large one. And cake. I won't take no for an answer."
+    ]
+   ]
+  }
+ }
+}

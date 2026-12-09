@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_12",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hey, I have a big favor to ask. Are you working this Saturday?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "No, I'm off. Why?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Could you cover for me? My sister is getting married."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "This Saturday? Oh, I wish I could, but I already have plans."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Is there any way you could move them?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "I'm afraid not. My parents are coming to visit. They booked it months ago."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "No, I understand. Family comes first."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Did you ask Tina? I think she wanted more hours this month."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "I didn't think of that. I'll ask her right now."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "And if she can't, come back to me. Maybe I can do the morning."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "You're the best. I'll save you some cake from the party."
+    ]
+   ]
+  }
+ }
+}

@@ -32,6 +32,62 @@ def words(s):
     return re.findall(r'[a-z0-9]+', spell(s))
 
 
+# 숫자 읽기 후보(NOTICES 12-09 14:20, ko 116039f 본보기): 받아쓰기는 「18」「2024」처럼 숫자로 적고 대사는 글자로 적어
+# 숫자 든 줄이 거짓 미달이 됐다 → 양쪽 숫자를 읽기 후보 여러 개로 바꿔 서로 가장 가까운 쌍으로 점수.
+_ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+_TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']
+
+
+def _say(n):
+    if n < 20:
+        return _ONES[n]
+    if n < 100:
+        return _TENS[n // 10] + ('' if n % 10 == 0 else ' ' + _ONES[n % 10])
+    if n < 1000:
+        return _ONES[n // 100] + ' hundred' + ('' if n % 100 == 0 else ' ' + _say(n % 100))
+    if n < 1000000:
+        return _say(n // 1000) + ' thousand' + ('' if n % 1000 == 0 else ' ' + _say(n % 1000))
+    return str(n)
+
+
+def reads(tok):
+    """숫자 하나의 읽기 후보 — 12 · 2024(twenty twenty-four / two thousand twenty-four) · 1530(fifteen thirty) · 007(oh oh seven)."""
+    n = int(tok)
+    out = {_say(n), tok}
+    if 1000 <= n <= 9999:
+        hi, lo = divmod(n, 100)
+        out.add(_say(hi) + ' ' + ('hundred' if lo == 0 else ('oh ' + _ONES[lo] if lo < 10 else _say(lo))))
+        out.add(_say(n).replace(' thousand ', ' thousand and '))
+    if 100 <= n <= 999:
+        out.add(_ONES[n // 100] + ' ' + ('oh ' + _ONES[n % 100] if n % 100 < 10 else _say(n % 100)))
+        out.add(_say(n).replace(' hundred ', ' hundred and '))
+    if tok.startswith('0') and len(tok) > 1:
+        out.add(' '.join('oh' if c == '0' else _ONES[int(c)] for c in tok))
+    return sorted(out)
+
+
+def variants(s, cap=24):
+    """숫자마다 읽기 후보를 펼친 글 목록(조합 cap 개까지). 숫자가 없으면 그대로 하나."""
+    s = s.lower().replace('%', ' percent').replace('’', "'").replace(',', '') if re.search(r'\d,\d', s) else s
+    outs = ['']
+    pos = 0
+    for m in re.finditer(r'\d+', s):
+        outs = [o + s[pos:m.start()] + r for o in outs for r in reads(m.group(0))][:cap]
+        pos = m.end()
+    return [o + s[pos:] for o in outs]
+
+
+def best(text, raw):
+    """대사·받아쓰기 숫자 후보 중 가장 가까운 쌍 (유사도, 대사 낱말, 받아쓰기 낱말)."""
+    top = (-1.0, [], [])
+    for t in variants(text):
+        for r in variants(raw):
+            sc = difflib.SequenceMatcher(None, norm(t), norm(r)).ratio()
+            if sc > top[0]:
+                top = (sc, words(t), words(r))
+    return top
+
+
 def floor(f):
     """잡음 바닥(dB) = 가장 긴 말 아닌 구간 하나의 RMS(§5, 2026-11-24 바로잡음). 잴 구간이 모자라면 None(판정 불가 = 통과).
     예전 방식(전 프레임 하위 10%)은 앞뒤 무음이 거의 없는 짧은 조각에서 말소리를 잡음으로 쟀다."""
@@ -90,10 +146,10 @@ def score(f, text):
     if len(w) >= 12 and speech(f) and len(w) / speech(f) < RATE_MIN:   # pack 의 1.15배로도 11 글자/초에 못 미친다
         return 0.0, d
     raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='en', condition_on_previous_text=False)['text']
-    a, b = words(text), words(raw)
+    sc, a, b = best(text, raw)
     if not b or a[0] != b[0] or a[-1] != b[-1]:   # 앞뒤 낱말이 빠지면 유사도가 높아도 불합격
         return 0.0, d
-    return difflib.SequenceMatcher(None, w, norm(raw)).ratio(), d
+    return sc, d
 
 
 def main():

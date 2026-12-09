@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """전편 회화 음성 생성 진행기(M6 에서 길게 돈다). 묶음마다: 작업 파일 → PC 생성 → 받아 오기 → 받아쓰기 검사·재생성(두 번까지) → mp4·R2·D1.
   <venv>/bin/python tools/tts/run_all.py <작업폴더> [묶음 크기=12]     끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다.
-지금은 MOSS 판 기준 — 시험에서 VoxCPM2 가 뽑히면 pc_run·make_jobs 를 vox 작업으로 바꾼다. 사용자 판단 전에는 돌리지 말 것.
-PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
+TTS_ENGINE=vox = 문장도 2060 VoxCPM2(참고 음성 복제)로 — 3090 안 씀(12-09 uk 「회화 음성 2060 차례」, ko 6bb043d 와 같음). 기본은 MOSS(3090).
+TTS_EPS=<파일> = 그 파일에 적힌 편만(한 줄에 하나, 11월 MOSS 판이 있는 편을 다시 만들지 않게).
+PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
 import glob, hashlib, json, os, subprocess, sys, time
 import ttslib as L
 PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
@@ -11,6 +12,8 @@ sys.argv = [a for a in sys.argv if a != '--redo']
 work = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 12
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')
+JOBS = 'vox_jobs.json' if ENGINE == 'vox' else 'moss_jobs.json'
 
 
 def sh(*a, check=True, **k):
@@ -21,8 +24,10 @@ def pc_run():
     """작업 스케줄러를 돌리고 JOB_END 까지 기다린다."""
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
-    sh('scp', '-q', f'{work}/job/moss_jobs.json', f'{PC}:D:/tts_test/job/')
-    sh('ssh', PC, "Remove-Item D:\\tts_test\\job\\vox_jobs.json -ErrorAction SilentlyContinue; Start-ScheduledTask -TaskName 'TTS job 2060'")
+    other = 'moss_jobs.json' if ENGINE == 'vox' else 'vox_jobs.json'
+    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue", check=False)   # 남은 다른 엔진 작업 파일이 같이 돌지 않게(없으면 ssh 가 1 을 돌려준다)
+    sh('scp', '-q', f'{work}/job/{JOBS}', f'{PC}:D:/tts_test/job/{JOBS}')
+    sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
     time.sleep(20)
     while True:
         r = sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
@@ -38,6 +43,9 @@ def fetch(path):
 
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
 ids = [e for e in L.planned() if e not in done]
+if os.environ.get('TTS_EPS'):
+    only = set(open(os.environ['TTS_EPS']).read().split())
+    ids = [e for e in ids if e in only]
 if REDO:
     ids = sorted({k.split('/')[0] for k, v in json.load(open(f'{work}/wav/qa.json', encoding='utf-8')).items() if not v.get('ok')})
 log('남은 편', len(ids))
@@ -51,7 +59,10 @@ for i in range(0, len(ids), N):
     eps = ids[i:i + N]
     before = {ep: stamp(ep) for ep in eps} if REDO else {}
     if not REDO:
-        sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
+        sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps)
+        if ENGINE == 'vox':   # 같은 작업 목록(out·text·reference)을 VoxCPM2 가 읽는다 — language 칸은 무시됨
+            os.replace(f'{work}/job/moss_jobs.json', f'{work}/job/vox_jobs.json')
+        pc_run()
         for ep in eps:
             fetch(ep)
     for rnd in range(3):
@@ -73,7 +84,7 @@ for i in range(0, len(ids), N):
         tot = len(jobs)
         if tot == 0:
             break
-        json.dump(jobs, open(f'{work}/job/moss_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        json.dump(jobs, open(f'{work}/job/{JOBS}', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         pc_run()
         for ep in eps:
             fetch(f'retake/{ep}')

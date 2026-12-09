@@ -1,0 +1,80 @@
+{
+ "ep": "l2_talk_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "I was wondering if you'd like to have dinner some time."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Oh. That's really sweet of you."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "But? I can hear a \"but\" coming."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "But I'm seeing someone right now. I'm sorry."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "No, don't be sorry. I had to try."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "I'm glad you asked, though. Really."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "So we're still friends? No weird feelings?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Of course. Nothing changes."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Good. Because I still need your help on Monday."
+    ]
+   ]
+  }
+ }
+}

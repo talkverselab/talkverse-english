@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_39",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Sorry, are you in the Monday morning class?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Yes. You sit near the window, right?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "That's me. Do you understand any of chapter five? I'm completely lost."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Some of it. The first half is fine, but the second half makes no sense."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "I'm the other way around. I only get the second half."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Then between the two of us, we understand the whole chapter."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "That's one way to look at it. Do you want to study together?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Sure. I'll explain the first half, and you take the second."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Deal. The test is on Friday, so we have three days."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Three days is plenty. Well, it's enough. I hope it's enough."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "That did not make me feel better."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Sorry. Let's start. I'll get us some coffee first."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_20",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Okay, I'm ready. What do I do first?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "First, wash your hands. Then cut the onion into small pieces."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Like this? Why are my eyes burning?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "That's normal. Don't touch your face. Now put some oil in the pan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "How much is \"some\"?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Just enough to cover the bottom. You'll get a feel for it."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "It's making a loud sound. Is that okay?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "That means it's hot enough. Put the onion in, and keep it moving."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "It smells so good already. I can't believe I'm doing this."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "See? It's not that hard. Now add the rice and a little salt."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "A little? You and your \"some\" and \"a little.\""
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Taste it. If it's good, it's enough. That's the only rule."
+    ]
+   ]
+  }
+ }
+}

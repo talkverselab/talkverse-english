@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_23",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excuse me, would you mind taking a picture of me?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Not at all. Do you want the whole view behind you?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Yes, please. I walked two hours for this view."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "You walked? I took the bus. Now I feel lazy."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "There's a bus? Nobody told me there was a bus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "It's worth the walk, though. Okay, smile. One more. There."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "These are great. Thank you. Are you traveling alone too?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Yes. My friend got sick at the last minute, so I came by myself."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "That takes courage. I almost stayed home for the same reason."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "I'm glad I came. Have you eaten yet? There's a good place near the bus stop."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "I haven't. And this time, I'm taking the bus down."
+    ]
+   ]
+  }
+ }
+}

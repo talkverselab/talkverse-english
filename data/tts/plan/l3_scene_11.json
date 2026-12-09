@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_11",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "You must be {name}. I'm Rachel. I sit right next to you."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Nice to meet you. I'm a little lost, to be honest."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Everyone is on day one. Did they show you around yet?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Only the front desk and the coffee machine."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Well, those are the two most important places."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Is there anything I should know? Any rules nobody tells you?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Good question. Don't use the blue cup. It's the boss's."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Got it. No blue cup. Anything else?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Lunch is at twelve, and we usually eat together. You should join us."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "I'd love to. Thanks for making this easier."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "No problem. If you get stuck on anything, just ask me."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_13",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Be honest with me. How bad was that?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "It wasn't bad at all. Why do you think it was bad?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "I forgot half of what I wanted to say, and my hands were shaking."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Nobody could tell. You looked calm from where I was sitting."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Really? The boss didn't say a word after."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "That's a good sign. When she doesn't like something, she says a lot."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "I never thought about it that way."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "One thing, though. You talked a little fast near the end."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "I know. I just wanted it to be over."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Next time, slow down and take a breath. You know this better than anyone."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Thanks. I needed to hear that from someone I trust."
+    ]
+   ]
+  }
+ }
+}

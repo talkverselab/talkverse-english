@@ -1,0 +1,112 @@
+{
+ "ep": "l3_scene_40",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Well, this is it. My train leaves in ten minutes."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "I can't believe you're really going. It feels like you just told me."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "I know. These last few weeks went by so fast."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Do you have everything? Ticket, phone, the food I made you?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Yes, yes, and yes. You're worse than my mother."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Someone has to worry about you."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "I'm going to miss this. I'm going to miss you."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Don't. If you start, I'll start, and then we're two people crying at a station."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Would that be so bad?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "No. Come here. Take care of yourself, okay?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "You too. And come visit. I mean it. Don't just say you will."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "I'll be there before you even finish opening your boxes."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "I'll hold you to that."
+    ]
+   ]
+  }
+ }
+}

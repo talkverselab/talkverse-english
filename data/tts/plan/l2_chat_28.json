@@ -1,0 +1,88 @@
+{
+ "ep": "l2_chat_28",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "I'm so, so sorry about tonight."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "I waited for forty minutes, {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "I know. My boss kept me late, and I couldn't get to my phone."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "I understand work. But I felt really stupid sitting there alone."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "You have every right to be mad."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "I'm not mad. I'm just sad. That's worse."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Let me make it up to you. Tomorrow, any place you want."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Any place? Even the really expensive one?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Even that one. I'll be there an hour early."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Thirty minutes is enough. Don't be late."
+    ]
+   ]
+  }
+ }
+}

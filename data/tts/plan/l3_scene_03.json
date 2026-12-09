@@ -1,0 +1,88 @@
+{
+ "ep": "l3_scene_03",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excuse me, could you help me? I think I'm lost."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sure. Where are you trying to go?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "The train station. My phone says ten minutes, but I've walked for thirty."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oh, you went the wrong way. It's back the way you came."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "You're kidding. All the way back?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Not all the way. Go straight for two blocks, then turn left at the bank."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Two blocks, then left at the bank. Got it."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "You'll see a big clock. The station is right under it. You can't miss it."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Thank you so much. You saved me. My train leaves in twenty minutes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Then you'd better walk fast. Good luck!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "ep": "l3_scene_18",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Look at you! How's the leg?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Better than last week. I can get to the kitchen by myself now."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "That's something. How did it happen, anyway?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "You'll laugh. I was running for the bus, and I fell on the stairs."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "I'm not laughing. Okay, I'm laughing a little. Did you catch the bus?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No! That's the worst part. It left while I was on the ground."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Poor thing. Here, I brought you some food. It's still warm."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "You're a lifesaver. I've been eating the same thing for four days."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Is there anything else you need? I can go to the store for you."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Could you take out the trash? I can't do the stairs yet."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Sure. And next time, just wait for the next bus."
+    ]
+   ]
+  }
+ }
+}

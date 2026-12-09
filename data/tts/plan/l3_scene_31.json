@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_31",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hi, are you Sean? I'm here about the bike."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "That's me. Here it is. I've only had it for a year."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "It looks good. Why are you selling it?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "I'm moving next month, and I can't take it with me."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Is there anything wrong with it? Anything I should know?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "The back light doesn't work. Other than that, it's in great shape."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Can I try it? Just down the street and back."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Go ahead. So? What do you think?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "I like it. You're asking one fifty, right? Would you take one twenty?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. Can we meet in the middle? One thirty-five."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "One thirty, and I'll fix the light myself."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "You drive a hard bargain. Okay, one thirty. It's yours."
+    ]
+   ]
+  }
+ }
+}

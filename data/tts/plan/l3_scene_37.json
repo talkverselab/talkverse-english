@@ -1,0 +1,104 @@
+{
+ "ep": "l3_scene_37",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "I hate to ask, but could you watch Sam for an hour? Something came up."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Sure, no problem. Is everything okay?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "My mother fell, and I need to take her to the doctor. It's not serious, I think."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Go. Don't worry about anything here. What does he need?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "He already ate. He can watch one show, but only one. He'll ask for two."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "One show. Got it. Anything he can't have?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "No candy after six, or he'll be up all night."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "And if he cries?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "He won't. But if he does, his blue rabbit fixes everything."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Blue rabbit. We'll be fine. Take as long as you need."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "You're so kind. I owe you big time."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Just tell me how your mother is when you get back."
+    ]
+   ]
+  }
+ }
+}
