@@ -34,7 +34,7 @@ def main():
                 if HAN.search(v):
                     han += 1
                     continue
-                if sorted(PH.findall(k)) != sorted(PH.findall(v)) or sorted(MK.findall(k)) != sorted(MK.findall(v)):
+                if sorted(PH.findall(k)) != sorted(PH.findall(v)) or set(MK.findall(k)) != set(MK.findall(v)):
                     ph += 1
                     continue
                 s[k] = v
