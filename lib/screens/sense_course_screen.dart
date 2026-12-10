@@ -7,6 +7,7 @@ import 'paywall_screen.dart';
 import 'package:video_player/video_player.dart';
 
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
 import '../services/usage.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -297,13 +298,13 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(tr(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.ai)),
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${tr(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -316,8 +317,10 @@ class _Point extends StatelessWidget {
                     s['en'] as String,
                     style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35),
                   ),
-                  Text(s['ko'] as String,
-                      style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
+                  // 뜻 줄 — 영어 화면에선 숨기고, 다른 화면 언어는 뜻풀이 묶음으로(2026-12-10)
+                  if (UiLang.gloss)
+                    Text(tr(s['ko'] as String),
+                        style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ]),
               ),
               IconButton(
@@ -375,7 +378,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${tr((lesson['note'] ?? '') as String)}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -388,10 +391,12 @@ class _Memorize extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                if (sentences[i]['who'] != null) Text(sentences[i]['who'] as String, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                if (sentences[i]['who'] != null) Text(tr(sentences[i]['who'] as String), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                 Text.rich(TextSpan(style: enStyle, children: markedSpans(sentences[i]['en'] as String, enStyle))),
-                const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['ko'] as String, koStyle))),
+                if (UiLang.gloss) ...[
+                  const SizedBox(height: 4),
+                  Text.rich(TextSpan(style: koStyle, children: markedSpans(tr(sentences[i]['ko'] as String), koStyle))),
+                ],
               ]),
             ),
             IconButton(
@@ -408,7 +413,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);

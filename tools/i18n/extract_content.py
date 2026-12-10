@@ -51,6 +51,31 @@ def main():
     put('screens', [(t, '', k) for t, k in
                     [(lv['title'], 'sense') for lv in sc['levels']] + [(x['title'], 'sense') for lv in sc['levels'] for x in lv['lessons']] +
                     [(st.get('desc', ''), 'stage') for st in cur['stages']]], seen | first)
+    # 언어감각 과정 본문(12-10) — kind: line = 외울 대화의 뜻({뜻|n} 표시는 영어의 {낱말|n} 과 짝 — 번호를 그대로 둔다) ·
+    # point = 한눈에 예문 뜻 · head = 한눈에 제목 · tip = 요령 · foot = 「한국어와 다른 곳」 메모 · note = 과정 안내
+    rows = []
+    for lv in sc['levels']:
+        for ls in lv['lessons']:
+            rows.append((ls.get('note', ''), '', 'note'))
+            for x in ls.get('sentences', []):
+                rows.append((x.get('ko', ''), x['en'], 'line'))
+            for f in ls.get('footnotes', []):
+                rows.append((f, '', 'foot'))
+            for pt in ls.get('points', []):
+                rows.append((pt.get('head', ''), '', 'head'))
+                rows.append((pt.get('tip', ''), '', 'tip'))
+                for x in pt.get('sentences', []):
+                    rows.append((x.get('ko', ''), x['en'], 'point'))
+    put('sense', rows, seen | first)
+    # 뿌리 단어(12-10) — root = 어근 뜻 · word = 단어장 밖 낱말 뜻 · hint = 낱말 풀이(「→」 앞뒤 구조를 지킨다)
+    rt = json.loads((ROOT / 'assets/data/roots/roots_en.json').read_text(encoding='utf-8'))
+    rows = []
+    for r in rt['roots']:
+        rows.append((r['ko'], r['meaning'], 'root'))
+        for w in r['words']:
+            rows.append((w.get('ko', ''), w['w'], 'word'))
+            rows.append((w.get('hint', ''), w['w'], 'hint'))
+    put('roots', rows, seen | first)
 
 
 if __name__ == '__main__':

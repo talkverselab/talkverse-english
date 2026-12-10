@@ -239,7 +239,7 @@ class _RootCard extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text(UiLang.code == 'en' ? root.meaning : '${root.ko} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
+                  Text(UiLang.code == 'en' ? root.meaning : '${tr(root.ko)} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
                   const SizedBox(height: 2),
                   Text(root.forms.join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.sumiLight)),
                   const SizedBox(height: 4),
@@ -292,9 +292,9 @@ class _FamilySheet extends StatelessWidget {
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                GradText(root.ko, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.1)),
+                GradText(UiLang.code == 'en' ? root.meaning : tr(root.ko), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.1)),
                 const SizedBox(height: 4),
-                Text('${root.originKo} · ${root.meaning}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+                Text(UiLang.code == 'en' ? root.originKo : '${root.originKo} · ${root.meaning}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
                 const SizedBox(height: 4),
                 Text(trf('모양 {0} · {1}어', [root.forms.join(', '), root.words.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
               ]),
@@ -373,13 +373,13 @@ class _WordRow extends StatelessWidget {
                       Text(trf('{0}위', [w.rank]), style: const TextStyle(fontSize: 10, color: AppColors.muted)),
                     ],
                   ]),
-                  if ((e?.ko ?? w.ko).isNotEmpty) ...[
+                  if (UiLang.gloss && (e?.ko ?? w.ko).isNotEmpty) ...[
                     const SizedBox(height: 3),
-                    Text(e?.ko ?? w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                    Text(UiLang.trWord(e?.ko ?? w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ],
                   if (w.hint.isNotEmpty) ...[
                     const SizedBox(height: 3),
-                    Text(w.hint, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.35)),
+                    Text(tr(w.hint), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.35)),
                   ],
                 ]),
               ),

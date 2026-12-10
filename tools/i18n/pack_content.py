@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[A-Za-z0-9_]+\}')
+MK = re.compile(r'\|(\d+)\}')  # 언어감각 대화의 {뜻|n} 짝 표시 — 번호 집합이 원문과 같아야 한다
 
 
 def main():
@@ -33,7 +34,7 @@ def main():
                 if HAN.search(v):
                     han += 1
                     continue
-                if sorted(PH.findall(k)) != sorted(PH.findall(v)):
+                if sorted(PH.findall(k)) != sorted(PH.findall(v)) or sorted(MK.findall(k)) != sorted(MK.findall(v)):
                     ph += 1
                     continue
                 s[k] = v

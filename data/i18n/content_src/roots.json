@@ -1,0 +1,2952 @@
+[
+{
+"ko": "populus 가 프랑스어를 거쳐 → 사람들",
+"en": "people",
+"kind": "hint"
+},
+{
+"ko": "사람들의 → 공공의",
+"en": "public",
+"kind": "hint"
+},
+{
+"ko": "사람 수 → 인구",
+"en": "population",
+"kind": "hint"
+},
+{
+"ko": "사람들의 → 인기 있는",
+"en": "popular",
+"kind": "hint"
+},
+{
+"ko": "출판된",
+"en": "publish",
+"kind": "word"
+},
+{
+"ko": "사람들에게 내놓다 → 출판하다",
+"en": "publish",
+"kind": "hint"
+},
+{
+"ko": "공화국",
+"en": "republic",
+"kind": "word"
+},
+{
+"ko": "사람들의 것(res publica) → 공화국",
+"en": "republic",
+"kind": "hint"
+},
+{
+"ko": "참된",
+"en": "true",
+"kind": "root"
+},
+{
+"ko": "참된 → 진짜로·매우",
+"en": "very",
+"kind": "hint"
+},
+{
+"ko": "돌리다(vert) → 판 — 모양만 닮음",
+"en": "version",
+"kind": "hint"
+},
+{
+"ko": "참되게 만들다 → 확인하다",
+"en": "verify",
+"kind": "hint"
+},
+{
+"ko": "시험하다·증명하다",
+"en": "test, prove",
+"kind": "root"
+},
+{
+"ko": "앞에(pro) 던져진(ballein) 것 → 문제 — 그리스 뿌리, 모양만 닮음",
+"en": "problem",
+"kind": "hint"
+},
+{
+"ko": "증명될 만한 → 아마",
+"en": "probably",
+"kind": "hint"
+},
+{
+"ko": "이익(prou)으로 들이다 → 개선하다",
+"en": "improve",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 좋다고 증명하다 → 승인하다",
+"en": "approve",
+"kind": "hint"
+},
+{
+"ko": "부분·나누다",
+"en": "part, divide",
+"kind": "root"
+},
+{
+"ko": "한쪽 편 사람들 → 모임·정당",
+"en": "party",
+"kind": "hint"
+},
+{
+"ko": "작은 부분의 → 특정한",
+"en": "particular",
+"kind": "hint"
+},
+{
+"ko": "나뉜 곳 → 부서",
+"en": "department",
+"kind": "hint"
+},
+{
+"ko": "한쪽으로(a) 나뉘어 → 떨어져",
+"en": "apart",
+"kind": "hint"
+},
+{
+"ko": "한 부분을 가진 사람 → 동반자",
+"en": "partner",
+"kind": "hint"
+},
+{
+"ko": "부분을 잡다(cap) → 참여하다",
+"en": "participate",
+"kind": "hint"
+},
+{
+"ko": "아파트",
+"en": "apartment",
+"kind": "word"
+},
+{
+"ko": "나뉜 거처 → 아파트",
+"en": "apartment",
+"kind": "hint"
+},
+{
+"ko": "글자",
+"en": "letter",
+"kind": "root"
+},
+{
+"ko": "영어 고유어 — 모양만 닮음",
+"en": "little",
+"kind": "hint"
+},
+{
+"ko": "글자로 쓴 것 → 문학",
+"en": "literature",
+"kind": "hint"
+},
+{
+"ko": "문자 그대로",
+"en": "literally",
+"kind": "word"
+},
+{
+"ko": "글자 그대로 → 말 그대로",
+"en": "literally",
+"kind": "hint"
+},
+{
+"ko": "가져가다",
+"en": "carry, bring",
+"kind": "root"
+},
+{
+"ko": "따로(dis) 가져간 → 다른",
+"en": "different",
+"kind": "hint"
+},
+{
+"ko": "맞은편으로(ob) 가져가다 → 제공하다",
+"en": "offer",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 가져와 나눔 → 회의",
+"en": "conference",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 가져가 댐 → 참고",
+"en": "reference",
+"kind": "hint"
+},
+{
+"ko": "앞에(pre) 가져다 두다 → 더 좋아하다",
+"en": "prefer",
+"kind": "hint"
+},
+{
+"ko": "건너(trans) 가져가다 → 옮기다",
+"en": "transfer",
+"kind": "hint"
+},
+{
+"ko": "언급했다/가리켰다",
+"en": "referred",
+"kind": "word"
+},
+{
+"ko": "다시 가져가 말함 → 언급했다",
+"en": "referred",
+"kind": "hint"
+},
+{
+"ko": "닫다",
+"en": "close",
+"kind": "root"
+},
+{
+"ko": "안에(in) 닫아 넣다 → 포함하다",
+"en": "include",
+"kind": "hint"
+},
+{
+"ko": "닫다·가까운",
+"en": "close",
+"kind": "hint"
+},
+{
+"ko": "완전히(con) 닫음 → 결론",
+"en": "conclusion",
+"kind": "hint"
+},
+{
+"ko": "~을 포함하여",
+"en": "including",
+"kind": "word"
+},
+{
+"ko": "닫힌",
+"en": "closed",
+"kind": "word"
+},
+{
+"ko": "밖으로(ex) 닫아 내다 → 제외하다",
+"en": "exclude",
+"kind": "hint"
+},
+{
+"ko": "달리는 길 → 과정·강좌",
+"en": "course",
+"kind": "hint"
+},
+{
+"ko": "달리고 있는 → 현재의·흐름",
+"en": "current",
+"kind": "hint"
+},
+{
+"ko": "맞은편으로(ob) 달려오다 → 일어나다",
+"en": "occur",
+"kind": "hint"
+},
+{
+"ko": "운반하다",
+"en": "carry",
+"kind": "root"
+},
+{
+"ko": "다시(re) 가져와 전함 → 보고하다",
+"en": "report",
+"kind": "hint"
+},
+{
+"ko": "안으로(im) 들여올 만한 → 중요한",
+"en": "important",
+"kind": "hint"
+},
+{
+"ko": "아래에서(sup) 받쳐 운반 → 지지하다",
+"en": "support",
+"kind": "hint"
+},
+{
+"ko": "항구 쪽으로(ob) 부는 순풍 → 기회",
+"en": "opportunity",
+"kind": "hint"
+},
+{
+"ko": "dis(떨어져)+port — 일에서 떨어져 노는 것 → 운동",
+"en": "sport",
+"kind": "hint"
+},
+{
+"ko": "건너(trans) 운반 → 수송",
+"en": "transport",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 운반 → 수출",
+"en": "export",
+"kind": "hint"
+},
+{
+"ko": "안으로(im) 운반 → 수입",
+"en": "import",
+"kind": "hint"
+},
+{
+"ko": "공항",
+"en": "airport",
+"kind": "word"
+},
+{
+"ko": "공중(air)의 항구 → 공항",
+"en": "airport",
+"kind": "hint"
+},
+{
+"ko": "항구",
+"en": "port",
+"kind": "word"
+},
+{
+"ko": "짐을 운반하는 곳 → 항구",
+"en": "port",
+"kind": "hint"
+},
+{
+"ko": "묻다·구하다",
+"en": "ask, seek",
+"kind": "root"
+},
+{
+"ko": "묻는 것 → 질문",
+"en": "question",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 구하다 → 필요로 하다",
+"en": "require",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 구하다 → 요청",
+"en": "request",
+"kind": "hint"
+},
+{
+"ko": "요건",
+"en": "requirement",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 더해 구하다 → 얻다",
+"en": "acquire",
+"kind": "hint"
+},
+{
+"ko": "서 있는 모습 → 상태·국가",
+"en": "state",
+"kind": "hint"
+},
+{
+"ko": "세워 둔 기준 → 표준",
+"en": "standard",
+"kind": "hint"
+},
+{
+"ko": "서는 자리 → 무대·단계",
+"en": "stage",
+"kind": "hint"
+},
+{
+"ko": "그 자리에(in stead) → 대신에",
+"en": "instead",
+"kind": "hint"
+},
+{
+"ko": "굳게 세우다 → 설립하다",
+"en": "establish",
+"kind": "hint"
+},
+{
+"ko": "서는 곳 → 역",
+"en": "station",
+"kind": "hint"
+},
+{
+"ko": "세워 말한 것 → 진술",
+"en": "statement",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 세우는 곳 → 기운을 회복하는 곳 → 식당",
+"en": "restaurant",
+"kind": "hint"
+},
+{
+"ko": "서 있는 자리 → 지위",
+"en": "status",
+"kind": "hint"
+},
+{
+"ko": "떨어져(dis) 서 있음 → 거리",
+"en": "distance",
+"kind": "hint"
+},
+{
+"ko": "부동산/재산",
+"en": "estate",
+"kind": "word"
+},
+{
+"ko": "서 있는 재산 → 부동산",
+"en": "estate",
+"kind": "hint"
+},
+{
+"ko": "기관/연구소",
+"en": "institute",
+"kind": "word"
+},
+{
+"ko": "안에(in) 세운 것 → 기관",
+"en": "institute",
+"kind": "hint"
+},
+{
+"ko": "조수/보조",
+"en": "assistant",
+"kind": "word"
+},
+{
+"ko": "옆에(ad) 서 있는 사람 → 조수",
+"en": "assistant",
+"kind": "hint"
+},
+{
+"ko": "통계",
+"en": "statistics",
+"kind": "word"
+},
+{
+"ko": "국가(state)의 수치 → 통계",
+"en": "statistics",
+"kind": "hint"
+},
+{
+"ko": "둘레에(circum) 서 있는 것 → 상황",
+"en": "circumstances",
+"kind": "hint"
+},
+{
+"ko": "맞서(re) 서다 → 저항하다",
+"en": "resist",
+"kind": "hint"
+},
+{
+"ko": "움직이는 그림 → 영화",
+"en": "movie",
+"kind": "hint"
+},
+{
+"ko": "움직임·운동",
+"en": "movement",
+"kind": "hint"
+},
+{
+"ko": "뒤로(re) 움직이다 → 치우다",
+"en": "remove",
+"kind": "hint"
+},
+{
+"ko": "앞으로(pro) 움직이다 → 승진시키다·홍보하다",
+"en": "promote",
+"kind": "hint"
+},
+{
+"ko": "이동식의/휴대폰",
+"en": "mobile",
+"kind": "word"
+},
+{
+"ko": "움직일 수 있는 → 이동식·휴대폰",
+"en": "mobile",
+"kind": "hint"
+},
+{
+"ko": "감정적인",
+"en": "emotional",
+"kind": "word"
+},
+{
+"ko": "밖으로(e) 움직여 나오는 → 감정의",
+"en": "emotional",
+"kind": "hint"
+},
+{
+"ko": "움직이게 하는 것 → 모터",
+"en": "motor",
+"kind": "hint"
+},
+{
+"ko": "만들어진 일 → 사실",
+"en": "fact",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 만들어 낸 것 → 효과",
+"en": "effect",
+"kind": "hint"
+},
+{
+"ko": "일(opus)을 만드는 곳 → 사무실",
+"en": "office",
+"kind": "hint"
+},
+{
+"ko": "만들기 쉽지(facilis) 않은(dis) → 어려운",
+"en": "difficult",
+"kind": "hint"
+},
+{
+"ko": "좋게(bene) 만든 것 → 이익",
+"en": "benefit",
+"kind": "hint"
+},
+{
+"ko": "만드는 것 → 요인",
+"en": "factor",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 작용을 만들다 → 영향을 주다",
+"en": "affect",
+"kind": "hint"
+},
+{
+"ko": "공무 하는 사람 → 경관·장교",
+"en": "officer",
+"kind": "hint"
+},
+{
+"ko": "하기 쉽게 하는 것 → 시설",
+"en": "facility",
+"kind": "hint"
+},
+{
+"ko": "끝까지(per) 만든 → 완벽한",
+"en": "perfect",
+"kind": "hint"
+},
+{
+"ko": "앞을(pro) 내다보다 → 미리 마련하다·제공하다",
+"en": "provide",
+"kind": "hint"
+},
+{
+"ko": "보기·경치",
+"en": "view",
+"kind": "hint"
+},
+{
+"ko": "보러 가다 → 방문하다",
+"en": "visit",
+"kind": "hint"
+},
+{
+"ko": "밖으로(e) 보이는 것 → 증거",
+"en": "evidence",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 보다 → 검토·후기",
+"en": "review",
+"kind": "hint"
+},
+{
+"ko": "사이에서(inter) 서로 봄 → 면접",
+"en": "interview",
+"kind": "hint"
+},
+{
+"ko": "멀리(tele) 보기 → 텔레비전",
+"en": "television",
+"kind": "hint"
+},
+{
+"ko": "나는 본다(video) → 영상",
+"en": "video",
+"kind": "hint"
+},
+{
+"ko": "시력/비전",
+"en": "vision",
+"kind": "word"
+},
+{
+"ko": "보는 것 → 시야·비전",
+"en": "vision",
+"kind": "hint"
+},
+{
+"ko": "보일 수 있는 → 눈에 보이는",
+"en": "visible",
+"kind": "hint"
+},
+{
+"ko": "안에(in) 모양을 넣어 줌 → 정보",
+"en": "information",
+"kind": "hint"
+},
+{
+"ko": "모양·형태",
+"en": "form",
+"kind": "hint"
+},
+{
+"ko": "공연·성과",
+"en": "performance",
+"kind": "hint"
+},
+{
+"ko": "먼저 있던 모양의 → 이전의",
+"en": "former",
+"kind": "hint"
+},
+{
+"ko": "끝까지(per) 모양을 이루다 → 수행하다",
+"en": "perform",
+"kind": "hint"
+},
+{
+"ko": "승강장/플랫폼",
+"en": "platform",
+"kind": "word"
+},
+{
+"ko": "평평한(plat) 모양 → 단·플랫폼",
+"en": "platform",
+"kind": "hint"
+},
+{
+"ko": "하나의(uni) 모양 → 제복·균일한",
+"en": "uniform",
+"kind": "hint"
+},
+{
+"ko": "건너(trans) 모양을 바꾸다 → 변형하다",
+"en": "transform",
+"kind": "hint"
+},
+{
+"ko": "차례",
+"en": "order, row",
+"kind": "root"
+},
+{
+"ko": "차례 → 순서·주문·명령",
+"en": "order",
+"kind": "hint"
+},
+{
+"ko": "가장자리(bord) → 국경 — 모양만 닮은 다른 뿌리",
+"en": "border",
+"kind": "hint"
+},
+{
+"ko": "주문했다(order 과거)",
+"en": "ordered",
+"kind": "word"
+},
+{
+"ko": "주문했다",
+"en": "ordered",
+"kind": "hint"
+},
+{
+"ko": "차례대로의 → 평범한",
+"en": "ordinary",
+"kind": "hint"
+},
+{
+"ko": "섬기다·지키다",
+"en": "serve, keep",
+"kind": "root"
+},
+{
+"ko": "섬김 → 서비스",
+"en": "service",
+"kind": "hint"
+},
+{
+"ko": "섬기다·제공하다",
+"en": "serve",
+"kind": "hint"
+},
+{
+"ko": "향하여(ob) 지켜보다 → 관찰하다",
+"en": "observe",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 지키는 → 보수적인",
+"en": "conservative",
+"kind": "hint"
+},
+{
+"ko": "예약하다/비축",
+"en": "reserve",
+"kind": "word"
+},
+{
+"ko": "뒤에(re) 지켜 두다 → 예약·비축하다",
+"en": "reserve",
+"kind": "hint"
+},
+{
+"ko": "~할 자격이 있다",
+"en": "deserve",
+"kind": "word"
+},
+{
+"ko": "끝까지(de) 섬겨 받을 만하다 → ~할 자격이 있다",
+"en": "deserve",
+"kind": "hint"
+},
+{
+"ko": "자라다·만들다",
+"en": "grow, make",
+"kind": "root"
+},
+{
+"ko": "안으로(in) 자라다 → 증가하다",
+"en": "increase",
+"kind": "hint"
+},
+{
+"ko": "자라게 하다 → 창조하다",
+"en": "create",
+"kind": "hint"
+},
+{
+"ko": "아래로(de) 자라다 → 감소하다",
+"en": "decrease",
+"kind": "hint"
+},
+{
+"ko": "창의적인",
+"en": "creative",
+"kind": "word"
+},
+{
+"ko": "창조적인",
+"en": "creative",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 자라나게 → 모집하다",
+"en": "recruit",
+"kind": "hint"
+},
+{
+"ko": "쓰다·그리다",
+"en": "write",
+"kind": "root"
+},
+{
+"ko": "앞에(pro) 써 둔 것 → 프로그램",
+"en": "program",
+"kind": "hint"
+},
+{
+"ko": "빛(photo)으로 그림 → 사진",
+"en": "photograph",
+"kind": "hint"
+},
+{
+"ko": "옆에(para) 쓴 표시 → 단락",
+"en": "paragraph",
+"kind": "hint"
+},
+{
+"ko": "글자의 기술 → 문법",
+"en": "grammar",
+"kind": "hint"
+},
+{
+"ko": "매달다·재다·치르다",
+"en": "hang, weigh, pay",
+"kind": "root"
+},
+{
+"ko": "무게를 재어 치르다(expendere) → 쓰다",
+"en": "spend",
+"kind": "hint"
+},
+{
+"ko": "~에(de) 매달리다 → 의존하다",
+"en": "depend",
+"kind": "hint"
+},
+{
+"ko": "매달려(de) 있지 않은(in) → 독립적인",
+"en": "independent",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 많이 치르는 → 비싼",
+"en": "expensive",
+"kind": "hint"
+},
+{
+"ko": "지출/쓰는",
+"en": "spending",
+"kind": "word"
+},
+{
+"ko": "지출",
+"en": "spending",
+"kind": "hint"
+},
+{
+"ko": "치러 주는 돈 → 연금",
+"en": "pension",
+"kind": "hint"
+},
+{
+"ko": "몸의 지체(membrum) → 구성원 — 모양만 닮은 다른 뿌리",
+"en": "member",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 마음에 두다 → 기억하다",
+"en": "remember",
+"kind": "hint"
+},
+{
+"ko": "기억하기 위한 → 기념의",
+"en": "memorial",
+"kind": "hint"
+},
+{
+"ko": "가다·물러나다",
+"en": "go, yield",
+"kind": "root"
+},
+{
+"ko": "앞으로(pro) 가는 것 → 과정",
+"en": "process",
+"kind": "hint"
+},
+{
+"ko": "물러날(cess) 수 없는(ne) → 필요한",
+"en": "necessary",
+"kind": "hint"
+},
+{
+"ko": "아래에서 뒤따라(sub) 가서 닿음 → 성공",
+"en": "success",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 가 닿음 → 접근",
+"en": "access",
+"kind": "hint"
+},
+{
+"ko": "성공적인",
+"en": "successful",
+"kind": "hint"
+},
+{
+"ko": "앞으로(pro) 가다 → 나아가다",
+"en": "proceed",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 넘어가다 → 넘다",
+"en": "exceed",
+"kind": "hint"
+},
+{
+"ko": "(힘 potis) 할 수 있는 → 가능한 — pos 처럼 보이지만 사실은 힘(pot)에서",
+"en": "possible",
+"kind": "hint"
+},
+{
+"ko": "놓인 자리 → 위치",
+"en": "position",
+"kind": "hint"
+},
+{
+"ko": "아래에(sub) 놓다 → 가정하다",
+"en": "suppose",
+"kind": "hint"
+},
+{
+"ko": "앞에(pro) 놓은 것 → 목적",
+"en": "purpose",
+"kind": "hint"
+},
+{
+"ko": "놓인 그대로의 → 긍정적인",
+"en": "positive",
+"kind": "hint"
+},
+{
+"ko": "앞에(pro) 놓다 → 제안하다",
+"en": "propose",
+"kind": "hint"
+},
+{
+"ko": "놓아 세운 것 → 기둥·게시",
+"en": "post",
+"kind": "hint"
+},
+{
+"ko": "맞서(ob) 놓인 → 반대의",
+"en": "opposite",
+"kind": "hint"
+},
+{
+"ko": "함께(com) 놓다 → 구성·작곡하다",
+"en": "compose",
+"kind": "hint"
+},
+{
+"ko": "행하다",
+"en": "do, drive",
+"kind": "root"
+},
+{
+"ko": "실제 행한 대로 → 사실은",
+"en": "actually",
+"kind": "hint"
+},
+{
+"ko": "행하다·행동",
+"en": "act",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 닿음 → 접촉 — tact(닿다)에서",
+"en": "contact",
+"kind": "hint"
+},
+{
+"ko": "끝까지 몰아간(ex) → 정확히",
+"en": "exactly",
+"kind": "hint"
+},
+{
+"ko": "대리하는 곳 → 기관",
+"en": "agency",
+"kind": "hint"
+},
+{
+"ko": "행하는 사람 → 대리인",
+"en": "agent",
+"kind": "hint"
+},
+{
+"ko": "되받아(re) 행함 → 반응",
+"en": "reaction",
+"kind": "hint"
+},
+{
+"ko": "행하는 → 활동적인",
+"en": "active",
+"kind": "hint"
+},
+{
+"ko": "행하는 사람 → 배우",
+"en": "actor",
+"kind": "hint"
+},
+{
+"ko": "그 장소의 → 지역의",
+"en": "local",
+"kind": "hint"
+},
+{
+"ko": "장소 → 위치",
+"en": "location",
+"kind": "hint"
+},
+{
+"ko": "위치한",
+"en": "located",
+"kind": "word"
+},
+{
+"ko": "~에(ad) 자리를 두다 → 배분하다",
+"en": "allocate",
+"kind": "hint"
+},
+{
+"ko": "앞으로 이끌어 낸 것 → 제품",
+"en": "product",
+"kind": "hint"
+},
+{
+"ko": "앞으로(pro) 이끌어 내다 → 생산하다",
+"en": "produce",
+"kind": "hint"
+},
+{
+"ko": "밖으로(e) 이끌어 냄 → 교육",
+"en": "education",
+"kind": "hint"
+},
+{
+"ko": "뒤로(re) 이끌다 → 줄이다",
+"en": "reduce",
+"kind": "hint"
+},
+{
+"ko": "안으로(intro) 이끌다 → 소개하다",
+"en": "introduce",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 이끌다 → 지휘하다·행동",
+"en": "conduct",
+"kind": "hint"
+},
+{
+"ko": "교육의",
+"en": "educational",
+"kind": "word"
+},
+{
+"ko": "붙잡다",
+"en": "hold",
+"kind": "root"
+},
+{
+"ko": "함께(con) 붙잡아 이어 가다 → 계속하다",
+"en": "continue",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 붙잡아 두다 → 담다",
+"en": "contain",
+"kind": "hint"
+},
+{
+"ko": "손(manu)에 붙잡다 → 유지하다",
+"en": "maintain",
+"kind": "hint"
+},
+{
+"ko": "담긴 것 → 내용",
+"en": "content",
+"kind": "hint"
+},
+{
+"ko": "오락",
+"en": "entertainment",
+"kind": "word"
+},
+{
+"ko": "사이에서(inter) 붙잡아 둠 → 오락",
+"en": "entertainment",
+"kind": "hint"
+},
+{
+"ko": "향하여(ob) 붙잡다 → 얻다",
+"en": "obtain",
+"kind": "hint"
+},
+{
+"ko": "뒤로(re) 붙잡다 → 보유하다",
+"en": "retain",
+"kind": "hint"
+},
+{
+"ko": "밖을(ex) 내다보다(ex+spect, s 가 빠짐) → 기대하다",
+"en": "expect",
+"kind": "hint"
+},
+{
+"ko": "눈에 띄는 종류(species)의 → 특별한",
+"en": "special",
+"kind": "hint"
+},
+{
+"ko": "특별히 → 특히",
+"en": "especially",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 돌아보다 → 존경",
+"en": "respect",
+"kind": "hint"
+},
+{
+"ko": "종류를 만드는 → 구체적인",
+"en": "specific",
+"kind": "hint"
+},
+{
+"ko": "통하여(per) 보는 것 → 관점",
+"en": "perspective",
+"kind": "hint"
+},
+{
+"ko": "종",
+"en": "species",
+"kind": "word"
+},
+{
+"ko": "겉모습으로 나눈 것 → 종(種)",
+"en": "species",
+"kind": "hint"
+},
+{
+"ko": "안을(in) 들여다보다 → 점검하다",
+"en": "inspect",
+"kind": "hint"
+},
+{
+"ko": "증인",
+"en": "witness",
+"kind": "root"
+},
+{
+"ko": "증인 세워 밝힘 → 시험",
+"en": "test",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 증인을 불러 다툼 → 대회",
+"en": "contest",
+"kind": "hint"
+},
+{
+"ko": "앞에서(pro) 증언하다 → 항의하다",
+"en": "protest",
+"kind": "hint"
+},
+{
+"ko": "백(100)",
+"en": "hundred",
+"kind": "root"
+},
+{
+"ko": "원의 가운데 점(kentron) → 중심 — 모양만 닮은 그리스 뿌리",
+"en": "center",
+"kind": "hint"
+},
+{
+"ko": "백(cent) 마다(per) → 퍼센트",
+"en": "percent",
+"kind": "hint"
+},
+{
+"ko": "백 년 → 세기",
+"en": "century",
+"kind": "hint"
+},
+{
+"ko": "새로운(recens) → 최근의 — 모양만 닮음",
+"en": "recent",
+"kind": "hint"
+},
+{
+"ko": "백분의 일 달러 → 센트",
+"en": "cent",
+"kind": "hint"
+},
+{
+"ko": "중심의 — kentron 에서",
+"en": "central",
+"kind": "hint"
+},
+{
+"ko": "힘·가치",
+"en": "strong, worth",
+"kind": "root"
+},
+{
+"ko": "계곡",
+"en": "valley",
+"kind": "word"
+},
+{
+"ko": "골짜기(vallis) — 모양만 닮은 다른 뿌리",
+"en": "valley",
+"kind": "hint"
+},
+{
+"ko": "힘 있는 → 유효한",
+"en": "valid",
+"kind": "hint"
+},
+{
+"ko": "가치를 밖으로(e) 끌어내다 → 평가하다",
+"en": "evaluate",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 마음에 새김 → 기록",
+"en": "record",
+"kind": "hint"
+},
+{
+"ko": "울타리 친 마당(cohors) → 법원·궁정 — 모양만 닮은 다른 뿌리",
+"en": "court",
+"kind": "hint"
+},
+{
+"ko": "~에 따르면",
+"en": "according",
+"kind": "word"
+},
+{
+"ko": "~에(ad) 마음을 맞춤 → ~에 따라",
+"en": "according",
+"kind": "hint"
+},
+{
+"ko": "마음에서 나오는 것 → 용기",
+"en": "courage",
+"kind": "hint"
+},
+{
+"ko": "아래에(sub) 던져 놓인 것 → 주제·과목",
+"en": "subject",
+"kind": "hint"
+},
+{
+"ko": "앞으로(pro) 던진 것 → 계획·프로젝트",
+"en": "project",
+"kind": "hint"
+},
+{
+"ko": "맞서(ob) 던져진 것 → 물체·반대하다",
+"en": "object",
+"kind": "hint"
+},
+{
+"ko": "뒤로(re) 던지다 → 거절하다",
+"en": "reject",
+"kind": "hint"
+},
+{
+"ko": "안으로(in) 던지다 → 주사하다",
+"en": "inject",
+"kind": "hint"
+},
+{
+"ko": "작은·내밀다",
+"en": "small; project",
+"kind": "root"
+},
+{
+"ko": "작게 나눈 것 → 분(分)",
+"en": "minute",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 섬김 → 행정",
+"en": "administration",
+"kind": "hint"
+},
+{
+"ko": "작은 자 → 섬기는 자 → 장관",
+"en": "minister",
+"kind": "hint"
+},
+{
+"ko": "범죄자/범죄의",
+"en": "criminal",
+"kind": "word"
+},
+{
+"ko": "죄(crimen)의 → 범죄자 — 모양만 닮음",
+"en": "criminal",
+"kind": "hint"
+},
+{
+"ko": "최소",
+"en": "minimum",
+"kind": "word"
+},
+{
+"ko": "가장 작은 → 최소",
+"en": "minimum",
+"kind": "hint"
+},
+{
+"ko": "부(정부 부처)",
+"en": "ministry",
+"kind": "word"
+},
+{
+"ko": "부(部)",
+"en": "ministry",
+"kind": "hint"
+},
+{
+"ko": "작은/미성년자",
+"en": "minor",
+"kind": "word"
+},
+{
+"ko": "더 작은 → 사소한",
+"en": "minor",
+"kind": "hint"
+},
+{
+"ko": "동료",
+"en": "companion",
+"kind": "root"
+},
+{
+"ko": "동료들의 → 사회적인",
+"en": "social",
+"kind": "hint"
+},
+{
+"ko": "동료들의 모임 → 사회",
+"en": "society",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 동료로 묶음 → 협회",
+"en": "association",
+"kind": "hint"
+},
+{
+"ko": "관련된",
+"en": "associated",
+"kind": "word"
+},
+{
+"ko": "연관된",
+"en": "associated",
+"kind": "hint"
+},
+{
+"ko": "도시 다스림 → 정책",
+"en": "policy",
+"kind": "hint"
+},
+{
+"ko": "도시의 질서 → 경찰",
+"en": "police",
+"kind": "hint"
+},
+{
+"ko": "도시(polis) 일 → 정치",
+"en": "politics",
+"kind": "hint"
+},
+{
+"ko": "어머니(metro) 도시 → 대도시",
+"en": "metropolis",
+"kind": "hint"
+},
+{
+"ko": "뒤로(re) 받아 잡다 → 받다",
+"en": "receive",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 잡아 들이다 → 받아들이다",
+"en": "accept",
+"kind": "hint"
+},
+{
+"ko": "머리의 → 수도·자본 — 머리(cap)에서 온 사촌",
+"en": "capital",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 잡아 내다 → 제외하고",
+"en": "except",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 잡아 모은 생각 → 개념",
+"en": "concept",
+"kind": "hint"
+},
+{
+"ko": "잡아 담을 양 → 용량·능력",
+"en": "capacity",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 망토(cappa)를 벗어 두고 → 달아나다",
+"en": "escape",
+"kind": "hint"
+},
+{
+"ko": "선장/주장",
+"en": "captain",
+"kind": "word"
+},
+{
+"ko": "머리(caput) → 우두머리 — 머리(cap)에서 온 사촌",
+"en": "captain",
+"kind": "hint"
+},
+{
+"ko": "능력 있는",
+"en": "capable",
+"kind": "word"
+},
+{
+"ko": "잡을 수 있는 → 할 수 있는",
+"en": "capable",
+"kind": "hint"
+},
+{
+"ko": "태어남·종류",
+"en": "birth, kind",
+"kind": "root"
+},
+{
+"ko": "한 종류 전체에 걸친 → 일반적인",
+"en": "general",
+"kind": "hint"
+},
+{
+"ko": "대리하는 곳 → 기관 — ag(행하다)에서",
+"en": "agency",
+"kind": "hint"
+},
+{
+"ko": "행하는(ag) 사람 → 대리인 — ag(행하다)에서, 모양만 닮음",
+"en": "agent",
+"kind": "hint"
+},
+{
+"ko": "태어난 무리 → 세대",
+"en": "generation",
+"kind": "hint"
+},
+{
+"ko": "지능/정보",
+"en": "intelligence",
+"kind": "word"
+},
+{
+"ko": "사이에서(inter) 골라(leg) 읽는 힘 → 지능 — leg(고르다)에서",
+"en": "intelligence",
+"kind": "hint"
+},
+{
+"ko": "태어난 그대로의 → 진짜의",
+"en": "genuine",
+"kind": "hint"
+},
+{
+"ko": "종류 → 성(性)",
+"en": "gender",
+"kind": "hint"
+},
+{
+"ko": "느낌·감각",
+"en": "sense",
+"kind": "hint"
+},
+{
+"ko": "느낀 바를 말한 것 → 문장·판결",
+"en": "sentence",
+"kind": "hint"
+},
+{
+"ko": "있음(esse)의 핵심 → 필수적인 — esse(있다)에서",
+"en": "essential",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 느끼다 → 동의",
+"en": "consent",
+"kind": "hint"
+},
+{
+"ko": "걸음·지나다",
+"en": "step, pass",
+"kind": "root"
+},
+{
+"ko": "지나가다·통과하다",
+"en": "pass",
+"kind": "hint"
+},
+{
+"ko": "펼친(spatium) 자리 → 공간 — 모양만 닮음",
+"en": "space",
+"kind": "hint"
+},
+{
+"ko": "지나갔다/통과했다(pass 과거)",
+"en": "passed",
+"kind": "word"
+},
+{
+"ko": "지나갔다",
+"en": "passed",
+"kind": "hint"
+},
+{
+"ko": "지나가는/통과",
+"en": "passing",
+"kind": "word"
+},
+{
+"ko": "지나가는",
+"en": "passing",
+"kind": "hint"
+},
+{
+"ko": "지나가는 사람 → 승객",
+"en": "passenger",
+"kind": "hint"
+},
+{
+"ko": "항구(port)를 지나가는 허가 → 여권",
+"en": "passport",
+"kind": "hint"
+},
+{
+"ko": "표시",
+"en": "mark",
+"kind": "root"
+},
+{
+"ko": "표시해 내려(de) 그리다 → 설계",
+"en": "design",
+"kind": "hint"
+},
+{
+"ko": "표시·서명하다",
+"en": "sign",
+"kind": "hint"
+},
+{
+"ko": "표시를 만드는 → 중요한",
+"en": "significant",
+"kind": "hint"
+},
+{
+"ko": "표시 → 신호",
+"en": "signal",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 표시해 주다 → 배정하다",
+"en": "assign",
+"kind": "hint"
+},
+{
+"ko": "밖으로(e) 나온 일 → 행사·사건",
+"en": "event",
+"kind": "hint"
+},
+{
+"ko": "앞서(pre) 와서 막다 → 예방하다",
+"en": "prevent",
+"kind": "hint"
+},
+{
+"ko": "되돌아(re) 오는 것 → 수익",
+"en": "revenue",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 옴 → 대회·관습",
+"en": "convention",
+"kind": "hint"
+},
+{
+"ko": "~에게(ad) 다가올 일 → 모험",
+"en": "adventure",
+"kind": "hint"
+},
+{
+"ko": "아래로(de) 써 내려가다 → 묘사하다",
+"en": "describe",
+"kind": "hint"
+},
+{
+"ko": "묘사",
+"en": "description",
+"kind": "hint"
+},
+{
+"ko": "쓴 것 → 대본",
+"en": "script",
+"kind": "hint"
+},
+{
+"ko": "아래에(sub) 이름을 쓰다 → 구독하다",
+"en": "subscribe",
+"kind": "hint"
+},
+{
+"ko": "telephone 의 줄임 — phon(소리)",
+"en": "phone",
+"kind": "hint"
+},
+{
+"ko": "멀리(tele) 보기(vis) → 텔레비전",
+"en": "television",
+"kind": "hint"
+},
+{
+"ko": "멀리(tele) 소리(phon) → 전화",
+"en": "telephone",
+"kind": "hint"
+},
+{
+"ko": "소리 → 전화",
+"en": "phone",
+"kind": "hint"
+},
+{
+"ko": "멀리(tele) 소리 → 전화",
+"en": "telephone",
+"kind": "hint"
+},
+{
+"ko": "작은(micro) 소리를 키우는 → 마이크",
+"en": "microphone",
+"kind": "hint"
+},
+{
+"ko": "함께(sym) 소리 → 교향곡",
+"en": "symphony",
+"kind": "hint"
+},
+{
+"ko": "척도·방식",
+"en": "measure, manner",
+"kind": "root"
+},
+{
+"ko": "작은 척도 → 모형·모델",
+"en": "model",
+"kind": "hint"
+},
+{
+"ko": "지금 방식(modo)의 → 현대의",
+"en": "modern",
+"kind": "hint"
+},
+{
+"ko": "방식/모드",
+"en": "mode",
+"kind": "word"
+},
+{
+"ko": "방식",
+"en": "mode",
+"kind": "hint"
+},
+{
+"ko": "척도에 맞게 → 수정하다",
+"en": "modify",
+"kind": "hint"
+},
+{
+"ko": "끝·경계",
+"en": "end, limit",
+"kind": "root"
+},
+{
+"ko": "끝까지 다듬은 → 좋은·벌금",
+"en": "fine",
+"kind": "hint"
+},
+{
+"ko": "빚을 끝냄(fin) → 재정의",
+"en": "financial",
+"kind": "hint"
+},
+{
+"ko": "끝의 → 마지막의",
+"en": "final",
+"kind": "hint"
+},
+{
+"ko": "경계를 긋다 → 정의하다",
+"en": "define",
+"kind": "hint"
+},
+{
+"ko": "금융",
+"en": "finance",
+"kind": "hint"
+},
+{
+"ko": "경계를 완전히(de) 그은 → 분명히",
+"en": "definitely",
+"kind": "hint"
+},
+{
+"ko": "끝이 없는(in) → 무한한",
+"en": "infinite",
+"kind": "hint"
+},
+{
+"ko": "접다",
+"en": "fold",
+"kind": "root"
+},
+{
+"ko": "함께(co) 묶인(copula) 둘 → 한 쌍 — 사촌 뿌리",
+"en": "couple",
+"kind": "hint"
+},
+{
+"ko": "완전히(com) 채운(plere) → 완성된 — ple(채우다)에서",
+"en": "complete",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 접어 대다 → 적용·지원하다",
+"en": "apply",
+"kind": "hint"
+},
+{
+"ko": "한 번(sim) 접힌 → 단순한",
+"en": "simple",
+"kind": "hint"
+},
+{
+"ko": "아래에서(sub) 채워 접어 넣다 → 공급하다",
+"en": "supply",
+"kind": "hint"
+},
+{
+"ko": "적용·지원·앱",
+"en": "application",
+"kind": "hint"
+},
+{
+"ko": "함께(com) 접힌 → 복잡한",
+"en": "complex",
+"kind": "hint"
+},
+{
+"ko": "되(re) 접어 보내다 → 답하다",
+"en": "reply",
+"kind": "hint"
+},
+{
+"ko": "여러 번(multi) 접힌 → 다수의",
+"en": "multiple",
+"kind": "hint"
+},
+{
+"ko": "태어나다",
+"en": "born",
+"kind": "root"
+},
+{
+"ko": "나라 사이의(inter) → 국제적인",
+"en": "international",
+"kind": "hint"
+},
+{
+"ko": "태어난 그대로 → 자연",
+"en": "nature",
+"kind": "hint"
+},
+{
+"ko": "같이 태어난 무리 → 국가",
+"en": "nation",
+"kind": "hint"
+},
+{
+"ko": "토박이의/원주민",
+"en": "native",
+"kind": "word"
+},
+{
+"ko": "태어난 곳의 → 원주민·모국의",
+"en": "native",
+"kind": "hint"
+},
+{
+"ko": "안에(in) 타고난 → 선천적인",
+"en": "innate",
+"kind": "hint"
+},
+{
+"ko": "말·학문",
+"en": "word, study",
+"kind": "root"
+},
+{
+"ko": "기술(techne)의 학문 → 기술",
+"en": "technology",
+"kind": "hint"
+},
+{
+"ko": "블로그",
+"en": "blog",
+"kind": "word"
+},
+{
+"ko": "web + log(기록) → 블로그 — 영어 log(통나무·기록)에서",
+"en": "blog",
+"kind": "hint"
+},
+{
+"ko": "떨어져(apo) 변호하는 말 → 사과",
+"en": "apology",
+"kind": "hint"
+},
+{
+"ko": "사이를(dia) 오가는 말 → 대화",
+"en": "dialogue",
+"kind": "hint"
+},
+{
+"ko": "말·이치 → 논리",
+"en": "logic",
+"kind": "hint"
+},
+{
+"ko": "기술(techne)의 학문(log) → 기술",
+"en": "technology",
+"kind": "hint"
+},
+{
+"ko": "기법",
+"en": "technique",
+"kind": "hint"
+},
+{
+"ko": "기술의",
+"en": "technical",
+"kind": "hint"
+},
+{
+"ko": "마음(ment)",
+"en": "mind",
+"kind": "root"
+},
+{
+"ko": "마음에 떠올려 말함 → 언급하다",
+"en": "mention",
+"kind": "hint"
+},
+{
+"ko": "마음속 생각을 함께(com) 꺼냄 → 논평",
+"en": "comment",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 마음에 → 떠올리게 하다",
+"en": "remind",
+"kind": "hint"
+},
+{
+"ko": "정신의",
+"en": "mental",
+"kind": "word"
+},
+{
+"ko": "마음의 → 정신의",
+"en": "mental",
+"kind": "hint"
+},
+{
+"ko": "손에 맡겨(mandare) 내려(de) 요구 → 요구하다",
+"en": "demand",
+"kind": "hint"
+},
+{
+"ko": "손으로 다루다 → 관리하다",
+"en": "manage",
+"kind": "hint"
+},
+{
+"ko": "경영",
+"en": "management",
+"kind": "hint"
+},
+{
+"ko": "손(manu)에 붙잡다(tain) → 유지하다",
+"en": "maintain",
+"kind": "hint"
+},
+{
+"ko": "손으로(manu) 만듦(fac) → 제조",
+"en": "manufacture",
+"kind": "hint"
+},
+{
+"ko": "명령(하다)",
+"en": "command",
+"kind": "word"
+},
+{
+"ko": "손에 맡기다(mandare) → 명령하다",
+"en": "command",
+"kind": "hint"
+},
+{
+"ko": "손의 → 수동·설명서",
+"en": "manual",
+"kind": "hint"
+},
+{
+"ko": "뻗다",
+"en": "stretch",
+"kind": "root"
+},
+{
+"ko": "~에(ad) 마음을 뻗음 → 주의",
+"en": "attention",
+"kind": "hint"
+},
+{
+"ko": "힘(potis) 있는 → 잠재적인 — pot(힘)에서",
+"en": "potential",
+"kind": "hint"
+},
+{
+"ko": "~으로(in) 마음을 뻗다 → 의도하다",
+"en": "intend",
+"kind": "hint"
+},
+{
+"ko": "연장된/넓힌",
+"en": "extended",
+"kind": "word"
+},
+{
+"ko": "밖으로(ex) 뻗은 → 연장된",
+"en": "extended",
+"kind": "hint"
+},
+{
+"ko": "뻗어 당긴 상태 → 긴장",
+"en": "tension",
+"kind": "hint"
+},
+{
+"ko": "펼쳐 친 것 → 텐트",
+"en": "tent",
+"kind": "hint"
+},
+{
+"ko": "겪다·느끼다",
+"en": "suffer, feel",
+"kind": "root"
+},
+{
+"ko": "겪는 사람 → 환자, 참는 → 참을성 있는",
+"en": "patient",
+"kind": "hint"
+},
+{
+"ko": "겪는 강한 느낌 → 열정",
+"en": "passion",
+"kind": "hint"
+},
+{
+"ko": "함께(com) 겪음 → 동정",
+"en": "compassion",
+"kind": "hint"
+},
+{
+"ko": "같은·함께",
+"en": "same, together",
+"kind": "root"
+},
+{
+"ko": "같은 → 비슷한",
+"en": "similar",
+"kind": "hint"
+},
+{
+"ko": "한 번(sim) 접힌(ply) → 단순한",
+"en": "simple",
+"kind": "hint"
+},
+{
+"ko": "집회/조립",
+"en": "assembly",
+"kind": "word"
+},
+{
+"ko": "~로(ad) 함께 모임 → 집회·조립",
+"en": "assembly",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 같아 보이다 → 닮다",
+"en": "resemble",
+"kind": "hint"
+},
+{
+"ko": "취하다",
+"en": "take",
+"kind": "root"
+},
+{
+"ko": "영어 고유어(sumor) — 모양만 닮음",
+"en": "summer",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 취하다 → 가정하다",
+"en": "assume",
+"kind": "hint"
+},
+{
+"ko": "다(con) 취하다 → 소비하다",
+"en": "consume",
+"kind": "hint"
+},
+{
+"ko": "세우다",
+"en": "build",
+"kind": "root"
+},
+{
+"ko": "세운 것 → 구조",
+"en": "structure",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 세움 → 건설",
+"en": "construction",
+"kind": "hint"
+},
+{
+"ko": "세운 것을 아래로(de) → 파괴하다",
+"en": "destroy",
+"kind": "hint"
+},
+{
+"ko": "안에(in) 세워 넣음 → 지시",
+"en": "instruction",
+"kind": "hint"
+},
+{
+"ko": "다스리다·곧게",
+"en": "rule, straight",
+"kind": "root"
+},
+{
+"ko": "다스리는 범위 → 지역",
+"en": "region",
+"kind": "hint"
+},
+{
+"ko": "곧게(rect) 따로(dis) 세운 → 직접의·지시하다",
+"en": "direct",
+"kind": "hint"
+},
+{
+"ko": "방향을 정하는 사람 → 감독·이사",
+"en": "director",
+"kind": "hint"
+},
+{
+"ko": "함께(com) 곧게 → 올바른",
+"en": "correct",
+"kind": "hint"
+},
+{
+"ko": "규칙(regula)에 맞는 → 규칙적인",
+"en": "regular",
+"kind": "hint"
+},
+{
+"ko": "~에 관하여",
+"en": "regarding",
+"kind": "word"
+},
+{
+"ko": "지켜보다(guard) → ~에 관하여 — 모양만 닮은 다른 뿌리",
+"en": "regarding",
+"kind": "hint"
+},
+{
+"ko": "때·알맞게 하다",
+"en": "time; moderate",
+"kind": "root"
+},
+{
+"ko": "~을(ad) 시험해 보다(temptare) → 시도 — 모양만 닮은 다른 뿌리",
+"en": "attempt",
+"kind": "hint"
+},
+{
+"ko": "알맞게 섞인 정도 → 온도",
+"en": "temperature",
+"kind": "hint"
+},
+{
+"ko": "한때의 → 임시의",
+"en": "temporary",
+"kind": "hint"
+},
+{
+"ko": "가운데 → 중간·매체",
+"en": "medium",
+"kind": "hint"
+},
+{
+"ko": "가운데 끼는 것 없이(in) → 즉시",
+"en": "immediately",
+"kind": "hint"
+},
+{
+"ko": "치료하는(medicus) → 의학의 — 모양만 닮은 다른 뿌리",
+"en": "medical",
+"kind": "hint"
+},
+{
+"ko": "매체",
+"en": "media",
+"kind": "word"
+},
+{
+"ko": "가운데에서 전하는 것 → 매체",
+"en": "media",
+"kind": "hint"
+},
+{
+"ko": "약/의학",
+"en": "medicine",
+"kind": "word"
+},
+{
+"ko": "치료 → 의학·약 — medicus 에서",
+"en": "medicine",
+"kind": "hint"
+},
+{
+"ko": "끌다",
+"en": "pull, draw",
+"kind": "root"
+},
+{
+"ko": "함께(con) 끌어 묶음 → 계약",
+"en": "contract",
+"kind": "hint"
+},
+{
+"ko": "끌어 다루다 → 대하다·치료하다",
+"en": "treat",
+"kind": "hint"
+},
+{
+"ko": "치료",
+"en": "treatment",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 끌다 → 끌어당기다",
+"en": "attract",
+"kind": "hint"
+},
+{
+"ko": "밖으로(ex) 끌다 → 뽑아내다",
+"en": "extract",
+"kind": "hint"
+},
+{
+"ko": "고르다·읽다·법",
+"en": "choose, read, law",
+"kind": "root"
+},
+{
+"ko": "함께(col) 뽑힌 동료들 → 대학",
+"en": "college",
+"kind": "hint"
+},
+{
+"ko": "밖으로(e) 골라냄 → 선거",
+"en": "election",
+"kind": "hint"
+},
+{
+"ko": "법의 → 합법적인",
+"en": "legal",
+"kind": "hint"
+},
+{
+"ko": "함께(col) 모아 고르다 → 모으다",
+"en": "collect",
+"kind": "hint"
+},
+{
+"ko": "수집·모음",
+"en": "collection",
+"kind": "hint"
+},
+{
+"ko": "따로(se) 고르다 → 고르다",
+"en": "select",
+"kind": "hint"
+},
+{
+"ko": "골라내다 → 선출하다",
+"en": "elect",
+"kind": "hint"
+},
+{
+"ko": "사이에서(inter) 골라 읽는 힘 → 지능",
+"en": "intelligence",
+"kind": "hint"
+},
+{
+"ko": "불법의",
+"en": "illegal",
+"kind": "word"
+},
+{
+"ko": "법이 아닌(in) → 불법의",
+"en": "illegal",
+"kind": "hint"
+},
+{
+"ko": "선택/선정",
+"en": "selection",
+"kind": "word"
+},
+{
+"ko": "읽어 주는 것 → 강의",
+"en": "lecture",
+"kind": "hint"
+},
+{
+"ko": "혼자·온전한",
+"en": "alone, whole",
+"kind": "root"
+},
+{
+"ko": "풀어(solvere) 냄 → 해결 — solv(풀다)에서",
+"en": "solution",
+"kind": "hint"
+},
+{
+"ko": "완전히(ab) 풀린 → 절대적으로 — solv(풀다)에서",
+"en": "absolutely",
+"kind": "hint"
+},
+{
+"ko": "금화(solidus)를 받는 자 → 군인",
+"en": "soldier",
+"kind": "hint"
+},
+{
+"ko": "팔았다(sell 과거)",
+"en": "sold",
+"kind": "word"
+},
+{
+"ko": "sell 의 과거 — 모양만 닮은 영어 고유어",
+"en": "sold",
+"kind": "hint"
+},
+{
+"ko": "단단한/고체",
+"en": "solid",
+"kind": "word"
+},
+{
+"ko": "온전한·단단한",
+"en": "solid",
+"kind": "hint"
+},
+{
+"ko": "혼자의/독주",
+"en": "solo",
+"kind": "word"
+},
+{
+"ko": "혼자 → 독주",
+"en": "solo",
+"kind": "hint"
+},
+{
+"ko": "일함 → 작업·수술",
+"en": "operation",
+"kind": "hint"
+},
+{
+"ko": "자기 것 → 재산 — proprius 에서",
+"en": "property",
+"kind": "hint"
+},
+{
+"ko": "자기 것(proprius) → 적절한 — 모양만 닮은 다른 뿌리",
+"en": "proper",
+"kind": "hint"
+},
+{
+"ko": "운영하는/수술의",
+"en": "operating",
+"kind": "word"
+},
+{
+"ko": "작동하는",
+"en": "operating",
+"kind": "hint"
+},
+{
+"ko": "함께(co) 일하다 → 협력하다",
+"en": "cooperate",
+"kind": "hint"
+},
+{
+"ko": "아는 것 → 과학",
+"en": "science",
+"kind": "hint"
+},
+{
+"ko": "과학적인",
+"en": "scientific",
+"kind": "word"
+},
+{
+"ko": "과학의",
+"en": "scientific",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 아는 → 의식하는",
+"en": "conscious",
+"kind": "hint"
+},
+{
+"ko": "믿고 맡김 → 신용·학점",
+"en": "credit",
+"kind": "hint"
+},
+{
+"ko": "믿기 힘든/놀라운",
+"en": "incredible",
+"kind": "word"
+},
+{
+"ko": "믿을(cred) 수 없는(in) → 놀라운",
+"en": "incredible",
+"kind": "hint"
+},
+{
+"ko": "믿을 만한",
+"en": "credible",
+"kind": "hint"
+},
+{
+"ko": "돌리다",
+"en": "turn",
+"kind": "root"
+},
+{
+"ko": "하나로(uni) 돌아 모인 전체 → 대학",
+"en": "university",
+"kind": "hint"
+},
+{
+"ko": "돌려 바꾼 것 → 판(版)",
+"en": "version",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 돌아다니며 어울림 → 대화",
+"en": "conversation",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 눈을 돌리게 하다 → 광고하다",
+"en": "advertise",
+"kind": "hint"
+},
+{
+"ko": "완전히(con) 돌리다 → 바꾸다",
+"en": "convert",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 들여보내다 → 인정하다",
+"en": "admit",
+"kind": "hint"
+},
+{
+"ko": "맡겨 보낸 사람들 → 위원회",
+"en": "committee",
+"kind": "hint"
+},
+{
+"ko": "통과해(per) 보내다 → 허락하다",
+"en": "permit",
+"kind": "hint"
+},
+{
+"ko": "함께(com) 보내 맡김 → 위원회",
+"en": "commission",
+"kind": "hint"
+},
+{
+"ko": "임무",
+"en": "mission",
+"kind": "word"
+},
+{
+"ko": "보내진 일 → 임무",
+"en": "mission",
+"kind": "hint"
+},
+{
+"ko": "헌신한/저질렀다",
+"en": "committed",
+"kind": "word"
+},
+{
+"ko": "함께 보내 맡긴 → 헌신한",
+"en": "committed",
+"kind": "hint"
+},
+{
+"ko": "아래로(sub) 보내다 → 제출하다",
+"en": "submit",
+"kind": "hint"
+},
+{
+"ko": "짜다",
+"en": "weave",
+"kind": "root"
+},
+{
+"ko": "짜 놓은 글 → 본문·문자",
+"en": "text",
+"kind": "hint"
+},
+{
+"ko": "함께(con) 짜인 것 → 맥락",
+"en": "context",
+"kind": "hint"
+},
+{
+"ko": "짠 것 → 직물",
+"en": "textile",
+"kind": "hint"
+},
+{
+"ko": "배(skip)에 갖춘 것 → 장비 — 모양만 닮은 다른 뿌리",
+"en": "equipment",
+"kind": "hint"
+},
+{
+"ko": "~에(ad) 같게 맞춘 → 적절한",
+"en": "adequate",
+"kind": "hint"
+},
+{
+"ko": "첫째",
+"en": "first",
+"kind": "root"
+},
+{
+"ko": "첫째의 → 주요한·초등의",
+"en": "primary",
+"kind": "hint"
+},
+{
+"ko": "첫째 되는 것 → 원칙",
+"en": "principle",
+"kind": "hint"
+},
+{
+"ko": "첫째인 → 주요한·교장",
+"en": "principal",
+"kind": "hint"
+},
+{
+"ko": "첫째의 → 최고의·총리(prime minister)",
+"en": "prime",
+"kind": "hint"
+},
+{
+"ko": "왕자",
+"en": "prince",
+"kind": "word"
+},
+{
+"ko": "첫째로(prim) 잡은(cap) 자 → 왕자",
+"en": "prince",
+"kind": "hint"
+},
+{
+"ko": "아름다운(fæger) — 영어 고유어, 모양만 닮음",
+"en": "fair",
+"kind": "hint"
+},
+{
+"ko": "믿음으로 맺은(foedus) → 연방의",
+"en": "federal",
+"kind": "hint"
+},
+{
+"ko": "완전히(con) 믿음 → 자신감",
+"en": "confidence",
+"kind": "hint"
+},
+{
+"ko": "앞으로(pro) 걸음 → 진보",
+"en": "progress",
+"kind": "hint"
+},
+{
+"ko": "단계를 다 밟다 → 졸업하다",
+"en": "graduate",
+"kind": "hint"
+},
+{
+"ko": "걸음·단계 → 학년·등급",
+"en": "grade",
+"kind": "hint"
+},
+{
+"ko": "의회",
+"en": "congress",
+"kind": "word"
+},
+{
+"ko": "함께(con) 걸어 모임 → 의회",
+"en": "congress",
+"kind": "hint"
+},
+{
+"ko": "~에게(ad) 걸어 다가가는 → 공격적인",
+"en": "aggressive",
+"kind": "hint"
+},
+{
+"ko": "자연·몸",
+"en": "nature, body",
+"kind": "root"
+},
+{
+"ko": "몸의·물리적인",
+"en": "physical",
+"kind": "hint"
+},
+{
+"ko": "자연의 학문 → 물리학",
+"en": "physics",
+"kind": "hint"
+},
+{
+"ko": "자유·책",
+"en": "free; book",
+"kind": "root"
+},
+{
+"ko": "책(liber) 두는 곳 → 도서관",
+"en": "library",
+"kind": "hint"
+},
+{
+"ko": "자유로운/진보적인",
+"en": "liberal",
+"kind": "word"
+},
+{
+"ko": "자유로운(liber) → 자유주의의",
+"en": "liberal",
+"kind": "hint"
+},
+{
+"ko": "듣는 사람들 → 청중",
+"en": "audience",
+"kind": "hint"
+},
+{
+"ko": "들어 보기 → 오디션",
+"en": "audition",
+"kind": "hint"
+},
+{
+"ko": "해(年)",
+"en": "year",
+"kind": "root"
+},
+{
+"ko": "해마다의 → 연간",
+"en": "annual",
+"kind": "hint"
+},
+{
+"ko": "발표했다(announce 과거)",
+"en": "announced",
+"kind": "word"
+},
+{
+"ko": "~에(ad) 알리다(nuntiare) → 발표했다 — 모양만 닮음",
+"en": "announced",
+"kind": "hint"
+},
+{
+"ko": "해(ann)가 돌아옴(vert) → 기념일",
+"en": "anniversary",
+"kind": "hint"
+},
+{
+"ko": "빛",
+"en": "light",
+"kind": "root"
+},
+{
+"ko": "빛(photo)으로 그림(graph) → 사진",
+"en": "photograph",
+"kind": "hint"
+},
+{
+"ko": "빛으로 그린 것 → 사진",
+"en": "photo",
+"kind": "hint"
+},
+{
+"ko": "주다·나누다",
+"en": "give, assign",
+"kind": "root"
+},
+{
+"ko": "함께(con) 주다 → 기여하다",
+"en": "contribute",
+"kind": "hint"
+},
+{
+"ko": "분배/유통",
+"en": "distribution",
+"kind": "word"
+},
+{
+"ko": "따로따로(dis) 줌 → 분배·유통",
+"en": "distribution",
+"kind": "hint"
+},
+{
+"ko": "바치는 것 → 공물·찬사",
+"en": "tribute",
+"kind": "hint"
+},
+{
+"ko": "새로운 이야기 → 소설",
+"en": "novel",
+"kind": "hint"
+},
+{
+"ko": "11월",
+"en": "november",
+"kind": "word"
+},
+{
+"ko": "아홉(novem) 번째 달 → 11월 — 모양만 닮은 다른 뿌리(아홉)",
+"en": "november",
+"kind": "hint"
+},
+{
+"ko": "안에(in) 새것을 넣음 → 혁신",
+"en": "innovation",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 새롭게 → 개조하다",
+"en": "renovate",
+"kind": "hint"
+},
+{
+"ko": "느낌·고통",
+"en": "feeling, suffering",
+"kind": "root"
+},
+{
+"ko": "영어 고유어(길) — 모양만 닮음",
+"en": "path",
+"kind": "hint"
+},
+{
+"ko": "함께(sym) 느낌 → 동정",
+"en": "sympathy",
+"kind": "hint"
+},
+{
+"ko": "안으로(en) 들어가 느낌 → 공감",
+"en": "empathy",
+"kind": "hint"
+},
+{
+"ko": "숨 쉬다",
+"en": "breathe",
+"kind": "root"
+},
+{
+"ko": "숨 → 정신·영혼",
+"en": "spirit",
+"kind": "hint"
+},
+{
+"ko": "영감을 받은",
+"en": "inspired",
+"kind": "word"
+},
+{
+"ko": "안으로(in) 숨을 불어 넣은 → 영감을 받은",
+"en": "inspired",
+"kind": "hint"
+},
+{
+"ko": "숨을 밖으로(ex+spir, s 가 빠짐) → 만료되다",
+"en": "expire",
+"kind": "hint"
+},
+{
+"ko": "완전히(con) 이겨 넘기다 → 설득하다",
+"en": "convince",
+"kind": "hint"
+},
+{
+"ko": "승리",
+"en": "victory",
+"kind": "word"
+},
+{
+"ko": "이김 → 승리",
+"en": "victory",
+"kind": "hint"
+},
+{
+"ko": "굴리다·뜻",
+"en": "roll; will",
+"kind": "root"
+},
+{
+"ko": "둘둘 굴려 만 책 → 권·부피·음량",
+"en": "volume",
+"kind": "hint"
+},
+{
+"ko": "안으로(in) 굴려 넣은 → 관련된",
+"en": "involved",
+"kind": "hint"
+},
+{
+"ko": "스스로 뜻(voluntas)한 사람 → 자원봉사자 — 「뜻」 뿌리",
+"en": "volunteer",
+"kind": "hint"
+},
+{
+"ko": "되(re) 굴림 → 혁명",
+"en": "revolution",
+"kind": "hint"
+},
+{
+"ko": "원",
+"en": "circle",
+"kind": "root"
+},
+{
+"ko": "원 → 주기·자전거",
+"en": "cycle",
+"kind": "hint"
+},
+{
+"ko": "두(bi) 바퀴 → 자전거",
+"en": "bicycle",
+"kind": "hint"
+},
+{
+"ko": "다시(re) 돌리다 → 재활용하다",
+"en": "recycle",
+"kind": "hint"
+},
+{
+"ko": "한 몸이 된 → 기업의",
+"en": "corporate",
+"kind": "hint"
+},
+{
+"ko": "기업",
+"en": "corporation",
+"kind": "word"
+},
+{
+"ko": "한 몸으로 묶인 것 → 법인·기업",
+"en": "corporation",
+"kind": "hint"
+},
+{
+"ko": "한 몸 → 군단·단(團)",
+"en": "corps",
+"kind": "hint"
+},
+{
+"ko": "민중",
+"en": "people",
+"kind": "root"
+},
+{
+"ko": "민주적인",
+"en": "democratic",
+"kind": "word"
+},
+{
+"ko": "민중(demo)이 다스리는(crat) → 민주적인",
+"en": "democratic",
+"kind": "hint"
+},
+{
+"ko": "민주주의",
+"en": "democracy",
+"kind": "hint"
+},
+{
+"ko": "민중 위에(epi) 퍼진 → 유행병",
+"en": "epidemic",
+"kind": "hint"
+},
+{
+"ko": "끔찍한",
+"en": "terrible",
+"kind": "word"
+},
+{
+"ko": "떨게(terrere) 하는 → 끔찍한 — 땅이 아니라 「떨다」 뿌리",
+"en": "terrible",
+"kind": "hint"
+},
+{
+"ko": "영토",
+"en": "territory",
+"kind": "word"
+},
+{
+"ko": "땅의 범위 → 영토",
+"en": "territory",
+"kind": "hint"
+},
+{
+"ko": "땅을 돋운 곳 → 테라스",
+"en": "terrace",
+"kind": "hint"
+},
+{
+"ko": "도시의",
+"en": "urban",
+"kind": "word"
+},
+{
+"ko": "도시 아래·곁(sub) → 교외",
+"en": "suburb",
+"kind": "hint"
+},
+{
+"ko": "발로 가는 사람 → 보행자",
+"en": "pedestrian",
+"kind": "hint"
+},
+{
+"ko": "발로 밟는 것 → 페달",
+"en": "pedal",
+"kind": "hint"
+},
+{
+"ko": "발을 밖으로(ex) 빼내 떠남 → 원정",
+"en": "expedition",
+"kind": "hint"
+},
+{
+"ko": "물 담는 곳 → 수족관",
+"en": "aquarium",
+"kind": "hint"
+},
+{
+"ko": "생명",
+"en": "life",
+"kind": "root"
+},
+{
+"ko": "생명의 학문 → 생물학",
+"en": "biology",
+"kind": "hint"
+},
+{
+"ko": "삶을 쓴 것 → 전기",
+"en": "biography",
+"kind": "hint"
+},
+{
+"ko": "스스로",
+"en": "self",
+"kind": "root"
+},
+{
+"ko": "스스로 움직이는 → 자동의",
+"en": "automatic",
+"kind": "hint"
+},
+{
+"ko": "스스로 쓴 것 → 서명",
+"en": "autograph",
+"kind": "hint"
+},
+{
+"ko": "시간",
+"en": "time",
+"kind": "root"
+},
+{
+"ko": "오랜 시간의 → 만성의",
+"en": "chronic",
+"kind": "hint"
+},
+{
+"ko": "같은(syn) 시간에 맞추다 → 동기화하다",
+"en": "synchronize",
+"kind": "hint"
+},
+{
+"ko": "땅을 그림 → 지리",
+"en": "geography",
+"kind": "hint"
+},
+{
+"ko": "땅의 학문 → 지질학",
+"en": "geology",
+"kind": "hint"
+},
+{
+"ko": "작은 파동 → 전자레인지",
+"en": "microwave",
+"kind": "hint"
+},
+{
+"ko": "작은 것을 보는(scope) → 현미경",
+"en": "microscope",
+"kind": "hint"
+},
+{
+"ko": "정신",
+"en": "mind",
+"kind": "root"
+},
+{
+"ko": "정신의 학문 → 심리학",
+"en": "psychology",
+"kind": "hint"
+},
+{
+"ko": "물을 낳는(gen) → 수소",
+"en": "hydrogen",
+"kind": "hint"
+}
+]
