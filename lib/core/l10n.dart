@@ -12,5 +12,9 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
+  // 영어 화면: 「1 episodes」 → 「1 episode」(번역 원고는 복수 한 가지라 1 일 때만 고친다, it 과 같음 — EN_SCREEN_CHECK)
+  if (UiLang.code == 'en') s = s.replaceAllMapped(_enOne, (m) => '1 ${m[1]}');
   return s;
 }
+
+final _enOne = RegExp(r'(?<![\d.,/])\b1 (episode|session|day|item|sentence|word|question|line|card|lesson|pattern|example|level)s\b');

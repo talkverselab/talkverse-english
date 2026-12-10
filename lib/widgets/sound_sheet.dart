@@ -102,7 +102,7 @@ class _SoundSheetState extends State<_SoundSheet> {
               IconButton(iconSize: 44, color: c, tooltip: tr('다시 듣기'), icon: const Icon(Icons.play_circle_fill), onPressed: () => TtsService.instance.speak(_say)),
             ]),
             const SizedBox(height: 18),
-            _box(tr('👄 소리 나는 곳 · 입 모양'), s.place, c),
+            _box(tr('👄 소리 나는 곳 · 입 모양'), tr(s.place), c),
             if (s.vowel != null) ...[
               const SizedBox(height: 12),
               Container(
@@ -139,7 +139,7 @@ class _SoundSheetState extends State<_SoundSheet> {
               _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), c),
               const SizedBox(height: 12),
             ],
-            _box(tr('✏️ 흔한 철자'), s.spell, c),
+            _box(tr('✏️ 흔한 철자'), tr(s.spell), c),
             if (s.pair.length == 2) ...[
               const SizedBox(height: 12),
               Container(

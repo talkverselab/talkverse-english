@@ -374,7 +374,16 @@ class _Memorize extends StatelessWidget {
     const koStyle = TextStyle(fontSize: 14, color: AppColors.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       // 영상 주소가 있을 때만 영상 칸을 보인다(빈 「영상 준비 중」 칸은 심사에서 미완성으로 보임 — 2026-11-22)
-      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)],
+      if (video.isNotEmpty) ...[
+        LessonVideo(url: video),
+        // 영상은 한국어판뿐 — 다른 화면 언어에서는 그 사실을 한 줄로 알린다(EN_SCREEN_CHECK, it 과 같은 문구)
+        if (UiLang.code != 'ko')
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(tr('영상은 한국어로 나옵니다'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
+          ),
+        const SizedBox(height: 12),
+      ],
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
