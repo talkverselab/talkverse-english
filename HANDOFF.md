@@ -5,7 +5,7 @@ _최종 2026-12-10 16:5x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 �
 ## 2026-12-10 오후 언어감각·뿌리 단어 20개 언어 · 화면 네 곳 확인(uk EN_SCREEN_CHECK) · 빌드 62~63 (63 = https://apps.talkverse.uk/Eyi4j/1306)
 - **언어감각 본문 281·뿌리 단어 힌트 590**을 20개 언어로 옮겨 서버에 올렸다(`data/i18n/content_tr/<code>/{sense,roots}.json`, `extract_content.py` sense·roots 그룹, 빌드 62 8cfad53). 원어민 검수는 없다(특히 my·km·lo).
 - **일본어 화면 네 곳 확인**(`integration_test/en_check_test.dart` — 컷마다 화면의 한글을 `HANGUL:` 로 찍음, 컷 `~/talkverse/READY/shots/en/en_check/`). 고친 것(빌드 63 c29537c): 소리 시트 입 모양·철자 tr() · 화자 「나」 ja マイページ→私, zh-Hant 我的→我 · 영상 아래 「영상은 한국어로 나옵니다」(한국어 화면 제외) · 영어 화면 「1 episode」 단수(trf). 다시 찍어 한글 0.
-- **남은 것(사용자/uk 결정)**: 소리 시트 「모음 위치 — 영어 vs 한국어」 그림에 한국어 모음 글자(ㅔ/ㅐ·ㅏ)가 남는다 — 내용이라 손대지 않음(EN_SCREEN_CHECK). 화면 문구 묶음 서버 올리기(`tools/script_publish.py --publish`)는 이 세션에서 권한이 막혀 못 함 — 빌드 63 에 실려 있어 새 빌드엔 영향 없음, 이미 깔린 옛 빌드만 반영 안 됨.
+- **남은 것(사용자/uk 결정)**: 소리 시트 「모음 위치 — 영어 vs 한국어」 그림에 한국어 모음 글자(ㅔ/ㅐ·ㅏ)가 남는다 — 내용이라 손대지 않음(EN_SCREEN_CHECK). 화면 문구 묶음은 서버 rev 12 로 올라감(12-10 사용자 지시로 uk 가 `script_publish.py --publish` 실행, 기준표 커밋함).
 
 ## 2026-12-10 새벽 화면 리뷰 통과 · 빌드 58~61 · 회화 음성 196편 모두
 - **uk 화면 리뷰 4차 통과**(12-10). 제출 후보 = **빌드 61**(0bce8d1) https://apps.talkverse.uk/Eyi4j/1206. 리뷰용 빌드 4(58 코드) https://apps.talkverse.uk/p4c3s/1187 — 61 코드로 다시 만들려면 `gh workflow run review.yml` → `tools/zealot_push.sh --review`.
