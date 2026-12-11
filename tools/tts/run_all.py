@@ -23,8 +23,32 @@ def sh(*a, check=True, **k):
     return subprocess.run(a, check=check, capture_output=True, text=True, **k)
 
 
+HOST = os.environ.get('TTS_HOST')   # 'gx10' = GB10 에서 만든다(12-11 uk — 3090 이 회화 컷에 묶임). 받아쓰기 검사·올림은 M6 그대로
+HDIR = os.environ.get('TTS_HOSTDIR', '~/tts/job/en5')   # GB10 작업 폴더(영어 전용) — 참고 음성은 그 안 out/<TTS_REF>
+MINFREE = int(os.environ.get('TTS_MINFREE', '25'))       # GB10 가용 메모리(GB)가 이보다 적으면 기다린다(TaxQA 학습과 함께 쓰는 기계)
+
+
+def host_run():
+    """GB10 에서 moss_batch.py 를 뒤로 돌리고 DONE 이 생길 때까지 기다린다(ssh 가 끊겨도 작업은 이어진다)."""
+    while True:
+        r = sh('ssh', HOST, "free -g | awk '/^(Mem|메모리):/{print $7}'", check=False).stdout.strip()
+        if r.isdigit() and int(r) >= MINFREE:
+            break
+        log('GB10 가용', r or '?', 'GB — 기다림'); time.sleep(300)
+    sh('scp', '-q', f'{work}/job/{JOBS}', f'{HOST}:{HDIR}/{JOBS}')
+    sh('ssh', HOST, f"cd {HDIR} && rm -f DONE && (HF_HOME=~/tts/hf HF_HUB_OFFLINE=1 MOSS_BF16=1 nohup ~/tts/moss/bin/python ~/tts/moss_batch.py {JOBS} >> job.log 2>&1; echo $? > DONE) > /dev/null 2>&1 &")
+    time.sleep(30)
+    while sh('ssh', HOST, f'test -f {HDIR}/DONE', check=False).returncode:
+        time.sleep(30)
+    rc = sh('ssh', HOST, f'cat {HDIR}/DONE', check=False).stdout.strip()
+    if rc != '0':
+        log('GB10 생성 실패 rc', rc, '— 로그', f'{HOST}:{HDIR}/job.log'); sys.exit(4)
+
+
 def pc_run():
     """작업 스케줄러를 돌리고 JOB_END 까지 기다린다."""
+    if HOST:
+        return host_run()
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName '" + TASK + "').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
     other = 'moss_jobs.json' if ENGINE == 'vox' else 'vox_jobs.json'
@@ -42,7 +66,7 @@ def pc_run():
 
 def fetch(path):
     os.makedirs(os.path.dirname(f'{work}/wav/{path}'), exist_ok=True)
-    sh('scp', '-q', '-r', f'{PC}:{PJ}/out/{L.OUT}/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
+    sh('scp', '-q', '-r', f'{HOST}:{HDIR}/out/{L.OUT}/{path}' if HOST else f'{PC}:{PJ}/out/{L.OUT}/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
 
 
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
