@@ -19,8 +19,10 @@ void main() {
     expect(trf('{0}편', [3]), '3話');
   });
 
-  test('화면 언어 목록 21개 — 한국어 + 20개, 가르치는 말(영어)은 없음 · 묶음 파일은 목록의 언어 + 숨은 영어(통합 앱이 영어 기기일 때 메뉴만)이고 자리표가 원문과 같음', () {
-    expect(UiLang.langs.length, 21);
+  test('화면 언어 목록 29개 — 한국어 + 28개, 가르치는 말(영어)은 없음 · 묶음 파일은 목록의 언어 + 숨은 영어(통합 앱이 영어 기기일 때 메뉴만)이고 자리표가 원문과 같음', () {
+    expect(UiLang.langs.length, 29);
+    expect(UiLang.langs.where((l) => UiLang.isRtl(l.$1)).map((l) => l.$1).toList(), ['ar', 'fa']);
+    expect(UiLang.langs.first.$1, 'ko');
     expect(UiLang.langs.any((l) => l.$1 == 'en'), isFalse);
     final ph = RegExp(r'\{\d+\}');
     List<String> phs(String s) => ph.allMatches(s).map((m) => m[0]!).toList()..sort();
