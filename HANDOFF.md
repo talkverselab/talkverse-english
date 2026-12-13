@@ -6,7 +6,7 @@ _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 �
 - **빌드 64**(de86303) https://apps.talkverse.uk/Eyi4j/1382, PC 백업 `D:\OneDrive\app project\english_universe\`. iOS 는 올리지 않음(uk 가 통합 앱 빌드).
 - 고친 것(본보기 ja 6e1ee8d): `purchase.dart` 예외·시간 제한·`storeError`·`expired`, 안드로이드 `expiry(live:)`·`ChangeSubscriptionParam`(in_app_purchase_android 직접 의존) · 결제창 X·결과 문구 복원 단추 밑·「설정 → … → 이 앱」 · `AppFamilyList.visible=false` · 회화 단추 tr()·독음은 ko 만 · `sync_screen` 먼저 묻기 · `embed.dart` safe 초기화·ContentSync 10초 · `AppPauseAudio`·LessonVideo 멈춤 · `LeaveGuard`(퀴즈 3곳) · `DisplayFeatureInset` · 자체 업데이트(update_screen/service·MainActivity 설치·FileProvider·권한) 삭제 · `PrivacyInfo.xcprivacy`(수집 없음) · usage_log 공용판 · 시험 앱 상표 줄 · 번역 1,282줄(extract_ui 에 식 안 문구·지도 이름).
 - **L0 동네 지도**: 서버 그림 `art/map/en/l0_town.jpg` → `assets/images/map/`, `map_places.json`(ko 자리 그대로, 식당 이모지만 🍔), `en_l0_bundles.json` 18묶음(문장 220 그대로, 진도 = 「아는 문장」 기록 그대로라 옮길 것 없음), `lib/widgets/l0_map.dart`·`L0BundleScreen`. 그림: 학교 지붕 무늬 없는 빨간 깃발·병원 적십자 있음(글자·국기·종교 건물 없음).
-- **남김**: ① 서버 원고 올리기 `python3 tools/script_publish.py --publish`(번역 21·묶음 1 — 세션 자동 모드에서 막힘, 사용자/uk 가 실행) ② 디버그 키 서명(CLAUDE.md §1, 사용자 결정) ③ 앱 이름에 시험 이름(출시 전 확인). 해당 없음: 한국어와 비교(이미 ko 만)·연속 칩(없음)·마이크 권한(없음)·Gradle(이미 9.3.1)·영수증 재전송(서버 없음)·종합 이용권 덮어쓰기(이미 합침).
+- **남김**: ① ~~서버 원고~~ rev 13 으로 올림(12-13 사용자 허용) ② 디버그 키 서명(CLAUDE.md §1, 사용자 결정) ③ 앱 이름에 시험 이름(출시 전 확인). 해당 없음: 한국어와 비교(이미 ko 만)·연속 칩(없음)·마이크 권한(없음)·Gradle(이미 9.3.1)·영수증 재전송(서버 없음)·종합 이용권 덮어쓰기(이미 합침).
 - 로컬 Flutter 3.50.1 로 `pub get` 하면 pubspec.lock 의 meta·test_api 가 올라간다 — CI 는 3.47.7 이라 되돌려 커밋함.
 
 ## 2026-12-10 오후 언어감각·뿌리 단어 20개 언어 · 화면 네 곳 확인(uk EN_SCREEN_CHECK) · 빌드 62~63 (63 = https://apps.talkverse.uk/Eyi4j/1306)
