@@ -261,6 +261,16 @@
    "title": "마야의 팟캐스트 손님"
   },
   {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 읽기 필수 다이얼로그 · Five More Minutes!"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 필수 다이얼로그 · See You on Friday"
+  },
+  {
    "page": "l1_chat_19",
    "tier": "free",
    "title": "오늘 아파"
@@ -318,7 +328,7 @@
   {
    "page": "l1_chat_60",
    "tier": "pro",
-   "title": "비밀번호"
+   "title": "전원부터 확인"
   },
   {
    "page": "r1_life_a1",
@@ -329,6 +339,16 @@
    "page": "r1_life_a2",
    "tier": "free",
    "title": "윗집 기타 소리"
+  },
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 외우기 필수 다이얼로그 · Can I Get Your Number?"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 다이얼로그 · A Million Dollars?"
   },
   {
    "page": "l1_chat_23",
@@ -404,6 +424,11 @@
    "page": "r1_survival_s5",
    "tier": "pro",
    "title": "지하철 카드 잔액 0"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 세기 필수 다이얼로그 · A Quarter?"
   },
   {
    "page": "l1_chat_40",

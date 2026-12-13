@@ -1,0 +1,139 @@
+{
+ "id": "tv_03",
+ "written_by": "c",
+ "by": "claude 2026-12-14",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "title": "요일 필수 다이얼로그 · See You on Friday",
+ "emoji": "📅",
+ "scene": "'나'가 친구 미아에게 소개팅한 남자를 언제 다시 만나는지 묻는다. 미아는 요일마다 핑계가 있다.",
+ "goal": "요일 — Monday~Sunday, what day works, weekends",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_type": "punchline",
+ "expressions": [
+  "Let's do Friday.",
+  "What day works for you?"
+ ],
+ "keys": [
+  {
+   "expr": "Let's do Friday.",
+   "def": "you pick a day for a plan",
+   "ko": "금요일로 하자"
+  },
+  {
+   "expr": "What day works for you?",
+   "def": "you ask which day is good for someone",
+   "ko": "무슨 요일이 돼?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Mia, when's your next date? Monday?",
+   "ko": "미아, 다음 데이트 언제야? 월요일?",
+   "note": "요일 앞에는 on 을 쓰지만 짧게 물을 때는 요일만: Monday? 요일은 늘 대문자로 시작한다."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Monday's busy. I have to work.",
+   "ko": "월요일은 바빠. 일해야 돼.",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Tuesday?",
+   "ko": "화요일은?",
+   "note": "Tuesday 의 Tue 는 '튜'에 가깝게 읽는다. Thursday 와 헷갈리지 않게."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Tuesday I'm seeing a movie with friends.",
+   "ko": "화요일엔 친구들이랑 영화 봐.",
+   "note": "말할 때는 요일 앞 on 을 자주 뺀다: (On) Tuesday I'm …"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Wednesday?",
+   "ko": "수요일은?",
+   "note": "Wednesday 는 가운데 d 를 읽지 않는다: '웬즈데이'."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Wednesday's laundry day. Super important.",
+   "ko": "수요일은 빨래하는 날이야. 엄청 중요해.",
+   "note": "laundry = 빨래(감). laundry day = 빨래하는 날."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Laundry? Okay … Thursday?",
+   "ko": "빨래? 알았어 … 목요일은?",
+   "note": "Thursday 는 th 소리로 시작한다(혀를 이 사이에)."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Thursday I'm tired. Going to bed early.",
+   "ko": "목요일엔 피곤해. 일찍 잘 거야.",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "So what day works for you?",
+   "ko": "그럼 무슨 요일이 돼?",
+   "note": "What day works for you? = 언제가 괜찮아? 약속 잡을 때 가장 흔한 말."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Friday. Let's do Friday.",
+   "ko": "금요일. 금요일로 하자.",
+   "note": "Let's do Friday = 금요일로 하자(약속을 정할 때)."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Friday night? Best night of the week? Really?",
+   "ko": "금요일 밤? 한 주에서 제일 좋은 밤인데? 진짜?",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Yeah. Weekends I just stay home and sleep.",
+   "ko": "응. 주말엔 그냥 집에서 자.",
+   "note": "weekends = 주말마다. on the weekend 라고도 한다(영국은 at the weekend)."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "en": "Oh, that's why. You like him?",
+   "ko": "아, 그래서구나. 그 사람 좋아해?",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "I do. He gets my best day.",
+   "ko": "응. 그래서 제일 좋은 날을 주는 거야.",
+   "note": ""
+  }
+ ],
+ "reviewed": "gemini 2026-12-14 (gemini_review_20261214.txt) — 자연스러움 고친 줄 반영, 배울 꼴(o'clock·a quarter past)은 남김"
+}

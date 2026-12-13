@@ -1,0 +1,349 @@
+{
+ "id": "tv_02",
+ "written_by": "c",
+ "by": "claude 2026-12-14",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "title": "시간 읽기 필수 다이얼로그 · Five More Minutes!",
+ "emoji": "⏰",
+ "scene": "저녁, 카페 앞에서 늦는 친구 제이크를 기다리는 '나'. 메시지로 주고받는다.",
+ "goal": "시간 읽기 — o'clock, ten to, quarter past, half past",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jake"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_type": "punchline",
+ "expressions": [
+  "ten to six",
+  "Five more minutes!"
+ ],
+ "keys": [
+  {
+   "expr": "ten to six",
+   "def": "you say it is ten minutes before six",
+   "ko": "여섯 시 십 분 전"
+  },
+  {
+   "expr": "Five more minutes!",
+   "def": "you ask someone to wait a little longer",
+   "ko": "오 분만!"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Jake, what time are we meeting tonight?",
+   "ko": "제이크, 우리 오늘 저녁 몇 시에 만나?",
+   "note": "",
+   "lemmas": [
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "meeting",
+     "meet",
+     ""
+    ],
+    [
+     "tonight",
+     "tonight",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Let's meet at six, out front.",
+   "ko": "여섯 시에 만나자. 카페 앞에서.",
+   "note": "at six = 여섯 시에. 정각은 six o'clock 이라고도 한다. out front = (가게) 앞에서.",
+   "lemmas": [
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "meet",
+     "meet",
+     ""
+    ],
+    [
+     "front",
+     "front",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "I'm here. It's ten to six. Where are you?",
+   "ko": "나 왔어. 여섯 시 십 분 전이야. 어디야?",
+   "note": "ten to six = 여섯 시 십 분 전(5:50). to 는 '~까지 남은'.",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "Sorry! I'll be there at ten past six.",
+   "ko": "미안! 여섯 시 십 분에 갈게.",
+   "note": "ten past six = 여섯 시 십 분(6:10). past 는 '~을 지난'. six ten 이라고 해도 된다.",
+   "lemmas": [
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "past",
+     "past",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "It's a quarter past six now.",
+   "ko": "지금 여섯 시 십오 분이야.",
+   "note": "a quarter = 15분. a quarter past six = 6:15, a quarter to six = 5:45.",
+   "lemmas": [
+    [
+     "quarter",
+     "quarter",
+     ""
+    ],
+    [
+     "past",
+     "past",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "I'm so sorry. Half past six, I promise.",
+   "ko": "진짜 미안. 여섯 시 반까지는 꼭 갈게.",
+   "note": "half past six = 여섯 시 반(6:30). 미국에서는 six-thirty 를 더 자주 쓴다.",
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Half",
+     "half",
+     ""
+    ],
+    [
+     "past",
+     "past",
+     ""
+    ],
+    [
+     "promise",
+     "promise",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "It's seven o'clock! I've been waiting an hour!",
+   "ko": "일곱 시야! 한 시간째 기다리고 있어!",
+   "note": "I've been waiting = 지금까지 계속 기다리는 중.",
+   "lemmas": [
+    [
+     "waiting",
+     "wait",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Almost there! Eight, tops!",
+   "ko": "거의 다 왔어! 늦어도 여덟 시!",
+   "note": "tops = 많아 봐야, 늦어도(편한 말).",
+   "lemmas": [
+    [
+     "Almost",
+     "almost",
+     ""
+    ],
+    [
+     "tops",
+     "top",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Eight? It's already nine … ten …",
+   "ko": "여덟 시? 벌써 아홉 시 … 열 시 …",
+   "note": "",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Five more minutes! I promise, five minutes!",
+   "ko": "오 분만! 약속해, 오 분만!",
+   "note": "",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "promise",
+     "promise",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "The place closed at nine. Be honest. Where are you?",
+   "ko": "거기 아홉 시에 닫았어. 솔직히 말해. 어디야?",
+   "note": "",
+   "lemmas": [
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "closed",
+     "close",
+     ""
+    ],
+    [
+     "honest",
+     "honest",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "… Still home. Just woke up. Tomorrow?",
+   "ko": "… 아직 집이야. 방금 일어났어. 내일은?",
+   "note": "메시지라서 주어(I'm)를 뺐다: (I'm) still home. (I) just woke up.",
+   "lemmas": [
+    [
+     "home",
+     "home",
+     ""
+    ],
+    [
+     "woke",
+     "wake",
+     ""
+    ],
+    [
+     "Tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "en": "Seriously? Fine. What time tomorrow?",
+   "ko": "진심이야? 알았어. 내일 몇 시?",
+   "note": "",
+   "lemmas": [
+    [
+     "Seriously",
+     "serious",
+     ""
+    ],
+    [
+     "Fine",
+     "fine",
+     ""
+    ],
+    [
+     "time",
+     "time",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "Hmm … anytime works. One, two, three, four, five!",
+   "ko": "음 … 아무 때나 괜찮아. 한 시, 두 시, 세 시, 네 시, 다섯 시!",
+   "note": "anytime works = 아무 때나 돼.",
+   "lemmas": [
+    [
+     "anytime",
+     "anytime",
+     ""
+    ],
+    [
+     "works",
+     "work",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "en": "Jake! I'm gonna be so mad!",
+   "ko": "제이크! 나 진짜 화낸다!",
+   "note": "gonna = going to 를 말할 때 흔히 줄인 꼴.",
+   "lemmas": [
+    [
+     "gonna",
+     "go",
+     ""
+    ],
+    [
+     "mad",
+     "mad",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-14 (gemini_review_20261214.txt) — 자연스러움 고친 줄 반영, 배울 꼴(o'clock·a quarter past)은 남김"
+}

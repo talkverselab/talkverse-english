@@ -138,6 +138,10 @@ class Dialogue {
   final GrammarPoint? grammar; // 토익: 이 편의 문법 포인트
   final GrammarCheck? check; // 토익: 대사에서 뽑은 빈칸 문제
   final bool free; // 이용권 없이 열리는 편(편 파일의 `free`, tools/free_mark.py) — 서버 원고로 바꿀 수 있다
+  /// 묶음 이름(편 파일의 `series`) — 「토크버스 필수 회화」 편은 회화 목록 맨 위 줄에 「★ 필수」 뱃지와 함께 보인다.
+  /// 서버 원고에서 값을 넣고 빼면 빌드 없이 올라가고 내려간다(편 id 를 코드에 두지 않는다, ko 68c3d3e).
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -156,10 +160,12 @@ class Dialogue {
     this.grammar,
     this.check,
     this.free = false,
+    this.series = '',
   }) : _title = title, _scene = scene; // ignore: prefer_initializing_formals
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: j['id'] as String,
         free: j['free'] == true,
+        series: j['series'] as String? ?? '',
         region: j['region'] as String? ?? 'R1',
         island: j['island'] as String? ?? '',
         kind: j['kind'] as String? ?? 'long',
@@ -319,6 +325,13 @@ class DialogueService {
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }
+
+  /// 「토크버스 필수 회화」 편 — 레벨 순, 같은 레벨은 편 id 순.
+  List<Dialogue> essentials() => _byId.values.where((d) => d.essential).toList()
+    ..sort((a, b) {
+      final r = levels.indexOf(a.region).compareTo(levels.indexOf(b.region));
+      return r != 0 ? r : a.id.compareTo(b.id);
+    });
 
   /// 레벨별 주제 목록(편이 있는 주제만, 고정 순서).
   List<String> islandsOf(String region) {
