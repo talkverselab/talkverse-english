@@ -4,6 +4,8 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart' show ReplacementMode;
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/prefs.dart';
@@ -20,7 +22,9 @@ class Plan {
 /// 앱 안 결제(이용권) — 결제는 스토어(iOS StoreKit · Android Play Billing), 결과는 기기에 저장(PAYWALL_SPEC §4).
 /// 일본어앱 lib/services/purchase.dart 를 옮기고 계정 연결(로그인)만 뺐다 — 영어앱엔 로그인이 없다. 서버 검증은 나중에 uk.
 /// - 언어 상품 `lang_en_1m`·`_3m`·`_1y`(자동 갱신 구독)·`_life`(평생), 종합 `all_1y`·`all_life`.
-/// - 구독은 「구매 시각 + 기간 + 3일」까지 열어 둔다. 자동 갱신되면 스토어가 새 거래를 보내 기한이 늘어난다.
+/// - 구독 기한(기기): iOS 는 거래마다 날짜가 새로 오므로 「거래 시각 + 기간 + 3일」. 안드로이드는 갱신돼도 첫 결제일이 그대로 와서
+///   그 계산이면 첫 갱신 뒤 잠긴다 → 스토어가 「지금 가진 구독」으로 돌려주면(시작 때 조용한 복원·구매) 그때부터 3일 더 열어 두고,
+///   시작할 때마다 다시 물어 늘린다(해지하면 스토어가 더는 돌려주지 않아 3일 뒤 닫힘, 외부 리뷰 12-13 — ja 6e1ee8d 와 같음).
 /// - 저장: Prefs `entitlement_v1`(= `en_entitlement_v1`), 종합 상품은 22개 언어 공통 `all_entitlement_v1` 에도.
 class Purchase {
   Purchase._();
@@ -42,13 +46,15 @@ class Purchase {
   static final products = ValueNotifier<Map<String, ProductDetails>>(const {});
   /// 상품 불러오기: 'loading' · 'ok' · 'fail'(스토어 연결 실패 — 결제 화면은 「잠시 뒤 다시 시도」).
   static final load = ValueNotifier<String>('loading');
-  /// 구매 진행: null · 'pending' · 'error' · 'done' · 'restored' · 'nothing'
+  /// 구매 진행: null · 'pending' · 'error' · 'done' · 'restored' · 'nothing' · 'expired'(복원됐지만 기한이 끝난 구독) · 'storeError'(복원 중 스토어 연결 실패)
   static final status = ValueNotifier<String?>(null);
   static StreamSubscription<List<PurchaseDetails>>? _sub;
 
   /// 통합 앱이면 false — 통합 앱의 공용 결제가 스트림 하나를 듣고 [onPurchaseUpdates] 로 넘긴다(일본어앱과 같은 연결).
   static bool ownStream = true;
-  static bool _restoring = false, _restoredAny = false;
+  static bool _restoring = false, _restoredAny = false, _expiredAny = false;
+  /// 안드로이드: 상품 ID → 스토어가 돌려준 지금 가진 구독(구독을 바꿀 때 넘겨야 이중 결제가 안 된다, 외부 리뷰 12-13)
+  static final _gp = <String, GooglePlayPurchaseDetails>{};
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 
@@ -113,22 +119,43 @@ class Purchase {
       return false;
     }
     status.value = 'pending';
-    return InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+    // 안드로이드에서 이 언어의 다른 구독을 이미 가졌으면 「구독 바꾸기」로 넘긴다(새 구독이 하나 더 생겨 두 번 결제되지 않게).
+    PurchaseParam param = PurchaseParam(productDetails: d);
+    if (!kIsWeb && Platform.isAndroid && (plan(id)?.months ?? 0) > 0) {
+      final old = _gp.entries.where((e) => e.key != id && (plan(e.key)?.months ?? 0) > 0 && e.key.startsWith('lang_${lang}_')).map((e) => e.value).firstOrNull;
+      if (old != null) {
+        param = GooglePlayPurchaseParam(productDetails: d, changeSubscriptionParam: ChangeSubscriptionParam(oldPurchaseDetails: old, replacementMode: ReplacementMode.withTimeProration));
+      }
+    }
+    try {
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: param);
+      if (!ok) status.value = 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error'; // 스토어 호출 예외 — 「처리 중」에 멈추지 않게
+      return false;
+    }
   }
 
-  /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' 또는 'nothing'.
+  /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' · 'nothing' · 'expired' · 'storeError'.
   static Future<void> restore() async {
     _restoring = true;
     _restoredAny = false;
+    _expiredAny = false;
     status.value = 'pending';
     try {
-      await InAppPurchase.instance.restorePurchases();
-    } catch (_) {}
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 30));
+    } catch (_) {
+      // 스토어 오류·시간 초과 — 「복원할 구매 없음」이 아니라 연결 실패로 알린다(외부 리뷰 12-13)
+      _restoring = false;
+      status.value = _restoredAny ? 'restored' : 'storeError';
+      return;
+    }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
     Future.delayed(const Duration(seconds: 4), () {
       if (_restoring) {
         _restoring = false;
-        status.value = _restoredAny ? 'restored' : 'nothing';
+        status.value = _restoredAny ? 'restored' : (_expiredAny ? 'expired' : 'nothing');
       }
     });
   }
@@ -149,7 +176,15 @@ class Purchase {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           if (id != null) {
-            await grant(id, int.tryParse(pd.transactionDate ?? ''));
+            if (pd is GooglePlayPurchaseDetails) _gp[id] = pd;
+            await grant(id, int.tryParse(pd.transactionDate ?? ''), live: pd is GooglePlayPurchaseDetails);
+            final exp = owned.value[id] ?? 0;
+            if (pd.status == PurchaseStatus.restored && exp != 0 && exp <= DateTime.now().millisecondsSinceEpoch) {
+              // 기한이 끝난 옛 구독은 「복원됨」으로 세지 않는다(창을 닫지 않고 「기간이 끝난 구독」 안내)
+              _expiredAny = true;
+              if (ownStream && pd.pendingCompletePurchase) await InAppPurchase.instance.completePurchase(pd);
+              continue;
+            }
             _restoredAny = true;
             if (status.value == 'pending' || _restoring) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
             _restoring = false;
@@ -159,17 +194,21 @@ class Purchase {
     }
   }
 
-  static int expiry(String id, int? txMs) {
+  /// [live] = 안드로이드 스토어가 「지금 가진 구독」으로 돌려준 것(끝난 구독은 돌려주지 않음) → 지금부터 3일은 연다.
+  static int expiry(String id, int? txMs, {bool live = false}) {
     final months = plan(id)?.months ?? (id.endsWith('_1m') ? 1 : id.endsWith('_3m') ? 3 : id.endsWith('_1y') ? 12 : 0);
     if (months == 0) return 0;
     final t = DateTime.fromMillisecondsSinceEpoch(txMs ?? DateTime.now().millisecondsSinceEpoch);
-    return DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
+    final byTxn = DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
+    if (!live) return byTxn;
+    final now3 = DateTime.now().add(const Duration(days: 3)).millisecondsSinceEpoch;
+    return now3 > byTxn ? now3 : byTxn;
   }
 
   /// 이용권 기록(기한이 더 긴 것이 있으면 유지).
   @visibleForTesting
-  static Future<void> grant(String id, int? txMs) async {
-    final exp = expiry(id, txMs);
+  static Future<void> grant(String id, int? txMs, {bool live = false}) async {
+    final exp = expiry(id, txMs, live: live);
     final cur = owned.value[id];
     final keep = cur != null && (cur == 0 || (exp != 0 && cur > exp));
     if (!keep) owned.value = {...owned.value, id: exp};

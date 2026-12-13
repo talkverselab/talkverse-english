@@ -93,7 +93,7 @@ class _SpeakingLearnTab extends StatelessWidget {
         const SizedBox(height: 6),
         GradText(speaking ? 'TOEIC Speaking' : 'OPIc', style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, letterSpacing: -0.5)),
         const SizedBox(height: 2),
-        Text(tr(speaking ? '답변 틀 · 말하기 연습 — 어휘부터 다져요' : '주제별 답변 · 표현 — 어휘부터 다져요'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
+        Text(tr('말하기에 쓰는 기본 단어 · 뿌리 단어'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
         sectionTitle(tr('기초')),
         const SoundChartNavRow(),
         sectionTitle(tr('단어')),

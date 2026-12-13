@@ -11,6 +11,9 @@ import 'english_decor.dart';
 class AppFamilyList extends StatelessWidget {
   const AppFamilyList({super.key});
 
+  /// 설정의 「앱 가족」 칸을 보일지 — 나머지 앱이 스토어에 나올 때까지 숨긴다(없는 앱 광고·스토어 밖 설치 유도, 외부 리뷰 12-13).
+  static const visible = false;
+
   static Future<void> open(BuildContext context, AppFlavor app) async {
     final uri = Uri.parse('${app.scheme}://open');
     var ok = false;
@@ -20,13 +23,8 @@ class AppFamilyList extends StatelessWidget {
       ok = false;
     }
     if (ok || !context.mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      content: Text(trf('{0} 앱이 아직 설치되지 않았어요. apps.talkverse.uk 에서 받을 수 있어요.', [app.nameKo])),
-      action: SnackBarAction(
-        label: tr('받기'),
-        onPressed: () => launchUrl(Uri.parse('https://apps.talkverse.uk'), mode: LaunchMode.externalApplication),
-      ),
-    ));
+    // 스토어 밖 설치 주소로 보내지 않는다(외부 리뷰 12-13) — 스토어에 나오면 스토어 주소로 바꾼다
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(trf('{0} 앱이 이 기기에 없어요.', [app.nameKo]))));
   }
 
   @override

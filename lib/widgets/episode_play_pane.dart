@@ -432,11 +432,12 @@ class _ControlBar extends StatelessWidget {
       chip('English', true, null, fixed: true),
       ValueListenableBuilder<bool>(
         valueListenable: StressPrefs.on,
-        builder: (context, on, _) => chip('강세', on, () => StressToggleAction.toggle(context)),
+        builder: (context, on, _) => chip(tr('강세'), on, () => StressToggleAction.toggle(context)),
       ),
-      if (hasReading) chip('발음', showKana, onKana),
-      if (hasRd) chip('독음', showRd, onRd),
-      chip('한국어', showKo, onKo),
+      // 화면 문구는 번역을 거친다. 「발음」(가나)·「독음」(한글)은 일본어앱에서 넘어온 칸 — 한글 독음은 한국어 화면에서만(외부 리뷰 12-13)
+      if (hasReading) chip(tr('발음'), showKana, onKana),
+      if (hasRd && UiLang.code == 'ko') chip('독음', showRd, onRd),
+      chip(UiLang.code == 'ko' ? '한국어' : tr('뜻'), showKo, onKo),
     ]);
     final speed = Row(mainAxisSize: MainAxisSize.min, children: [
       Text(tr('속도'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
@@ -444,7 +445,7 @@ class _ControlBar extends StatelessWidget {
       // 발음 지역(미국 → 영국 → 호주) — 누를 때마다 바뀐다
       ValueListenableBuilder<EnAccent>(
         valueListenable: AccentPrefs.accent,
-        builder: (_, a, _) => chip(a.label, true, AccentPrefs.next),
+        builder: (_, a, _) => chip(tr(a.label), true, AccentPrefs.next),
       ),
     ]);
     return LayoutBuilder(builder: (context, c) => Container(

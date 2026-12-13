@@ -35,5 +35,5 @@ void main() {
     CurriculumPlan.instance.debugReset();
   });
 
-  test('결제 화면 한 줄', () => expect(Usage.storeRefundLine, '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.'));
+  test('결제 화면 한 줄', () => expect(Usage.storeRefundLine, '환불은 구입한 스토어의 정책에 따릅니다.'));
 }

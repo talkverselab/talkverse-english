@@ -44,6 +44,7 @@ dependencies:
   url_launcher: ^6.3.3
   in_app_purchase: ^3.3.1
   in_app_purchase_storekit: ^0.4.16
+  in_app_purchase_android: ^0.5.5
 
 dev_dependencies:
   flutter_test:
@@ -77,6 +78,8 @@ flutter:
     - assets/data/roots/
     - assets/data/grammar/
     - assets/images/ipa/
+    - assets/images/map/
+    - assets/data/map_places.json
     - assets/data/toeic/
     - assets/data/toeic/dialogues/T1/office/
     - assets/data/version.json

@@ -25,8 +25,9 @@ enum AppFlavor {
   String get tagline => switch (this) {
         AppFlavor.english => '절벽 단어 · 회화 · 뿌리 단어',
         AppFlavor.toeic => '토익 단어 익히기 · RC',
-        AppFlavor.toeicSpeaking => '토익스피킹 답변 틀 · 말하기 연습',
-        AppFlavor.opic => 'OPIc 주제별 답변 · 표현',
+        // 실제 내용(단어 카드·뿌리 단어)에 맞춘다 — 말하기 내용이 생기면 다시(외부 리뷰 12-13)
+        AppFlavor.toeicSpeaking => '토익스피킹 기본 단어 · 뿌리 단어',
+        AppFlavor.opic => 'OPIc 기본 단어 · 뿌리 단어',
       };
 
   static const String _define = String.fromEnvironment('APP', defaultValue: 'english');

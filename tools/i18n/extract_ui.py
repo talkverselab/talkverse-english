@@ -56,6 +56,7 @@ def literals(src):
                                 while src[j] != qq:
                                     j += 2 if src[j] == '\\' else 1
                             j += 1
+                        out.extend(literals(src[i + 2:j - 1]))  # 「'${tr('…')}'」처럼 식 안에 든 문구도 뽑는다(hi be3b293)
                         parts.append(buf); buf = ''; parts.append(None); i = j
                     else:
                         m = re.match(r'\$[A-Za-z_][A-Za-z0-9_]*', src[i:])
@@ -91,6 +92,11 @@ def main():
                     nonlocal k; k += 1; return '{%d}' % (k - 1)
                 tpl = re.sub('\0', rep, text)
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
+    # L0 상황 지도(12-13): 장소 이름·묶음 제목은 자료 파일에 있고 화면이 tr() 로 옮긴다(ja 와 같음)
+    for p in json.loads((ROOT / 'assets/data/map_places.json').read_text(encoding='utf-8'))['places']:
+        S.setdefault(p['name'], 'map_places.json')
+    for b in json.loads((ROOT / 'assets/data/sentences/en_l0_bundles.json').read_text(encoding='utf-8'))['sets']:
+        S.setdefault(b['title'], 'en_l0_bundles.json')
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     # 영어 앱은 보간을 trf('{0}편') 으로 쓰므로 틀(t)은 개발용 기록 문구뿐이다 — 번역 원본에는 문장만 낸다.

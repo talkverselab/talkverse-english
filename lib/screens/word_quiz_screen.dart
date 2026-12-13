@@ -10,6 +10,7 @@ import '../services/art_service.dart';
 import '../services/tts_service.dart';
 import '../widgets/english_decor.dart';
 import '../widgets/word_art_thumb.dart';
+import '../widgets/leave_guard.dart';
 import 'word_freq_screen.dart';
 
 /// 그림 단어 퀴즈 — 그림을 보고 영어 낱말을 고른다(4지선다, 한 판 10문제). 2026-11-03.
@@ -145,7 +146,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final inRound = _round.isNotEmpty && !_finished;
-    return Scaffold(
+    return LeaveGuard(busy: inRound && (_pos > 0 || _picked != null), child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
@@ -164,7 +165,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               : inRound
                   ? _Question(q: _round[_pos], picked: _picked, onPick: _pick, onNext: _next, last: _pos == _round.length - 1)
                   : _Start(levels: _levels, level: _level, count: _pool().length, onLevel: (lv) => setState(() => _level = lv), onStart: _pool().length >= 2 ? () => _start() : null),
-    );
+    ));
   }
 }
 

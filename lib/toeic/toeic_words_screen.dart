@@ -11,6 +11,7 @@ import '../services/achievement_service.dart';
 import '../services/tts_service.dart';
 import '../widgets/english_decor.dart';
 import '../widgets/word_sheet.dart';
+import '../widgets/leave_guard.dart';
 import 'toeic_words.dart';
 
 /// 토익 단어 익히기 — 1,330어를 20어 단원 타일로(절벽 단어 화면과 같은 부품). 묶음: 기본 빈도어 · 명사 · 동사 · 형용사 · 부사.
@@ -196,7 +197,7 @@ class _ToeicQuizScreenState extends State<ToeicQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final q = _round.isEmpty ? null : _round[_pos];
-    return Scaffold(
+    return LeaveGuard(busy: q != null && !_finished && (_pos > 0 || _picked != null), child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Text(tr('뜻 고르기 퀴즈'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
@@ -239,7 +240,7 @@ class _ToeicQuizScreenState extends State<ToeicQuizScreen> {
                     ],
                   ]),
                 ),
-    );
+    ));
   }
 }
 

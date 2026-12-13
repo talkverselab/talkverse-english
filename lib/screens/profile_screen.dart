@@ -144,7 +144,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         _SettingItem(
           icon: Icons.record_voice_over,
           title: tr('발음 (미국 · 영국 · 호주)'),
-          subtitle: trf('{0} 발음 — 탭하면 {1}', [AccentPrefs.accent.value.label, EnAccent.values[(AccentPrefs.accent.value.index + 1) % EnAccent.values.length].label]),
+          subtitle: trf('{0} 발음 — 탭하면 {1}', [tr(AccentPrefs.accent.value.label), tr(EnAccent.values[(AccentPrefs.accent.value.index + 1) % EnAccent.values.length].label)]),
           onTap: () async {
             await AccentPrefs.next();
             if (mounted) setState(() {});
@@ -162,7 +162,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         ),
       ]),
       const SizedBox(height: 18),
-      if (!embedded) ...[ // 통합 앱 안에서는 「다른 언어 배우기」가 그 역할을 한다
+      if (!embedded && AppFamilyList.visible) ...[ // 통합 앱 안에서는 「다른 언어 배우기」가 그 역할을 한다
         _SectionTitle(tr('앱 가족')),
         const SizedBox(height: 8),
         const AppFamilyList(),
@@ -179,6 +179,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
         _SettingItem(icon: Icons.gavel_outlined, title: tr('라이선스'), subtitle: tr('그림 자료 · 오픈소스'), onTap: () => openPane(context, (_) => const LicenseScreen())),
         _SettingItem(icon: Icons.copyright, title: tr('저작권'), subtitle: '${AppFlavor.current.nameKo} · 2026'),
       ]),
+      // 시험 이름을 쓰는 앱(토익·토익스피킹·OPIc)은 주관 기관과 관계없음을 밝힌다(외부 리뷰 12-13)
+      if (AppFlavor.current != AppFlavor.english) ...[
+        const SizedBox(height: 10),
+        Text(tr('TOEIC·TOEIC Speaking·OPIc 은 각 시험 주관 기관의 상표이며, 이 앱은 그 기관과 관계가 없습니다.'),
+            key: const Key('exam-disclaimer'), style: const TextStyle(fontSize: 11.5, color: AppColors.muted, height: 1.4)),
+      ],
       const SizedBox(height: 20),
       const BrushDivider(),
       const SizedBox(height: 32),

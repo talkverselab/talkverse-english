@@ -34,7 +34,8 @@ class StressToggleAction extends StatelessWidget {
           icon: Container(
             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
             decoration: BoxDecoration(border: Border.all(color: color, width: 1.2), borderRadius: BorderRadius.circular(6)),
-            child: Text('강', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w900, color: color, decoration: on ? null : TextDecoration.lineThrough)),
+            // 한국어 글자 「강」 대신 어느 화면 언어에서나 통하는 굵게 표시(외부 리뷰 12-13)
+            child: Icon(on ? Icons.format_bold : Icons.format_clear, size: 16, color: color),
           ),
         );
       },

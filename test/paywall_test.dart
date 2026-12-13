@@ -61,6 +61,12 @@ void main() {
     expect(Purchase.expiry('lang_en_life', t), 0);
   });
 
+  test('안드로이드 「지금 가진 구독」은 첫 결제일이 오래돼도 지금부터 3일은 연다(외부 리뷰 12-13)', () {
+    final old = DateTime(2025, 1, 1).millisecondsSinceEpoch;
+    expect(Purchase.expiry('lang_en_1m', old) < DateTime.now().millisecondsSinceEpoch, isTrue);
+    expect(Purchase.expiry('lang_en_1m', old, live: true) > DateTime.now().add(const Duration(days: 2)).millisecondsSinceEpoch, isTrue);
+  });
+
   testWidgets('R2 편은 자물쇠 화면 → 「이용권 보기」 결제 시트(상품을 못 받으면 다시 시도·닫기)', (t) async {
     final d = Dialogue.fromJson({
       'id': 'zz_r2', 'region': 'R2', 'island': 'life', 'title': 'Locked',

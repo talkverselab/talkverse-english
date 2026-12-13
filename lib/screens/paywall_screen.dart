@@ -57,7 +57,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
       builder: (c, st, _) {
         if (st == 'done' || st == 'restored') {
           WidgetsBinding.instance.addPostFrameCallback((_) {
-            if (c.mounted && Navigator.canPop(c)) Navigator.pop(c);
+            if (!c.mounted) return;
+            // 복원은 성공도 한 줄 알린다(외부 리뷰 12-13)
+            if (st == 'restored') ScaffoldMessenger.maybeOf(c)?.showSnackBar(SnackBar(content: Text(tr('구매를 복원했어요.'))));
+            if (Navigator.canPop(c)) Navigator.pop(c);
           });
         }
         final busy = st == 'pending';
@@ -71,8 +74,16 @@ class _PaywallScreenState extends State<PaywallScreen> {
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + MediaQuery.paddingOf(context).bottom),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  Text(tr('이용권이 필요한 내용이에요'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.beni)),
-                  Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
+                  // 닫기(X)는 늘 보인다 — 끌어내리기만으로 닫히면 못 찾는 사람이 있다(외부 리뷰 12-13)
+                  Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(tr('이용권이 필요한 내용이에요'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.beni)),
+                        Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
+                      ]),
+                    ),
+                    IconButton(key: const Key('paywall-close'), tooltip: tr('닫기'), icon: const Icon(Icons.close), onPressed: () => Navigator.maybePop(c)),
+                  ]),
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
@@ -83,17 +94,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     _failBox(c)
                   else if (load == 'loading')
                     const Padding(padding: EdgeInsets.symmetric(vertical: 24), child: Center(child: CircularProgressIndicator()))
+                  else if (Purchase.plans.every((x) => Purchase.price(x.id) == null))
+                    _failBox(c) // 불러왔지만 파는 상품이 없으면 빈 제목·구매 단추 대신 다시 시도(외부 리뷰 12-13)
                   else ...[
                     Text(tr('영어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                     const SizedBox(height: 6),
                     for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    if (Purchase.plans.any((x) => x.bundle && Purchase.price(x.id) != null)) ...[
                     const SizedBox(height: 8),
                     Text(tr('종합 패키지 — Talkverse 모든 언어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                     const SizedBox(height: 6),
                     for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    ],
                     const SizedBox(height: 10),
-                    if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
-                    if (st == 'nothing') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('복원할 구매가 없습니다.'), style: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w700))),
                     if (sel != null && selPrice != null)
                       Padding(
                         padding: const EdgeInsets.only(bottom: 8),
@@ -117,8 +130,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 8),
                   Text(
                     _ios
-                        ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
-                        : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
+                        ? tr('구독 해지: 설정 → 내 이름(Apple 계정) → 구독 → 이 앱 → 구독 취소')
+                        : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 이 앱 → 해지'),
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.4),
                   ),
@@ -129,6 +142,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     onPressed: busy ? null : () => Purchase.restore(),
                     child: Text(tr('이전 구매 복원'), style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w700)),
                   ),
+                  // 결과 문구는 상품 목록 밖(복원 단추 바로 밑) — 목록을 못 불러와도 보인다(외부 리뷰 12-13)
+                  if (_msg(st) case final m?)
+                    Padding(
+                      key: const Key('paywall-msg'),
+                      padding: const EdgeInsets.only(top: 8),
+                      child: Text(m, textAlign: TextAlign.center, style: TextStyle(color: st == 'error' || st == 'storeError' ? Colors.redAccent : AppColors.sumi, fontWeight: FontWeight.w700)),
+                    ),
                   const SizedBox(height: 6),
                   Text(
                     _ios
@@ -150,6 +170,14 @@ class _PaywallScreenState extends State<PaywallScreen> {
       },
     );
   }
+
+  static String? _msg(String? st) => switch (st) {
+        'error' => tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'),
+        'nothing' => tr('복원할 구매가 없습니다.'),
+        'expired' => tr('기간이 끝난 구독입니다. 다시 구독하면 열립니다.'),
+        'storeError' => tr('스토어에 연결하지 못했어요. 다시 시도해 주세요.'),
+        _ => null,
+      };
 
   static Future<void> _open(String url) => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
 

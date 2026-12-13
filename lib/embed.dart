@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 
 import 'core/app_flavor.dart';
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/review_build.dart';
@@ -42,10 +43,19 @@ Future<void> embedInit({bool standalone = false}) async {
   _inited = true;
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
-  await LearnerPrefs.load();
-  await StressPrefs.load();
-  await AccentPrefs.load();
-  await AchievementService.instance.load();
+  // 준비 작업 하나가 실패해도 시작 화면에 멈추지 않고 기본값으로 연다(외부 리뷰 12-13)
+  Future<void> safe(String what, Future<void> Function() f) async {
+    try {
+      await f();
+    } catch (e) {
+      debugPrint('embedInit: $what failed $e');
+    }
+  }
+  await safe('learner', LearnerPrefs.load);
+  await safe('stress', StressPrefs.load);
+  await safe('accent', AccentPrefs.load);
+  await safe('achievement', AchievementService.instance.load);
+  AppPauseAudio.install();
   // 이용권(PAYWALL_SPEC): 기기 저장 읽기 + 스토어 상품·복원 조회는 뒤에서(시작을 막지 않음). 통합 앱은 공용 결제가 스트림을 듣는다.
   if (Entitlement.sells) {
     Purchase.ownStream = standalone;
@@ -53,20 +63,26 @@ Future<void> embedInit({bool standalone = false}) async {
     Usage.init().ignore(); // 화면 열람 기록(USAGE_LOG) — 실패해도 앱에는 영향 없음
     CurriculumPlan.instance.ensureLoaded(); // 잠금 값(단계 free·freeSenseLevels)
   }
-  await DataVersion.applyIfChanged(); // 데이터 업데이트 번호(version.json db)가 바뀌면 기기 캐시 갱신
+  await safe('dataVersion', DataVersion.applyIfChanged); // 데이터 업데이트 번호(version.json db)가 바뀌면 기기 캐시 갱신
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기와 따로(일본어앱 빌드 114와 같음, 2026-11-18).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
   // 화면 언어(번역 묶음은 서버 원고에서도 오므로 원고 확인 뒤에 읽는다). 단독 앱은 처음 열 때 고르기 화면부터.
-  await UiLang.init();
+  await safe('uiLang', UiLang.init);
   UiLang.askFirst = standalone;
-  if (standalone && !Platform.environment.containsKey('FLUTTER_TEST')) await UiLang.previewDevice();
+  if (standalone && !Platform.environment.containsKey('FLUTTER_TEST')) await safe('preview', UiLang.previewDevice);
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  // 그림 목록 확인은 10초까지만 기다린다(못 받으면 내려받기 화면 없이 연다 — 받기는 다음 실행에)
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10));
+  } catch (e) {
+    debugPrint('embedInit: ContentSync $e');
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 프로필 맨 위에 「다른 언어 배우기」.
@@ -129,7 +145,8 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
         if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
         final body = MediaQuery(
           data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-          child: child ?? const SizedBox.shrink(),
+          // 두 화면 기기(듀오)·좌우 시스템 여백 — 모든 화면 공통 여백(외부 리뷰 12-13, ja·vi 와 같은 틀)
+          child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
         );
         // 리뷰 전용 빌드(이용권 없이 전부 열림)는 늘 띠로 알린다
         return kReviewOpen ? Banner(message: '리뷰용', location: BannerLocation.topEnd, color: const Color(0xFFD32F2F), child: body) : body;

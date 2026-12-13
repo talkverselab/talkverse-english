@@ -14,6 +14,7 @@ import '../services/tts_service.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/english_decor.dart';
+import '../widgets/leave_guard.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
 /// 레벨 고르기 → 다이얼로그 고르기(서버 pick, 기본 3·5·10) → 편마다 듣기·확인 문제 → 코스 시험(서버 pass, 기본 80% 이상 통과) → 다음 코스. 하루 분량·복습.
@@ -646,7 +647,7 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final done = _i >= qs.length;
-    return Scaffold(
+    return LeaveGuard(busy: !done && qs.isNotEmpty && (_i > 0 || _chosen != null), child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(widget.title, style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
       body: Padding(
@@ -657,7 +658,7 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
                 ? _end(trf('{0}문제 중 {1}개 맞힘 · {2}점', [qs.length, _correct, scorePercent(_correct, qs.length)]))
                 : _question(qs[_i]),
       ),
-    );
+    ));
   }
 
   Widget _end(String msg) => Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.stretch, children: [

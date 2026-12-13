@@ -60,6 +60,11 @@
 ### 2-4. OPIc유니버스 — 내용이 생긴 뒤 작성
 - 고유 축(계획): 서베이 주제별 답변 스크립트, 돌발·롤플레이 유형, 등급(IM~AL)별 표현. **지금은 고유 도구가 없어 낼 수 없다.**
 
+## 2-5. 시험 상표 안내 — 토익·토익스피킹·OPIc 스토어 설명 끝에 넣는다(외부 리뷰 12-13)
+- 한국어: 「TOEIC·TOEIC Speaking·OPIc 은 각 시험 주관 기관의 상표이며, 이 앱은 그 기관과 관계가 없습니다.」
+- 영어: "TOEIC, TOEIC Speaking and OPIc are trademarks of their respective test owners. This app is not affiliated with, endorsed or approved by them."
+- 앱 안: 그 세 앱의 설정 → 정보 아래 같은 한 줄(`profile_screen.dart` `exam-disclaimer`). 앱 이름에 시험 이름을 쓰는 것 자체는 출시 전에 따로 확인(리뷰 지적).
+
 ## 3. 심사 메모(App Review Notes) — 앱마다 이 문단을 넣는다
 영어:
 > This app is one of a family of language-specific apps by Universal Talking Lab (Talkverse). Each app is built from scratch for one target language for Korean speakers and is NOT a re-skin: the English app has its own sound & pronunciation module (26 letters and 40 sounds with Korean-speaker comparisons and minimal pairs such as light/right and fan/pan), its own stress-and-linking display for spoken English, a Latin/Greek word-root family module (99 roots), and a vocabulary list measured from an English conversation corpus (2,494 words in frequency "cliff" bands). Content, curriculum and UI flows differ between apps; we keep them separate because learners search for and buy one language at a time.
