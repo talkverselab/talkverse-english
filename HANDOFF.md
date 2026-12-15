@@ -2,6 +2,12 @@
 
 _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-15 토크버스 필수 회화 — 기다리는 것 (사용자 지시, uk 전달)
+- 앱·서버: Opus 판 5편(tv_01~05, R1, 제미나이 검수 반영)이 빌드 65(58d13bc)·서버 원고 rev 14 에 들어가 보임 — **숨기지 않고 그대로 둔다**(uk 12-14 12:00). 컷 `data/review/shots/essential_20261214/`.
+- **12-19 13:00 Fable 한도가 풀리면**: Fable 하위 에이전트(Agent model fable)가 5편을 새로 씀(12-14 첫 호출은 한도로 실패, 파일 안 건드림) → 제미나이 검수는 Opus 하위 에이전트 → lemmas·assets 교체 → `script_publish.py --publish`(빌드 없음 — 태그는 서버에서 읽음) → 그림 요청서 `~/talkverse/READY/en_tv_scene_request_20261214.md` 새로 쓰기(첫 줄 「Fable 작성 원고」, 지금 판은 보류 표시 — 보내지 말 것) → uk 에 「en 필수 회화 Fable 재작성 끝」. Fable 이 또 실패하면 Opus 로 대신 쓰지 말고 uk 에 알림.
+- 음성: 5편(73줄)만 없음, 나머지 196편은 서버에 있음. 재작성 뒤 GPU 관리 세션에 「준비됨 — 73줄」(12-15 그렇게 답함).
+- **빌드는 사용자가 말할 때 한 번에**(12-14 12:20) — 새 빌드·화면 컷 시작 안 함. 20개 언어 번역 멈춤(뱃지 두 문구만 vi 묶음 것, vi 화면의 「토크버스 필수 회화」 번역 남음).
+
 ## 2026-12-13 외부 앱 리뷰 수정 · L0 동네 지도 · 빌드 64 (uk RELAY_from_uk_20261213, 사용자 지시)
 - **빌드 64**(de86303) https://apps.talkverse.uk/Eyi4j/1382, PC 백업 `D:\OneDrive\app project\english_universe\`. iOS 는 올리지 않음(uk 가 통합 앱 빌드).
 - 고친 것(본보기 ja 6e1ee8d): `purchase.dart` 예외·시간 제한·`storeError`·`expired`, 안드로이드 `expiry(live:)`·`ChangeSubscriptionParam`(in_app_purchase_android 직접 의존) · 결제창 X·결과 문구 복원 단추 밑·「설정 → … → 이 앱」 · `AppFamilyList.visible=false` · 회화 단추 tr()·독음은 ko 만 · `sync_screen` 먼저 묻기 · `embed.dart` safe 초기화·ContentSync 10초 · `AppPauseAudio`·LessonVideo 멈춤 · `LeaveGuard`(퀴즈 3곳) · `DisplayFeatureInset` · 자체 업데이트(update_screen/service·MainActivity 설치·FileProvider·권한) 삭제 · `PrivacyInfo.xcprivacy`(수집 없음) · usage_log 공용판 · 시험 앱 상표 줄 · 번역 1,282줄(extract_ui 에 식 안 문구·지도 이름).
