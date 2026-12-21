@@ -146,7 +146,11 @@ class _EnglishUniverseAppState extends State<EnglishUniverseApp> {
         final body = MediaQuery(
           data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
           // 두 화면 기기(듀오)·좌우 시스템 여백 — 모든 화면 공통 여백(외부 리뷰 12-13, ja·vi 와 같은 틀)
-          child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+          // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+          child: Directionality(
+            textDirection: UiLang.rtl ? TextDirection.rtl : TextDirection.ltr,
+            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+          ),
         );
         // 리뷰 전용 빌드(이용권 없이 전부 열림)는 늘 띠로 알린다
         return kReviewOpen ? Banner(message: '리뷰용', location: BannerLocation.topEnd, color: const Color(0xFFD32F2F), child: body) : body;
