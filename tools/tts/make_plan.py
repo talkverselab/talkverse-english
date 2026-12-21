@@ -35,6 +35,8 @@ def plan(ep, old=None):
     turns = {}
     for t in d['turns']:
         if not t.get('segs') and not t.get('emotion'):
+            if old and old['turns'].get(str(t['num'])):   # 감정 열이 없는 편(필수 회화 tv_ — Fable 원고)은 손으로 쓴 계획을 그대로 둔다(12-21)
+                turns[str(t['num'])] = old['turns'][str(t['num'])]; continue
             raise SystemExit(f"{ep} {t['num']}번: 감정 열 없음")
         x = {'segs': [seg(*s) for s in t['segs']] if t.get('segs') else [seg(t['emotion'], t['en'])]}
         for g in 'mf':

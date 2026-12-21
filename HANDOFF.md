@@ -9,6 +9,7 @@ _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 �
 - 검토용 아티팩트 「영어 필수 회화」: https://claude.ai/artifact/WRN8ENV1VFq7RJHbBJaFn3 (다시 내기 `python3 tools/tv_artifact.py` → `data/review/tv_artifact/index.html`).
 - 앱에 넣을 때 주의: 원고 `twist` 는 숫자(1), 글은 `twist_note`. `scene` 에 `{name}` 을 쓰지 않는다(목록에 그대로 보임). `why` 는 원본에만 있다.
 - 음성: tv_01~05 77줄이 음성 없음(uk 에 전달 부탁). 하위 에이전트는 전부 Fable(12-21 사용자).
+- 12-22 00:41 문법 세션(3090 MOSS, 사용자 「모두 진행해」 12-21, Fable 판 rev 15): 필수 회화 5/5편 음성 만들어 서버에 올림(후처리 2단계). 작업 폴더 ~/tts_work/_moss3090_en1221/en
 
 ## 2026-12-15 토크버스 필수 회화 — 기다리는 것 (사용자 지시, uk 전달)
 - 앱·서버: Opus 판 5편(tv_01~05, R1, 제미나이 검수 반영)이 빌드 65(58d13bc)·서버 원고 rev 14 에 들어가 보임 — **숨기지 않고 그대로 둔다**(uk 12-14 12:00). 컷 `data/review/shots/essential_20261214/`.

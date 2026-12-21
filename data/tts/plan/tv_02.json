@@ -1,0 +1,125 @@
+{
+ "ep": "tv_02",
+ "cast": {
+  "B": "maya"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Maya, I'm at the café. Where are you?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "{name}...? I'm in bed. What time is it?",
+     "{name}? I'm in bed. What time is it?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "It's seven o'clock. You said, \"Let's meet at seven.\""
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Seven p.m.! Not seven a.m.! Oh my god."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Oh no. So I'm twelve hours early?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Literally twelve hours. Nobody eats tacos at seven in the morning."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "I'm so sorry. Go back to sleep."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Wait. What time is it exactly?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "It's seven ten. Ten past seven."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Seven ten?! My shift starts at seven thirty!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "At this café? Then you have twenty minutes."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "My alarm didn't ring. You just saved my job!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "So... are we still meeting at seven tonight?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Yes. Seven p.m. sharp."
+    ],
+    [
+     "teasing",
+     "And {name}? Call me at a quarter to seven tomorrow morning, too."
+    ]
+   ]
+  }
+ }
+}

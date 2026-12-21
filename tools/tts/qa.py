@@ -47,11 +47,13 @@ def _say(n):
         return _ONES[n // 100] + ' hundred' + ('' if n % 100 == 0 else ' ' + _say(n % 100))
     if n < 1000000:
         return _say(n // 1000) + ' thousand' + ('' if n % 1000 == 0 else ' ' + _say(n % 1000))
+    if n < 1000000000:
+        return _say(n // 1000000) + ' million' + ('' if n % 1000000 == 0 else ' ' + _say(n % 1000000))
     return str(n)
 
 
 def reads(tok):
-    """숫자 하나의 읽기 후보 — 12 · 2024(twenty twenty-four / two thousand twenty-four) · 1530(fifteen thirty) · 007(oh oh seven)."""
+    """숫자 하나의 읽기 후보 — 12 · 2024(twenty twenty-four / two thousand twenty-four) · 1530(fifteen thirty) · 3200(thirty-two hundred) · 007(oh oh seven) · 718(seven one eight)."""
     n = int(tok)
     out = {_say(n), tok}
     if 1000 <= n <= 9999:
@@ -61,18 +63,44 @@ def reads(tok):
     if 100 <= n <= 999:
         out.add(_ONES[n // 100] + ' ' + ('oh ' + _ONES[n % 100] if n % 100 < 10 else _say(n % 100)))
         out.add(_say(n).replace(' hundred ', ' hundred and '))
-    if tok.startswith('0') and len(tok) > 1:
+    if len(tok) > 1:   # 전화번호·방 번호처럼 한 자리씩(0 은 oh·zero) — 12-21 필수 회화(숫자 편)
         out.add(' '.join('oh' if c == '0' else _ONES[int(c)] for c in tok))
+        out.add(' '.join(_ONES[int(c)] for c in tok))
+    if n in (100, 1000, 1000000):   # a hundred dollars
+        out.add('a' + _say(n)[3:])
+    if tok == '00':    # 7:00 = seven o'clock
+        out.add("o'clock"); out.add('')
     return sorted(out)
 
 
-def variants(s, cap=24):
+_NUM = re.compile(r'(\$)?(\d+)(?:\.(\d+))?(\s+(?:hundred|thousand|million|billion))?')
+
+
+def _cands(m):
+    """받아쓰기·대사의 숫자 덩어리 하나($4.99 · 1.5 million · $5 · 718) → 읽기 후보."""
+    dol, a, b, scale = m.group(1), m.group(2), m.group(3), m.group(4) or ''
+    A = reads(a)
+    if b is None:
+        out = [x + scale for x in A]
+    else:
+        out = [x + ' point ' + ' '.join(_ONES[int(c)] for c in b) + scale for x in A]     # one point five million
+        out += [x + ' ' + y + scale for x in A for y in reads(b)]                            # four ninety-nine · seven thirty
+        if dol and len(b) == 2:
+            out += [_say(int(a)) + ' dollars and ' + _say(int(b)) + ' cents', _say(int(a)) + ' dollars ' + _say(int(b))]
+    if dol:
+        out += [x + ' dollars' for x in out] + [x + ' dollar' for x in out]
+    return list(dict.fromkeys(out))
+
+
+def variants(s, cap=256):
     """숫자마다 읽기 후보를 펼친 글 목록(조합 cap 개까지). 숫자가 없으면 그대로 하나."""
-    s = s.lower().replace('%', ' percent').replace('’', "'").replace(',', '') if re.search(r'\d,\d', s) else s
+    if not re.search(r'\d', s):
+        return [s]
+    s = re.sub(r'(?<=\d),(?=\d{3})', '', s.lower().replace('%', ' percent').replace('’', "'"))
     outs = ['']
     pos = 0
-    for m in re.finditer(r'\d+', s):
-        outs = [o + s[pos:m.start()] + r for o in outs for r in reads(m.group(0))][:cap]
+    for m in _NUM.finditer(s):
+        outs = [o + s[pos:m.start()] + ' ' + r + ' ' for o in outs for r in _cands(m)][:cap]
         pos = m.end()
     return [o + s[pos:] for o in outs]
 

@@ -1,0 +1,142 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "jake",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hey, you finally got a US phone number? What is it?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "It's... um, hold on. I don't remember it yet."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Seriously? It's only ten digits."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okay, okay. It starts with seven one eight."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Seven one eight. That's the area code. Go on."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Five five five... oh one four two."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Wait. Is that \"oh\" like zero?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Yes, zero. Zero one four two."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Got it. I'll call you now, so you'll have my number too."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "That's weird. My phone isn't ringing."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Shh. Somebody picked up. ...Hello?",
+     "Shh. Somebody picked up. Hello?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Corner Slice Pizza. Pickup or delivery?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Oh no. That's the number on our fridge magnet."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "You memorized the pizza place's number, not your own?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Well... I call it more often."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Fair enough."
+    ],
+    [
+     "neutral",
+     "Hi, yes. One large pepperoni for delivery, please."
+    ]
+   ]
+  }
+ }
+}
