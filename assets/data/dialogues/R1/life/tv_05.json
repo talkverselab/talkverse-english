@@ -1,0 +1,407 @@
+{
+ "id": "tv_05",
+ "written_by": "c",
+ "by": "claude 2026-12-14",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "title": "큰 숫자 필수 다이얼로그 · A Million Dollars?",
+ "emoji": "🏠",
+ "scene": "부동산 사무실. 방을 구하러 온 '나'와 중개인 그레이스.",
+ "goal": "큰 숫자 — hundred, thousand, million(세 자리씩 끊어 읽기)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Grace"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_type": "punchline",
+ "expressions": [
+  "I'm looking for an apartment.",
+  "fifteen hundred a month"
+ ],
+ "keys": [
+  {
+   "expr": "I'm looking for an apartment.",
+   "def": "you tell an agent you want a place to live",
+   "ko": "아파트 구하고 있어요"
+  },
+  {
+   "expr": "fifteen hundred a month",
+   "def": "you say a monthly price of 1,500",
+   "ko": "한 달에 천오백"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Hi. I'm looking for an apartment.",
+   "ko": "안녕하세요. 아파트 구하고 있어요.",
+   "note": "미국 apartment 는 세 들어 사는 집(원룸·투룸 등)을 넓게 이른다.",
+   "lemmas": [
+    [
+     "looking",
+     "look",
+     ""
+    ],
+    [
+     "apartment",
+     "apartment",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Hi. This one's fifteen hundred a month.",
+   "ko": "안녕하세요. 이 집은 한 달에 천오백 달러예요.",
+   "note": "1,500 은 fifteen hundred 라고 많이 읽는다. one thousand five hundred 도 맞다.",
+   "lemmas": [
+    [
+     "fifteen",
+     "fifteen",
+     ""
+    ],
+    [
+     "hundred",
+     "hundred",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "Fifteen hundred? Not bad.",
+   "ko": "천오백? 괜찮네요!",
+   "note": "",
+   "lemmas": [
+    [
+     "Fifteen",
+     "fifteen",
+     ""
+    ],
+    [
+     "hundred",
+     "hundred",
+     ""
+    ],
+    [
+     "bad",
+     "worse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "It's near the subway, and cats are fine.",
+   "ko": "지하철역 가깝고, 고양이도 돼요.",
+   "note": "",
+   "lemmas": [
+    [
+     "near",
+     "near",
+     ""
+    ],
+    [
+     "subway",
+     "subway",
+     ""
+    ],
+    [
+     "cats",
+     "cat",
+     ""
+    ],
+    [
+     "fine",
+     "fine",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "Nice. A little small, though.",
+   "ko": "좋다. 그런데 좀 작네요.",
+   "note": "",
+   "lemmas": [
+    [
+     "Nice",
+     "nice",
+     ""
+    ],
+    [
+     "little",
+     "little",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "though",
+     "though",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then how about this big one? Twelve thousand a month.",
+   "ko": "그럼 이 큰 집은 어때요? 한 달에 만 이천 달러요.",
+   "note": "12,000 = twelve thousand. 영어에는 '만' 단위가 없다 — ten thousand(1만), a hundred thousand(10만).",
+   "lemmas": [
+    [
+     "big",
+     "big",
+     ""
+    ],
+    [
+     "Twelve",
+     "twelve",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Twelve thousand? A month?",
+   "ko": "만 이천? 한 달에요?",
+   "note": "",
+   "lemmas": [
+    [
+     "Twelve",
+     "twelve",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Yep. Or you can buy it. Two point five million.",
+   "ko": "네. 아니면 사셔도 돼요. 이백오십만 달러요.",
+   "note": "2,500,000 = two point five million 또는 two and a half million. 쉼표 세 자리마다 thousand → million → billion.",
+   "lemmas": [
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "point",
+     "point",
+     ""
+    ],
+    [
+     "million",
+     "million",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "Million … thousand, ten thousand, a hundred thousand, a million …",
+   "ko": "밀리언 … 천, 만, 십만, 백만 …",
+   "note": "한국어는 네 자리씩, 영어는 세 자리씩 끊는다: 1,000 thousand / 1,000,000 million.",
+   "lemmas": [
+    [
+     "Million",
+     "million",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "hundred",
+     "hundred",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "million",
+     "million",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Right. Good counting.",
+   "ko": "맞아요. 잘 세시네요.",
+   "note": "",
+   "lemmas": [
+    [
+     "Right",
+     "right",
+     ""
+    ],
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "counting",
+     "count",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Twelve thousand a month, or two point five million …",
+   "ko": "한 달에 만 이천이냐, 이백오십만이냐 …",
+   "note": "",
+   "lemmas": [
+    [
+     "Twelve",
+     "twelve",
+     ""
+    ],
+    [
+     "thousand",
+     "thousand",
+     ""
+    ],
+    [
+     "month",
+     "month",
+     ""
+    ],
+    [
+     "point",
+     "point",
+     ""
+    ],
+    [
+     "million",
+     "million",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "So, which one do you want?",
+   "ko": "그래서, 어느 쪽으로 하실래요?",
+   "note": "",
+   "lemmas": [
+    [
+     "want",
+     "want",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "en": "Um … do you have anything under a hundred dollars?",
+   "ko": "음 … 백 달러 아래 집도 있어요?",
+   "note": "under ~ = ~ 아래(보다 싼).",
+   "lemmas": [
+    [
+     "anything",
+     "anything",
+     ""
+    ],
+    [
+     "under",
+     "under",
+     ""
+    ],
+    [
+     "hundred",
+     "hundred",
+     ""
+    ],
+    [
+     "dollars",
+     "dollar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "I do. A storage unit. For your stuff, not you.",
+   "ko": "있어요. 창고 한 칸. 짐이 사는 데요, 손님 말고요.",
+   "note": "storage unit = 짐을 맡기는 작은 창고.",
+   "lemmas": [
+    [
+     "storage",
+     "storage",
+     ""
+    ],
+    [
+     "unit",
+     "unit",
+     ""
+    ],
+    [
+     "stuff",
+     "stuff",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-14 (gemini_review_20261214.txt) — 자연스러움 고친 줄 반영, 배울 꼴(o'clock·a quarter past)은 남김"
+}

@@ -1,0 +1,219 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+안녕하세요! 초급 학습자를 위한 재미있는 상황극 콘셉트가 아주 좋습니다. 전체적으로 미국 구어체 감각을 살리면서도 기초 표현을 반복 노출하려는 의도가 잘 보여요. 다만 초급 학습자 기준에서는 문장이 약간 길거나 설명조가 섞인 곳, 그리고 미국 일상과 살짝 어긋나는 디테일이 몇 군데 있습니다.
+요청하신 4가지 기준으로 꼼꼼하게 검수해 드릴게요! (고칠 것이 없는 줄은 생략했습니다.)
+1. 자연스러움 검수 및 수정 (어색하거나 틀린 줄만 표시)
+1편 Can I Get Your Number?
+4. Emma: Number 43. Your drinks will be ready soon. -> Emma: Number forty-three. Your drinks'll be up soon. (또는 Your drinks'll be ready soon.)
+구어체에서는 43을 forty-three로 풀어 쓰는 편이 직관적이고, 카페 직원은 ready soon 대신 up soon도 자주 쓰지만 ready soon도 무난합니다.
+6. Emma: It's your order number. Please wait over there. -> Emma: That's your order number. Just wait over there.
+말로 짚어 줄 때는 It's보다 That's가 자연스럽고, Please를 빼면 훨씬 퉁명스럽고 웃긴 바리스타 톤이 살아납니다.
+8. Emma: Let me see. One, two … ten! That's a free drink. -> Emma: Let's see. One, two … ten! Free drink for you.
+초급자가 발음하기 쉬운 짧은 구어체로 다듬었고, Let's see가 자연스럽습니다.
+9. {name}: Great. Then a hot chocolate, please. -> 9. {name}: Nice. Hot chocolate, please.
+앞 문장을 줄여 초급자가 한 호흡에 말하기 쉽게 만들었습니다.
+10. Emma: Can I get your phone number for the card? -> 10. Emma: Phone number for the card?
+바리스타가 바쁘게 묻는 짧은 말로 줄이면 초급자도 부담이 덜합니다.
+11. {name}: Sure. It's five-five-five, oh-one-two, three-four-six-nine. -> 11. {name}: Sure. Five-five-five, oh-one-two, three-four-six-nine.
+It's를 빼면 숫자를 바로 말하기가 훨씬 편합니다.
+12. Emma: Got it. Here's mine. Five-five-five, eight-oh-oh, two-two-one-oh. -> 12. Emma: Got it. Here's mine—five-five-five, eight-oh-oh, two-two-one-oh.
+문장 구조는 자연스럽지만, 반전 효과를 위해 끊어 읽는 리듬을 살렸습니다.
+13. {name}: Wait … your number? Really? -> 13. {name}: Wait … yours? Really?
+your number 대신 yours라고 짧게 받는 편이 당황한 반응에 더 어울립니다.
+2편 Five More Minutes!
+2. Jake: Let's meet at six. In front of the café. -> 2. Jake: Let's meet at six out front.
+미국인 친구 사이에서는 In front of the café보다 out front가 훨씬 자연스럽고 짧습니다.
+7. {name}: It's seven o'clock! I've waited an hour! -> 7. {name}: It's seven! I've been waiting an hour!
+시계를 볼 때 seven만으로 충분하고, 지금도 기다리고 있는 상태라 I've been waiting이 더 자연스럽습니다.
+8. Jake: Almost there! Eight at the latest! -> 8. Jake: Almost there! Eight tops!
+at the latest는 문어적·딱딱한 느낌이라 친구끼리는 Eight tops!나 Eight max!가 훨씬 자연스럽습니다.
+10. Jake: Five more minutes! Really, five minutes! -> 10. Jake: Five more minutes! Promise, five minutes!
+Really보다 Promise가 변명하는 친구 뉘앙스에 잘 맞습니다.
+11. {name}: The café closed at nine. Tell me the truth. Where are you? -> 11. {name}: The place closed at nine. Be honest. Where are you?
+Tell me the truth는 살짝 세게 들릴 수 있어 친구 사이엔 Be honest.가 자연스럽습니다.
+12. Jake: … I'm still at home. I just woke up. How about tomorrow? -> 12. Jake: … Still home. Just woke up. Tomorrow?
+메시지로 주고받는 설정이니 주어를 생략한 파편 문장이 훨씬 현실적입니다.
+13. {name}: Seriously? Okay. What time tomorrow? -> 13. {name}: Seriously? Fine. What time tomorrow?
+짜증 섞인 수용에는 Okay보다 Fine.가 더 맛이 삽니다.
+14. Jake: Hmm … any time is fine. One, two, three, four, five! -> 14. Jake: Hmm … anytime works. One, two, three, four, five!
+anytime works가 구어체로 훨씬 자연스럽습니다.
+15. {name}: Jake! I'm going to be really mad! -> 15. {name}: Jake! I'm gonna be so mad!
+going to → gonna, really → so로 바꾸면 초급자가 듣고 말하기 좋은 구어체가 됩니다.
+3편 See You on Friday
+1. {name}: Mia, when are you seeing him again? Monday? -> 1. {name}: Mia, when's your next date? Monday?
+소개팅 상대와의 다음 만남을 묻는 상황이라 seeing him again보다 next date가 자연스럽습니다.
+2. Mia: Monday is busy. I have work. -> 2. Mia: Monday's busy. I have to work.
+I have work 대신 I have to work 또는 I work가 자연스럽습니다.
+3. {name}: Then how about Tuesday? -> 3. {name}: Tuesday?
+이미 패턴이 잡혔으므로 Tuesday? 한 단어로 줄여도 충분합니다.
+4. Mia: On Tuesday I'm going to the movies with friends. -> 4. Mia: Tuesday I'm seeing a movie with friends.
+going to the movies도 쓰지만 seeing a movie가 초급자 발음·이해에 더 편합니다.
+6. Mia: Wednesday is laundry day. Very important. -> 6. Mia: Wednesday's laundry day. Super important.
+Very important보다 Super important가 친구 말투에 맞습니다.
+8. Mia: Thursday I'm tired. I sleep early. -> 8. Mia: Thursday I'm tired. Going to bed early.
+I sleep early는 어색하고, Going to bed early.가 자연스럽습니다.
+9. {name}: So which day is good for you? -> 9. {name}: So what day works for you?
+요일을 물을 때는 which day보다 what day works for you?가 압도적으로 자연스럽습니다.
+10. Mia: Friday. Let's say Friday. -> 10. Mia: Friday. Let's do Friday.
+날짜나 요일을 정할 때는 Let's say보다 Let's do Friday.가 자연스럽습니다.
+11. {name}: Friday night? The best night of the week? Are you sure? -> 11. {name}: Friday night? Best night of the week? Really?
+문장을 짧게 끊어야 초급자가 리듬을 타기 좋습니다.
+12. Mia: Yes. On the weekend I just stay home and sleep. -> 12. Mia: Yeah. Weekends I just stay home and sleep.
+On the weekend 대신 Weekends가 미국 영어 구어체로 자연스럽습니다.
+13. {name}: Oh, so that's why it's Friday. You like him? -> 13. {name}: Oh, that's why. You like him?
+길게 풀지 않고 Oh, that's why.로 줄이는 편이 자연스럽습니다.
+14. Mia: I do. That's why he gets my best day. -> 14. Mia: I do. He gets my best day.
+That's why를 빼고 He gets my best day.로 짧게 치는 쪽이 반전의 펀치력이 더 좋습니다.
+4편 A Quarter?
+2. Ray: Three fifty each. -> 2. Ray: Three-fifty each.
+표기상 하이픈을 넣으면 읽기 쉽습니다.
+5. {name}: Oh! That's cheap! And the water? -> 5. {name}: Oh! That's cheap! What about water?
+the water보다 water가 자연스럽고, What about water?가 흔한 표현입니다.
+6. Ray: Water is a buck. -> 6. Ray: A buck.
+앞 문장에서 물을 물었으니 A buck.만 말해도 충분합니다.
+7. {name}: A … buck? Is that a dollar? -> 7. {name}: A … buck? A dollar?
+짧게 되묻는 편이 당황한 초보자 느낌에 맞습니다.
+8. Ray: Yep. A buck is a dollar. And this coin is a quarter. Twenty-five cents. -> 8. Ray: Yep. A buck's a dollar. This is a quarter—twenty-five cents.
+And this coin is를 줄이면 훨씬 자연스러운 구어체가 됩니다.
+9. {name}: A quarter. Like a quarter past six? -> 9. {name}: A quarter. Like quarter past six? (또는 Like a quarter to six?)
+a quarter past six도 쓰이지만 미국 영어에선 a quarter after six를 더 자주 씁니다.
+10. Ray: Exactly. Four quarters, one dollar. -> 10. Ray: Right. Four quarters make a dollar.
+one dollar보다 a dollar가 자연스럽습니다.
+12. Ray: Ten? That's thirty-five dollars. -> 12. Ray: Ten? That's thirty-five bucks.
+앞에서 buck을 알려 줬으니 thirty-five bucks로 받으면 설정이 이어집니다.
+13. {name}: Here's a fifty. -> 13. {name}: Here's a fifty. (이 줄은 자연스럽지만, 14줄과 맞물려 수정)
+14. Ray: Fifteen dollars is your change. -> 14. Ray: Fifteen bucks back. (또는 Here's fifteen back.)
+Fifteen dollars is your change는 교과서식 문장이라 Fifteen bucks back.이나 Fifteen back.이 훨씬 자연스럽습니다.
+15. {name}: And … ten quarters, please. For the laundry. -> 15. {name}: And … ten quarters, please. For laundry.
+the를 빼는 것이 자연스럽습니다.
+5편 A Million Dollars?
+1. {name}: Hi. I'm looking for an apartment. -> 1. {name}: Hi. Looking for an apartment.
+I'm을 빼도 자연스럽습니다.
+2. Grace: Welcome. This one is fifteen hundred a month. -> 2. Grace: Hi. This one's fifteen hundred a month.
+부동산 중개인이 손님을 맞을 때 Welcome. 단독으로 쓰기보다 Hi.나 Welcome in.이 자연스럽습니다.
+3. {name}: Fifteen hundred? Not bad! -> 3. {name}: Fifteen hundred? Not bad.
+느낌표 없이 담백하게 두는 편이 자연스럽습니다.
+4. Grace: It's near the subway, and cats are okay. -> 4. Grace: Close to the train, and cats are fine.
+미국 대도시(특히 뉴욕 등) 맥락이라면 subway나 train 모두 가능하지만, cats are fine이 자연스럽습니다.
+5. {name}: Nice! But it's a little small. -> 5. {name}: Nice. A little small, though.
+But it's a little small보다 A little small, though.가 미국 구어체다운 말투입니다.
+7. {name}: Twelve thousand? Every month? -> 7. {name}: Twelve thousand? A month?
+앞 문장이 a month였으니 A month?로 받는 것이 깔끔합니다.
+8. Grace: Yes. Or you can buy it. Two point five million. -> 8. Grace: Yep. Or you can buy it—two point five million.
+Yes 대신 Yep, 그리고 끊어 읽는 대시를 넣으면 좋습니다.
+10. Grace: That's right. You count well. -> 10. Grace: Right. Good counting.
+You count well은 조금 어색합니다. Good counting.이나 Nice math.가 자연스럽습니다.
+12. Grace: So, which one would you like? -> 12. Grace: So, which one do you want?
+중개인이라도 너무 격식 차리지 않고 편하게 묻는 상황이라 do you want?가 자연스럽습니다.
+14. Grace: I do. A storage unit. For your boxes, not for you. -> 14. Grace: I do. A storage unit. For your stuff, not you.
+boxes보다 stuff가 훨씬 미국 일상어스럽고 반전도 살아납니다.
+2. 미국 현실과 안 맞는 요소 지적
+1편 — 바리스타에게 "Can I get your number?" & 주문 번호 농담 & 전화번호 읽기(555, oh)
+상황 자체는 웃기지만 현실과 살짝 다름: 카페에서 Can I get your number?라고 하면 보통 연애/연락처 번호로 알아듣고, 주문 번호는 보통 "Order forty-two"처럼 말합니다. 다만 말장난·반전용 설정으로는 충분히 통합니다.
+전화번호(555, oh): 미국 드라마/영화에서 가상 번호로 흔히 쓰는 555는 현실에서도 웃음 포인트가 될 수 있고, 숫자 0을 oh라고 읽는 것은 매우 자연스럽습니다. 다만 555-012-3469 같은 형태는 실제 미국 10자리 번호(NPA-NXX-XXXX 형식, 지역번호 3자리 + 국번 3자리 + 가입자번호 4자리)에 맞춘 것이고, 끝자리가 0일 때 two-one-oh처럼 읽는 것도 자연스럽습니다.
+2편 — ten to / ten past / a quarter past / half past를 한 사람이 이어 쓰는 것
+미국 영어에서 ten to six, ten past six, a quarter past six, half past six는 모두 실제 쓰이는 표현입니다.
+다만 한 대화에서 이렇게 시계 읽기 공식 표현만 릴레이처럼 이어 쓰면 학습용 티가 강하게 납니다. 미국인이라면 중간에 six-fifteen, six-thirty 같은 디지털식 읽기도 섞어 씁니다. 그래도 "시간 표현 익히기"라는 앱 목적에는 납득 가능한 연출입니다.
+3편 — laundry day & he gets my best day 끝줄
+laundry day는 미국인이 아주 흔히 쓰는 자연스러운 표현입니다.
+끝줄 he gets my best day도 "요일 중 금요일(불금)이 최고인데, 그날을 그 사람에게 준다"는 뜻으로 미국인에게도 충분히 통하고 귀여운 로맨틱·유머 포인트입니다.
+4편 — 타코 $3.50 & a buck & 쿼터 설명 & 빨래방 쿼터
+타코 $3.50: 푸드트럭 타코 한 개에 $3.50는 현실적입니다(도시나 트럭에 따라 $3~$5 선). Three hundred fifty?라고 오해하는 개그도 직관적입니다.
+a buck: $1을 a buck이라고 하는 것은 100% 자연스러운 미국 구어체입니다.
+쿼터 설명 & 빨래방 쿼터: 25센트 동전이 quarter이고 4개가 $1이라는 설명, 그리고 코인 세탁소(laundromat)에서 쿼터 동전을 쓰는 설정은 미국 생활과 아주 잘 맞습니다. (참고로 요즘엔 카드/앱 결제 세탁기도 늘었지만, 쿼터 쓰는 세탁소는 여전히 흔하고 학습용 클리셰로도 훌륭합니다.)
+5편 — 월세 $1,500 / $12,000 & two point five million & 끝줄 storage unit
+월세 $1,500 / $12,000: 미국 대도시 기준 $1,500는 원룸/작은 집으로 현실적인 편이고, $12,000는 고급 아파트/펜트하우스급으로 대비가 좋습니다.
+two point five million: $2,500,000을 two point five million이라고 읽는 것은 자연스럽습니다 (보통 two-point-five million처럼 씁니다).
+끝줄 storage unit: storage unit은 현실적인 단어이지만, "백 달러 아래 집이 있냐"는 질문에 창고(storage unit)를 내놓는 반전은 미국인에게도 꽤 웃깁니다. 다만 부동산 중개인이 손님에게 농담조로 툭 던지는 뉘앙스라 캐릭터 톤만 맞춰 주면 좋습니다.
+3. 초급 학습자를 위한 쉬운 단어·표현 대안
+order number (1편 6줄): 초급자에게는 조금 길 수 있어, 문맥상 충분하다면 Your number.로 줄이거나 order number를 알려 줄 때 뜻풀이를 함께 붙이는 게 좋습니다.
+at the latest (2편 8줄): 초급자에게 다소 딱딱하고 길어 Eight tops!나 By eight!가 훨씬 쉽습니다.
+laundry (3편 6·7줄 / 4편 15줄): 빨래/세탁물이라는 뜻이므로 학습 앱에서 laundry = 빨래(감)로 한 번 짚어 주면 좋습니다.
+change (4편 14줄 - 거스름돈): 초급자가 "변화"로만 외운 단어일 수 있으니 Fifteen bucks back.처럼 쉬운 구어체로 바꾸는 것을 추천합니다.
+storage unit (5편 14줄): 초급자에게는 낯선 두 단어 조합이라, 대사에는 그대로 두되 반전 개그용 핵심 단어로 별도 표시해 주면 좋습니다.
+4. 반전(끝줄)에 대한 미국인 기준 평가
+1편: 바리스타가 전화번호를 주더니 "나 10분 뒤에 퇴근해"라고 하는 반전은 미국인에게도 꽤 귀엽고 웃긴 클리셰 반전입니다.
+2편: 몇 시간째 늦는다고 하더니 "사실 아직 집에서 방금 일어났어"라고 하는 반전은 미국인 친구 사이에서도 흔히 웃기는 전형적인 늦잠 개그라 잘 통합니다.
+3편: 온갖 핑계를 대다가 금요일을 잡더니 "그게 내 제일 좋은 날이니까"라고 하는 반전은 달달하면서도 웃긴 마무리로 미국인에게도 자연스럽게 먹힙니다.
+4편: 타코 10개에 쿼터 10개까지 챙겨서 빨래하러 간다는 설정은 미국인에게도 소소하게 웃긴 현실 개그입니다.
+5편: $100 미만 집을 찾자 "창고 한 칸 있어요. 짐만 들어갈 수 있어요"라고 받아치는 반전은 미국 코미디 감각과 잘 맞고 꽤 웃깁니다.
+수정된 5편 전체 (영어만, 줄 번호 유지)
+1편 Can I Get Your Number?
+Customer 1: One latte, please. And can I get your number?
+Emma: Sure. Number 42. Next!
+Customer 2: Two lattes. And can I get your real number?
+Emma: Number forty-three. Your drinks'll be ready soon.
+Customer 2: Forty-three? That's short.
+Emma: That's your order number. Just wait over there.
+{name}: Hi! My card is full.
+Emma: Let's see. One, two … ten! Free drink for you.
+{name}: Nice. Hot chocolate, please.
+Emma: Phone number for the card?
+{name}: Sure. Five-five-five, oh-one-two, three-four-six-nine.
+Emma: Got it. Here's mine—five-five-five, eight-oh-oh, two-two-one-oh.
+{name}: Wait … yours? Really?
+Emma: Yes. My shift ends in ten minutes.
+2편 Five More Minutes!
+{name}: Jake, what time are we meeting tonight?
+Jake: Let's meet at six out front.
+{name}: I'm here. It's ten to six. Where are you?
+Jake: Sorry! I'll be there at ten past six.
+{name}: It's a quarter past six now.
+Jake: I'm so sorry. Half past six, I promise.
+{name}: It's seven! I've been waiting an hour!
+Jake: Almost there! Eight tops!
+{name}: Eight? It's already nine … ten …
+Jake: Five more minutes! Promise, five minutes!
+{name}: The place closed at nine. Be honest. Where are you?
+Jake: … Still home. Just woke up. Tomorrow?
+{name}: Seriously? Fine. What time tomorrow?
+Jake: Hmm … anytime works. One, two, three, four, five!
+{name}: Jake! I'm gonna be so mad!
+3편 See You on Friday
+{name}: Mia, when's your next date? Monday?
+Mia: Monday's busy. I have to work.
+{name}: Tuesday?
+Mia: Tuesday I'm seeing a movie with friends.
+{name}: Wednesday?
+Mia: Wednesday's laundry day. Super important.
+{name}: Laundry? Okay … Thursday?
+Mia: Thursday I'm tired. Going to bed early.
+{name}: So what day works for you?
+Mia: Friday. Let's do Friday.
+{name}: Friday night? Best night of the week? Really?
+Mia: Yeah. Weekends I just stay home and sleep.
+{name}: Oh, that's why. You like him?
+Mia: I do. He gets my best day.
+4편 A Quarter?
+{name}: Excuse me, how much are the tacos?
+Ray: Three-fifty each.
+{name}: Three hundred fifty? That's expensive!
+Ray: No, no. Three dollars and fifty cents.
+{name}: Oh! That's cheap! What about water?
+Ray: A buck.
+{name}: A … buck? A dollar?
+Ray: Yep. A buck's a dollar. This is a quarter—twenty-five cents.
+{name}: A quarter. Like a quarter past six?
+Ray: Exactly. Four quarters make a dollar.
+{name}: Great! Then ten tacos, please!
+Ray: Ten? That's thirty-five bucks.
+{name}: Here's a fifty.
+Ray: Fifteen bucks back.
+{name}: And … ten quarters, please. For laundry.
+Ray: Ten tacos and laundry? Big day.
+5편 A Million Dollars?
+{name}: Hi. Looking for an apartment.
+Grace: Hi. This one's fifteen hundred a month.
+{name}: Fifteen hundred? Not bad.
+Grace: It's near the subway, and cats are fine.
+{name}: Nice. A little small, though.
+Grace: Then how about this big one? Twelve thousand a month.
+{name}: Twelve thousand? A month?
+Grace: Yep. Or you can buy it—two point five million.
+{name}: Million … thousand, ten thousand, a hundred thousand, a million …
+Grace: Right. Good counting.
+{name}: Twelve thousand a month, or two point five million …
+Grace: So, which one do you want?
+{name}: Um … do you have anything under a hundred dollars?
+Grace: I do. A storage unit. For your stuff, not you.
+초급자용 학습 앱이라면 음성 듣기(TTS/성우)에서 gonna, bucks, storage unit 같은 표현을 어떻게 발음해 줄지도 중요할 텐데, 혹시 듣기/말하기 연습용 팁이나 한국어 번역 문장도 함께 다듬어 드릴까요?
