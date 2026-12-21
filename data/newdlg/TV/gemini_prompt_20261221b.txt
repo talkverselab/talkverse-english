@@ -1,0 +1,101 @@
+당신은 미국 영어 원어민 편집자입니다. 아래는 한국인 초급(CEFR A1~A2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한국인이 영어에서 꼭 걸려 넘어지는 한 가지(a/the · he/she/they · f/p와 r/l 발음 · 인사로서의 "How are you?" · 부정 질문에 Yes/No로 답하기와 "Do you mind")를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「Me」는 학습자 본인(미국에 막 온 한국인)이고, Me의 실수는 일부러 넣은 것이니 실수 자체는 고치지 마세요(실수가 그럴듯한지, 원어민의 반응이 자연스러운지를 봐 주세요). 배경은 미국(뉴욕 브루클린)입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 미국인이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 미국 현실·영어 용법과 안 맞는 것(관행·호칭·말장난·문법 설명)이 있으면 지적해 주세요. 특히
+ - 6편: a/the 선택 하나하나가 원어민이 고를 바로 그것인지(1번 "the cake in the fridge", 2번 "I ate a cake today", 8번 "There's a piece left", 11~12번 "a name tag" → "the name tag", 15번 "a candle for the piece"), 케이크 상자에 붙인 이름 쪽지를 "name tag"라고 하는지, 5번 Daniel의 a/the 설명이 맞는지.
+ - 7편: 5번 "He is a woman." 같은 he/she·his/her 혼동이 한국인 초급자의 실수로 그럴듯한지와 Maya의 반응(10번 "His book? Whose book?"), 8번 "Literally?"를 되묻는 말로 쓰는지, 14번 문자의 단수 they("I met someone... They were so cute.")가 실제로 그렇게 쓰이는지, 16번 설명("She didn't say he or she, so it's they.")이 정확한지.
+ - 8편: 미국 다이너 서버가 한국인 억양의 fries를 정말 "prize"로, rice를 "lice"로 잘못 들을 수 있는지, 5번 "Honey, you have to win something first."와 10번 "Lice? Not in my kitchen, I hope."가 학습자의 억양을 비웃는 것이 아니라 다정한 농담으로 들리는지(불쾌하거나 인종 고정관념처럼 읽힐 위험), 6·11번 발음 설명이 맞는지, 다이너에서 "a side of rice"를 시키는 것이 자연스러운지, 16번 끝줄.
+ - 9편: "Good, you?", "Good, thanks! Have a nice day.", "What's up?" → "Not much."가 실제 답인지, 3번 계산원 반응, 9번 "Even if your kitchen is on fire.", 10번 계산원의 "Let's try that again."이 자연스러운지, 15번 "Literally the worst."
+ - 10편: 1번 "You don't have plans on Friday, do you?"에 "Yes."라고 답했을 때 원어민이 정말 3번처럼 "약속이 있다"로 알아듣는지, 7번 설명("forget my question. Just say what's true."), 10~12번 Yes 답, 11번 "Don't you want to see one with me on Friday?", 13번 "Is that the English 'yes'?", 14번 부가의문문 "you don't mind sitting next to me, do you?"와 15번 "No. I don't mind at all."이 문법·어감 모두 맞는지.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 미국인에게도 웃긴지(또는 귀여운지) 편마다 짧게 평가해 주세요.
+고칠 것이 없는 줄은 적지 마세요. 숫자는 소리 내어 읽는 대로 낱말로 적은 것이니 아라비아 숫자로 바꾸지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(영어만, 줄 번호 유지).
+
+
+## 6편 A Cake or the Cake? (a와 the 필수 다이얼로그) — 장면: 밤, 셰어하우스 부엌. 냉장고를 연 대니얼이 흰 상자가 가벼워진 것을 알아챈다. Me은 오늘 케이크를 먹긴 먹었다.
+1. Daniel: Me, did you eat the cake in the fridge? (Me, 냉장고에 있던 그 케이크 네가 먹었어?)
+2. Me: Cake? Yes. I ate a cake today. (케이크? 응. 오늘 케이크 하나 먹었어.)
+3. Daniel: A cake, or the cake? (아무 케이크야, 그 케이크야?)
+4. Me: What's the difference? Cake is cake. (뭐가 달라? 케이크가 케이크지.)
+5. Daniel: "A cake" is any cake. "The cake" is the one in our fridge. In the white box. ('a cake'는 아무 케이크나. 'the cake'는 우리 냉장고에 있던 그거. 흰 상자에 든 거.)
+6. Me: Oh. Then... I ate the cake. (아. 그럼… 그 케이크 먹었어.)
+7. Daniel: The whole cake? (통째로 다?)
+8. Me: No, no! There's a piece left. (아니, 아니! 한 조각 남았어.)
+9. Daniel: I see it. It's a very small piece. (보이네. 아주 작은 조각이.)
+10. Me: I'm so sorry. I'll buy you a new cake tomorrow. (진짜 미안해. 내일 새 케이크 하나 사 줄게.)
+11. Daniel: Did you see a name tag on the box? (상자에 이름표 붙어 있는 거 봤어?)
+12. Me: I saw the name tag. I didn't read it. You put a name tag on everything. (이름표는 봤지. 읽진 않았어. 넌 뭐에든 이름표를 붙이잖아.)
+13. Daniel: Read it now. (지금 읽어 봐.)
+14. Me: It says... "Happy birthday, Me." Wait. That's my name. ('생일 축하해, Me'… 잠깐. 이거 내 이름인데.)
+15. Daniel: It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece. (내일 주려던 깜짝 선물이었어. 생일 축하해. 그 조각에 꽂을 초 하나 가져올게.)
+
+## 7편 He? She? They? (he와 she 필수 다이얼로그) — 장면: 마야가 일하는 카페 계산대. Me이 오늘 서점에서 만난 사람 이야기를 꺼내는데, he와 she가 자꾸 뒤섞인다.
+1. Me: Maya! I met someone at the bookstore today. (마야! 나 오늘 서점에서 누구 만났어.)
+2. Maya: Oh my god. Tell me everything. (세상에. 하나도 빼지 말고 다 말해.)
+3. Me: He was so nice. He had long blond hair and a green cardigan. (그 사람 진짜 친절했어. 긴 금발에 초록색 카디건을 입었어.)
+4. Maya: A guy with long blond hair. Okay, I like it. (긴 금발 남자라. 좋아, 마음에 들어.)
+5. Me: A guy? No, no. He is a woman. (남자? 아니, 아니. 그 사람 여자야.)
+6. Maya: Then say "she," Me. She was nice. She had long hair. (그럼 'she'라고 해야지, Me. She was nice. She had long hair.)
+7. Me: Right, she. Sorry. In Korean, we don't really say "he" or "she." (맞다, she. 미안. 한국어에서는 'he'나 'she'를 잘 안 쓰거든.)
+8. Maya: Literally? Okay. So what did she do? (진짜로? 알았어. 그래서 그 사람이 뭘 했는데?)
+9. Me: She dropped his book, and I picked it up. (그 사람이 (그 남자) 책을 떨어뜨려서 내가 주워 줬어.)
+10. Maya: His book? Whose book? Was there a guy, too? ('그 남자' 책? 누구 책? 남자도 있었어?)
+11. Me: No! Her book. She dropped her book. Then she gave me her number. (아니! 자기 책. 자기 책을 떨어뜨렸어. 그리고 나한테 자기 번호를 줬어.)
+12. Maya: Let me see. Five five five, oh one nine eight... Wait. That's my friend Emma! (어디 봐. 오오오, 공일구팔… 잠깐. 이거 내 친구 에마잖아!)
+13. Me: You know him? I mean, her. You know her? (그 남자를 알아? 아니, 그 여자. 그 사람을 알아?)
+14. Maya: She just texted me. "I met someone at the bookstore today. They were so cute." (방금 나한테 문자 왔어. '오늘 서점에서 누구 만났어. 그 사람 너무 귀여웠어.')
+15. Me: They? Was there another person? (They? 한 사람이 더 있었어?)
+16. Maya: No. She didn't say "he" or "she," so it's "they." And "they" is you, Me. (아니. 'he'라고도 'she'라고도 안 하니까 'they'인 거야. 그리고 그 'they'가 바로 너야, Me.)
+
+## 8편 Fries, Not a Prize (발음 필수 다이얼로그) — 장면: 브루클린의 동네 다이너. Me과 제이크가 자리에 앉자 서버가 주문을 받으러 온다. Me은 감자튀김과 밥이 먹고 싶을 뿐이다.
+1. Server: Hi there. What can I get you? (어서 오세요. 뭐 드릴까요?)
+2. Jake: A cheeseburger. And fries. Lots of fries. (치즈버거요. 그리고 감자튀김. 감자튀김 많이요.)
+3. Server: And for you? (손님은요?)
+4. Me: Same. A cheeseburger and a prize, please. (같은 걸로요. 치즈버거랑 상 하나 주세요.)
+5. Server: A prize? Honey, you have to win something first. (상이요? 손님, 상은 뭘 이겨야 받죠.)
+6. Jake: Fries. Put your top teeth on your bottom lip. Fff-ries. (프라이즈. 윗니를 아랫입술에 대. 프프-라이즈.)
+7. Me: Fff... fries. A cheeseburger and fries, please. (프프… 프라이즈. 치즈버거랑 감자튀김 주세요.)
+8. Server: There you go. Anything else? (그렇죠. 더 필요한 거 있으세요?)
+9. Me: Yes. A side of lice, please. (네. 이도 한 접시 곁들여 주세요.)
+10. Server: Lice? Not in my kitchen, I hope. (이요? 우리 주방에는 없어야 할 텐데요.)
+11. Jake: Rice. Don't let your tongue touch anything. Rrr-ice. (라이스. 혀가 아무 데도 닿으면 안 돼. 르르-라이스.)
+12. Me: Rrr... rice. Rice! Fries and rice! (르르… 라이스. 라이스! 감자튀김이랑 밥!)
+13. Server: Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up. (완벽해요. 치즈버거 둘, 감자튀김, 밥 한 접시. 금방 나와요.)
+14. Server: Here you go. Fries, rice... and a slice of pie. On the house. (여기 나왔습니다. 감자튀김, 밥… 그리고 파이 한 조각. 서비스예요.)
+15. Me: Pie? But I didn't order pie. (파이요? 저 파이는 안 시켰는데요.)
+16. Server: You said "fries" three times to get it right. That's your prize. ('fries'를 세 번이나 말해서 제대로 해냈잖아요. 그게 손님 상이에요.)
+
+## 9편 Good, You? (How are you? 필수 다이얼로그) — 장면: 브루클린 동네 슈퍼 계산대. 계산원이 웃으며 인사하자 Me은 질문을 받았다고 생각하고 성실하게 대답하기 시작한다. 뒤에 서 있던 마야가 끼어든다.
+1. Cashier: Hi, how are you today? (안녕하세요, 오늘 어떠세요?)
+2. Me: Not so good. I slept for only four hours, and my back hurts. (별로 안 좋아요. 네 시간밖에 못 잤고, 허리도 아파요.)
+3. Cashier: Oh. Um... I'm sorry to hear that. Do you need a bag? (아. 음… 그것참 안됐네요. 봉투 필요하세요?)
+4. Me: And my phone screen broke this morning. So, how am I? Hmm... (그리고 오늘 아침에 휴대폰 액정이 깨졌어요. 그러니까 제가 어떠냐면, 음…)
+5. Maya: Me, stop. She's not really asking. She's just saying hi. (Me, 그만. 진짜로 묻는 게 아니야. 그냥 인사하는 거야.)
+6. Me: But she asked, "How are you?" (근데 '어떠세요?' 하고 물어봤잖아.)
+7. Maya: It means "hello." You say, "Good, you?" That's it. (그건 '안녕하세요'라는 뜻이야. 'Good, you?' 하면 돼. 그게 끝이야.)
+8. Me: Even if I'm not good? (내가 안 좋아도?)
+9. Maya: Even if your kitchen is on fire. "Good, you?" (너희 집 부엌에 불이 났어도. 'Good, you?')
+10. Cashier: Let's try that again. Hi, how are you today? (우리 다시 해 봐요. 안녕하세요, 오늘 어떠세요?)
+11. Me: Good, you? (좋아요, 그쪽은요?)
+12. Cashier: Good, thanks! Have a nice day. (좋아요, 고마워요! 좋은 하루 보내세요.)
+13. Maya: See? And if someone says, "What's up?" you say, "Not much." (봤지? 그리고 누가 'What's up?' 하면 'Not much.' 하면 돼.)
+14. Me: Not much. Got it. So, Maya... how are you? (Not much. 알았어. 그럼 마야… 넌 어때?)
+15. Maya: Literally the worst. Sit down. This is going to take an hour. (말 그대로 최악이야. 앉아 봐. 이거 한 시간 걸려.)
+
+## 10편 Yes, I Don't (Yes와 No 필수 다이얼로그) — 장면: 서점 안 카페. 에마가 책을 품에 안은 채 Me에게 금요일 계획을 묻는다. Me은 한국어 식으로 '네'라고 대답한다.
+1. Emma: Me, you don't have plans on Friday, do you? (Me, 금요일에 약속 없지, 그렇지?)
+2. Me: Yes. (응.)
+3. Emma: Oh. You do. Okay... never mind. (아. 있구나. 알았어… 아니야, 됐어.)
+4. Me: No, no! I mean, yes, I don't have plans. (아니, 아니! 내 말은, 응, 약속 없다고.)
+5. Emma: "Yes, I don't"? So... which one is it? ('응, 없어'? 그래서… 둘 중에 어느 쪽이야?)
+6. Me: In Korean, "yes" means "you're right." You're right. I have no plans. (한국어에서 '응'은 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.)
+7. Emma: Oh! In English, forget my question. Just say what's true. "No, I don't." (아! 영어에서는 내 질문은 잊어. 사실만 말해. 'No, I don't.')
+8. Me: No, I don't. I'm free on Friday. (아니, 없어. 금요일에 시간 돼.)
+9. Emma: Good. Let's practice. You don't like scary movies, do you? (좋아. 연습해 보자. 너 무서운 영화 안 좋아하지, 그렇지?)
+10. Me: Yes... wait. I like them. So, "Yes, I do"? (응… 잠깐. 나 좋아하는데. 그럼 'Yes, I do'?)
+11. Emma: Yes, you do. Perfect. One more. Don't you want to see one with me on Friday? I mean... if you... (그래, 좋아하는 거지. 완벽해. 하나만 더. 금요일에 나랑 한 편 보고 싶지 않아? 아니 그러니까… 네가 혹시…)
+12. Me: Yes! Yes, I do! (보고 싶어! 응, 보고 싶어!)
+13. Emma: Wait. Is that the English "yes"? (잠깐. 그거 영어 'yes' 맞아?)
+14. Me: The English one. And you don't mind sitting next to me, do you? (영어 yes야. 그리고 너, 내 옆에 앉아도 괜찮지, 그렇지?)
+15. Emma: ...No. I don't mind at all. (…응. 전혀 안 싫어.)

@@ -2,6 +2,14 @@
 
 _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-21 필수 회화 — Fable 판 10편
+- **tv_01~05**: Fable 이 새로 씀 + 제미나이 검수 반영, 서버 원고 rev 15(커밋 e87cabc). 빌드 없음. 그림 요청서 `~/talkverse/READY/en_tv_scene_request_20261221.md`(39컷, 12-14 Opus 판은 폐기 표시) — 그리는 때는 uk·사용자 지시.
+- **tv_06~10**(a/the · he/she/they · 발음 f/p r/l · How are you? · Yes/No): Fable 작성 + 제미나이 검수. **원고만** `data/newdlg/TV/` 에 있고 앱·서버에는 없다 — 서버 올림·태그·빌드·번역·음성·그림 요청은 사용자가 말할 때(uk 전달 RELAY_tv_from_ko_20261221).
+- 한국어 10편과 견준 고칠 후보: `data/newdlg/TV/NOTES_20261221.md`(01~05 는 다시 쓰지 않음).
+- 검토용 아티팩트 「영어 필수 회화」: https://claude.ai/artifact/WRN8ENV1VFq7RJHbBJaFn3 (다시 내기 `python3 tools/tv_artifact.py` → `data/review/tv_artifact/index.html`).
+- 앱에 넣을 때 주의: 원고 `twist` 는 숫자(1), 글은 `twist_note`. `scene` 에 `{name}` 을 쓰지 않는다(목록에 그대로 보임). `why` 는 원본에만 있다.
+- 음성: tv_01~05 77줄이 음성 없음(uk 에 전달 부탁). 하위 에이전트는 전부 Fable(12-21 사용자).
+
 ## 2026-12-15 토크버스 필수 회화 — 기다리는 것 (사용자 지시, uk 전달)
 - 앱·서버: Opus 판 5편(tv_01~05, R1, 제미나이 검수 반영)이 빌드 65(58d13bc)·서버 원고 rev 14 에 들어가 보임 — **숨기지 않고 그대로 둔다**(uk 12-14 12:00). 컷 `data/review/shots/essential_20261214/`.
 - **12-19 13:00 Fable 한도가 풀리면**: Fable 하위 에이전트(Agent model fable)가 5편을 새로 씀(12-14 첫 호출은 한도로 실패, 파일 안 건드림) → 제미나이 검수는 Opus 하위 에이전트 → lemmas·assets 교체 → `script_publish.py --publish`(빌드 없음 — 태그는 서버에서 읽음) → 그림 요청서 `~/talkverse/READY/en_tv_scene_request_20261214.md` 새로 쓰기(첫 줄 「Fable 작성 원고」, 지금 판은 보류 표시 — 보내지 말 것) → uk 에 「en 필수 회화 Fable 재작성 끝」. Fable 이 또 실패하면 Opus 로 대신 쓰지 말고 uk 에 알림.

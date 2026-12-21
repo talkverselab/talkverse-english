@@ -12,6 +12,7 @@
   "emoji": "⏰",
   "scene": "토요일 아침 7시, 마야가 일하는 카페 앞. 마야와 '7시에 보자'고 한 내가 혼자 서서 전화를 건다.",
   "goal": "몇 시 몇 분을 말하고, a.m.과 p.m., past와 to로 시간을 읽는다.",
+  "why": "약속 시간은 a.m./p.m. 하나로 열두 시간이 어긋난다. seven ten·ten past seven·a quarter to 를 한 장면에서 다 듣는다.",
   "speakers": {
     "A": "{name}",
     "B": "Maya"

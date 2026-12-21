@@ -1,0 +1,156 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+미국 영어 원어민 편집자 관점에서 브루클린 배경과 한국인 초급(A1~A2) 학습자의 특성을 고려해 5편 전체를 꼼꼼히 검수했습니다. 전반적으로 대사가 매우 맛깔나고, 특히 6·7·9·10편의 캐릭터 핑퐁과 반전 구성이 탁월합니다.
+요청하신 대로 고칠 것이 없는 줄은 생략하고, 수정·보완할 부분과 질문하신 세부 항목들에 대한 편집자 의견을 정리했습니다.
+1. 줄별 교정 제안 (어색하거나 수정이 필요한 줄만 기재)
+6편: A Cake or the Cake?
+11번
+수정: Did you see the note on the box?
+이유: 미국에서 케이크 상자에 붙은 이름 쪽지는 'name tag'(옷이나 가슴에 붙이는 명찰 느낌)보다 note나 label이라고 하며, 상자에 이미 특정한 쪽지 하나가 붙어 있는 것을 전제하므로 a보다 the가 자연스럽습니다.
+12번
+수정: I saw the note. I didn't read it. You label everything. (또는 You put your name on everything.)
+이유: name tag를 note로 통일하고, 뒷문장을 실제 룸메이트가 쓰는 자연스러운 표현으로 다듬었습니다.
+7편: He? She? They?
+8번
+수정: Really? Okay. So what did she do?
+이유: Literally?는 문법적으로 틀린 것은 아니나 "말 그대로 진짜?"라는 강한 반어적 놀람에 가깝고, 이 문맥에서는 단순 사실 확인이므로 Really?나 Wait, really?가 훨씬 자연스럽습니다.
+8편: Fries, Not a Prize
+6번
+수정: Fries. Put your top teeth gently on your bottom lip. Fff-ries.
+이유: 발음 설명은 정확하며, gently를 덧붙여 입술을 꽉 물지 않고 마찰음을 내게 유도했습니다.
+9번
+수정: Yes. A side of lice, please. (원문 유지 가능하나, 다이너 맥락상 한국어 뜻과 함께 참고 요망) — 아래 2번 항목에서 상세히 설명하겠습니다.
+16번
+수정: You tried saying "fries" three times until you got it right. That's your prize.
+이유: 원문("You said 'fries' three times to get it right.")도 충분히 통하지만, "제대로 발음하려고 세 번이나 시도해서 결국 해냈다"는 뉘앙스를 살리면 더 따뜻한 칭찬이 됩니다.
+9편: Good, You?
+4번
+수정: And my phone screen cracked this morning. So, how am I? Hmm...
+이유: 액정이 깨졌다고 할 때 미국인들은 broke보다 cracked를 훨씬 많이 씁니다. (A1~A2 학습자 수준을 고려하면 원문 broke를 유지해도 무방합니다.)
+10편: Yes, I Don't
+고칠 줄이 없습니다. 흐름, 문법, 감정선 모두 원어민이 읽어도 완벽하게 자연스럽습니다.
+2. 미국 현실·영어 용법·문화적 맥락 세부 점검
+6편 (a / the)
+a/the 선택 검증:
+1번 the cake in the fridge: 둘 다 아는(공유하는 냉장고 속) 특정 케이크이므로 the가 정확합니다.
+2번 I ate a cake today: Me이 아무 케이크나 하나 먹었다는 식으로 둘러대거나 일반화하는 의도(실수)로 a가 아주 잘 들어갔습니다.
+8번 There's a piece left: 아직 언급되지 않은 남은 한 조각을 처음 가리키므로 a piece가 맞습니다.
+11~12번 a name tag → the name tag: 관사 전환(첫 언급 a → 재언급 the) 논리는 맞지만, 어휘 자체가 name tag보다 note나 label이어야 미국 현실에 맞습니다.
+15번 a candle for the piece: 초 하나는 불특정(a candle), 방금 8~9번에서 얘기한 바로 그 남은 조각(the piece)이므로 완벽합니다.
+5번 Daniel의 설명: 초급 학습자가 한눈에 이해할 수 있는 가장 정확한 핵심 요약입니다.
+7편 (he / she / they)
+5번 He is a woman. 등의 혼동: 실제 한국인 초급 학습자가 정말 자주 하는 전형적인 실수라 매우 그럴듯합니다. 10번 Maya의 반응(His book? Whose book? Was there a guy, too?)도 실제 원어민 친구가 헷갈려서 되묻는 생생한 반응입니다.
+8번 Literally?: 앞서 수정 제안드린 대로, 이 상황에서는 Really?가 더 자연스럽습니다. Literally?는 주로 Z세대/밀레니얼이 과장된 말에 맞장구치거나 "진짜 문자 그대로?"라고 되물을 때 씁니다.
+14번 단수 they: I met someone at the bookstore today. They were so cute.는 현대 미국 영어(특히 브루클린 배경의 20~30대)에서 성별을 밝히지 않거나 모를 때 가장 보편적으로 쓰는 완벽한 실제 문장입니다.
+16번 설명: "She didn't say 'he' or 'she,' so it's 'they.'"는 단수 they의 용법을 초급자 눈높이에 맞게 아주 깔끔하게 설명했습니다.
+8편 (f/p, r/l 발음)
+오청 가능성: 한국인의 p에 가까운 fries는 실제로 prize로, 설측음화된 rice는 lice로 충분히 들릴 수 있습니다. 특히 바쁜 다이너에서는 충분히 일어날 법한 오해입니다.
+농담의 톤(인종 고정관념·비하 위험): 브루클린의 정감 있는 동네 다이너 서버가 Honey라고 부르며 받아치는 "Honey, you have to win something first."나 "Lice? Not in my kitchen, I hope."는 억양을 비웃는 것이 아니라, 유쾌하게 받아쳐 주는 따뜻한 미국식 위트로 읽힙니다. 마지막에 서비스 파이(on the house)를 주면서 노력에 대한 상(prize)이라고 마무리하기 때문에 불쾌할 위험이 전혀 없고 오히려 훈훈합니다.
+6·11번 발음 설명: f("윗니를 아랫입술에 대고 마찰"), r("혀가 아무 데도 닿지 않게") 모두 한국인에게 가장 직관적이고 정확한 조음 설명입니다.
+다이너에서 a side of rice 주문: 일반적인 미국 정통 다이너에서는 치즈버거에 밥을 곁들이는 경우가 드물긴 하지만, 브루클린 같은 다문화 지역의 다이너라면 메뉴에 밥(rice)이 있을 수 있고 주문 자체가 문법적·현실적으로 문제 되지는 않습니다.
+9편 (인사로서의 How are you?)
+"Good, you?", "Good, thanks! Have a nice day.", "What's up?" → "Not much.": 100% 실제 미국인이 매일 숨 쉬듯 쓰는 정답 표현들입니다.
+3번 계산원 반응: "Oh. Um... I'm sorry to hear that. Do you need a bag?" — 진짜 속마음을 털어놓은 손님 때문에 살짝 당황하면서도 매뉴얼대로 봉투 필요 여부를 묻는 계산원의 태도가 소름 돋을 정도로 리얼합니다.
+9번 "Even if your kitchen is on fire.": 아주 재치 있고 자연스러운 미국식 과장법입니다.
+10번 "Let's try that again.": 계산원이 눈치껏 장단을 맞춰 주는 유쾌한 표현입니다.
+15번 "Literally the worst.": 방금 전까지 "Good, you?"를 강조하던 친구가 정작 자기 차례가 되자 불평을 쏟아내는 전형적인 미국식 구어체로 완벽합니다.
+10편 (부정 질문 Yes/No & Do you mind)
+1~3번 오해: "You don't have plans on Friday, do you?"에 "Yes."라고 답하면 미국인은 무조건 "응, 약속 있어(Yes, I do)"로 알아듣습니다. 설정이 정확합니다.
+7번 설명: "In English, forget my question. Just say what's true." — 한국인이 영어 부정 의문문에서 겪는 혼란을 단 한 문장으로 끝내는 최고의 설명입니다.
+10~12번 대답 & 11번 질문: 모두 문법·어감 완벽합니다. 11번에서 에마가 말을 흐리며 부끄러워하는(I mean... if you...) 연출도 좋습니다.
+13번 "Is that the English 'yes'?": 앞선 에피소드를 귀엽게 회수하는 훌륭한 대사입니다.
+14~15번 부가의문문과 대답: "you don't mind sitting next to me, do you?"에 "No. I don't mind at all."은 문법과 어감 모두 원어민이 쓰는 완벽한 짝입니다.
+3. 초급(A1~A2) 학습자에게 어려울 수 있는 낱말 및 대안
+6편 difference (4번): 초급자에게 조금 길 수 있으나, A2 수준에서는 필수 어휘이므로 유지하셔도 좋습니다.
+7편 literally (8번): 위 교정안대로 really로 바꾸는 것을 권장합니다. (9편 15번의 Literally the worst.는 유행어 같은 관용 표현이므로 그대로 두면 맛깔납니다.)
+8편 on the house (14번): 숙어라 초급자에게 낯설 수 있습니다. 직관적 이해를 돕는 좋은 학습 포인트이므로 괄호로 뜻(서비스예요)이 제공되는 현재 방식이 훌륭합니다.
+9편 literally (15번): 위와 동일.
+4. 편별 반전(끝줄) 평가
+6편: 케이크를 다 먹어 치웠다는 죄책감이 순식간에 감동으로 바뀌는 가장 따뜻하고 귀여운 반전입니다. "I'll get a candle for the piece."의 짠한 다정함이 미국인에게도 아주 잘 통합니다.
+7편: 연애 상담인 줄 알았던 이야기가 친구의 문자로 이어지며 단수 they의 정체가 바로 자신(Me)이었음이 밝혀지는 로맨틱하고 세련된 반전입니다.
+8편: 발음 실수 때문에 고생한 학습자에게 서비스 파이와 함께 "That's your prize."라고 건네는, 기분 좋아지는 훈훈한 펀치라인입니다.
+9편: 엄격하게 "무조건 Good, you?라고 해!"라고 가르쳐 놓고 정작 본인이 묻자마자 "Literally the worst."라며 하소연을 시작하는 미국식 시트콤 스타일의 유쾌한 내로남불 개그입니다. 5편 중 가장 빵 터지는 편입니다.
+10편: 7편에서 이어지는 에마와의 썸을 부정 의문문·Do you mind로 완성하는 달달하고 귀여운 마무리입니다.
+최종 수정본 (영어만, 줄 번호 유지)
+6편 A Cake or the Cake?
+Daniel: Me, did you eat the cake in the fridge?
+Me: Cake? Yes. I ate a cake today.
+Daniel: A cake, or the cake?
+Me: What's the difference? Cake is cake.
+Daniel: "A cake" is any cake. "The cake" is the one in our fridge. In the white box.
+Me: Oh. Then... I ate the cake.
+Daniel: The whole cake?
+Me: No, no! There's a piece left.
+Daniel: I see it. It's a very small piece.
+Me: I'm so sorry. I'll buy you a new cake tomorrow.
+Daniel: Did you see the note on the box?
+Me: I saw the note. I didn't read it. You label everything.
+Daniel: Read it now.
+Me: It says... "Happy birthday, Me." Wait. That's my name.
+Daniel: It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece.
+7편 He? She? They?
+Me: Maya! I met someone at the bookstore today.
+Maya: Oh my god. Tell me everything.
+Me: He was so nice. He had long blond hair and a green cardigan.
+Maya: A guy with long blond hair. Okay, I like it.
+Me: A guy? No, no. He is a woman.
+Maya: Then say "she," Me. She was nice. She had long hair.
+Me: Right, she. Sorry. In Korean, we don't really say "he" or "she."
+Maya: Really? Okay. So what did she do?
+Me: She dropped his book, and I picked it up.
+Maya: His book? Whose book? Was there a guy, too?
+Me: No! Her book. She dropped her book. Then she gave me her number.
+Maya: Let me see. Five five five, oh one nine eight... Wait. That's my friend Emma!
+Me: You know him? I mean, her. You know her?
+Maya: She just texted me. "I met someone at the bookstore today. They were so cute."
+Me: They? Was there another person?
+Maya: No. She didn't say "he" or "she," so it's "they." And "they" is you, Me.
+8편 Fries, Not a Prize
+Server: Hi there. What can I get you?
+Jake: A cheeseburger. And fries. Lots of fries.
+Server: And for you?
+Me: Same. A cheeseburger and a prize, please.
+Server: A prize? Honey, you have to win something first.
+Jake: Fries. Put your top teeth gently on your bottom lip. Fff-ries.
+Me: Fff... fries. A cheeseburger and fries, please.
+Server: There you go. Anything else?
+Me: Yes. A side of lice, please.
+Server: Lice? Not in my kitchen, I hope.
+Jake: Rice. Don't let your tongue touch anything. Rrr-ice.
+Me: Rrr... rice. Rice! Fries and rice!
+Server: Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.
+Server: Here you go. Fries, rice... and a slice of pie. On the house.
+Me: Pie? But I didn't order pie.
+Server: You tried saying "fries" three times until you got it right. That's your prize.
+9편 Good, You?
+Cashier: Hi, how are you today?
+Me: Not so good. I slept for only four hours, and my back hurts.
+Cashier: Oh. Um... I'm sorry to hear that. Do you need a bag?
+Me: And my phone screen cracked this morning. So, how am I? Hmm...
+Maya: Me, stop. She's not really asking. She's just saying hi.
+Me: But she asked, "How are you?"
+Maya: It means "hello." You say, "Good, you?" That's it.
+Me: Even if I'm not good?
+Maya: Even if your kitchen is on fire. "Good, you?"
+Cashier: Let's try that again. Hi, how are you today?
+Me: Good, you?
+Cashier: Good, thanks! Have a nice day.
+Maya: See? And if someone says, "What's up?" you say, "Not much."
+Me: Not much. Got it. So, Maya... how are you?
+Maya: Literally the worst. Sit down. This is going to take an hour.
+10편 Yes, I Don't
+Emma: Me, you don't have plans on Friday, do you?
+Me: Yes.
+Emma: Oh. You do. Okay... never mind.
+Me: No, no! I mean, yes, I don't have plans.
+Emma: "Yes, I don't"? So... which one is it?
+Me: In Korean, "yes" means "you're right." You're right. I have no plans.
+Emma: Oh! In English, forget my question. Just say what's true. "No, I don't."
+Me: No, I don't. I'm free on Friday.
+Emma: Good. Let's practice. You don't like scary movies, do you?
+Me: Yes... wait. I like them. So, "Yes, I do"?
+Emma: Yes, you do. Perfect. One more. Don't you want to see one with me on Friday? I mean... if you...
+Me: Yes! Yes, I do!
+Emma: Wait. Is that the English "yes"?
+Me: The English one. And you don't mind sitting next to me, do you?
+Emma: ...No. I don't mind at all.
