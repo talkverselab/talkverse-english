@@ -52,8 +52,8 @@
 "dialogues/R1/friends/r1_friends_c1.json": "7a8f834452f9",
 "dialogues/R1/friends/r1_friends_c2.json": "00cfb398a52b",
 "dialogues/R1/friends/r1_friends_c3.json": "fd55306d283f",
-"dialogues/R1/friends/tv_02.json": "fb2e145ef0b4",
-"dialogues/R1/friends/tv_03.json": "4f76db239157",
+"dialogues/R1/friends/tv_02.json": "ee90d29ff95b",
+"dialogues/R1/friends/tv_03.json": "273e57edb055",
 "dialogues/R1/life/l1_chat_19.json": "522b55bd1a7d",
 "dialogues/R1/life/l1_chat_21.json": "126027d19166",
 "dialogues/R1/life/l1_chat_22.json": "0f3825f4b93b",
@@ -68,8 +68,8 @@
 "dialogues/R1/life/l1_chat_60.json": "e0adbe993860",
 "dialogues/R1/life/r1_life_a1.json": "676025074a32",
 "dialogues/R1/life/r1_life_a2.json": "5a7ffba7f706",
-"dialogues/R1/life/tv_01.json": "5115b7893be8",
-"dialogues/R1/life/tv_05.json": "ca066e5bea1f",
+"dialogues/R1/life/tv_01.json": "fe46b6344e6a",
+"dialogues/R1/life/tv_05.json": "116baf501f79",
 "dialogues/R1/love/l1_chat_23.json": "973666ae49cd",
 "dialogues/R1/love/r1_love_a1.json": "5daf473d80e0",
 "dialogues/R1/love/r1_love_a2.json": "e96746c45110",
@@ -85,7 +85,7 @@
 "dialogues/R1/survival/r1_survival_s3.json": "be7cb2803041",
 "dialogues/R1/survival/r1_survival_s4.json": "4ee82ab8f019",
 "dialogues/R1/survival/r1_survival_s5.json": "4b635e37d948",
-"dialogues/R1/survival/tv_04.json": "09ea5800df2f",
+"dialogues/R1/survival/tv_04.json": "1ad45f93d513",
 "dialogues/R1/travel/l1_chat_40.json": "1167a74c3305",
 "dialogues/R1/travel/l1_chat_45.json": "dca343907f0f",
 "dialogues/R1/travel/l1_chat_59.json": "1221d41669df",
@@ -244,5 +244,5 @@
 "toeic/dialogues/T1/office/t1_office_g8.json": "338e8d2215a8",
 "toeic/dialogues/T1/office/t1_office_g9.json": "01018afa0a22"
 },
-"rev": 14
+"rev": 15
 }

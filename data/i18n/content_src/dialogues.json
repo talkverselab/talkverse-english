@@ -3660,183 +3660,183 @@
 "kind": "note"
 },
 {
-"ko": "시간 읽기 필수 다이얼로그 · Five More Minutes!",
-"en": "Jake, what time are we meeting tonight? / Let's meet at six, out front. / I'm here. It's ten to six. Where are you?",
+"ko": "시간 읽기 필수 다이얼로그 · Seven O'Clock Sharp",
+"en": "Maya, I'm at the café. Where are you? / {name}...? I'm in bed. What time is it? / It's seven o'clock. You said, \"Let's meet at seven.\"",
 "kind": "title"
 },
 {
-"ko": "저녁, 카페 앞에서 늦는 친구 제이크를 기다리는 '나'. 메시지로 주고받는다.",
-"en": "Jake, what time are we meeting tonight? / Let's meet at six, out front. / I'm here. It's ten to six. Where are you?",
+"ko": "토요일 아침 7시, 마야가 일하는 카페 앞. 마야와 '7시에 보자'고 한 내가 혼자 서서 전화를 건다.",
+"en": "Maya, I'm at the café. Where are you? / {name}...? I'm in bed. What time is it? / It's seven o'clock. You said, \"Let's meet at seven.\"",
 "kind": "scene"
 },
 {
-"ko": "제이크, 우리 오늘 저녁 몇 시에 만나?",
-"en": "Jake, what time are we meeting tonight?",
+"ko": "마야, 나 카페 앞이야. 너 어디야?",
+"en": "Maya, I'm at the café. Where are you?",
 "kind": "line"
 },
 {
-"ko": "여섯 시에 만나자. 카페 앞에서.",
-"en": "Let's meet at six, out front.",
+"ko": "{name}…? 나 침대인데. 지금 몇 시야?",
+"en": "{name}...? I'm in bed. What time is it?",
 "kind": "line"
 },
 {
-"ko": "at six = 여섯 시에. 정각은 six o'clock 이라고도 한다. out front = (가게) 앞에서.",
-"en": "Let's meet at six, out front.",
+"ko": "What time is it? = 지금 몇 시야?",
+"en": "{name}...? I'm in bed. What time is it?",
 "kind": "note"
 },
 {
-"ko": "나 왔어. 여섯 시 십 분 전이야. 어디야?",
-"en": "I'm here. It's ten to six. Where are you?",
+"ko": "7시야. 네가 '7시에 보자'고 했잖아.",
+"en": "It's seven o'clock. You said, \"Let's meet at seven.\"",
 "kind": "line"
 },
 {
-"ko": "ten to six = 여섯 시 십 분 전(5:50). to 는 '~까지 남은'.",
-"en": "I'm here. It's ten to six. Where are you?",
+"ko": "정각은 숫자 뒤에 o'clock. 시각 앞에는 at을 써요: at seven.",
+"en": "It's seven o'clock. You said, \"Let's meet at seven.\"",
 "kind": "note"
 },
 {
-"ko": "미안! 여섯 시 십 분에 갈게.",
-"en": "Sorry! I'll be there at ten past six.",
+"ko": "저녁 7시! 아침 7시 말고! 세상에.",
+"en": "Seven p.m.! Not seven a.m.! Oh my god.",
 "kind": "line"
 },
 {
-"ko": "ten past six = 여섯 시 십 분(6:10). past 는 '~을 지난'. six ten 이라고 해도 된다.",
-"en": "Sorry! I'll be there at ten past six.",
+"ko": "a.m. = 오전(자정~정오), p.m. = 오후(정오~자정). 미국은 일상에서 24시간제를 거의 쓰지 않아요.",
+"en": "Seven p.m.! Not seven a.m.! Oh my god.",
 "kind": "note"
 },
 {
-"ko": "지금 여섯 시 십오 분이야.",
-"en": "It's a quarter past six now.",
+"ko": "아, 이런. 그럼 나 열두 시간 일찍 온 거야?",
+"en": "Oh no. So I'm twelve hours early?",
 "kind": "line"
 },
 {
-"ko": "a quarter = 15분. a quarter past six = 6:15, a quarter to six = 5:45.",
-"en": "It's a quarter past six now.",
+"ko": "early = 일찍, late = 늦게.",
+"en": "Oh no. So I'm twelve hours early?",
 "kind": "note"
 },
 {
-"ko": "진짜 미안. 여섯 시 반까지는 꼭 갈게.",
-"en": "I'm so sorry. Half past six, I promise.",
+"ko": "말 그대로 열두 시간. 아침 7시에 타코 먹는 사람은 없어.",
+"en": "Literally twelve hours. Nobody eats tacos at seven in the morning.",
 "kind": "line"
 },
 {
-"ko": "half past six = 여섯 시 반(6:30). 미국에서는 six-thirty 를 더 자주 쓴다.",
-"en": "I'm so sorry. Half past six, I promise.",
+"ko": "a.m. 대신 in the morning, p.m. 대신 in the evening / at night이라고도 해요.",
+"en": "Literally twelve hours. Nobody eats tacos at seven in the morning.",
 "kind": "note"
 },
 {
-"ko": "일곱 시야! 한 시간째 기다리고 있어!",
-"en": "It's seven o'clock! I've been waiting an hour!",
+"ko": "진짜 미안. 다시 자.",
+"en": "I'm so sorry. Go back to sleep.",
 "kind": "line"
 },
 {
-"ko": "I've been waiting = 지금까지 계속 기다리는 중.",
-"en": "It's seven o'clock! I've been waiting an hour!",
+"ko": "잠깐. 지금 정확히 몇 시야?",
+"en": "Wait. What time is it exactly?",
+"kind": "line"
+},
+{
+"ko": "7시 10분. 7시에서 10분 지났어.",
+"en": "It's seven ten. Ten past seven.",
+"kind": "line"
+},
+{
+"ko": "7:10은 seven ten 또는 ten past seven. past = ~시를 지나서.",
+"en": "It's seven ten. Ten past seven.",
 "kind": "note"
 },
 {
-"ko": "거의 다 왔어! 늦어도 여덟 시!",
-"en": "Almost there! Eight, tops!",
+"ko": "7시 10분?! 나 7시 반에 근무 시작인데!",
+"en": "Seven ten?! My shift starts at seven thirty!",
 "kind": "line"
 },
 {
-"ko": "tops = 많아 봐야, 늦어도(편한 말).",
-"en": "Almost there! Eight, tops!",
+"ko": "7:30은 seven thirty 또는 half past seven. shift = 근무 시간.",
+"en": "Seven ten?! My shift starts at seven thirty!",
 "kind": "note"
 },
 {
-"ko": "여덟 시? 벌써 아홉 시 … 열 시 …",
-"en": "Eight? It's already nine … ten …",
+"ko": "이 카페에서? 그럼 20분 남았네.",
+"en": "At this café? Then you have twenty minutes.",
 "kind": "line"
 },
 {
-"ko": "오 분만! 약속해, 오 분만!",
-"en": "Five more minutes! I promise, five minutes!",
+"ko": "알람이 안 울렸어. 네가 방금 내 일자리를 구한 거야!",
+"en": "My alarm didn't ring. You just saved my job!",
 "kind": "line"
 },
 {
-"ko": "거기 아홉 시에 닫았어. 솔직히 말해. 어디야?",
-"en": "The place closed at nine. Be honest. Where are you?",
-"kind": "line"
-},
-{
-"ko": "… 아직 집이야. 방금 일어났어. 내일은?",
-"en": "… Still home. Just woke up. Tomorrow?",
-"kind": "line"
-},
-{
-"ko": "메시지라서 주어(I'm)를 뺐다: (I'm) still home. (I) just woke up.",
-"en": "… Still home. Just woke up. Tomorrow?",
+"ko": "ring = (알람·전화가) 울리다. 원어민은 My alarm didn't go off.라고도 많이 해요.",
+"en": "My alarm didn't ring. You just saved my job!",
 "kind": "note"
 },
 {
-"ko": "진심이야? 알았어. 내일 몇 시?",
-"en": "Seriously? Fine. What time tomorrow?",
+"ko": "그럼… 오늘 저녁 7시 약속은 그대로야?",
+"en": "So... are we still meeting at seven tonight?",
 "kind": "line"
 },
 {
-"ko": "음 … 아무 때나 괜찮아. 한 시, 두 시, 세 시, 네 시, 다섯 시!",
-"en": "Hmm … anytime works. One, two, three, four, five!",
-"kind": "line"
-},
-{
-"ko": "anytime works = 아무 때나 돼.",
-"en": "Hmm … anytime works. One, two, three, four, five!",
+"ko": "tonight = 오늘 밤.",
+"en": "So... are we still meeting at seven tonight?",
 "kind": "note"
 },
 {
-"ko": "제이크! 나 진짜 화낸다!",
-"en": "Jake! I'm gonna be so mad!",
+"ko": "응. 저녁 7시 정각. 그리고 {name}? 내일 아침 6시 45분에도 전화 좀 해 줘.",
+"en": "Yes. Seven p.m. sharp. And {name}? Call me at a quarter to seven tomorrow morning, too.",
 "kind": "line"
 },
 {
-"ko": "gonna = going to 를 말할 때 흔히 줄인 꼴.",
-"en": "Jake! I'm gonna be so mad!",
+"ko": "a quarter = 15분. a quarter to seven = 7시 15분 전 = 6:45. sharp = 정각에.",
+"en": "Yes. Seven p.m. sharp. And {name}? Call me at a quarter to seven tomorrow morning, too.",
 "kind": "note"
 },
 {
-"ko": "요일 필수 다이얼로그 · See You on Friday",
-"en": "Mia, when's your next date? Monday? / Monday's busy. I have to work. / Tuesday?",
+"ko": "요일 외우기 필수 다이얼로그 · Are You Free on Monday?",
+"en": "Jake, let's play basketball this week. Are you free on Monday? / Monday is laundry day. No clean socks, no basketball. / Okay. How about Tuesday?",
 "kind": "title"
 },
 {
-"ko": "'나'가 친구 미아에게 소개팅한 남자를 언제 다시 만나는지 묻는다. 미아는 요일마다 핑계가 있다.",
-"en": "Mia, when's your next date? Monday? / Monday's busy. I have to work. / Tuesday?",
+"ko": "동네 농구장 벤치. 내가 이번 주에 농구하자며 제이크와 날짜를 잡는데, 제이크는 요일마다 핑계가 있다.",
+"en": "Jake, let's play basketball this week. Are you free on Monday? / Monday is laundry day. No clean socks, no basketball. / Okay. How about Tuesday?",
 "kind": "scene"
 },
 {
-"ko": "미아, 다음 데이트 언제야? 월요일?",
-"en": "Mia, when's your next date? Monday?",
+"ko": "제이크, 이번 주에 농구하자. 월요일에 시간 돼?",
+"en": "Jake, let's play basketball this week. Are you free on Monday?",
 "kind": "line"
 },
 {
-"ko": "요일 앞에는 on 을 쓰지만 짧게 물을 때는 요일만: Monday? 요일은 늘 대문자로 시작한다.",
-"en": "Mia, when's your next date? Monday?",
+"ko": "요일 앞에는 on을 써요: on Monday. 요일은 항상 대문자로 시작해요.",
+"en": "Jake, let's play basketball this week. Are you free on Monday?",
 "kind": "note"
 },
 {
-"ko": "월요일은 바빠. 일해야 돼.",
-"en": "Monday's busy. I have to work.",
+"ko": "월요일은 빨래하는 날이야. 깨끗한 양말 없이는 농구도 없지.",
+"en": "Monday is laundry day. No clean socks, no basketball.",
 "kind": "line"
 },
 {
-"ko": "화요일은?",
-"en": "Tuesday?",
-"kind": "line"
-},
-{
-"ko": "Tuesday 의 Tue 는 '튜'에 가깝게 읽는다. Thursday 와 헷갈리지 않게.",
-"en": "Tuesday?",
+"ko": "No A, no B. = A가 없으면 B도 없다.",
+"en": "Monday is laundry day. No clean socks, no basketball.",
 "kind": "note"
 },
 {
-"ko": "화요일엔 친구들이랑 영화 봐.",
-"en": "Tuesday I'm seeing a movie with friends.",
+"ko": "알았어. 화요일은 어때?",
+"en": "Okay. How about Tuesday?",
 "kind": "line"
 },
 {
-"ko": "말할 때는 요일 앞 on 을 자주 뺀다: (On) Tuesday I'm …",
-"en": "Tuesday I'm seeing a movie with friends.",
+"ko": "How about ~? = ~은 어때?",
+"en": "Okay. How about Tuesday?",
+"kind": "note"
+},
+{
+"ko": "화요일은 타코 먹는 밤이야. 한 번도 빠진 적 없어.",
+"en": "Tuesday is taco night. I never miss it.",
+"kind": "line"
+},
+{
+"ko": "미국 식당에는 화요일마다 타코를 싸게 파는 곳이 많아요.",
+"en": "Tuesday is taco night. I never miss it.",
 "kind": "note"
 },
 {
@@ -3845,79 +3845,94 @@
 "kind": "line"
 },
 {
-"ko": "Wednesday 는 가운데 d 를 읽지 않는다: '웬즈데이'.",
+"ko": "Wednesday는 가운데 d를 소리 내지 않아요: '웬즈데이'.",
 "en": "Wednesday?",
 "kind": "note"
 },
 {
-"ko": "수요일은 빨래하는 날이야. 엄청 중요해.",
-"en": "Wednesday's laundry day. Super important.",
+"ko": "수요일엔 야근이야. 목요일도.",
+"en": "I'm working late on Wednesday. Thursday, too.",
 "kind": "line"
 },
 {
-"ko": "laundry = 빨래(감). laundry day = 빨래하는 날.",
-"en": "Wednesday's laundry day. Super important.",
+"ko": "work late = 늦게까지 일하다.",
+"en": "I'm working late on Wednesday. Thursday, too.",
 "kind": "note"
 },
 {
-"ko": "빨래? 알았어 … 목요일은?",
-"en": "Laundry? Okay … Thursday?",
+"ko": "그럼 금요일?",
+"en": "Then Friday?",
 "kind": "line"
 },
 {
-"ko": "Thursday 는 th 소리로 시작한다(혀를 이 사이에).",
-"en": "Laundry? Okay … Thursday?",
+"ko": "금요일은 피자 먹는 밤이야. 우리 집안 전통이거든.",
+"en": "Friday is pizza night. It's a family tradition.",
+"kind": "line"
+},
+{
+"ko": "너 혼자 살잖아, 제이크.",
+"en": "You live alone, Jake.",
+"kind": "line"
+},
+{
+"ko": "나랑 피자. 우리가 가족이야.",
+"en": "Me and the pizza. We're family.",
+"kind": "line"
+},
+{
+"ko": "그래, 알았어. 주말은? 토요일 아니면 일요일?",
+"en": "Fine. What about the weekend? Saturday or Sunday?",
+"kind": "line"
+},
+{
+"ko": "the weekend = 토요일과 일요일. 월~금은 weekdays.",
+"en": "Fine. What about the weekend? Saturday or Sunday?",
 "kind": "note"
 },
 {
-"ko": "목요일엔 피곤해. 일찍 잘 거야.",
-"en": "Thursday I'm tired. Going to bed early.",
+"ko": "일요일엔 하루 종일 자. 토요일은 괜찮아.",
+"en": "On Sunday I sleep all day. Saturday works.",
 "kind": "line"
 },
 {
-"ko": "그럼 무슨 요일이 돼?",
-"en": "So what day works for you?",
-"kind": "line"
-},
-{
-"ko": "What day works for you? = 언제가 괜찮아? 약속 잡을 때 가장 흔한 말.",
-"en": "So what day works for you?",
+"ko": "~ works. = ~은 (일정상) 괜찮아.",
+"en": "On Sunday I sleep all day. Saturday works.",
 "kind": "note"
 },
 {
-"ko": "금요일. 금요일로 하자.",
-"en": "Friday. Let's do Friday.",
+"ko": "드디어! 그럼 토요일에 봐.",
+"en": "Finally! See you on Saturday, then.",
 "kind": "line"
 },
 {
-"ko": "Let's do Friday = 금요일로 하자(약속을 정할 때).",
-"en": "Friday. Let's do Friday.",
+"ko": "See you on + 요일. = ~요일에 봐.",
+"en": "Finally! See you on Saturday, then.",
 "kind": "note"
 },
 {
-"ko": "금요일 밤? 한 주에서 제일 좋은 밤인데? 진짜?",
-"en": "Friday night? Best night of the week? Really?",
+"ko": "잠깐. 오늘 무슨 요일이지?",
+"en": "Wait. What day is it today?",
 "kind": "line"
 },
 {
-"ko": "응. 주말엔 그냥 집에서 자.",
-"en": "Yeah. Weekends I just stay home and sleep.",
-"kind": "line"
-},
-{
-"ko": "weekends = 주말마다. on the weekend 라고도 한다(영국은 at the weekend).",
-"en": "Yeah. Weekends I just stay home and sleep.",
+"ko": "요일을 물을 때는 What day is it today? 날짜를 물을 때는 What's the date today?",
+"en": "Wait. What day is it today?",
 "kind": "note"
 },
 {
-"ko": "아, 그래서구나. 그 사람 좋아해?",
-"en": "Oh, that's why. You like him?",
+"ko": "오늘… 토요일이네.",
+"en": "It's... Saturday.",
 "kind": "line"
 },
 {
-"ko": "응. 그래서 제일 좋은 날을 주는 거야.",
-"en": "I do. He gets my best day.",
+"ko": "딱이네. 공 챙겨. 우리 벌써 늦었어.",
+"en": "Perfect. Grab the ball. We're already late.",
 "kind": "line"
+},
+{
+"ko": "grab = 얼른 집다, 챙기다.",
+"en": "Perfect. Grab the ball. We're already late.",
+"kind": "note"
 },
 {
 "ko": "오늘 아파",
@@ -4805,223 +4820,283 @@
 "kind": "note"
 },
 {
-"ko": "숫자 외우기 필수 다이얼로그 · Can I Get Your Number?",
-"en": "One latte, please. And can I get your number? / Sure. Number 42. Next! / Two lattes. And can I get your real number?",
+"ko": "숫자 외우기 필수 다이얼로그 · What's Your Number?",
+"en": "Hey, you finally got a US phone number? What is it? / It's... um, hold on. I don't remember it yet. / Seriously? It's only ten digits.",
 "kind": "title"
 },
 {
-"ko": "카페 계산대. 손님들이 바리스타 에마에게 '번호'를 묻는다.",
-"en": "One latte, please. And can I get your number? / Sure. Number 42. Next! / Two lattes. And can I get your real number?",
+"ko": "브루클린 셰어하우스 앞. 미국 번호를 막 개통한 나에게 제이크가 번호를 묻는다. 그런데 나는 내 번호가 아직 가물가물하다.",
+"en": "Hey, you finally got a US phone number? What is it? / It's... um, hold on. I don't remember it yet. / Seriously? It's only ten digits.",
 "kind": "scene"
 },
 {
-"ko": "라테 하나요. 그리고 번호 좀 알려 줄래요?",
-"en": "One latte, please. And can I get your number?",
+"ko": "야, 드디어 미국 번호 생겼어? 몇 번이야?",
+"en": "Hey, you finally got a US phone number? What is it?",
 "kind": "line"
 },
 {
-"ko": "can I get your number? = 전화번호 좀 알려 줄래요? 주문할 때 쓰는 can I get ~ 과 같은 꼴이다.",
-"en": "One latte, please. And can I get your number?",
+"ko": "내 번호는… 음, 잠깐만. 아직 못 외웠어.",
+"en": "It's... um, hold on. I don't remember it yet.",
+"kind": "line"
+},
+{
+"ko": "진짜? 열 자리밖에 안 되는데.",
+"en": "Seriously? It's only ten digits.",
+"kind": "line"
+},
+{
+"ko": "미국 전화번호는 지역 번호 3자리 + 3자리 + 4자리, 모두 10자리(ten digits)예요.",
+"en": "Seriously? It's only ten digits.",
 "kind": "note"
 },
 {
-"ko": "그럼요. 42번이요. 다음 분!",
-"en": "Sure. Number 42. Next!",
+"ko": "알았어, 알았어. 칠일팔로 시작해.",
+"en": "Okay, okay. It starts with seven one eight.",
 "kind": "line"
 },
 {
-"ko": "주문 번호는 보통 두 자리씩 읽는다: 42 = forty-two.",
-"en": "Sure. Number 42. Next!",
+"ko": "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.",
+"en": "Okay, okay. It starts with seven one eight.",
 "kind": "note"
 },
 {
-"ko": "라테 둘이요. 저한테는 진짜 번호 알려 줘요.",
-"en": "Two lattes. And can I get your real number?",
+"ko": "칠일팔. 그건 지역 번호고. 계속해 봐.",
+"en": "Seven one eight. That's the area code. Go on.",
 "kind": "line"
 },
 {
-"ko": "43번이요. 음료 곧 나와요.",
-"en": "Number forty-three. Your drinks'll be ready soon.",
-"kind": "line"
-},
-{
-"ko": "사십삼? 짧네요.",
-"en": "Forty-three? That's short.",
-"kind": "line"
-},
-{
-"ko": "주문 번호요. 저쪽에서 기다리세요.",
-"en": "That's your order number. Just wait over there.",
-"kind": "line"
-},
-{
-"ko": "안녕하세요! 도장 다 모았어요.",
-"en": "Hi! My card is full.",
-"kind": "line"
-},
-{
-"ko": "어디 봐요. 하나, 둘 … 열! 음료 하나 무료예요.",
-"en": "Let's see. One, two … ten! Free drink for you.",
-"kind": "line"
-},
-{
-"ko": "좋아요. 핫초코 주세요.",
-"en": "Nice. Hot chocolate, please.",
-"kind": "line"
-},
-{
-"ko": "카드에 적을 전화번호요?",
-"en": "Phone number for the card?",
-"kind": "line"
-},
-{
-"ko": "네. 555-012-3469요.",
-"en": "Sure. Five-five-five, oh-one-two, three-four-six-nine.",
-"kind": "line"
-},
-{
-"ko": "전화번호는 숫자를 하나씩 읽고, 0은 보통 oh 라고 한다. 묶음 사이에서 살짝 쉰다(3-3-4).",
-"en": "Sure. Five-five-five, oh-one-two, three-four-six-nine.",
+"ko": "area code = 지역 번호. Go on. = 계속 말해 봐.",
+"en": "Seven one eight. That's the area code. Go on.",
 "kind": "note"
 },
 {
-"ko": "알겠어요. 이건 제 번호예요. 555-800-2210.",
-"en": "Got it. Here's mine. Five-five-five, eight-oh-oh, two-two-one-oh.",
+"ko": "오오오… 공일사이.",
+"en": "Five five five... oh one four two.",
 "kind": "line"
 },
 {
-"ko": "800 처럼 같은 숫자가 겹치면 eight-oh-oh, 2210 은 two-two-one-oh. double two 라고도 한다.",
-"en": "Got it. Here's mine. Five-five-five, eight-oh-oh, two-two-one-oh.",
+"ko": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.",
+"en": "Five five five... oh one four two.",
 "kind": "note"
 },
 {
-"ko": "네? … 당신 번호요? 진짜요?",
-"en": "Wait … yours? Really?",
+"ko": "잠깐. 그 '오'가 숫자 0 말하는 거지?",
+"en": "Wait. Is that \"oh\" like zero?",
 "kind": "line"
 },
 {
-"ko": "네. 저 십 분 뒤에 일 끝나요.",
-"en": "Yes. My shift ends in ten minutes.",
+"ko": "응, 영. 영일사이.",
+"en": "Yes, zero. Zero one four two.",
 "kind": "line"
 },
 {
-"ko": "shift = 교대 근무 시간. in ten minutes = 십 분 뒤에.",
-"en": "Yes. My shift ends in ten minutes.",
+"ko": "zero라고 읽어도 똑같이 통해요.",
+"en": "Yes, zero. Zero one four two.",
 "kind": "note"
 },
 {
-"ko": "큰 숫자 필수 다이얼로그 · A Million Dollars?",
-"en": "Hi. I'm looking for an apartment. / Hi. This one's fifteen hundred a month. / Fifteen hundred? Not bad.",
+"ko": "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.",
+"en": "Got it. I'll call you now, so you'll have my number too.",
+"kind": "line"
+},
+{
+"ko": "Got it. = 알았어, 받아 적었어.",
+"en": "Got it. I'll call you now, so you'll have my number too.",
+"kind": "note"
+},
+{
+"ko": "이상하다. 내 전화는 안 울리는데.",
+"en": "That's weird. My phone isn't ringing.",
+"kind": "line"
+},
+{
+"ko": "쉿. 누가 받았어. …여보세요?",
+"en": "Shh. Somebody picked up. ...Hello?",
+"kind": "line"
+},
+{
+"ko": "pick up = 전화를 받다.",
+"en": "Shh. Somebody picked up. ...Hello?",
+"kind": "note"
+},
+{
+"ko": "코너 슬라이스 피자입니다. 포장이세요, 배달이세요?",
+"en": "Corner Slice Pizza. Pickup or delivery?",
+"kind": "line"
+},
+{
+"ko": "미국 피자집에 전화하면 제일 먼저 듣는 말. pickup = 가지러 감, delivery = 배달.",
+"en": "Corner Slice Pizza. Pickup or delivery?",
+"kind": "note"
+},
+{
+"ko": "아, 이런. 그거 우리 집 냉장고 자석에 있는 번호야.",
+"en": "Oh no. That's the number on our fridge magnet.",
+"kind": "line"
+},
+{
+"ko": "네 번호 말고 피자집 번호를 외운 거야?",
+"en": "You memorized the pizza place's number, not your own?",
+"kind": "line"
+},
+{
+"ko": "memorize = 외우다.",
+"en": "You memorized the pizza place's number, not your own?",
+"kind": "note"
+},
+{
+"ko": "그게… 거기에 더 자주 걸어서.",
+"en": "Well... I call it more often.",
+"kind": "line"
+},
+{
+"ko": "인정. 네, 여보세요. 페퍼로니 라지 하나 배달이요.",
+"en": "Fair enough. Hi, yes. One large pepperoni for delivery, please.",
+"kind": "line"
+},
+{
+"ko": "Fair enough. = 그럴 만하네, 인정.",
+"en": "Fair enough. Hi, yes. One large pepperoni for delivery, please.",
+"kind": "note"
+},
+{
+"ko": "큰 숫자 필수 다이얼로그 · Let's Buy the Building",
+"en": "{name}, bad news. The rent is going up. / How much is it now? / Thirty-two hundred a month.",
 "kind": "title"
 },
 {
-"ko": "부동산 사무실. 방을 구하러 온 '나'와 중개인 그레이스.",
-"en": "Hi. I'm looking for an apartment. / Hi. This one's fifteen hundred a month. / Fifteen hundred? Not bad.",
+"ko": "셰어하우스 거실. 룸메이트 대니얼이 집주인의 편지를 들고 온다. 월세가 오른다는 소식에 나는 엉뚱한 생각을 떠올린다.",
+"en": "{name}, bad news. The rent is going up. / How much is it now? / Thirty-two hundred a month.",
 "kind": "scene"
 },
 {
-"ko": "안녕하세요. 아파트 구하고 있어요.",
-"en": "Hi. I'm looking for an apartment.",
+"ko": "{name}, 나쁜 소식. 월세가 올라.",
+"en": "{name}, bad news. The rent is going up.",
 "kind": "line"
 },
 {
-"ko": "미국 apartment 는 세 들어 사는 집(원룸·투룸 등)을 넓게 이른다.",
-"en": "Hi. I'm looking for an apartment.",
+"ko": "go up = (값이) 오르다.",
+"en": "{name}, bad news. The rent is going up.",
 "kind": "note"
 },
 {
-"ko": "안녕하세요. 이 집은 한 달에 천오백 달러예요.",
-"en": "Hi. This one's fifteen hundred a month.",
+"ko": "이제 얼마야?",
+"en": "How much is it now?",
 "kind": "line"
 },
 {
-"ko": "1,500 은 fifteen hundred 라고 많이 읽는다. one thousand five hundred 도 맞다.",
-"en": "Hi. This one's fifteen hundred a month.",
+"ko": "한 달에 3,200달러.",
+"en": "Thirty-two hundred a month.",
+"kind": "line"
+},
+{
+"ko": "미국에서는 1,100~9,900을 백 단위로 자주 읽어요. 3,200 → thirty-two hundred. a month = 한 달에.",
+"en": "Thirty-two hundred a month.",
 "kind": "note"
 },
 {
-"ko": "천오백? 괜찮네요!",
-"en": "Fifteen hundred? Not bad.",
+"ko": "서른두 개의 백? 그게 3천 2백 달러라는 거야?",
+"en": "Thirty-two hundred? Is that three thousand two hundred dollars?",
 "kind": "line"
 },
 {
-"ko": "지하철역 가깝고, 고양이도 돼요.",
-"en": "It's near the subway, and cats are fine.",
-"kind": "line"
-},
-{
-"ko": "좋다. 그런데 좀 작네요.",
-"en": "Nice. A little small, though.",
-"kind": "line"
-},
-{
-"ko": "그럼 이 큰 집은 어때요? 한 달에 만 이천 달러요.",
-"en": "Then how about this big one? Twelve thousand a month.",
-"kind": "line"
-},
-{
-"ko": "12,000 = twelve thousand. 영어에는 '만' 단위가 없다 — ten thousand(1만), a hundred thousand(10만).",
-"en": "Then how about this big one? Twelve thousand a month.",
+"ko": "three thousand two hundred와 같은 숫자예요. thousand, hundred에는 s를 붙이지 않아요.",
+"en": "Thirty-two hundred? Is that three thousand two hundred dollars?",
 "kind": "note"
 },
 {
-"ko": "만 이천? 한 달에요?",
-"en": "Twelve thousand? A month?",
+"ko": "같은 말이야. 그러니까 각자 1,600달러.",
+"en": "Same thing. So it's sixteen hundred each.",
 "kind": "line"
 },
 {
-"ko": "네. 아니면 사셔도 돼요. 이백오십만 달러요.",
-"en": "Yep. Or you can buy it. Two point five million.",
-"kind": "line"
-},
-{
-"ko": "2,500,000 = two point five million 또는 two and a half million. 쉼표 세 자리마다 thousand → million → billion.",
-"en": "Yep. Or you can buy it. Two point five million.",
+"ko": "each = 한 사람당.",
+"en": "Same thing. So it's sixteen hundred each.",
 "kind": "note"
 },
 {
-"ko": "밀리언 … 천, 만, 십만, 백만 …",
-"en": "Million … thousand, ten thousand, a hundred thousand, a million …",
+"ko": "천육백 달러… 피자가 몇 판이야.",
+"en": "One thousand six hundred... That's a lot of pizza.",
 "kind": "line"
 },
 {
-"ko": "한국어는 네 자리씩, 영어는 세 자리씩 끊는다: 1,000 thousand / 1,000,000 million.",
-"en": "Million … thousand, ten thousand, a hundred thousand, a million …",
+"ko": "조각으로 500개가 넘어. 내가 계산해 봤어.",
+"en": "More than five hundred slices. I did the math.",
+"kind": "line"
+},
+{
+"ko": "do the math = 계산해 보다. 조각 피자 한 조각은 3달러쯤 해요.",
+"en": "More than five hundred slices. I did the math.",
 "kind": "note"
 },
 {
-"ko": "맞아요. 잘 세시네요.",
-"en": "Right. Good counting.",
+"ko": "우리 그냥 이 건물을 사 버리면 어때?",
+"en": "Why don't we just buy the building?",
 "kind": "line"
 },
 {
-"ko": "한 달에 만 이천이냐, 이백오십만이냐 …",
-"en": "Twelve thousand a month, or two point five million …",
-"kind": "line"
-},
-{
-"ko": "그래서, 어느 쪽으로 하실래요?",
-"en": "So, which one do you want?",
-"kind": "line"
-},
-{
-"ko": "음 … 백 달러 아래 집도 있어요?",
-"en": "Um … do you have anything under a hundred dollars?",
-"kind": "line"
-},
-{
-"ko": "under ~ = ~ 아래(보다 싼).",
-"en": "Um … do you have anything under a hundred dollars?",
+"ko": "Why don't we ~? = 우리 ~하는 게 어때?",
+"en": "Why don't we just buy the building?",
 "kind": "note"
 },
 {
-"ko": "있어요. 창고 한 칸. 짐이 사는 데요, 손님 말고요.",
-"en": "I do. A storage unit. For your stuff, not you.",
+"ko": "실제로 매물로 나왔어. 150만 달러.",
+"en": "It's for sale, actually. One point five million.",
 "kind": "line"
 },
 {
-"ko": "storage unit = 짐을 맡기는 작은 창고.",
-"en": "I do. A storage unit. For your stuff, not you.",
+"ko": "1.5 million = one point five million = 1,500,000. 영어는 세 자리마다 끊어요: thousand(천) → million(백만) → billion(십억).",
+"en": "It's for sale, actually. One point five million.",
+"kind": "note"
+},
+{
+"ko": "백오십만 달러? 0이 몇 개야?",
+"en": "One million five hundred thousand dollars? How many zeros is that?",
+"kind": "line"
+},
+{
+"ko": "한국어는 만(네 자리) 단위, 영어는 천(세 자리) 단위. 150만 = 1,500 thousand = 1.5 million.",
+"en": "One million five hundred thousand dollars? How many zeros is that?",
+"kind": "note"
+},
+{
+"ko": "백만은 0이 여섯 개야. 그리고 우리가 가진 건 0이고.",
+"en": "A million has six zeros. We have zero.",
+"kind": "line"
+},
+{
+"ko": "나 한 달에 100달러는 모을 수 있어.",
+"en": "I can save a hundred dollars a month.",
+"kind": "line"
+},
+{
+"ko": "100 = a hundred 또는 one hundred.",
+"en": "I can save a hundred dollars a month.",
+"kind": "note"
+},
+{
+"ko": "그럼 15,000개월 뒤엔 살 수 있겠네. 1,250년이야.",
+"en": "Then we'll have it in fifteen thousand months. That's one thousand two hundred fifty years.",
+"kind": "line"
+},
+{
+"ko": "15,000 = fifteen thousand, 1,250 = one thousand two hundred fifty. 미국식은 hundred 뒤에 and를 보통 넣지 않아요.",
+"en": "Then we'll have it in fifteen thousand months. That's one thousand two hundred fifty years.",
+"kind": "note"
+},
+{
+"ko": "알았어. 그냥 월세 내자.",
+"en": "Okay. So we pay the rent.",
+"kind": "line"
+},
+{
+"ko": "월세 내야지. 근데 현관에 붙일 문패는 벌써 만들어 놨어. 혹시 모르니까.",
+"en": "We pay the rent. But I already made a sign for the front door. Just in case.",
+"kind": "line"
+},
+{
+"ko": "sign = 표지판, 문패. just in case = 혹시 몰라서.",
+"en": "We pay the rent. But I already made a sign for the front door. Just in case.",
 "kind": "note"
 },
 {
@@ -6175,129 +6250,154 @@
 "kind": "line"
 },
 {
-"ko": "돈 세기 필수 다이얼로그 · A Quarter?",
-"en": "Excuse me, how much are the tacos? / Three-fifty each. / Three hundred fifty? That's expensive!",
+"ko": "돈 세기 필수 다이얼로그 · Exact Change",
+"en": "Excuse me, how much is this sandwich? / Four ninety-nine. / Great. I have a five-dollar bill. Here you go.",
 "kind": "title"
 },
 {
-"ko": "길가 푸드트럭. 미국 돈이 낯선 '나'와 주인 레이.",
-"en": "Excuse me, how much are the tacos? / Three-fifty each. / Three hundred fifty? That's expensive!",
+"ko": "브루클린 동네 식료품 가게 계산대. 내가 5달러 지폐 한 장을 들고 4달러 99센트짜리 샌드위치를 사려고 한다.",
+"en": "Excuse me, how much is this sandwich? / Four ninety-nine. / Great. I have a five-dollar bill. Here you go.",
 "kind": "scene"
 },
 {
-"ko": "저기요, 타코 얼마예요?",
-"en": "Excuse me, how much are the tacos?",
+"ko": "저기요, 이 샌드위치 얼마예요?",
+"en": "Excuse me, how much is this sandwich?",
 "kind": "line"
 },
 {
-"ko": "하나에 삼 달러 오십 센트요.",
-"en": "Three-fifty each.",
-"kind": "line"
-},
-{
-"ko": "값은 소수점을 빼고 읽는다: $3.50 = three fifty. 정식으로는 three dollars and fifty cents.",
-"en": "Three-fifty each.",
+"ko": "How much is ~? = ~은 얼마예요?",
+"en": "Excuse me, how much is this sandwich?",
 "kind": "note"
 },
 {
-"ko": "삼백오십? 비싸요!",
-"en": "Three hundred fifty? That's expensive!",
+"ko": "4달러 99센트요.",
+"en": "Four ninety-nine.",
 "kind": "line"
 },
 {
-"ko": "아뇨, 아뇨. 삼 달러 오십 센트요.",
-"en": "No, no. Three dollars and fifty cents.",
-"kind": "line"
-},
-{
-"ko": "아! 싸네요! 물은요?",
-"en": "Oh! That's cheap! What about water?",
-"kind": "line"
-},
-{
-"ko": "일 달러요.",
-"en": "A buck.",
-"kind": "line"
-},
-{
-"ko": "a buck = 1달러(편한 말). five bucks = 5달러.",
-"en": "A buck.",
+"ko": "$4.99는 보통 dollars, cents를 빼고 four ninety-nine이라고 읽어요.",
+"en": "Four ninety-nine.",
 "kind": "note"
 },
 {
-"ko": "벅 …? 일 달러요?",
-"en": "A … buck? A dollar?",
+"ko": "잘됐다. 5달러 지폐가 있어요. 여기요.",
+"en": "Great. I have a five-dollar bill. Here you go.",
 "kind": "line"
 },
 {
-"ko": "네. 벅이 달러예요. 이건 쿼터. 이십오 센트요.",
-"en": "Yep. A buck's a dollar. This is a quarter. Twenty-five cents.",
-"kind": "line"
-},
-{
-"ko": "동전 이름: penny 1센트, nickel 5센트, dime 10센트, quarter 25센트.",
-"en": "Yep. A buck's a dollar. This is a quarter. Twenty-five cents.",
+"ko": "bill = 지폐. a five-dollar bill처럼 숫자와 dollar를 이어 쓸 때 dollar에 s를 붙이지 않아요.",
+"en": "Great. I have a five-dollar bill. Here you go.",
 "kind": "note"
 },
 {
-"ko": "쿼터. 여섯 시 십오 분 할 때 그 쿼터요?",
-"en": "A quarter. Like a quarter past six?",
+"ko": "모두 5달러 43센트입니다.",
+"en": "Your total is five forty-three.",
 "kind": "line"
 },
 {
-"ko": "quarter = 4분의 1. 1달러의 4분의 1이 25센트, 1시간의 4분의 1이 15분.",
-"en": "A quarter. Like a quarter past six?",
+"ko": "total = 합계.",
+"en": "Your total is five forty-three.",
 "kind": "note"
 },
 {
-"ko": "맞아요. 쿼터 네 개면 일 달러.",
-"en": "Exactly. Four quarters make a dollar.",
+"ko": "5달러 43센트요? 가격표에는 4달러 99센트라고 돼 있는데요!",
+"en": "Five forty-three? But the price tag says four ninety-nine!",
 "kind": "line"
 },
 {
-"ko": "좋아요! 그럼 타코 열 개 주세요!",
-"en": "Great! Then ten tacos, please!",
-"kind": "line"
-},
-{
-"ko": "열 개요? 삼십오 달러요.",
-"en": "Ten? That's thirty-five bucks.",
-"kind": "line"
-},
-{
-"ko": "오십 달러 여기요.",
-"en": "Here's a fifty.",
-"kind": "line"
-},
-{
-"ko": "a fifty = 50달러 지폐. a twenty, a ten 도 같은 꼴.",
-"en": "Here's a fifty.",
+"ko": "price tag = 가격표.",
+"en": "Five forty-three? But the price tag says four ninety-nine!",
 "kind": "note"
 },
 {
-"ko": "십오 달러 거슬러 드려요. 거스름돈이요.",
-"en": "Here's fifteen back. Your change.",
+"ko": "세금 별도예요. 세금은 가격표에 없어요.",
+"en": "Plus tax. Tax isn't on the price tag.",
 "kind": "line"
 },
 {
-"ko": "~ back = 거슬러 주는 돈. change = 거스름돈. Keep the change = 거스름돈은 됐어요.",
-"en": "Here's fifteen back. Your change.",
+"ko": "미국은 가격표에 판매세가 빠져 있고 계산할 때 붙어요. 세율은 지역마다 달라요.",
+"en": "Plus tax. Tax isn't on the price tag.",
 "kind": "note"
 },
 {
-"ko": "그리고 … 쿼터 열 개도 주세요. 빨래방에 쓰게요.",
-"en": "And … ten quarters, please. For laundry.",
+"ko": "아. 그럼 43센트가 더 필요하네요. 잠시만요.",
+"en": "Oh. So I need forty-three more cents. One second.",
 "kind": "line"
 },
 {
-"ko": "미국 빨래방 기계는 쿼터 동전을 많이 쓴다.",
-"en": "And … ten quarters, please. For laundry.",
+"ko": "1달러 = 100센트.",
+"en": "Oh. So I need forty-three more cents. One second.",
 "kind": "note"
 },
 {
-"ko": "타코 열 개에 빨래까지? 바쁜 날이네요.",
-"en": "Ten tacos and laundry? Big day.",
+"ko": "천천히 하세요.",
+"en": "Take your time.",
 "kind": "line"
+},
+{
+"ko": "쿼터 하나요. 이게 25센트죠.",
+"en": "Here's a quarter. That's twenty-five cents.",
+"kind": "line"
+},
+{
+"ko": "quarter = 25센트 동전(1달러의 4분의 1).",
+"en": "Here's a quarter. That's twenty-five cents.",
+"kind": "note"
+},
+{
+"ko": "18센트 더요.",
+"en": "Eighteen more.",
+"kind": "line"
+},
+{
+"ko": "다임 하나, 10센트. 니켈 하나, 5센트.",
+"en": "A dime, ten cents. A nickel, five cents.",
+"kind": "line"
+},
+{
+"ko": "dime = 10센트, nickel = 5센트. 다임이 니켈보다 작으니 헷갈리지 마세요.",
+"en": "A dime, ten cents. A nickel, five cents.",
+"kind": "note"
+},
+{
+"ko": "3센트 더요.",
+"en": "Three more.",
+"kind": "line"
+},
+{
+"ko": "페니 하나, 둘, 셋! 딱 맞아요!",
+"en": "One, two, three pennies! Exact change!",
+"kind": "line"
+},
+{
+"ko": "penny = 1센트 동전. 복수는 pennies. 셀 때는 One, two, three pennies!처럼 숫자만 이어 세요.",
+"en": "One, two, three pennies! Exact change!",
+"kind": "note"
+},
+{
+"ko": "5달러 43센트 받았습니다. 감사합니다. 봉투 드릴까요? 봉투는 5센트예요.",
+"en": "Five forty-three. Thank you. Would you like a bag? Bags are five cents.",
+"kind": "line"
+},
+{
+"ko": "Would you like ~? = ~ 드릴까요? 봉투값을 따로 받는 지역이 많아요.",
+"en": "Five forty-three. Thank you. Would you like a bag? Bags are five cents.",
+"kind": "note"
+},
+{
+"ko": "저 이제 0달러 0센트예요.",
+"en": "I have zero dollars and zero cents now.",
+"kind": "line"
+},
+{
+"ko": "괜찮습니다. 손은 공짜예요.",
+"en": "No problem. Hands are free.",
+"kind": "line"
+},
+{
+"ko": "free = 공짜인. 여기서는 '손으로 들고 가면 돈이 안 든다'는 농담.",
+"en": "No problem. Hands are free.",
+"kind": "note"
 },
 {
 "ko": "다음 주에 봐",

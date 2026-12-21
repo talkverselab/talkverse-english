@@ -1,0 +1,137 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+미국 영어 원어민 편집자 관점에서 5편 전체를 꼼꼼히 검수했습니다. 전반적으로 한국인 초급 학습자가 상황에 몰입해 숫자와 시간, 요일을 익히기에 아주 잘 짜인 대본입니다. 리듬감이 좋고, 특히 미국 브루클린이라는 배경을 잘 살린 디테일(718 지역번호, 8.875% 판매세, 5센트 봉투값)이 돋보입니다.
+요청하신 4가지 기준에 따라 어색한 부분과 개선점을 정리했습니다. (고칠 것이 없는 줄은 생략했습니다.)
+1. 어색하거나 틀린 줄 수정 (이유 포함)
+1편 What's Your Number?
+1번: Hey, you finally got a US phone number? Send it to me. (또는 What is it?)
+이유: 전화번호를 물을 때 "Give it to me."는 원어민 귀에 다소 무뚝뚝하거나 명령조(시비 거는 느낌)로 들립니다. "What is it?"이나 "Send it to me."가 훨씬 자연스럽습니다.
+13번: Oh no. That's the number on our fridge magnet. -> Oh no. That's the number from the fridge magnet. (원본도 맞지만 from이 더 구어적입니다. 크게 어색하진 않으니 유지하셔도 됩니다.)
+2편 Seven O'Clock Sharp
+9번: It's seven ten. Ten past seven. -> It's seven ten. (또는 학습 목적상 유지하되 괄호나 쉼표로 호흡 조절)
+이유: 미국 일상 회화에서 "seven ten"과 "ten past seven"을 한 사람이 연달아 두 번 말하지는 않습니다. 다만 학습 앱 특성상 두 표현을 다 들려주려는 의도라면, 마야가 못 알아들어서 Me이 한 번 더 강조하는 느낌으로 It's seven ten. Ten past seven! 정도로 살려주면 자연스럽습니다.
+12번: My alarm didn't go off. You literally just saved my job. -> (자연스럽지만) 초급 학습자에게 literally가 한 편에 두 번(6번, 12번) 나옵니다. 12번을 You just saved my job!으로 줄이면 리듬이 더 살고 자연스럽습니다.
+3편 Are You Free on Monday?
+16번: Perfect. Grab the ball. We're already late.
+이유: 문법적·어감상 아주 자연스럽습니다. (수정 불필요)
+4편 Exact Change
+13번: One penny, two pennies, three pennies! Exact change! -> One, two, three pennies! Exact change!
+이유: 원어민은 동전을 셀 때 매번 단위를 붙여 "One penny, two pennies, three pennies"라고 하기보다 "One, two, three pennies!"라고 셉니다.
+16번: No problem. Hands are free. -> No problem. Carrying it is free. 또는 No problem. Your hands are free. (원본도 재치 있는 농담으로 충분히 통하지만, 뉴욕 보데가(동네 가게) 점원 특유의 시니컬한 유머로는 No problem. Carrying it is free.보다 원본 Hands are free.가 더 짧고 임팩트 있어 그대로 두는 것을 추천합니다.)
+5편 Let's Buy the Building
+11번: A million has six zeros. We have zero millions. -> A million has six zeros. We have zero.
+이유: 영어에서 "zero millions"라고 복수형(millions)을 쓰지 않습니다. 그냥 "zero"라고 해야 자연스럽고 웃음 포인트도 더 깔끔합니다.
+15번: We pay the rent. But I already made a name tag for the front door. Just in case. -> We pay the rent. But I already made a plaque for the front door. Just in case.
+이유: 'name tag'는 가슴에 다는 이름표(명찰)를 뜻합니다. 건물 현관문에 붙이는 문패/명패는 plaque(또는 초급용으로 sign)가 맞습니다.
+2. 미국 현실(가격·관행·호칭·표현) 점검
+1편 (전화번호 읽기 & 바로 거는 관행):
+브루클린 지역번호 718, 가상의 번호 555-0142, 한 자리씩 끊어 읽기(seven one eight, five five five), 0을 oh로 읽고 헷갈릴 때 zero로 확인하는 과정, 번호를 주고받으며 바로 전화를 걸어 상대 번호를 저장하는 관행 모두 100% 실제 미국 현실과 완벽하게 일치합니다.
+2편 (시간 표현):
+seven ten / ten past seven: 미국인은 주로 seven ten을 압도적으로 많이 씁니다. ten past seven이나 a quarter to seven은 문어적·격식적이거나 영국식 느낌이 살짝 있지만, 미국인도 다 알아듣고 종종 씁니다(초급 교육용으로 넣기 좋은 표현입니다).
+seven p.m. sharp: 아주 자연스러운 원어민 표현입니다.
+3편 (요일 표현):
+Are you free on Monday?, Saturday works: 완벽한 원어민 일상 표현입니다.
+4편 (가격·세금·동전·봉투값):
+뉴욕시 판매세(Sales Tax)는 8.875%입니다. $4.99 × 1.08875 = $5.4328 → 반올림하면 정확히 $5.43가 맞습니다! 고증 훌륭합니다.
+브루클린(뉴욕주) 봉투값 5센트: 뉴욕주에서는 비닐봉투가 금지되어 있고 종이봉투에 5센트(five cents)를 받습니다. 현실 고증이 완벽합니다.
+다만 현실적으로 뉴욕의 조리된 샌드위치는 요즘 보통 $8~$12 정도 하지만, A1~A2 학습용으로 단순한 숫자($4.99, $5 지폐)를 쓰는 것은 교육상 매우 좋습니다.
+5편 (큰 숫자·월세·집값):
+브루클린 투베드룸(룸메이트 2명) 월세 $3,200(thirty-two hundred), 건물 매매가 $1.5M(one point five million): 브루클린 시세에 매우 현실적입니다.
+thirty-two hundred, sixteen hundred: 미국인이 1,000~9,900 사이의 딱 떨어지는 숫자를 말할 때 가장 즐겨 쓰는 방식입니다.
+one thousand two hundred fifty years: 미국인은 보통 and 없이 이렇게 읽습니다. 아주 정확합니다.
+끝줄의 name tag만 위에서 지적했듯 sign이나 plaque로 바꾸시면 됩니다.
+3. 초급(A1~A2) 학습자에게 어려운 낱말과 쉬운 대안
+1편 area code (지역 번호) → 초급자에게 생소할 수 있으나 미국 생활 필수어라 유지 추천.
+2편 shift (교대 근무) → 문맥상 이해되지만, 어렵다면 My work starts at seven thirty!로 바꿀 수 있습니다. (단, 카페 알바 상황이라 shift를 가르치는 것도 좋습니다.)
+2편 go off (알람이 울리다) → 구동사라 A1에게는 어려울 수 있습니다. 쉬운 대안: My alarm didn't ring.
+4편 tag (가격표) → 더 명확한 대안: price tag
+5편 name tag (명찰) → sign (문패/표지판, 초급자에게 가장 쉬움)
+4. 반전(끝줄) 재미 평가
+1편: 제이크가 어이없어하다가 쿨하게 "Fair enough." 하면서 바로 페퍼로니 피자 라지 사이즈를 주문하는 반전이 미국식 시트콤(Friends 등) 감성에 딱 맞아떨어지며 아주 웃깁니다.
+2편: 마야가 지각할 뻔한 걸 구해줘 놓고, 마지막에 "내일 아침에도 모닝콜 해 줘"라고 능청스럽게 부탁하는 마무리가 귀엽고 유쾌합니다.
+3편: 온갖 핑계를 다 대다가 겨우 토요일을 잡았는데, 알고 보니 오늘이 토요일이라 "우리 벌써 늦었어"라고 하는 클래식한 개그라 미국인에게도 100% 통합니다.
+4편: 0달러 0센트 남은 손님에게 점원이 무심하게 "Hands are free."라고 받아치는 건 뉴욕 동네 가게(Bodega) 특유의 쿨하고 드라이한 유머(dry humor)라 현지 느낌이 아주 잘 살아납니다.
+5편: 1,250년 걸린다는 걸 알고 포기하는 척하면서 "그래도 현관 문패는 미리 만들어 놨어"라고 하는 대사가 엉뚱하고 사랑스러운(wholesome) 반전이라 좋습니다.
+최종 수정본 (영어만, 줄 번호 유지)
+1편 What's Your Number?
+Jake: Hey, you finally got a US phone number? What is it?
+Me: Sure. Um... hold on. I don't remember it yet.
+Jake: Seriously? It's only ten digits.
+Me: Okay, okay. It starts with seven one eight.
+Jake: Seven one eight. That's the area code. Go on.
+Me: Five five five... oh one four two.
+Jake: Wait. Is that "oh" like zero?
+Me: Yes, zero. Zero one four two.
+Jake: Got it. I'll call you now, so you'll have my number too.
+Me: That's weird. My phone isn't ringing.
+Jake: Shh. Somebody picked up. ...Hello?
+Pizza Guy: Corner Slice Pizza. Pickup or delivery?
+Me: Oh no. That's the number from our fridge magnet.
+Jake: You memorized the pizza place's number, not your own?
+Me: Well... I call it more often.
+Jake: Fair enough. Hi, yes. One large pepperoni for delivery, please.
+2편 Seven O'Clock Sharp
+Me: Maya, I'm at the café. Where are you?
+Maya: Me...? I'm in bed. What time is it?
+Me: It's seven o'clock. You said, "Let's meet at seven."
+Maya: Seven p.m.! Not seven a.m.! Oh my god.
+Me: Oh no. So I'm twelve hours early?
+Maya: Literally twelve hours. Nobody eats tacos at seven in the morning.
+Me: I'm so sorry. Go back to sleep.
+Maya: Wait. What time is it exactly?
+Me: It's seven ten. Ten past seven.
+Maya: Seven ten?! My shift starts at seven thirty!
+Me: At this café? Then you have twenty minutes.
+Maya: My alarm didn't ring. You just saved my job!
+Me: So... are we still meeting at seven tonight?
+Maya: Yes. Seven p.m. sharp. And Me? Call me at a quarter to seven tomorrow morning, too.
+3편 Are You Free on Monday?
+Me: Jake, let's play basketball this week. Are you free on Monday?
+Jake: Monday is laundry day. No clean socks, no basketball.
+Me: Okay. How about Tuesday?
+Jake: Tuesday is taco night. I never miss it.
+Me: Wednesday?
+Jake: I'm working late on Wednesday. Thursday, too.
+Me: Then Friday?
+Jake: Friday is pizza night. It's a family tradition.
+Me: You live alone, Jake.
+Jake: Me and the pizza. We're family.
+Me: Fine. What about the weekend? Saturday or Sunday?
+Jake: On Sunday I sleep all day. Saturday works.
+Me: Finally! See you on Saturday, then.
+Jake: Wait. What day is it today?
+Me: It's... Saturday.
+Jake: Perfect. Grab the ball. We're already late.
+4편 Exact Change
+Me: Excuse me, how much is this sandwich?
+Cashier: Four ninety-nine.
+Me: Great. I have a five-dollar bill. Here you go.
+Cashier: Your total is five forty-three.
+Me: Five forty-three? But the price tag says four ninety-nine!
+Cashier: Plus tax. Tax isn't on the price tag.
+Me: Oh. So I need forty-three more cents. One second.
+Cashier: Take your time.
+Me: Here's a quarter. That's twenty-five cents.
+Cashier: Eighteen more.
+Me: A dime, ten cents. A nickel, five cents.
+Cashier: Three more.
+Me: One, two, three pennies! Exact change!
+Cashier: Five forty-three. Thank you. Would you like a bag? Bags are five cents.
+Me: I have zero dollars and zero cents now.
+Cashier: No problem. Hands are free.
+5편 Let's Buy the Building
+Daniel: Me, bad news. The rent is going up.
+Me: How much is it now?
+Daniel: Thirty-two hundred a month.
+Me: Thirty-two hundred? Is that three thousand two hundred dollars?
+Daniel: Same thing. So it's sixteen hundred each.
+Me: One thousand six hundred... That's a lot of pizza.
+Daniel: More than five hundred slices. I did the math.
+Me: Why don't we just buy the building?
+Daniel: It's for sale, actually. One point five million.
+Me: One million five hundred thousand dollars? How many zeros is that?
+Daniel: A million has six zeros. We have zero.
+Me: I can save a hundred dollars a month.
+Daniel: Then we'll have it in fifteen thousand months. That's one thousand two hundred fifty years.
+Me: Okay. So we pay the rent.
+Daniel: We pay the rent. But I already made a sign for the front door. Just in case.

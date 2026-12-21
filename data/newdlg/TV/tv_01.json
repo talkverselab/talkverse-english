@@ -1,141 +1,179 @@
 {
- "id": "tv_01",
- "written_by": "c",
- "by": "claude 2026-12-14",
- "series": "토크버스 필수 회화",
- "free": true,
- "region": "R1",
- "island": "life",
- "kind": "short",
- "draft": true,
- "title": "숫자 외우기 필수 다이얼로그 · Can I Get Your Number?",
- "emoji": "☕",
- "scene": "카페 계산대. 손님들이 바리스타 에마에게 '번호'를 묻는다.",
- "goal": "전화번호·주문 번호 읽기 — 숫자를 하나씩, 0은 oh",
- "speakers": {
-  "A": "{name}",
-  "B": "Emma",
-  "C": "Customer 1",
-  "D": "Customer 2"
- },
- "register": "casual",
- "twist": 1,
- "twist_type": "punchline",
- "expressions": [
-  "Can I get your number?",
-  "My shift ends in ten minutes."
- ],
- "keys": [
-  {
-   "expr": "Can I get your number?",
-   "def": "you ask someone for their phone number",
-   "ko": "번호 좀 알려 줄래요?"
+  "id": "tv_01",
+  "written_by": "fable",
+  "by": "fable",
+  "series": "토크버스 필수 회화",
+  "free": true,
+  "region": "R1",
+  "island": "life",
+  "kind": "short",
+  "draft": true,
+  "title": "숫자 외우기 필수 다이얼로그 · What's Your Number?",
+  "emoji": "📱",
+  "scene": "브루클린 셰어하우스 앞. 미국 번호를 막 개통한 나에게 제이크가 번호를 묻는다. 그런데 나는 내 번호가 아직 가물가물하다.",
+  "goal": "0부터 9까지 숫자를 읽고, 전화번호를 한 자리씩 불러 주고 받아 적는다.",
+  "speakers": {
+    "A": "{name}",
+    "B": "Jake",
+    "C": "Pizza Guy"
   },
-  {
-   "expr": "My shift ends in ten minutes.",
-   "def": "you say your work time is almost over",
-   "ko": "저 십 분 뒤에 일 끝나요"
-  }
- ],
- "turns": [
-  {
-   "num": 1,
-   "speaker": "C",
-   "en": "One latte, please. And can I get your number?",
-   "ko": "라테 하나요. 그리고 번호 좀 알려 줄래요?",
-   "note": "can I get your number? = 전화번호 좀 알려 줄래요? 주문할 때 쓰는 can I get ~ 과 같은 꼴이다."
-  },
-  {
-   "num": 2,
-   "speaker": "B",
-   "en": "Sure. Number 42. Next!",
-   "ko": "그럼요. 42번이요. 다음 분!",
-   "note": "주문 번호는 보통 두 자리씩 읽는다: 42 = forty-two."
-  },
-  {
-   "num": 3,
-   "speaker": "D",
-   "en": "Two lattes. And can I get your real number?",
-   "ko": "라테 둘이요. 저한테는 진짜 번호 알려 줘요.",
-   "note": ""
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "en": "Number forty-three. Your drinks'll be ready soon.",
-   "ko": "43번이요. 음료 곧 나와요.",
-   "note": ""
-  },
-  {
-   "num": 5,
-   "speaker": "D",
-   "en": "Forty-three? That's short.",
-   "ko": "사십삼? 짧네요.",
-   "note": ""
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "en": "That's your order number. Just wait over there.",
-   "ko": "주문 번호요. 저쪽에서 기다리세요.",
-   "note": ""
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "en": "Hi! My card is full.",
-   "ko": "안녕하세요! 도장 다 모았어요.",
-   "note": ""
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "en": "Let's see. One, two … ten! Free drink for you.",
-   "ko": "어디 봐요. 하나, 둘 … 열! 음료 하나 무료예요.",
-   "note": ""
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "en": "Nice. Hot chocolate, please.",
-   "ko": "좋아요. 핫초코 주세요.",
-   "note": ""
-  },
-  {
-   "num": 10,
-   "speaker": "B",
-   "en": "Phone number for the card?",
-   "ko": "카드에 적을 전화번호요?",
-   "note": ""
-  },
-  {
-   "num": 11,
-   "speaker": "A",
-   "en": "Sure. Five-five-five, oh-one-two, three-four-six-nine.",
-   "ko": "네. 555-012-3469요.",
-   "note": "전화번호는 숫자를 하나씩 읽고, 0은 보통 oh 라고 한다. 묶음 사이에서 살짝 쉰다(3-3-4)."
-  },
-  {
-   "num": 12,
-   "speaker": "B",
-   "en": "Got it. Here's mine. Five-five-five, eight-oh-oh, two-two-one-oh.",
-   "ko": "알겠어요. 이건 제 번호예요. 555-800-2210.",
-   "note": "800 처럼 같은 숫자가 겹치면 eight-oh-oh, 2210 은 two-two-one-oh. double two 라고도 한다."
-  },
-  {
-   "num": 13,
-   "speaker": "A",
-   "en": "Wait … yours? Really?",
-   "ko": "네? … 당신 번호요? 진짜요?",
-   "note": ""
-  },
-  {
-   "num": 14,
-   "speaker": "B",
-   "en": "Yes. My shift ends in ten minutes.",
-   "ko": "네. 저 십 분 뒤에 일 끝나요.",
-   "note": "shift = 교대 근무 시간. in ten minutes = 십 분 뒤에."
-  }
- ],
- "reviewed": "gemini 2026-12-14 (gemini_review_20261214.txt) — 자연스러움 고친 줄 반영, 배울 꼴(o'clock·a quarter past)은 남김"
+  "register": "casual",
+  "twist": 1,
+  "twist_note": "내가 외워서 불러 준 번호는 자기 번호가 아니라 냉장고 자석에 적힌 피자집 번호였고, 제이크는 끊지 않고 그대로 피자를 시킨다.",
+  "twist_type": "punchline",
+  "keys": [
+    {
+      "expr": "phone number",
+      "def": "the number you call to reach someone",
+      "ko": "전화번호"
+    },
+    {
+      "expr": "area code",
+      "def": "the first three digits of a US phone number, showing the area",
+      "ko": "지역 번호"
+    },
+    {
+      "expr": "digit",
+      "def": "one single number from zero to nine",
+      "ko": "숫자 한 자리"
+    },
+    {
+      "expr": "oh",
+      "def": "a common way to say zero in phone numbers",
+      "ko": "(전화번호의) 0, 영"
+    },
+    {
+      "expr": "Got it.",
+      "def": "I understand; I wrote it down",
+      "ko": "알았어, 받았어"
+    },
+    {
+      "expr": "pick up",
+      "def": "to answer a phone call",
+      "ko": "전화를 받다"
+    }
+  ],
+  "expressions": [
+    "phone number",
+    "area code",
+    "digit",
+    "oh",
+    "Got it.",
+    "pick up"
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "B",
+      "en": "Hey, you finally got a US phone number? What is it?",
+      "ko": "야, 드디어 미국 번호 생겼어? 몇 번이야?",
+      "note": ""
+    },
+    {
+      "num": 2,
+      "speaker": "A",
+      "en": "It's... um, hold on. I don't remember it yet.",
+      "ko": "내 번호는… 음, 잠깐만. 아직 못 외웠어.",
+      "note": ""
+    },
+    {
+      "num": 3,
+      "speaker": "B",
+      "en": "Seriously? It's only ten digits.",
+      "ko": "진짜? 열 자리밖에 안 되는데.",
+      "note": "미국 전화번호는 지역 번호 3자리 + 3자리 + 4자리, 모두 10자리(ten digits)예요."
+    },
+    {
+      "num": 4,
+      "speaker": "A",
+      "en": "Okay, okay. It starts with seven one eight.",
+      "ko": "알았어, 알았어. 칠일팔로 시작해.",
+      "note": "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight."
+    },
+    {
+      "num": 5,
+      "speaker": "B",
+      "en": "Seven one eight. That's the area code. Go on.",
+      "ko": "칠일팔. 그건 지역 번호고. 계속해 봐.",
+      "note": "area code = 지역 번호. Go on. = 계속 말해 봐."
+    },
+    {
+      "num": 6,
+      "speaker": "A",
+      "en": "Five five five... oh one four two.",
+      "ko": "오오오… 공일사이.",
+      "note": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two."
+    },
+    {
+      "num": 7,
+      "speaker": "B",
+      "en": "Wait. Is that \"oh\" like zero?",
+      "ko": "잠깐. 그 '오'가 숫자 0 말하는 거지?",
+      "note": ""
+    },
+    {
+      "num": 8,
+      "speaker": "A",
+      "en": "Yes, zero. Zero one four two.",
+      "ko": "응, 영. 영일사이.",
+      "note": "zero라고 읽어도 똑같이 통해요."
+    },
+    {
+      "num": 9,
+      "speaker": "B",
+      "en": "Got it. I'll call you now, so you'll have my number too.",
+      "ko": "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.",
+      "note": "Got it. = 알았어, 받아 적었어."
+    },
+    {
+      "num": 10,
+      "speaker": "A",
+      "en": "That's weird. My phone isn't ringing.",
+      "ko": "이상하다. 내 전화는 안 울리는데.",
+      "note": ""
+    },
+    {
+      "num": 11,
+      "speaker": "B",
+      "en": "Shh. Somebody picked up. ...Hello?",
+      "ko": "쉿. 누가 받았어. …여보세요?",
+      "note": "pick up = 전화를 받다."
+    },
+    {
+      "num": 12,
+      "speaker": "C",
+      "en": "Corner Slice Pizza. Pickup or delivery?",
+      "ko": "코너 슬라이스 피자입니다. 포장이세요, 배달이세요?",
+      "note": "미국 피자집에 전화하면 제일 먼저 듣는 말. pickup = 가지러 감, delivery = 배달."
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "en": "Oh no. That's the number on our fridge magnet.",
+      "ko": "아, 이런. 그거 우리 집 냉장고 자석에 있는 번호야.",
+      "note": ""
+    },
+    {
+      "num": 14,
+      "speaker": "B",
+      "en": "You memorized the pizza place's number, not your own?",
+      "ko": "네 번호 말고 피자집 번호를 외운 거야?",
+      "note": "memorize = 외우다."
+    },
+    {
+      "num": 15,
+      "speaker": "A",
+      "en": "Well... I call it more often.",
+      "ko": "그게… 거기에 더 자주 걸어서.",
+      "note": ""
+    },
+    {
+      "num": 16,
+      "speaker": "B",
+      "en": "Fair enough. Hi, yes. One large pepperoni for delivery, please.",
+      "ko": "인정. 네, 여보세요. 페퍼로니 라지 하나 배달이요.",
+      "note": "Fair enough. = 그럴 만하네, 인정."
+    }
+  ],
+  "reviewed": "gemini 2026-12-21 (fable 반영)"
 }

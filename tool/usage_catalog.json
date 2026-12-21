@@ -263,12 +263,12 @@
   {
    "page": "tv_02",
    "tier": "free",
-   "title": "시간 읽기 필수 다이얼로그 · Five More Minutes!"
+   "title": "시간 읽기 필수 다이얼로그 · Seven O'Clock Sharp"
   },
   {
    "page": "tv_03",
    "tier": "free",
-   "title": "요일 필수 다이얼로그 · See You on Friday"
+   "title": "요일 외우기 필수 다이얼로그 · Are You Free on Monday?"
   },
   {
    "page": "l1_chat_19",
@@ -343,12 +343,12 @@
   {
    "page": "tv_01",
    "tier": "free",
-   "title": "숫자 외우기 필수 다이얼로그 · Can I Get Your Number?"
+   "title": "숫자 외우기 필수 다이얼로그 · What's Your Number?"
   },
   {
    "page": "tv_05",
    "tier": "free",
-   "title": "큰 숫자 필수 다이얼로그 · A Million Dollars?"
+   "title": "큰 숫자 필수 다이얼로그 · Let's Buy the Building"
   },
   {
    "page": "l1_chat_23",
@@ -428,7 +428,7 @@
   {
    "page": "tv_04",
    "tier": "free",
-   "title": "돈 세기 필수 다이얼로그 · A Quarter?"
+   "title": "돈 세기 필수 다이얼로그 · Exact Change"
   },
   {
    "page": "l1_chat_40",

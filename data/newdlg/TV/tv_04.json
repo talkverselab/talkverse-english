@@ -1,153 +1,178 @@
 {
- "id": "tv_04",
- "written_by": "c",
- "by": "claude 2026-12-14",
- "series": "토크버스 필수 회화",
- "free": true,
- "region": "R1",
- "island": "survival",
- "kind": "short",
- "draft": true,
- "title": "돈 세기 필수 다이얼로그 · A Quarter?",
- "emoji": "🌮",
- "scene": "길가 푸드트럭. 미국 돈이 낯선 '나'와 주인 레이.",
- "goal": "돈 — dollars and cents, a quarter, bucks, change",
- "speakers": {
-  "A": "{name}",
-  "B": "Ray"
- },
- "register": "casual",
- "twist": 1,
- "twist_type": "punchline",
- "expressions": [
-  "How much are the tacos?",
-  "a buck"
- ],
- "keys": [
-  {
-   "expr": "How much are the tacos?",
-   "def": "you ask the price of something",
-   "ko": "타코 얼마예요?"
+  "id": "tv_04",
+  "written_by": "fable",
+  "by": "fable",
+  "series": "토크버스 필수 회화",
+  "free": true,
+  "region": "R1",
+  "island": "survival",
+  "kind": "short",
+  "draft": true,
+  "title": "돈 세기 필수 다이얼로그 · Exact Change",
+  "emoji": "🪙",
+  "scene": "브루클린 동네 식료품 가게 계산대. 내가 5달러 지폐 한 장을 들고 4달러 99센트짜리 샌드위치를 사려고 한다.",
+  "goal": "값을 묻고, 달러와 센트로 가격을 읽고, 미국 동전 네 가지로 돈을 낸다.",
+  "speakers": {
+    "A": "{name}",
+    "B": "Cashier"
   },
-  {
-   "expr": "a buck",
-   "def": "you say one dollar in casual talk",
-   "ko": "1달러"
-  }
- ],
- "turns": [
-  {
-   "num": 1,
-   "speaker": "A",
-   "en": "Excuse me, how much are the tacos?",
-   "ko": "저기요, 타코 얼마예요?",
-   "note": ""
-  },
-  {
-   "num": 2,
-   "speaker": "B",
-   "en": "Three-fifty each.",
-   "ko": "하나에 삼 달러 오십 센트요.",
-   "note": "값은 소수점을 빼고 읽는다: $3.50 = three fifty. 정식으로는 three dollars and fifty cents."
-  },
-  {
-   "num": 3,
-   "speaker": "A",
-   "en": "Three hundred fifty? That's expensive!",
-   "ko": "삼백오십? 비싸요!",
-   "note": ""
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "en": "No, no. Three dollars and fifty cents.",
-   "ko": "아뇨, 아뇨. 삼 달러 오십 센트요.",
-   "note": ""
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "en": "Oh! That's cheap! What about water?",
-   "ko": "아! 싸네요! 물은요?",
-   "note": ""
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "en": "A buck.",
-   "ko": "일 달러요.",
-   "note": "a buck = 1달러(편한 말). five bucks = 5달러."
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "en": "A … buck? A dollar?",
-   "ko": "벅 …? 일 달러요?",
-   "note": ""
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "en": "Yep. A buck's a dollar. This is a quarter. Twenty-five cents.",
-   "ko": "네. 벅이 달러예요. 이건 쿼터. 이십오 센트요.",
-   "note": "동전 이름: penny 1센트, nickel 5센트, dime 10센트, quarter 25센트."
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "en": "A quarter. Like a quarter past six?",
-   "ko": "쿼터. 여섯 시 십오 분 할 때 그 쿼터요?",
-   "note": "quarter = 4분의 1. 1달러의 4분의 1이 25센트, 1시간의 4분의 1이 15분."
-  },
-  {
-   "num": 10,
-   "speaker": "B",
-   "en": "Exactly. Four quarters make a dollar.",
-   "ko": "맞아요. 쿼터 네 개면 일 달러.",
-   "note": ""
-  },
-  {
-   "num": 11,
-   "speaker": "A",
-   "en": "Great! Then ten tacos, please!",
-   "ko": "좋아요! 그럼 타코 열 개 주세요!",
-   "note": ""
-  },
-  {
-   "num": 12,
-   "speaker": "B",
-   "en": "Ten? That's thirty-five bucks.",
-   "ko": "열 개요? 삼십오 달러요.",
-   "note": ""
-  },
-  {
-   "num": 13,
-   "speaker": "A",
-   "en": "Here's a fifty.",
-   "ko": "오십 달러 여기요.",
-   "note": "a fifty = 50달러 지폐. a twenty, a ten 도 같은 꼴."
-  },
-  {
-   "num": 14,
-   "speaker": "B",
-   "en": "Here's fifteen back. Your change.",
-   "ko": "십오 달러 거슬러 드려요. 거스름돈이요.",
-   "note": "~ back = 거슬러 주는 돈. change = 거스름돈. Keep the change = 거스름돈은 됐어요."
-  },
-  {
-   "num": 15,
-   "speaker": "A",
-   "en": "And … ten quarters, please. For laundry.",
-   "ko": "그리고 … 쿼터 열 개도 주세요. 빨래방에 쓰게요.",
-   "note": "미국 빨래방 기계는 쿼터 동전을 많이 쓴다."
-  },
-  {
-   "num": 16,
-   "speaker": "B",
-   "en": "Ten tacos and laundry? Big day.",
-   "ko": "타코 열 개에 빨래까지? 바쁜 날이네요.",
-   "note": ""
-  }
- ],
- "reviewed": "gemini 2026-12-14 (gemini_review_20261214.txt) — 자연스러움 고친 줄 반영, 배울 꼴(o'clock·a quarter past)은 남김"
+  "register": "polite",
+  "twist": 1,
+  "twist_note": "세금 때문에 동전까지 탈탈 털어 딱 맞게 냈더니, 점원이 봉투는 5센트라고 한다. 돈이 한 푼도 없다는 나에게 점원은 손은 공짜라고 답한다.",
+  "twist_type": "punchline",
+  "keys": [
+    {
+      "expr": "How much is this?",
+      "def": "a question to ask the price of something",
+      "ko": "이거 얼마예요?"
+    },
+    {
+      "expr": "Your total is five forty-three.",
+      "def": "the full price to pay is $5.43",
+      "ko": "모두 5달러 43센트입니다"
+    },
+    {
+      "expr": "plus tax",
+      "def": "sales tax is added at the register; it is not on the price tag",
+      "ko": "세금 별도"
+    },
+    {
+      "expr": "quarter / dime / nickel / penny",
+      "def": "US coins worth 25, 10, 5 and 1 cent",
+      "ko": "25센트 / 10센트 / 5센트 / 1센트 동전"
+    },
+    {
+      "expr": "exact change",
+      "def": "the exact amount of money, so no change is needed",
+      "ko": "거스름돈 없이 딱 맞는 돈"
+    },
+    {
+      "expr": "Here you go.",
+      "def": "said when you hand something to someone",
+      "ko": "여기요"
+    }
+  ],
+  "expressions": [
+    "How much is this?",
+    "Your total is five forty-three.",
+    "plus tax",
+    "quarter / dime / nickel / penny",
+    "exact change",
+    "Here you go."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "en": "Excuse me, how much is this sandwich?",
+      "ko": "저기요, 이 샌드위치 얼마예요?",
+      "note": "How much is ~? = ~은 얼마예요?"
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "en": "Four ninety-nine.",
+      "ko": "4달러 99센트요.",
+      "note": "$4.99는 보통 dollars, cents를 빼고 four ninety-nine이라고 읽어요."
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "en": "Great. I have a five-dollar bill. Here you go.",
+      "ko": "잘됐다. 5달러 지폐가 있어요. 여기요.",
+      "note": "bill = 지폐. a five-dollar bill처럼 숫자와 dollar를 이어 쓸 때 dollar에 s를 붙이지 않아요."
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "en": "Your total is five forty-three.",
+      "ko": "모두 5달러 43센트입니다.",
+      "note": "total = 합계."
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "en": "Five forty-three? But the price tag says four ninety-nine!",
+      "ko": "5달러 43센트요? 가격표에는 4달러 99센트라고 돼 있는데요!",
+      "note": "price tag = 가격표."
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "en": "Plus tax. Tax isn't on the price tag.",
+      "ko": "세금 별도예요. 세금은 가격표에 없어요.",
+      "note": "미국은 가격표에 판매세가 빠져 있고 계산할 때 붙어요. 세율은 지역마다 달라요."
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "en": "Oh. So I need forty-three more cents. One second.",
+      "ko": "아. 그럼 43센트가 더 필요하네요. 잠시만요.",
+      "note": "1달러 = 100센트."
+    },
+    {
+      "num": 8,
+      "speaker": "B",
+      "en": "Take your time.",
+      "ko": "천천히 하세요.",
+      "note": ""
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "en": "Here's a quarter. That's twenty-five cents.",
+      "ko": "쿼터 하나요. 이게 25센트죠.",
+      "note": "quarter = 25센트 동전(1달러의 4분의 1)."
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "en": "Eighteen more.",
+      "ko": "18센트 더요.",
+      "note": ""
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "en": "A dime, ten cents. A nickel, five cents.",
+      "ko": "다임 하나, 10센트. 니켈 하나, 5센트.",
+      "note": "dime = 10센트, nickel = 5센트. 다임이 니켈보다 작으니 헷갈리지 마세요."
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "en": "Three more.",
+      "ko": "3센트 더요.",
+      "note": ""
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "en": "One, two, three pennies! Exact change!",
+      "ko": "페니 하나, 둘, 셋! 딱 맞아요!",
+      "note": "penny = 1센트 동전. 복수는 pennies. 셀 때는 One, two, three pennies!처럼 숫자만 이어 세요."
+    },
+    {
+      "num": 14,
+      "speaker": "B",
+      "en": "Five forty-three. Thank you. Would you like a bag? Bags are five cents.",
+      "ko": "5달러 43센트 받았습니다. 감사합니다. 봉투 드릴까요? 봉투는 5센트예요.",
+      "note": "Would you like ~? = ~ 드릴까요? 봉투값을 따로 받는 지역이 많아요."
+    },
+    {
+      "num": 15,
+      "speaker": "A",
+      "en": "I have zero dollars and zero cents now.",
+      "ko": "저 이제 0달러 0센트예요.",
+      "note": ""
+    },
+    {
+      "num": 16,
+      "speaker": "B",
+      "en": "No problem. Hands are free.",
+      "ko": "괜찮습니다. 손은 공짜예요.",
+      "note": "free = 공짜인. 여기서는 '손으로 들고 가면 돈이 안 든다'는 농담."
+    }
+  ],
+  "reviewed": "gemini 2026-12-21 (fable 반영)"
 }

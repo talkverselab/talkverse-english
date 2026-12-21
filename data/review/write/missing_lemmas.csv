@@ -1,18 +1,18 @@
 lemma,reading,count,example
 excuse,,24,"Excuse me, water please."
-pizza,,14,Pizza? Half and half?
+pizza,,19,Pizza? Half and half?
 cake,,10,"So, cake or pizza for Maya's party?"
 scary,,7,Can I tell you something a little scary?
+grab,,6,Perfect. Grab the ball. We're already late.
 loud,,6,Too loud at night?
 owe,,6,Thanks. I owe you one.
 client,,6,i mean The clients seemed genuinely excited about it.
-grab,,5,Can you grab me a coffee?
+alarm,,5,My alarm didn't ring. You just saved my job!
 throat,,5,Excuse me. Something for a sore throat?
 jacket,,5,Yes. Two a day. And get a new jacket.
 stairs,,5,Breakfast tastes better after the stairs.
-laundry,,4,Wednesday's laundry day. Super important.
-alarm,,4,Smoke alarm. Your toast.
 receipt,,4,Email receipt or print?
+sandwich,,4,"Excuse me, how much is this sandwich?"
 rice,,4,Makes sense. How about kimchi fried rice?
 salary,,4,I sent the salary file to the team. I was confident about it.
 yogurt,,3,For you. Your yogurt.
@@ -23,16 +23,16 @@ costume,,3,Costume? This is just my normal clothes.
 brunch,,3,"Brunch time, right?"
 bagel,,3,Door's open. Get bagels.
 ha,,3,Ha! You were right behind me.
+slice,,3,Corner Slice Pizza. Pickup or delivery?
+fridge,,3,Oh no. That's the number on our fridge magnet.
 chip,,3,I'm here. Five bags of chips.
-taco,,3,"Excuse me, how much are the tacos?"
-buck,,3,A buck.
+tag,,3,Five forty-three? But the price tag says four ninety-nine!
 skip,,3,So skip those.
 swear,,3,I swear I didn't touch it.
 smell,,3,Oh. That's why my shirt smells like pepperoni.
 sink,,3,"Hi, I texted the landlord about the sink."
 slide,,3,I'll do the slides. For sure.
 laptop,,3,Same. My laptop dies fast.
-sandwich,,3,Sandwiches or salads?
 salad,,3,Sandwiches or salads?
 quit,,3,"Three times a week. I wanted to quit after the first day, though."
 fever,,3,Do you have a fever?
@@ -41,19 +41,19 @@ sesame,,3,I always go sesame. What about you?
 nina,,2,Oh! Like Nina?
 hungry,,2,I got hungry and walked back.
 chat,,2,Wait. Wrong chat.
-mia,,2,"Mia, when's your next date? Monday?"
+caf,,2,"Maya, I'm at the café. Where are you?"
+taco,,2,Literally twelve hours. Nobody eats tacos at seven in the morning.
+basketball,,2,"Jake, let's play basketball this week. Are you free on Monday?"
 wednesday,,2,Wednesday?
 toast,,2,Smoke alarm. Your toast.
-latte,,2,"One latte, please. And can I get your number?"
-storage,,2,"I do. A storage unit. For your stuff, not you."
+pepperoni,,2,"Fair enough. Hi, yes. One large pepperoni for delivery, please."
 ninth,,2,"Hey. Ninth floor, right?"
-bucks,,2,Two bucks. Screen's gonna ask you a question.
 upside,,2,The card is upside down.
+eighteen,,2,Eighteen more.
 nervous,,2,"Yes, a little nervous."
 halloween,,2,"It's Halloween, {name}. Everyone's in costume."
 dish,,2,Everyone brings a dish to share.
 beans,,2,Did I mention my aunt's green beans? They're awful.
-fridge,,2,The box is empty in the fridge.
 jealous,,2,Wait. Are you jealous?
 presentation,,2,"Guys, presentation's Thursday. Who's doing what?"
 deadline,,2,Deadline's tomorrow. We need that research.
@@ -104,25 +104,36 @@ trick,,1,Trick or treat!
 awake,,1,Morning! Are you awake?
 loser,,1,One shot. Loser buys dinner.
 roof,,1,Okay... and onto the roof.
-anytime,,1,"Hmm … anytime works. One, two, three, four, five!"
+sharp,,1,"Yes. Seven p.m. sharp. And {name}? Call me at a quarter to seven tomorrow morning, too."
+laundry,,1,"Monday is laundry day. No clean socks, no basketball."
+socks,,1,"Monday is laundry day. No clean socks, no basketball."
 burnt,,1,Just a little burnt.
 firefighters,,1,Bring the toast. Firefighters want to see it.
 downstairs,,1,Hi there. I live downstairs.
 guitar,,1,I think so. About the guitar.
-chocolate,,1,"Nice. Hot chocolate, please."
-subway,,1,"It's near the subway, and cats are fine."
+digit,,1,Seriously? It's only ten digits.
+shh,,1,Shh. Somebody picked up. ...Hello?
+pickup,,1,Corner Slice Pizza. Pickup or delivery?
+magnet,,1,Oh no. That's the number on our fridge magnet.
+memorize,,1,"You memorized the pizza place's number, not your own?"
+sixteen,,1,Same thing. So it's sixteen hundred each.
+math,,1,More than five hundred slices. I did the math.
 leash,,1,Maybe too friendly. Look at the leashes.
 tangled,,1,"Yeah, totally tangled."
 shy,,1,Quite shy. From another country.
+bucks,,1,Two bucks. Screen's gonna ask you a question.
 tip,,1,Wait. Tip? For a cookie?
 cookie,,1,Wait. Tip? For a cookie?
 napkin,,1,"Cool. Napkin for my tears, please?"
 headache,,1,"Yes, the headache one."
 reward,,1,Want to join our rewards?
 tap,,1,Try tapping it again.
+dime,,1,"A dime, ten cents. A nickel, five cents."
+nickel,,1,"A dime, ten cents. A nickel, five cents."
+penny,,1,"One, two, three pennies! Exact change!"
+exact,,1,"One, two, three pennies! Exact change!"
 stare,,1,So I stare at a wall to Chicago.
 blank,,1,"Yes, but my mind goes blank."
-eighteen,,1,Are you sure? That's illegal. Eighteen.
 smooth,,1,"Smooth. Okay, give me your phone."
 zombie,,1,That actually works. Business zombie?
 unemployed,,1,Next year I'm coming unemployed.
@@ -133,12 +144,11 @@ kimchi,,1,Makes sense. How about kimchi fried rice?
 fried,,1,Makes sense. How about kimchi fried rice?
 aunt,,1,Did I mention my aunt's green beans? They're awful.
 awful,,1,Did I mention my aunt's green beans? They're awful.
-slice,,1,Someone took the last two slices.
 lid,,1,"Yeah, and you left the lid open."
-pepperoni,,1,Oh. That's why my shirt smells like pepperoni.
 apologize,,1,Case closed. Apologize.
 ruin,,1,Sorry I ruined the surprise.
 podcast,,1,I'm a podcast person. I can act.
+mia,,1,I'm Mia. Nice to finally meet you.
 landlord,,1,"Hi, I texted the landlord about the sink."
 drain,,1,It won't drain. Water just sits there.
 upstairs,,1,Wait. Aren't you the guy from upstairs?
@@ -220,7 +230,6 @@ textbook,,1,"See? I need real practice, not textbook stuff."
 pronunciation,,1,No way. Your pronunciation was way too clean.
 alright,,1,"Alright, I watch some shows without subtitles sometimes."
 subtitles,,1,"Alright, I watch some shows without subtitles sometimes."
-tag,,1,Hold on… that tag is from the store next door.
 entrance,,1,Fair enough. So where's their entrance?
 symptoms,,1,Any other symptoms? Fever or cough?
 swallow,,1,No fever. Just hurts when I swallow.
@@ -280,6 +289,7 @@ inspection,,1,It expired yesterday. Call it a routine fridge inspection.
 bakery,,1,The place across the street is just a bakery.
 resignation,,1,"Fair enough. That's it, I'm handing in my resignation."
 basement,,1,Fine. The others are all down in the basement storage.
+storage,,1,Fine. The others are all down in the basement storage.
 olivia,,1,Olivia ran the annual budget. Four hundred pages. In color. Twice.
 plural,,1,Equipment doesn't take a plural. Neither does your common sense.
 confirmation,,1,"Three of every single item on the list, per the confirmation."
