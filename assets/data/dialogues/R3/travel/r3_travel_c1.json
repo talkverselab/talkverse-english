@@ -18,8 +18,8 @@
  "goal": "Ask for help and yield on the plane",
  "speakers": {
   "A": "{name}",
-  "B": "Passenger",
-  "C": "Flight attendant"
+  "B": "Gary",
+  "C": "Stephanie"
  },
  "register": "polite",
  "twist": 9,

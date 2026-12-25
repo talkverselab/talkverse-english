@@ -14,7 +14,7 @@
   "goal": "f와 p, r과 l을 구별해서 소리 내고, 식당에서 음식을 주문한다.",
   "speakers": {
     "A": "{name}",
-    "B": "Server",
+    "B": "Brenda",
     "C": "Jake"
   },
   "register": "polite",

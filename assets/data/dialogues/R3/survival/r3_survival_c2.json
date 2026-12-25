@@ -18,7 +18,7 @@
  "goal": "증상 말하고 약 고르기",
  "speakers": {
   "A": "{name}",
-  "B": "Pharmacist"
+  "B": "Monica"
  },
  "register": "polite",
  "twist": 9,

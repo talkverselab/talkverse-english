@@ -18,7 +18,7 @@
  "goal": "기계 안내 말과 직원 부르기",
  "speakers": {
   "A": "{name}",
-  "B": "Clerk"
+  "B": "Hailey"
  },
  "register": "mixed",
  "twist": 7,

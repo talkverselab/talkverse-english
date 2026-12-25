@@ -18,7 +18,7 @@
  "goal": "검색대 지시 알아듣기",
  "speakers": {
   "A": "{name}",
-  "B": "Officer"
+  "B": "Morgan"
  },
  "register": "polite",
  "twist": 8,

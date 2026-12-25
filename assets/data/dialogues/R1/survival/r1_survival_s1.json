@@ -19,7 +19,7 @@
  "goal": "못 알아들었을 때 Yes 로 때우면 생기는 일",
  "speakers": {
   "A": "{name}",
-  "B": "Cashier"
+  "B": "Frank"
  },
  "register": "polite",
  "twist": 7,

@@ -18,7 +18,7 @@
  "goal": "목적지 말하기와 가벼운 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Driver"
+  "B": "Joe"
  },
  "register": "casual",
  "twist": 0,

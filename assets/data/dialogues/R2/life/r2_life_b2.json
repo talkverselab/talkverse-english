@@ -18,7 +18,7 @@
  "goal": "이웃에게 부탁하기",
  "speakers": {
   "A": "{name}",
-  "B": "Neighbor"
+  "B": "Robin"
  },
  "register": "polite",
  "twist": 6,

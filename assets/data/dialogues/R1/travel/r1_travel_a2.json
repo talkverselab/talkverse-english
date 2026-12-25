@@ -18,7 +18,7 @@
  "goal": "자리 확인하고 부탁하기",
  "speakers": {
   "A": "{name}",
-  "B": "Stranger"
+  "B": "Walter"
  },
  "register": "polite",
  "twist": 6,

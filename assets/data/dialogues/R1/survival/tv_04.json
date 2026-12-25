@@ -14,7 +14,7 @@
   "goal": "값을 묻고, 달러와 센트로 가격을 읽고, 미국 동전 네 가지로 돈을 낸다.",
   "speakers": {
     "A": "{name}",
-    "B": "Cashier"
+    "B": "Eddie"
   },
   "register": "polite",
   "twist": 1,

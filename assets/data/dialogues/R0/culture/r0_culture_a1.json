@@ -19,7 +19,7 @@
  "goal": "Bless you 에 답하기",
  "speakers": {
   "A": "{name}",
-  "B": "Stranger"
+  "B": "Pat"
  },
  "register": "polite",
  "twist": 5,

@@ -18,7 +18,7 @@
  "goal": "Explain delivery location over the phone",
  "speakers": {
   "A": "{name}",
-  "B": "Driver"
+  "B": "Carlos"
  },
  "register": "polite",
  "twist": 10,

@@ -18,7 +18,7 @@
  "goal": "증상 말하고 시간 정하기",
  "speakers": {
   "A": "{name}",
-  "B": "Agent"
+  "B": "Barbara"
  },
  "register": "casual",
  "twist": 0,

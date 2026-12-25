@@ -18,7 +18,7 @@
  "goal": "예약 확인과 문제 해결 요청",
  "speakers": {
   "A": "{name}",
-  "B": "Agent"
+  "B": "Megan"
  },
  "register": "casual",
  "twist": 0,

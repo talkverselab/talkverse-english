@@ -19,7 +19,7 @@
  "goal": "자리 요청하기",
  "speakers": {
   "A": "{name}",
-  "B": "Agent"
+  "B": "Heather"
  },
  "register": "polite",
  "twist": 6,

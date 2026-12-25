@@ -18,7 +18,7 @@
  "goal": "인사 받는 법",
  "speakers": {
   "A": "{name}",
-  "B": "Cashier"
+  "B": "Frank"
  },
  "register": "casual",
  "twist": 5,

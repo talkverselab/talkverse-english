@@ -19,7 +19,7 @@
  "goal": "물·숫자 말하기",
  "speakers": {
   "A": "{name}",
-  "B": "Server"
+  "B": "Rosa"
  },
  "register": "polite",
  "twist": 6,

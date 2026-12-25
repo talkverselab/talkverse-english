@@ -19,7 +19,7 @@
  "goal": "계산대 질문에 고르는 말로 답하기",
  "speakers": {
   "A": "{name}",
-  "B": "Clerk"
+  "B": "Alex"
  },
  "register": "polite",
  "twist": 6,

@@ -14,7 +14,7 @@
   "goal": "How are you?를 인사로 알아듣고 Good, you?로 짧게 받는다. What's up?에는 Not much.라고 답한다.",
   "speakers": {
     "A": "{name}",
-    "B": "Cashier",
+    "B": "Ashley",
     "C": "Maya"
   },
   "register": "casual",

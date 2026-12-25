@@ -19,7 +19,7 @@
  "goal": "일터에서 지시 알아듣기",
  "speakers": {
   "A": "{name}",
-  "B": "Manager"
+  "B": "Linda"
  },
  "register": "polite",
  "twist": 5,

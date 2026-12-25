@@ -15,7 +15,7 @@
   "why": "가격표에 세금이 없고 동전마다 이름(quarter·dime·nickel·penny)이 따로 있어, 계산대에서 처음 당황하는 자리다.",
   "speakers": {
     "A": "{name}",
-    "B": "Cashier"
+    "B": "Eddie"
   },
   "register": "polite",
   "twist": 1,

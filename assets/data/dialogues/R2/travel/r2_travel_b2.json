@@ -18,7 +18,7 @@
  "goal": "체크인 말과 확인 질문",
  "speakers": {
   "A": "{name}",
-  "B": "Clerk"
+  "B": "Megan"
  },
  "register": "polite",
  "twist": 7,
