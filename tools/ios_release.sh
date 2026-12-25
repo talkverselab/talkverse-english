@@ -46,6 +46,7 @@ plist() {  # $1 = export|upload
 </dict></plist>
 P
 }
+rm -rf "$OUT"    # 앞서 만든 다른 앱의 .ipa 를 집지 않게
 plist export > build/ios/ExportOptions_export.plist
 xcodebuild -exportArchive -allowProvisioningUpdates -archivePath "$ARCHIVE" \
   -exportOptionsPlist build/ios/ExportOptions_export.plist -exportPath "$OUT" | grep -E "error|EXPORT" || true
@@ -68,8 +69,12 @@ fi
 
 if [[ " $* " != *" --no-upload "* ]]; then
   plist upload > build/ios/ExportOptions_upload.plist
-  if xcodebuild -exportArchive -allowProvisioningUpdates -archivePath "$ARCHIVE" \
-      -exportOptionsPlist build/ios/ExportOptions_upload.plist -exportPath build/ios/upload_log 2>&1 | grep -E "error|EXPORT|Upload"; then
+  # 성공은 EXPORT SUCCEEDED 로만 판정한다(전에는 error 줄만 나와도 「업로드 끝」으로 찍혔다)
+  LOG="build/ios/upload_$FLAVOR.log"
+  xcodebuild -exportArchive -allowProvisioningUpdates -archivePath "$ARCHIVE" \
+      -exportOptionsPlist build/ios/ExportOptions_upload.plist -exportPath build/ios/upload_log > "$LOG" 2>&1 || true
+  grep -E "error|EXPORT|Upload" "$LOG" || true
+  if grep -q "EXPORT SUCCEEDED" "$LOG"; then
     echo "App Store Connect 업로드 끝($FLAVOR 빌드 $BUILD) — 처리(5~15분) 뒤 TestFlight 에 나타난다."
   else
     echo "업로드 실패 — App Store Connect 에 앱 레코드(번들 ID $BUNDLE_ID)가 있는지 확인. 상세: 최신 /var/folders/**/Runner_*.xcdistributionlogs/IDEDistribution.standard.log" >&2
