@@ -17,6 +17,14 @@ import '../core/embed_env.dart';
 /// 뿌리(라틴·그리스 어근) 단어 패밀리 — 일본어앱 「패밀리 한자」(발음부) 자리의 영어 층(사용자 지시 2026-11-08).
 /// 어근 카드(절벽 구간별) → 가족 시트: 낱말을 앞가지·어근·뒷가지로 색을 나눠 보이고, 조각이 뜻이 되는 한 줄(힌트).
 /// 데이터 `assets/data/roots/roots_en.json`(`tools/roots_en.py`). 단어장(2,494어)에 있는 낱말은 누르면 단어 시트, 밖 낱말은 회색.
+/// 뿌리 찾기 — 뿌리·낱말의 글자, 영어 뜻, 한국어 뜻과 화면에 보이는 언어의 뜻에서 찾는다. [q] 는 소문자.
+bool rootMatches(RootFamily r, String q, Map<String, EnWord> dict) {
+  bool has(String x) => x.toLowerCase().contains(q);
+  bool gloss(String ko) => has(ko) || has(trWord(ko));
+  return has(r.root) || has(r.meaning) || gloss(r.ko) || r.forms.any(has) ||
+      r.words.any((w) => has(w.w) || gloss((dict[w.lw.toLowerCase()] ?? dict[w.w.toLowerCase()])?.ko ?? w.ko));
+}
+
 class RootsScreen extends StatefulWidget {
   const RootsScreen({super.key});
 
@@ -95,7 +103,7 @@ class _RootsScreenState extends State<RootsScreen> {
     final base = _level == 'ALL' ? _roots : _roots.where((r) => r.level == _level).toList();
     final q = _query.trim().toLowerCase();
     if (q.isEmpty) return base;
-    return base.where((r) => r.root.contains(q) || r.meaning.contains(q) || r.ko.contains(q) || r.forms.any((f) => f.contains(q)) || r.words.any((w) => w.w.contains(q) || w.ko.contains(q))).toList();
+    return base.where((r) => rootMatches(r, q, _dict)).toList();
   }
 
   void _openFamily(RootFamily r) {

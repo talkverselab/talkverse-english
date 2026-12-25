@@ -1,4 +1,5 @@
 import 'package:english_universe/core/theme.dart';
+import 'package:english_universe/core/ui_lang.dart';
 import 'package:english_universe/screens/roots_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -40,5 +41,19 @@ void main() {
     await waitFor(t, find.text('닮은꼴'));
     expect(find.text('닮은꼴'), findsOneWidget);
     expect(find.text('단어장 밖'), findsNothing);
+  });
+
+  test('뜻으로 찾기: 화면에 보이는 언어의 뜻으로도 찾는다', () {
+    addTearDown(() => UiLang.debugSet('ko', const {}));
+    final r = RootFamily.fromJson({
+      'root': 'ver', 'origin': '', 'meaning': 'true', 'ko': '참된', 'level': 'R1', 'forms': ['ver'], 'best': 63,
+      'words': [{'w': 'very', 'parts': ['', 'ver', 'y'], 'hint': '', 'rank': 63, 'level': 'R1', 'ko': '매우', 'pos': 'adv', 'pre': '', 'x': false, 'lw': 'very', 'l': false}],
+    });
+    expect(rootMatches(r, '참된', const {}), isTrue);
+    expect(rootMatches(r, 'verdadero', const {}), isFalse);
+    UiLang.debugSet('es', const {'참된': 'Verdadero', '매우': 'muy'});
+    expect(rootMatches(r, 'verdadero', const {}), isTrue);
+    expect(rootMatches(r, 'muy', const {}), isTrue);
+    expect(rootMatches(r, 'zzz', const {}), isFalse);
   });
 }
