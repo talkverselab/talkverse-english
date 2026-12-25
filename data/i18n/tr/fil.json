@@ -765,6 +765,14 @@
 "이메일": "Email",
 "이메일 또는 비밀번호가 맞지 않습니다.": "Mali ang email o password.",
 "카카오": "Kakao",
-"카카오 로그인": "Mag-sign in gamit ang Kakao"
+"카카오 로그인": "Mag-sign in gamit ang Kakao",
+"그림 내려받기": "I-download ang mga larawan",
+"그림을 내려받는 중": "Dina-download ang mga larawan",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Inirerekomendang mag-download gamit ang Wi-Fi. Kung pipiliin ang「Mamaya na」, bubuksan ang app nang hindi nagda-download.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Maaari mong i-download ang mga ito anumang oras sa「Profile · Settings」.",
+"그만 받고 앱 열기": "Ihinto ang pag-download at buksan ang app",
+"그림 {0}장을 받지 못했어요.": "Hindi na-download ang {0} larawan.",
+"다시 받기": "I-download muli",
+"앱 열기": "Buksan ang app"
 }
 }

@@ -16,9 +16,12 @@ HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
 KEEP_HAN = re.compile('[「」ㄱ-ㅎ]')  # 한글 낱자를 보기로 드는 발음 설명은 한글이 남아도 된다
 
+# 새 코드에서는 빠졌지만 깔려 있는 앱(빌드 67까지)이 아직 쓰는 문구 — 서버 묶음에서 빼면 그 앱에서 한국어로 나온다
+KEEP_OLD = {'그림 준비', '나중에 — 앱 먼저 열기', '나중에 — 받기를 멈추고 앱 열기', '모바일 데이터로 받으면 요금이 들 수 있어요. Wi-Fi 에서 받기를 권해요.'}
+
 
 def main():
-    S = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    S = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s']) | KEEP_OLD
     out_dir = ROOT / 'assets/data/i18n'
     out_dir.mkdir(parents=True, exist_ok=True)
     for p in sorted(glob.glob(str(ROOT / 'data/i18n/tr/*.json'))):

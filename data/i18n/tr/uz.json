@@ -765,6 +765,14 @@
 "이메일": "Email",
 "이메일 또는 비밀번호가 맞지 않습니다.": "Email yoki parol noto‘g‘ri.",
 "카카오": "Kakao",
-"카카오 로그인": "Kakao orqali kirish"
+"카카오 로그인": "Kakao orqali kirish",
+"그림 내려받기": "Rasmlarni yuklab olish",
+"그림을 내려받는 중": "Rasmlar yuklab olinmoqda",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi-Fi orqali yuklab olish tavsiya etiladi. «Keyinroq»ni tanlasangiz, yuklamasdan ilova ochiladi.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Ularni istalgan vaqtda «Profil · Sozlamalar» bo‘limida yuklab olishingiz mumkin.",
+"그만 받고 앱 열기": "Yuklashni to'xtatib, ilovani ochish",
+"그림 {0}장을 받지 못했어요.": "{0} ta rasm yuklab olinmadi.",
+"다시 받기": "Qayta yuklab olish",
+"앱 열기": "Ilovani ochish"
 }
 }

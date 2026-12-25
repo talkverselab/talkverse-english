@@ -731,6 +731,14 @@
 "이메일 또는 비밀번호가 맞지 않습니다.": "Incorrect email or password.",
 "카카오": "Kakao",
 "카카오 로그인": "Sign in with Kakao",
-"아이": "child"
+"아이": "child",
+"그림 내려받기": "Download pictures",
+"그림을 내려받는 중": "Downloading pictures",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We recommend downloading on Wi-Fi. If you choose \"Later\", the app opens without downloading.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "You can download them anytime in \"Profile · Settings\".",
+"그만 받고 앱 열기": "Stop downloading and open the app",
+"그림 {0}장을 받지 못했어요.": "Couldn't download {0} pictures.",
+"다시 받기": "Download again",
+"앱 열기": "Open app"
 }
 }

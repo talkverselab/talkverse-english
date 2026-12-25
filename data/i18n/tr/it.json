@@ -765,6 +765,14 @@
 "이메일": "Email",
 "이메일 또는 비밀번호가 맞지 않습니다.": "Email o password non corretti.",
 "카카오": "Kakao",
-"카카오 로그인": "Accedi con Kakao"
+"카카오 로그인": "Accedi con Kakao",
+"그림 내려받기": "Scarica le immagini",
+"그림을 내려받는 중": "Download delle immagini in corso",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Si consiglia di scaricare con il Wi-Fi. Se scegli «Più tardi», l’app si apre senza scaricare.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Puoi scaricarle quando vuoi in «Profilo · Impostazioni».",
+"그만 받고 앱 열기": "Interrompi e apri l’app",
+"그림 {0}장을 받지 못했어요.": "Impossibile scaricare {0} immagini.",
+"다시 받기": "Scarica di nuovo",
+"앱 열기": "Apri l’app"
 }
 }

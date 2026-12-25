@@ -22,6 +22,8 @@ import '../widgets/app_family.dart';
 import '../widgets/stress_toggle.dart';
 import 'about_screen.dart';
 import 'license_screen.dart';
+import 'sync_screen.dart';
+import '../services/content_sync.dart';
 import '../core/prefs.dart';
 import '../embed.dart' show embedded, switchLanguage;
 
@@ -192,6 +194,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
       _SettingsGroup(items: [
         _SettingItem(icon: Icons.language, title: tr('화면 언어'), subtitle: UiLang.nameOf(UiLang.code), onTap: () => openFull(context, (_) => const UiLangSelectScreen())),
       ]),
+      // 「나중에」로 남은 그림 이어 받기 — 다 받았으면 안 보인다(2026-12-25)
+      ValueListenableBuilder<SyncProgress>(
+        valueListenable: ContentSync.instance.progress,
+        builder: (context, _, _) {
+          final (n, mb) = ContentSync.instance.estimate;
+          if (n == 0) return const SizedBox.shrink();
+          return Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: _SettingsGroup(items: [
+              _SettingItem(icon: Icons.download_outlined, title: tr('그림 내려받기'), subtitle: trf('그림 {0}장 · 약 {1}MB', [n, mb]), onTap: () => openFull(context, (_) => const SyncScreen())),
+            ]),
+          );
+        },
+      ),
       const SizedBox(height: 8),
       const SizedBox(height: 8),
       _SettingsGroup(items: [
