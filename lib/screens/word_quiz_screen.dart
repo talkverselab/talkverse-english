@@ -70,7 +70,8 @@ List<QuizQuestion> buildRound(List<EnWord> pool, {List<EnWord>? all, int size = 
 }
 
 /// 한국어 뜻과 화면 언어 뜻의 갈래 — 겹침을 볼 때 쓴다.
-Set<String> _meanings(EnWord w) => {for (final p in [...glossParts(w.ko), ...glossParts(trWord(w.ko))]) p.toLowerCase()};
+Set<String> _meanings(EnWord w) => {for (final p in [...glossParts(w.ko), ...glossParts(trWord(w.ko))]) p.toLowerCase().replaceFirst(_posMark, '')};
+final _posMark = RegExp(r'^(n|v|a|adv) '); // 「검토 / v 검토하다」의 품사 표시
 
 class _WordQuizScreenState extends State<WordQuizScreen> {
   static const _levels = ['R1', 'R3', 'R4', 'R5', 'R6', 'ALL'];

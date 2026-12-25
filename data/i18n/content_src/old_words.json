@@ -18,5 +18,421 @@
 {
 "ko": "그물/순수한",
 "en": "net"
+},
+{
+"ko": "동료 / v 연관 짓다",
+"en": "associate"
+},
+{
+"ko": "일하다/일",
+"en": "work"
+},
+{
+"ko": "상태/주",
+"en": "state"
+},
+{
+"ko": "장소",
+"en": "place"
+},
+{
+"ko": "찾았다(find 과거)",
+"en": "found"
+},
+{
+"ko": "이름",
+"en": "name"
+},
+{
+"ko": "바꾸다/변화",
+"en": "change"
+},
+{
+"ko": "머리",
+"en": "head"
+},
+{
+"ko": "주문/순서",
+"en": "order"
+},
+{
+"ko": "파티/정당",
+"en": "party"
+},
+{
+"ko": "달리다",
+"en": "run"
+},
+{
+"ko": "과정/코스",
+"en": "course"
+},
+{
+"ko": "지역의",
+"en": "local"
+},
+{
+"ko": "오는 중(come)",
+"en": "coming"
+},
+{
+"ko": "통제하다",
+"en": "control"
+},
+{
+"ko": "지불하다",
+"en": "pay"
+},
+{
+"ko": "~할 예정인",
+"en": "due"
+},
+{
+"ko": "떠나다",
+"en": "leave"
+},
+{
+"ko": "머무르다",
+"en": "stay"
+},
+{
+"ko": "확인하다",
+"en": "check"
+},
+{
+"ko": "더 멀리/더 나아가",
+"en": "further"
+},
+{
+"ko": "계획",
+"en": "plan"
+},
+{
+"ko": "이용 가능한",
+"en": "available"
+},
+{
+"ko": "만나다",
+"en": "meet"
+},
+{
+"ko": "기회",
+"en": "chance"
+},
+{
+"ko": "과정",
+"en": "process"
+},
+{
+"ko": "공부하다",
+"en": "study"
+},
+{
+"ko": "맑은/분명한",
+"en": "clear"
+},
+{
+"ko": "판/탑승하다",
+"en": "board"
+},
+{
+"ko": "좋은/괜찮은",
+"en": "fine"
+},
+{
+"ko": "쟁점/문제",
+"en": "issue"
+},
+{
+"ko": "용어/학기",
+"en": "term"
+},
+{
+"ko": "프로젝트",
+"en": "project"
+},
+{
+"ko": "계좌/설명",
+"en": "account"
+},
+{
+"ko": "위치/자세",
+"en": "position"
+},
+{
+"ko": "잡다",
+"en": "hold"
+},
+{
+"ko": "돌아오다",
+"en": "return"
+},
+{
+"ko": "선물/현재",
+"en": "present"
+},
+{
+"ko": "훈련",
+"en": "training"
+},
+{
+"ko": "청구서",
+"en": "bill"
+},
+{
+"ko": "따라가다",
+"en": "follow"
+},
+{
+"ko": "비율",
+"en": "rate"
+},
+{
+"ko": "저장하다/구하다",
+"en": "save"
+},
+{
+"ko": "걸음",
+"en": "step"
+},
+{
+"ko": "앞으로",
+"en": "forward"
+},
+{
+"ko": "열쇠",
+"en": "key"
+},
+{
+"ko": "검토/후기",
+"en": "review"
+},
+{
+"ko": "더 낮은",
+"en": "lower"
+},
+{
+"ko": "재산",
+"en": "property"
+},
+{
+"ko": "완전한/끝내다",
+"en": "complete"
+},
+{
+"ko": "기사",
+"en": "article"
+},
+{
+"ko": "숫자/모양/알아내다",
+"en": "figure"
+},
+{
+"ko": "종이",
+"en": "paper"
+},
+{
+"ko": "연습하다/연습",
+"en": "practice"
+},
+{
+"ko": "접근/접속",
+"en": "access"
+},
+{
+"ko": "제공하다/제안하다",
+"en": "offer"
+},
+{
+"ko": "메모/기록하다",
+"en": "note"
+},
+{
+"ko": "요금/청구하다",
+"en": "charge"
+},
+{
+"ko": "판매",
+"en": "sales"
+},
+{
+"ko": "연락",
+"en": "contact"
+},
+{
+"ko": "떨어뜨리다/방울",
+"en": "drop"
+},
+{
+"ko": "진술/성명",
+"en": "statement"
+},
+{
+"ko": "수집품",
+"en": "collection"
+},
+{
+"ko": "주제/과목",
+"en": "subject"
+},
+{
+"ko": "주장하다",
+"en": "claim"
+},
+{
+"ko": "규칙적인",
+"en": "regular"
+},
+{
+"ko": "단위",
+"en": "unit"
+},
+{
+"ko": "자라는(grow 진행)",
+"en": "growing"
+},
+{
+"ko": "여는/개막",
+"en": "opening"
+},
+{
+"ko": "닿다/도달하다",
+"en": "reach"
+},
+{
+"ko": "방향",
+"en": "direction"
+},
+{
+"ko": "배우는/학습(learn 진행)",
+"en": "learning"
+},
+{
+"ko": "수술/작동",
+"en": "operation"
+},
+{
+"ko": "주소",
+"en": "address"
+},
+{
+"ko": "알아차리다/공지",
+"en": "notice"
+},
+{
+"ko": "나르다",
+"en": "carry"
+},
+{
+"ko": "상",
+"en": "award"
+},
+{
+"ko": "위치",
+"en": "location"
+},
+{
+"ko": "찾는(find 진행)",
+"en": "finding"
+},
+{
+"ko": "제공하다/섬기다",
+"en": "serve"
+},
+{
+"ko": "이익",
+"en": "benefit"
+},
+{
+"ko": "특징",
+"en": "feature"
+},
+{
+"ko": "기금",
+"en": "fund"
+},
+{
+"ko": "듣는/청력(hear 진행)",
+"en": "hearing"
+},
+{
+"ko": "권위",
+"en": "authority"
+},
+{
+"ko": "그리다",
+"en": "draw"
+},
+{
+"ko": "들어가다",
+"en": "enter"
+},
+{
+"ko": "공급",
+"en": "supply"
+},
+{
+"ko": "복사(하다)",
+"en": "copy"
+},
+{
+"ko": "주인/진행자",
+"en": "host"
+},
+{
+"ko": "저널/일기",
+"en": "journal"
+},
+{
+"ko": "음량/부피",
+"en": "volume"
+},
+{
+"ko": "파일/서류철",
+"en": "file"
+},
+{
+"ko": "올리다/기르다",
+"en": "raise"
+},
+{
+"ko": "제안하다",
+"en": "suggest"
+},
+{
+"ko": "참조/언급",
+"en": "reference"
+},
+{
+"ko": "관객",
+"en": "audience"
+},
+{
+"ko": "이동/이체",
+"en": "transfer"
+},
+{
+"ko": "용량/능력",
+"en": "capacity"
+},
+{
+"ko": "관절/공동의",
+"en": "joint"
+},
+{
+"ko": "고정된/고쳤다",
+"en": "fixed"
+},
+{
+"ko": "발사하다/출시",
+"en": "launch"
+},
+{
+"ko": "조사",
+"en": "survey"
+},
+{
+"ko": "입장/항목",
+"en": "entry"
 }
 ]

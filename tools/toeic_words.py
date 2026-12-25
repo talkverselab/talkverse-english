@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
-from toeic_gloss import G, I  # noqa: E402
+from toeic_gloss import G, I, T  # noqa: E402
 
 POS = {'n': 'n.', 'v': 'v.', 'a': 'adj.', 'adv': 'adv.', 'prep': 'prep.'}
 OURS_POS = {'noun': 'n.', 'verb': 'v.', 'adj': 'adj.', 'adv': 'adv.', 'prep': 'prep.', 'pron': 'pron.', 'conj': 'conj.', 'det': 'det.', 'aux': 'aux.', 'num': 'num.', 'intj': 'intj.'}
@@ -24,10 +24,13 @@ def main():
     a, rest = [], []
     for w in heads:
         e = ours.get(w)
-        if e:
+        if e and w in T:  # 토익에서 자주 나오는 뜻을 앞세운 것
+            p, ko = T[w].split('|', 1)
+            a.append({'w': w, 'pos': POS[p], 'ko': ko, 'grp': 'A', 'rank': int(e['rank']), 'level': e['level']})
+        elif e:
             a.append({'w': w, 'pos': OURS_POS.get(e['pos'], e['pos']), 'ko': e['ko'], 'grp': 'A', 'rank': int(e['rank']), 'level': e['level']})
         elif w in G:
-            p, ko = G[w].split('|', 1)
+            p, ko = T.get(w, G[w]).split('|', 1)
             rest.append({'w': w, 'pos': POS[p], 'ko': ko, 'grp': GRP[p], 'rank': 0, 'level': ''})
         else:
             raise SystemExit(f'뜻 없음: {w} — tools/toeic_gloss.py 에 추가')

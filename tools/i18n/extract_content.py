@@ -34,7 +34,7 @@ def main():
     s = json.loads((ROOT / 'assets/data/sentences/en_l0_sentences.json').read_text(encoding='utf-8'))
     put('sentences', [(x.get('ko', ''), x['en']) for st in s['sets'] for x in st['sentences']])
     shown = {w['word'].lower() for w in json.loads((ROOT / 'assets/data/freq/conv_words_en.json').read_text(encoding='utf-8'))['words']}
-    for q in (ROOT / 'assets/data/dialogues').glob('R*/*/*.json'):
+    for q in [*(ROOT / 'assets/data/dialogues').glob('R*/*/*.json'), *(ROOT / 'assets/data/toeic/dialogues').glob('T*/*/*.json')]:
         for t in json.loads(q.read_text(encoding='utf-8'))['turns']:
             shown |= {x[1].lower() for x in t.get('lemmas', [])}
     with open(ROOT / 'assets/data/words/en_words.csv', encoding='utf-8') as f:

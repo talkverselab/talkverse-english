@@ -215,11 +215,6 @@
 "kind": "word"
 },
 {
-"ko": "닫힌",
-"en": "closed",
-"kind": "word"
-},
-{
 "ko": "밖으로(ex) 닫아 내다 → 제외하다",
 "en": "exclude",
 "kind": "hint"
@@ -1998,11 +1993,6 @@
 "ko": "규칙(regula)에 맞는 → 규칙적인",
 "en": "regular",
 "kind": "hint"
-},
-{
-"ko": "지역 전체의",
-"en": "regional",
-"kind": "word"
 },
 {
 "ko": "지켜보다(guard) → ~에 관하여 — 모양만 닮은 다른 뿌리",

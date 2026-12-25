@@ -152,7 +152,8 @@ far further farther'''.splitlines():
         IRREGULAR.setdefault(p, parts[0])
 IRREGULAR.update({'better': 'good', 'best': 'good', 'worse': 'bad', 'worst': 'bad', 'left': 'leave', 'lives': 'life', 'leaves': 'leave', 'bit': 'bit',
     # 줄이면 다른 낱말이 되는 것(uk 12-26 WORDCHECK2 다 — news>new, staring>star …)
-    'staring': 'stare', 'stared': 'stare', 'added': 'add', 'adding': 'add', **{w: w for w in 'news bowling lively stuck hardly stuffed parking career goods accounting folder missing'.split()}})  # a bit 이 bite 로 가지 않게(2026-11-22)
+    'staring': 'stare', 'stared': 'stare', 'added': 'add', 'adding': 'add', **{w: w for w in ('news bowling lively stuck hardly stuffed parking career goods accounting folder missing '
+        'really actually honestly finally seriously totally usually completely properly quickly perfectly obviously tired worried lovely friendly interesting amazing excited married marketing teacher manager worker sales building meeting included closed').split()}})  # a bit 이 bite 로 가지 않게(2026-11-22)
 
 def load_vocab():
     out = {}
