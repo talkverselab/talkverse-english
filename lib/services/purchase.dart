@@ -3,12 +3,14 @@ import 'dart:convert';
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/billing_client_wrappers.dart' show PurchaseStateWrapper, ReplacementMode;
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/prefs.dart';
+import 'account.dart';
 
 /// 판매 상품 하나 — 가격은 스토어가 정한다(코드에 원화·할인을 두지 않음, PAYWALL_SPEC §3).
 class Plan {
@@ -20,7 +22,7 @@ class Plan {
 }
 
 /// 앱 안 결제(이용권) — 결제는 스토어(iOS StoreKit · Android Play Billing), 결과는 기기에 저장(PAYWALL_SPEC §4).
-/// 일본어앱 lib/services/purchase.dart 를 옮기고 계정 연결(로그인)만 뺐다 — 영어앱엔 로그인이 없다. 서버 검증은 나중에 uk.
+/// 일본어앱 lib/services/purchase.dart 를 옮김. 로그인했으면 영수증을 서버로 보내 계정에 붙인다(로그인 전이면 [pendingKey] 에 모아 둠).
 /// - 언어 상품 `lang_en_1m`·`_3m`·`_1y`(자동 갱신 구독)·`_life`(평생), 종합 `all_1y`·`all_life`.
 /// - 구독 기한(기기): iOS 는 거래마다 날짜가 새로 오므로 「거래 시각 + 기간 + 3일」. 안드로이드는 갱신돼도 첫 결제일이 그대로 와서
 ///   그 계산이면 첫 갱신 뒤 잠긴다 → 스토어가 「지금 가진 구독」으로 돌려주면(시작 때 조용한 복원·구매) 그때부터 3일 더 열어 두고,
@@ -39,6 +41,7 @@ class Purchase {
     Plan('all_life', 0, bundle: true),
   ];
   static const _key = 'entitlement_v1';
+  static const pendingKey = 'iap_pending'; // 서버로 보낼 영수증
   static const allKey = 'all_entitlement_v1'; // 접두 없음 — 통합 앱의 모든 언어가 같이 본다
 
   /// 상품 ID → 만료 시각(ms, 평생이면 0)
@@ -94,6 +97,8 @@ class Purchase {
       load.value = 'fail';
       return;
     }
+    Account.user.removeListener(_onAccount);
+    Account.user.addListener(_onAccount);
     if (ownStream) _sub ??= InAppPurchase.instance.purchaseStream.listen(onPurchaseUpdates, onError: (_) => status.value = 'error');
     await reloadProducts();
     // 시작 때 복원 조회는 안드로이드만(조용히). iOS 는 restorePurchases 가 Apple ID 암호 창을 띄울 수 있어
@@ -195,6 +200,7 @@ class Purchase {
         case PurchaseStatus.restored:
           if (id != null) {
             await grant(id, int.tryParse(pd.transactionDate ?? ''), live: pd is GooglePlayPurchaseDetails);
+            unawaited(_queueReceipt(pd));
             final exp = owned.value[id] ?? 0;
             if (pd.status == PurchaseStatus.restored && exp != 0 && exp <= DateTime.now().millisecondsSinceEpoch) {
               // 기한이 끝난 옛 구독은 「복원됨」으로 세지 않는다(창을 닫지 않고 「기간이 끝난 구독」 안내)
@@ -235,6 +241,65 @@ class Purchase {
       final raw = await SharedPreferences.getInstance();
       final all = _read(raw.getString(allKey))..[id] = owned.value[id]!;
       await raw.setString(allKey, jsonEncode(all));
+    }
+  }
+
+  // ── 서버 영수증(POST /me/purchases) — 계정에 붙으면 다른 기기에서도 이용권이 열린다 ──
+  static void _onAccount() {
+    if (Account.signedIn) flushReceipts();
+  }
+
+  static Future<void> _queueReceipt(PurchaseDetails pd) async {
+    final rec = {
+      'platform': Platform.isIOS ? 'ios' : 'android',
+      'product_id': pd.productID,
+      if (Platform.isIOS) 'transaction_id': pd.purchaseID,
+      if (Platform.isAndroid) 'purchase_token': pd.verificationData.serverVerificationData,
+    };
+    await queueReceipt(rec);
+    await flushReceipts();
+  }
+
+  @visibleForTesting
+  static Future<void> queueReceipt(Map<String, dynamic> rec) async {
+    final p = await Prefs.getInstance();
+    await p.setStringList(pendingKey, {...?p.getStringList(pendingKey), jsonEncode(rec)}.toList());
+  }
+
+  static bool _flushing = false, _again = false;
+
+  /// 쌓인 영수증을 계정에 붙인다. 서버가 받은 것(200)과 잘못된 것(400)만 지우고 나머지는 남겨 다음에 다시 보낸다.
+  /// 한 번에 하나만 돈다 — 보내는 사이 들어온 영수증은 끝난 뒤 이어서 보낸다.
+  static Future<void> flushReceipts({http.Client? client, @visibleForTesting Future<String?> Function()? token}) async {
+    if (_flushing) {
+      _again = true;
+      return;
+    }
+    _flushing = true;
+    var sent = false;
+    try {
+      final at = await (token ?? Account.accessToken)();
+      if (at == null) return;
+      final p = await Prefs.getInstance();
+      for (final s in [...?p.getStringList(pendingKey)]) {
+        try {
+          final uri = Uri.parse('${Account.base}/me/purchases');
+          final headers = {'Authorization': 'Bearer $at', 'Content-Type': 'application/json'};
+          final body = jsonEncode({...jsonDecode(s) as Map<String, dynamic>, 'client_id': Account.clientId});
+          final r = await (client?.post(uri, headers: headers, body: body) ?? http.post(uri, headers: headers, body: body)).timeout(const Duration(seconds: 15));
+          if (r.statusCode == 200) sent = true;
+          if (r.statusCode == 200 || r.statusCode == 400) {
+            await p.setStringList(pendingKey, [...?p.getStringList(pendingKey)]..remove(s));
+          }
+        } catch (_) {} // 연결 실패 — 남겨 두고 다음에
+      }
+    } finally {
+      _flushing = false;
+    }
+    if (sent && token == null) await Account.refresh(); // 이용권 다시 받기
+    if (_again) {
+      _again = false;
+      await flushReceipts(client: client, token: token);
     }
   }
 

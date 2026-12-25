@@ -5,7 +5,6 @@ import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/level_label.dart';
 import '../services/entitlement.dart';
-import '../services/purchase.dart';
 import 'paywall_screen.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
@@ -424,7 +423,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   @override
   Widget build(BuildContext context) {
     // 이용권이 필요한 편(`free` 가 없는 편, PAYWALL_SPEC §2) — 숨기지 않고 자물쇠 + 결제 화면. 사면 그 자리에서 열린다.
-    return ValueListenableBuilder(valueListenable: Purchase.owned, builder: (context, _, _) => Entitlement.episodeOpen(d) ? _open(context) : _locked(context));
+    return ListenableBuilder(listenable: Entitlement.changes, builder: (context, _) => Entitlement.episodeOpen(d) ? _open(context) : _locked(context));
   }
 
   Widget _locked(BuildContext context) => Scaffold(

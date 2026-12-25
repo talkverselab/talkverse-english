@@ -76,7 +76,6 @@ class _CustomScriptScreenState extends State<CustomScriptScreen> {
     }
     switch (r.error) {
       case 'paid_required':
-        // 영어앱은 아직 로그인·이용권이 없다 — 안내만(결제 흐름이 생기면 일본어앱처럼 이용권 화면으로)
         _snack(tr('첫 1편은 무료예요. 다음 편부터는 이용권이 필요해요'), AppColors.kinDeep);
       case 'monthly_limit':
         _snack(trf('이번 달 맞춤 회화를 모두 만들었어요({0}편). 다음 달 1일(한국 시간)에 다시 만들 수 있어요', [_svc.lastLimit ?? 5]), AppColors.kinDeep);

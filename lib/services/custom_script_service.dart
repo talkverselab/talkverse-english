@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show debugPrint;
 import '../core/prefs.dart';
 
 import 'dialogue_service.dart';
+import 'account.dart';
 
 /// 맞춤 회화(고유 스크립트) — 2026-11-02. 계약: `docs/CUSTOM_SCRIPT_API.md`.
 ///
@@ -225,7 +226,9 @@ class CustomScriptService {
       final req = await client.openUrl(method, Uri.parse(url));
       req.headers.contentType = ContentType.json;
       req.headers.set('User-Agent', 'talkverse-en-app/1.0');
-      // 영어앱은 아직 로그인이 없어 토큰을 안 보낸다(로그인이 생기면 일본어앱처럼 Authorization: Bearer)
+      // 로그인돼 있으면 Talkverse ID 토큰 — 서버가 계정 이용권을 볼 수 있게(일본어앱과 같음)
+      final at = await Account.accessToken();
+      if (at != null) req.headers.set('Authorization', 'Bearer $at');
       if (body != null) req.write(json.encode(body));
       final res = await req.close().timeout(const Duration(seconds: 15));
       final text = await res.transform(utf8.decoder).join();

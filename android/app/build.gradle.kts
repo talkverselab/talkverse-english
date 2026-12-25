@@ -48,6 +48,7 @@ android {
         create("english") {
             dimension = "app"
             applicationId = "com.talkverse.english_universe"
+            manifestPlaceholders["authScheme"] = "talkverse.en"   // 로그인 콜백 — 서버에 등록된 값(리뷰 빌드도 같음)
             // 리뷰 전용 빌드(-PreviewBuild=true, .github/workflows/review.yml 만): 앱 ID·이름·스킴을 달리해 제출 후보와 나란히 깔린다
             if (project.hasProperty("reviewBuild")) {
                 applicationIdSuffix = ".review"
@@ -63,18 +64,21 @@ android {
             applicationId = "com.talkverse.toeic"
             resValue("string", "app_name", "TOEIC Universe")
             manifestPlaceholders["appScheme"] = "talkverse-toeic"
+            manifestPlaceholders["authScheme"] = "talkverse.en.toeic"
         }
         create("toeic_speaking") {
             dimension = "app"
             applicationId = "com.talkverse.toeic_speaking"
             resValue("string", "app_name", "TOEIC Speaking Universe")
             manifestPlaceholders["appScheme"] = "talkverse-toeicspeaking"
+            manifestPlaceholders["authScheme"] = "talkverse.en.toeicspeaking"
         }
         create("opic") {
             dimension = "app"
             applicationId = "com.talkverse.opic"
             resValue("string", "app_name", "OPIc Universe")
             manifestPlaceholders["appScheme"] = "talkverse-opic"
+            manifestPlaceholders["authScheme"] = "talkverse.en.opic"
         }
     }
 

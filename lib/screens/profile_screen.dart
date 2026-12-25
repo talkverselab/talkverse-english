@@ -6,7 +6,10 @@ import '../core/l10n.dart';
 import '../core/ui_lang.dart';
 import 'ui_lang_select_screen.dart';
 import '../services/entitlement.dart';
-import '../services/purchase.dart';
+import '../services/account.dart';
+import '../services/usage.dart';
+import '../widgets/legal_links.dart';
+import 'login_screen.dart';
 import 'paywall_screen.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
@@ -23,7 +26,7 @@ import '../core/prefs.dart';
 import '../embed.dart' show embedded, switchLanguage;
 
 /// 「프로필」 — 성과 · 기록 · 학습자 프로필(이름·성별) · 설정 · 정보(2026-11-07 메뉴 정리).
-/// 계정(Talkverse ID 로그인·이용권)은 사용자가 「착수」 한 뒤 붙인다(공통 프롬프터 §11).
+/// 계정(Talkverse ID 로그인, 선택)·이용권은 맨 위(2026-12-25).
 class ProfileScreen extends StatefulWidget {
   final bool embedded; // 「프로필」 탭 안(앱바·스크롤 없이, 바깥 ListView 에 들어감)
   const ProfileScreen({super.key, this.embedded = false});
@@ -41,6 +44,70 @@ class _ProfileScreenState extends State<ProfileScreen> {
     PackageInfo.fromPlatform().then((p) {
       if (mounted) setState(() => _version = '${p.version} (${p.buildNumber})');
     });
+    Account.user.addListener(_loadUsage);
+    _loadUsage();
+  }
+
+  UsageSummary? _usage; // 유료 화면 열람률(로그인했고 서버가 답할 때만)
+  Future<void> _loadUsage() async {
+    final u = Account.signedIn ? await UsageSummary.fetch() : null;
+    if (mounted) setState(() => _usage = u);
+  }
+
+  @override
+  void dispose() {
+    Account.user.removeListener(_loadUsage);
+    super.dispose();
+  }
+
+  /// 로그인 전: 로그인 / 로그인 뒤: 이름·이메일·로그아웃·계정 삭제(스토어 심사 요구). 그 아래 이용권·열람률.
+  Widget _accountSection() => ListenableBuilder(
+        listenable: Listenable.merge([Account.user, Entitlement.changes]),
+        builder: (context, _) {
+          final u = Account.user.value, usage = _usage;
+          return _SettingsGroup(items: [
+            if (u == null)
+              _SettingItem(icon: Icons.account_circle_outlined, title: tr('로그인'), subtitle: tr('Talkverse 계정 하나로 모든 앱에서 (선택)'), onTap: () => LoginScreen.open(context))
+            else ...[
+              _SettingItem(icon: Icons.account_circle, title: (u['display_name'] as String?) ?? tr('이름 없음'), subtitle: (u['email'] as String?) ?? ''),
+              _SettingItem(icon: Icons.logout, title: tr('로그아웃'), subtitle: tr('이 기기에서만 로그아웃'), onTap: () => Account.signOut()),
+              _SettingItem(icon: Icons.person_remove_outlined, title: tr('계정 삭제'), subtitle: tr('서버의 개인정보 삭제 · 모든 기기 로그아웃'), onTap: () => _confirmDelete(context)),
+            ],
+            _SettingItem(
+              icon: Icons.workspace_premium_outlined,
+              title: tr('이용권'),
+              subtitle: Entitlement.owned ? tr('이용 중 — 모든 단계·회화가 열려 있어요') : tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 S6부터'),
+              onTap: () => PaywallScreen.show(context),
+            ),
+            if (u != null && usage != null)
+              _SettingItem(
+                icon: Icons.fact_check_outlined,
+                title: trf('유료 화면 열람 {0}/{1} ({2}%)', [usage.viewed, usage.total, usage.pct]),
+                subtitle: Usage.storeRefundLine,
+                onTap: () => Legal.open(Legal.refund),
+              ),
+          ]);
+        },
+      );
+
+  Future<void> _confirmDelete(BuildContext context) async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text(tr('계정을 삭제할까요?')),
+        content: Text(tr('Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.') + '\n\n' + tr('구독은 계정을 지워도 해지되지 않아요. App Store·Google Play 에서 따로 해지해 주세요.')),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('삭제'), style: const TextStyle(color: Colors.redAccent))),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    try {
+      await Account.deleteAccount();
+    } catch (_) {
+      if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('삭제하지 못했습니다. 네트워크를 확인하고 다시 시도해 주세요.'))));
+    }
   }
 
   Future<void> _resetProgress() async {
@@ -89,21 +156,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
         _SettingsGroup(items: [_SettingItem(icon: Icons.translate, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 언어 목록으로'), onTap: switchLanguage)]),
         const SizedBox(height: 18),
       ],
-      // 이용권 입구(PAYWALL_SPEC §3) — 영어앱만 판다(토익·토익스피킹·OPIc 는 잠금 없음)
-      if (Entitlement.sells) ...[
-        ValueListenableBuilder(
-          valueListenable: Purchase.owned,
-          builder: (context, _, _) => _SettingsGroup(items: [
-            _SettingItem(
-              icon: Icons.workspace_premium_outlined,
-              title: tr('이용권'),
-              subtitle: Purchase.active ? tr('이용 중 — 모든 단계·회화가 열려 있어요') : tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 S6부터'),
-              onTap: () => PaywallScreen.show(context),
-            ),
-          ]),
-        ),
-        const SizedBox(height: 18),
-      ],
+      // 계정(Talkverse ID, 선택)과 이용권 입구(PAYWALL_SPEC §3) — 영어앱만(토익·토익스피킹·OPIc 는 잠금 없음)
+      if (Entitlement.sells) ...[_accountSection(), const SizedBox(height: 18)],
       _SectionTitle(tr('성과')),
       const SizedBox(height: 8),
       const AchievementDesk(),

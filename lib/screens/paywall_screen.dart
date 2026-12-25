@@ -1,21 +1,20 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/theme.dart';
+import '../services/account.dart';
 import '../services/purchase.dart';
+import '../widgets/legal_links.dart';
+import 'login_screen.dart';
 
 /// 이용권 결제 시트(PAYWALL_SPEC §3, 일본어앱 paywall_screen 을 옮김).
 /// 스토어 규정: 가격은 스토어 값만, 기간·자동 갱신·해지 방법을 구매 단추 가까이, 평생은 「서비스 운영 기간 동안」,
 /// 구매 복원, 미리 고른 상품 없음, 이용약관·개인정보처리방침 링크. iOS 는 App Store 문구만, 안드로이드는 Google Play 문구만.
 class PaywallScreen extends StatefulWidget {
   const PaywallScreen({super.key});
-
-  static const terms = 'https://talkverse.uk/terms/';
-  static const privacy = 'https://talkverse.uk/talkverse/en/privacy/';
 
   static Future<void> show(BuildContext context) {
     Purchase.status.value = null;
@@ -142,6 +141,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     onPressed: busy ? null : () => Purchase.restore(),
                     child: Text(tr('이전 구매 복원'), style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w700)),
                   ),
+                  ValueListenableBuilder(
+                    valueListenable: Account.user,
+                    builder: (c, u, _) => u == null
+                        ? TextButton(
+                            key: const Key('paywall-login'),
+                            onPressed: busy ? null : () => LoginScreen.open(c),
+                            child: Text(tr('로그인하면 다른 기기에서도 이용권이 열립니다 (선택)'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 12.5, color: AppColors.ai)),
+                          )
+                        : Padding(
+                            padding: const EdgeInsets.only(top: 6),
+                            child: Text(tr('로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+                          ),
+                  ),
                   // 결과 문구는 상품 목록 밖(복원 단추 바로 밑) — 목록을 못 불러와도 보인다(외부 리뷰 12-13)
                   if (_msg(st) case final m?)
                     Padding(
@@ -157,11 +169,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4),
                   ),
-                  Text(Usage.storeRefundLine, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4)),
-                  Wrap(alignment: WrapAlignment.center, children: [
-                    TextButton(onPressed: () => _open(PaywallScreen.terms), child: Text(tr('이용약관'), style: const TextStyle(fontSize: 12, color: AppColors.ai))),
-                    TextButton(onPressed: () => _open(PaywallScreen.privacy), child: Text(tr('개인정보처리방침'), style: const TextStyle(fontSize: 12, color: AppColors.ai))),
-                  ]),
+                  for (final line in [Usage.storeRefundLine, Usage.storeRecordLine])
+                    Text(line, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4)),
+                  const LegalLinks(),
                 ]),
               ),
             );
@@ -178,8 +188,6 @@ class _PaywallScreenState extends State<PaywallScreen> {
         'storeError' => tr('스토어에 연결하지 못했어요. 다시 시도해 주세요.'),
         _ => null,
       };
-
-  static Future<void> _open(String url) => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
 
   // 상품을 못 불러오면 끝없이 돌지 않고 다시 시도·닫기(§3)
   Widget _failBox(BuildContext c) => Container(

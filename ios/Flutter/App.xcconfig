@@ -4,3 +4,4 @@ APP_BUNDLE_ID = com.talkverse.englishUniverse
 APP_DISPLAY_NAME = 영어유니버스
 APP_SCHEME = talkverse-english
 APP_ICON = AppIcon
+APP_ENTITLEMENTS = Runner/Runner.entitlements

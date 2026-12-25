@@ -12,6 +12,7 @@ import 'core/ui_lang.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'screens/ui_lang_select_screen.dart';
+import 'services/account.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
 import 'services/data_version.dart';
@@ -59,6 +60,7 @@ Future<void> embedInit({bool standalone = false}) async {
   // 이용권(PAYWALL_SPEC): 기기 저장 읽기 + 스토어 상품·복원 조회는 뒤에서(시작을 막지 않음). 통합 앱은 공용 결제가 스트림을 듣는다.
   if (Entitlement.sells) {
     Purchase.ownStream = standalone;
+    Account.load().ignore(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
     Purchase.configure();
     Usage.init().ignore(); // 화면 열람 기록(USAGE_LOG) — 실패해도 앱에는 영향 없음
     CurriculumPlan.instance.ensureLoaded(); // 잠금 값(단계 free·freeSenseLevels)
