@@ -27,11 +27,20 @@ class L0Data {
   static const asset = 'assets/data/sentences/en_l0_sentences.json';
   static Future<List<L0Item>>? _f;
   /// 서버 원고(ScriptSync)에 새 판이 있으면 그것, 없으면 앱에 묶은 파일.
-  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
+  static Future<List<L0Item>> load() {
+    if (_rev != ScriptSync.instance.rev) _f = null; // 읽은 뒤에 서버 원고가 새로 왔다
+    _rev = ScriptSync.instance.rev;
+    return _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
+  }
+
+  static int _rev = 0;
 
   /// 시험용 — 파일을 읽지 않고 문장을 꽂는다(위젯 테스트의 가짜 시계에서는 파일 읽기가 끝나지 않는다).
   @visibleForTesting
-  static void debugSet(List<L0Item> items) => _f = SynchronousFuture(items);
+  static void debugSet(List<L0Item> items) {
+    _rev = ScriptSync.instance.rev;
+    _f = SynchronousFuture(items);
+  }
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

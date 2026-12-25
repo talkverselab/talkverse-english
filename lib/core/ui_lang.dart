@@ -82,6 +82,12 @@ class UiLang {
     notifier.value = code;
   }
 
+  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다 — 떠 있는 홈도 다시 그린다.
+  static Future<void> reload() async {
+    await _load(fetch: false);
+    contentRev.value++;
+  }
+
   /// 단독 앱 첫 실행: 고르기 전에 뜨는 내려받기 화면을 기기 언어로 보인다(고른 것으로 저장하지는 않는다).
   /// 목록에 있는 말이면 그 말, 영어거나 목록에 없는 말이면 영어(2026-12-25 — 전에는 없는 말이 한국어로 나왔다).
   static Future<void> previewDevice([Locale? device]) async {
@@ -113,17 +119,20 @@ class UiLang {
   }
 
   static Future<void> _load({bool fetch = true}) async {
-    _s = const {};
-    _w = const {};
-    if (code == 'ko') return;
+    final c = code;
+    if (c == 'ko') {
+      _s = const {};
+      _w = const {};
+      return;
+    }
     final s = <String, String>{};
     var w = const <String, String>{};
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     try {
-      s.addAll(parse(await ScriptSync.instance.load('i18n/$code.json')));
+      s.addAll(parse(await ScriptSync.instance.load('i18n/$c.json')));
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     try {
-      final f = await _contentFile(code);
+      final f = await _contentFile(c);
       if (f.existsSync()) {
         final text = await f.readAsString();
         w = parse(text, 'c');
@@ -131,10 +140,11 @@ class UiLang {
         s..addAll(parse(text))..addAll({for (final e in ui.entries) if (w.containsKey(e.key)) e.key: e.value});
       }
     } catch (_) {}
-    _s = s;
+    if (c != code) return; // 읽는 사이에 다른 언어로 바꿨다
+    _s = s; // 다 읽은 뒤에 한 번에 바꾼다(읽는 동안 한국어가 비치지 않게)
     _w = w;
     // 영어 화면도 받는다 — 회화 제목·줄거리만 영어로(대사 뜻·메모·낱말 뜻은 한국어 그대로).
-    if (fetch && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(code).ignore();
+    if (fetch && !Platform.environment.containsKey('FLUTTER_TEST')) _fetchContent(c).ignore();
   }
 
   /// 학습 자료 뜻풀이 묶음(문장 뜻·낱말 뜻) — 크므로 고른 언어 것만, 서버 자리 `script/en/i18n_content/<코드>.json` 에서 받는다
