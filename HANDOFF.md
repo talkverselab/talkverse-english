@@ -2,6 +2,13 @@
 
 _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-25 16:45 멈춤 — world 계정으로 옮기느라(맥미니6, 사용자 지시). 「재개」 받으면 여기부터
+1. ~~안드로이드 67~~ Zealot 에 올림 https://apps.talkverse.uk/Eyi4j/1524 (188d38e).
+2. **iOS 67**(188d38e): 사용자 결정 「안드로이드 먼저, 이어서 아이폰」 → **uk 가 알릴 때** `~/talkverse/READY/build_turn.sh en bash tools/ios_release.sh --no-backup` 을 백그라운드로. TestFlight 에는 66 과 같은 2612251624 가 있음.
+3. 끝나면 `git checkout pubspec.lock`, `flutter clean`.
+4. M4(100.73.137.80)가 연결되면 시뮬레이터로 프로필·로그인·이용권 화면 보기.
+5. 기다리는 것: 낱말 그림 17장, 연애 컷 40장(uk). 그림이 오면 아래 「문화 점검 고침」 절 순서대로, 음성 5개는 올리기 전에 최종 mp4 잡음 재기.
+
 ## 2026-12-25 빌드 66·67 (사용자 「빌드」)
 - 66(cb5cac4) https://apps.talkverse.uk/Eyi4j/1519 · TestFlight 2612251624. 67 = 66 + 첫 실행 언어(목록에 없는 말을 쓰는 기기는 내려받기·고르기 화면이 한국어 대신 영어, 고르기 제목도 기기 언어로).
 - M6 에서 flutter build 는 `~/talkverse/READY/build_turn.sh en <명령>` 으로 줄을 선다. 안드로이드는 CI 라 줄과 상관없음. PC 작업이 멈춘 동안은 `tools/ios_release.sh --no-backup`.
