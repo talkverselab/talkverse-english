@@ -3290,10 +3290,7 @@
 "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.": "Telefonnummern liest man Ziffer für Ziffer. 718 → seven one eight.",
 "칠일팔. 그건 지역 번호고. 계속해 봐.": "Sieben eins acht. Das ist die Vorwahl. Weiter.",
 "area code = 지역 번호. Go on. = 계속 말해 봐.": "area code = Vorwahl. Go on. = Sprich weiter.",
-"오오오… 공일사이.": "Fünf fünf fünf … null eins vier zwei.",
-"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.": "Die 0 in Telefonnummern liest man oft oh statt zero. 0142 → oh one four two.",
 "잠깐. 그 '오'가 숫자 0 말하는 거지?": "Warte. Meinst du mit „oh“ die Null?",
-"응, 영. 영일사이.": "Ja, null. Null eins vier zwei.",
 "zero라고 읽어도 똑같이 통해요.": "Mit zero wird man genauso verstanden.",
 "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.": "Hab sie. Ich ruf dich jetzt an, dann hast du meine Nummer auch.",
 "Got it. = 알았어, 받아 적었어.": "Got it. = Alles klar, hab ich notiert.",
@@ -3531,5 +3528,9 @@
 "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.": "Okay, Jake, du bist dran. Sag mal „Hallo“ in meiner Sprache.",
 "꽤 좋아. 이제 \"고마워\" 해 봐.": "Ziemlich gut. Jetzt sag mal „Danke“.",
 "대단히 감사합니다? 너무 딱딱하게 들려.": "Haben Sie vielen Dank? Das klingt total steif.",
-"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Moment mal. Du hast gerade perfekt „Danke“ gesagt."
+"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Moment mal. Du hast gerade perfekt „Danke“ gesagt.",
+"오오오… 공일사… 그리고, 음…": "Fünf fünf fünf… null eins vier… und, ähm…",
+"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.": "Die 0 in Telefonnummern liest man oft als oh statt zero. 014 → oh one four.",
+"응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.": "Ja, null. Null eins vier… Gib mal her, die letzte Ziffer tippe ich dir ins Handy.",
+"zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.": "Mit zero wirst du genauso verstanden. the last digit = die letzte Ziffer."
 }

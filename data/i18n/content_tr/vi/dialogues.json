@@ -3345,10 +3345,7 @@
 "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.": "Số điện thoại đọc từng chữ số một. 718 → seven one eight.",
 "칠일팔. 그건 지역 번호고. 계속해 봐.": "Bảy một tám. Đó là mã vùng. Tiếp đi.",
 "area code = 지역 번호. Go on. = 계속 말해 봐.": "area code = mã vùng. Go on. = Nói tiếp đi.",
-"오오오… 공일사이.": "Năm năm năm… không một bốn hai.",
-"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.": "Số 0 trong số điện thoại thường đọc là oh thay cho zero. 0142 → oh one four two.",
 "잠깐. 그 '오'가 숫자 0 말하는 거지?": "Khoan. \"Oh\" đó là số 0 đúng không?",
-"응, 영. 영일사이.": "Ừ, số không. Không một bốn hai.",
 "zero라고 읽어도 똑같이 통해요.": "Đọc là zero thì người ta vẫn hiểu như nhau.",
 "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.": "Ghi rồi. Giờ mình gọi cho cậu, thế là cậu cũng có số mình.",
 "Got it. = 알았어, 받아 적었어.": "Got it. = Hiểu rồi, ghi lại rồi.",
@@ -3531,5 +3528,9 @@
 "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.": "Được rồi, Jake. Đến lượt cậu. Nói \"xin chào\" bằng tiếng của mình đi.",
 "꽤 좋아. 이제 \"고마워\" 해 봐.": "Khá tốt đấy. Giờ nói \"cảm ơn\" đi.",
 "대단히 감사합니다? 너무 딱딱하게 들려.": "Xin chân thành cảm ơn á? Nghe cứng nhắc quá.",
-"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Khoan đã. Cậu vừa nói \"cảm ơn\" chuẩn quá còn gì."
+"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Khoan đã. Cậu vừa nói \"cảm ơn\" chuẩn quá còn gì.",
+"오오오… 공일사… 그리고, 음…": "Năm năm năm… không một bốn… rồi, ờm…",
+"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.": "Số 0 trong số điện thoại thường được đọc là oh thay vì zero. 014 → oh one four.",
+"응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.": "Ừ, số không. Không một bốn… Đưa đây, để mình bấm số cuối vào điện thoại của bạn cho.",
+"zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.": "Đọc là zero thì người ta vẫn hiểu như vậy. the last digit = chữ số cuối cùng."
 }

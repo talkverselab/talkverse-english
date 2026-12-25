@@ -3290,10 +3290,7 @@
 "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.": "Isa-isang binabasa ang mga digit ng numero ng telepono. 718 → seven one eight.",
 "칠일팔. 그건 지역 번호고. 계속해 봐.": "Seven one eight. Area code 'yon. Tuloy mo.",
 "area code = 지역 번호. Go on. = 계속 말해 봐.": "area code = code ng lugar. Go on. = Ituloy mo.",
-"오오오… 공일사이.": "Five five five... oh one four two.",
-"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.": "Madalas basahin ang 0 sa numero ng telepono bilang oh sa halip na zero. 0142 → oh one four two.",
 "잠깐. 그 '오'가 숫자 0 말하는 거지?": "Teka. 'Yung 'oh', zero ba 'yon?",
-"응, 영. 영일사이.": "Oo, zero. Zero one four two.",
 "zero라고 읽어도 똑같이 통해요.": "Maiintindihan ka rin kung zero ang sasabihin mo.",
 "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.": "Nakuha ko na. Tatawagan kita ngayon para may number ka na rin sa akin.",
 "Got it. = 알았어, 받아 적었어.": "Got it. = Sige, nakuha ko na.",
@@ -3531,5 +3528,9 @@
 "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.": "Okay, Jake, ikaw naman. Sabihin mo ang \"hello\" sa wika namin.",
 "꽤 좋아. 이제 \"고마워\" 해 봐.": "Ayos, ang galing. Ngayon, sabihin mo naman ang \"thank you.\"",
 "대단히 감사합니다? 너무 딱딱하게 들려.": "Maraming-maraming salamat po? Masyadong pormal pakinggan.",
-"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Teka. Perfect ang pagkakasabi mo ng \"thank you\" ngayon lang, ah."
+"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Teka. Perfect ang pagkakasabi mo ng \"thank you\" ngayon lang, ah.",
+"오오오… 공일사… 그리고, 음…": "Five five five… oh one four… tapos, um…",
+"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.": "Ang 0 sa phone number ay madalas basahin na oh imbes na zero. 014 → oh one four.",
+"응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.": "Oo, zero. Zero one four… Akin na, ako na ang magta-type ng huling number sa phone mo.",
+"zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.": "Maiintindihan ka rin kahit zero ang basa mo. the last digit = ang huling numero."
 }

@@ -3345,10 +3345,7 @@
 "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.": "Telefoonnummers lees je cijfer voor cijfer. 718 → seven one eight.",
 "칠일팔. 그건 지역 번호고. 계속해 봐.": "Zeven één acht. Dat is het netnummer. Ga door.",
 "area code = 지역 번호. Go on. = 계속 말해 봐.": "area code = netnummer. Go on. = Ga door.",
-"오오오… 공일사이.": "Vijf vijf vijf… oh één vier twee.",
-"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.": "De 0 in een telefoonnummer lees je vaak als oh in plaats van zero. 0142 → oh one four two.",
 "잠깐. 그 '오'가 숫자 0 말하는 거지?": "Wacht. Bedoel je met die 'oh' een nul?",
-"응, 영. 영일사이.": "Ja, nul. Nul één vier twee.",
 "zero라고 읽어도 똑같이 통해요.": "Met zero begrijpt iedereen je net zo goed.",
 "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.": "Ik heb het. Ik bel je nu, dan heb jij mijn nummer ook.",
 "Got it. = 알았어, 받아 적었어.": "Got it. = Begrepen, ik heb het.",
@@ -3531,5 +3528,9 @@
 "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.": "Oké Jake, jouw beurt. Zeg eens \"hallo\" in mijn taal.",
 "꽤 좋아. 이제 \"고마워\" 해 봐.": "Best goed. Zeg nu eens \"dank je\".",
 "대단히 감사합니다? 너무 딱딱하게 들려.": "Dank u zeer? Dat klinkt zo stijf.",
-"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Wacht. Je zei net perfect \"dank je\"."
+"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Wacht. Je zei net perfect \"dank je\".",
+"오오오… 공일사… 그리고, 음…": "Vijf vijf vijf… nul één vier… en, eh…",
+"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.": "De 0 in een telefoonnummer wordt vaak als oh uitgesproken in plaats van zero. 014 → oh one four.",
+"응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.": "Ja, nul. Nul één vier… Geef maar, ik typ het laatste cijfer wel even in op je telefoon.",
+"zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.": "Met zero word je net zo goed begrepen. the last digit = het laatste cijfer."
 }

@@ -3290,10 +3290,7 @@
 "전화번호는 한 자리씩 끊어 읽어요. 718 → seven one eight.": "Nomor telepon dibaca satu per satu. 718 → seven one eight.",
 "칠일팔. 그건 지역 번호고. 계속해 봐.": "Tujuh satu delapan. Itu kode areanya. Terus?",
 "area code = 지역 번호. Go on. = 계속 말해 봐.": "area code = kode area. Go on. = Teruskan.",
-"오오오… 공일사이.": "Lima lima lima… kosong satu empat dua.",
-"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.": "Angka 0 di nomor telepon sering dibaca oh, bukan zero. 0142 → oh one four two.",
 "잠깐. 그 '오'가 숫자 0 말하는 거지?": "Tunggu. 'Oh' itu maksudnya angka nol, kan?",
-"응, 영. 영일사이.": "Iya, nol. Nol satu empat dua.",
 "zero라고 읽어도 똑같이 통해요.": "Dibaca zero pun sama-sama dimengerti.",
 "받았어. 지금 전화 걸게, 그럼 너도 내 번호 생기잖아.": "Sip. Aku telepon sekarang, biar kamu juga punya nomorku.",
 "Got it. = 알았어, 받아 적었어.": "Got it. = Oke, sudah kucatat.",
@@ -3531,5 +3528,9 @@
 "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.": "Oke, Jake, giliranmu. Coba bilang \"halo\" dalam bahasaku.",
 "꽤 좋아. 이제 \"고마워\" 해 봐.": "Lumayan bagus. Sekarang coba bilang \"makasih\".",
 "대단히 감사합니다? 너무 딱딱하게 들려.": "Terima kasih banyak? Kedengarannya kaku banget.",
-"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Tunggu. Barusan kamu bilang \"makasih\" dengan sempurna."
+"잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.": "Tunggu. Barusan kamu bilang \"makasih\" dengan sempurna.",
+"오오오… 공일사… 그리고, 음…": "Lima lima lima... kosong satu empat... terus, emm...",
+"전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.": "Angka 0 di nomor telepon sering dibaca oh, bukan zero. 014 → oh one four.",
+"응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.": "Iya, nol. Nol satu empat... Sini, angka terakhirnya biar aku yang ketik di HP kamu.",
+"zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.": "Dibaca zero juga sama-sama dimengerti. the last digit = satu angka terakhir."
 }

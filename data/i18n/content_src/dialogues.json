@@ -5150,13 +5150,13 @@
 "kind": "note"
 },
 {
-"ko": "오오오… 공일사이.",
-"en": "Five five five... oh one four two.",
+"ko": "오오오… 공일사… 그리고, 음…",
+"en": "Five five five... oh one four... and, um...",
 "kind": "line"
 },
 {
-"ko": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two.",
-"en": "Five five five... oh one four two.",
+"ko": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four.",
+"en": "Five five five... oh one four... and, um...",
 "kind": "note"
 },
 {
@@ -5165,13 +5165,13 @@
 "kind": "line"
 },
 {
-"ko": "응, 영. 영일사이.",
-"en": "Yes, zero. Zero one four two.",
+"ko": "응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.",
+"en": "Yes, zero. Zero one four... Here, let me type the last digit on your phone.",
 "kind": "line"
 },
 {
-"ko": "zero라고 읽어도 똑같이 통해요.",
-"en": "Yes, zero. Zero one four two.",
+"ko": "zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리.",
+"en": "Yes, zero. Zero one four... Here, let me type the last digit on your phone.",
 "kind": "note"
 },
 {

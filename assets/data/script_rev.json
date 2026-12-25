@@ -70,7 +70,7 @@
 "dialogues/R1/life/l1_chat_60.json": "e0adbe993860",
 "dialogues/R1/life/r1_life_a1.json": "676025074a32",
 "dialogues/R1/life/r1_life_a2.json": "33407467f863",
-"dialogues/R1/life/tv_01.json": "4d90bac048aa",
+"dialogues/R1/life/tv_01.json": "5dec46da28e9",
 "dialogues/R1/life/tv_05.json": "116baf501f79",
 "dialogues/R1/life/tv_06.json": "7bed556ded58",
 "dialogues/R1/love/l1_chat_23.json": "973666ae49cd",
@@ -249,5 +249,5 @@
 "toeic/dialogues/T1/office/t1_office_g8.json": "338e8d2215a8",
 "toeic/dialogues/T1/office/t1_office_g9.json": "01018afa0a22"
 },
-"rev": 19
+"rev": 20
 }

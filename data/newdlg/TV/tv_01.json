@@ -101,9 +101,9 @@
     {
       "num": 6,
       "speaker": "A",
-      "en": "Five five five... oh one four two.",
-      "ko": "오오오… 공일사이.",
-      "note": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 0142 → oh one four two."
+      "en": "Five five five... oh one four... and, um...",
+      "ko": "오오오… 공일사… 그리고, 음…",
+      "note": "전화번호의 0은 zero 대신 oh라고 자주 읽어요. 014 → oh one four."
     },
     {
       "num": 7,
@@ -115,9 +115,9 @@
     {
       "num": 8,
       "speaker": "A",
-      "en": "Yes, zero. Zero one four two.",
-      "ko": "응, 영. 영일사이.",
-      "note": "zero라고 읽어도 똑같이 통해요."
+      "en": "Yes, zero. Zero one four... Here, let me type the last digit on your phone.",
+      "ko": "응, 영. 영일사… 줘 봐, 마지막 자리는 내가 네 폰에 찍을게.",
+      "note": "zero라고 읽어도 똑같이 통해요. the last digit = 마지막 한 자리."
     },
     {
       "num": 9,
