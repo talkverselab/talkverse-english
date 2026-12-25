@@ -1720,7 +1720,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1719,american,,미국의/미국인,american,adj,X,N
 1720,later,,나중에,later,adv,X,N
 1721,says,,말한다(say 3인칭),says,verb,X,N
-1722,shit,,젠장/똥,shit,intj,X,N
 1723,children,,아이들,children,noun,X,Y
 1724,they're,,그들은 ~이다,they're,pron,X,N
 1725,trying,,시도하는 중(try),trying,verb,X,N
@@ -1742,7 +1741,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1741,coming,,오는 중(come),coming,verb,X,Y
 1742,hours,,시간들,hours,noun,X,N
 1743,we're,,우리는 ~이다,we're,pron,X,N
-1744,fuck,,젠장(욕),fuck,intj,X,N
 1745,known,,알려진(know 완료),known,verb,X,N
 1746,lost,,잃은/길 잃은,lost,adj,X,N
 1747,started,,시작했다(start 과거),started,verb,X,N
@@ -1760,7 +1758,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1759,months,,달들,months,noun,X,N
 1760,saw,,보았다(see 과거),saw,verb,X,N
 1761,won't,,~하지 않을 것이다,won't,aux,X,N
-1762,fucking,,빌어먹을(욕),fucking,adj,X,N
 1763,taken,,가져간(take 완료),taken,verb,X,N
 1764,third,,세 번째,third,adj,X,N
 1765,minutes,,분들,minutes,noun,X,N
@@ -2296,7 +2293,6 @@ rank,word,reading,ko,en,pos,level,picturable
 2295,alive,,살아 있는,alive,adj,X,N
 2296,apple,,사과,apple,noun,X,Y
 2297,birthday,,생일,birthday,noun,X,Y
-2298,bitch,,암캐(비속어),bitch,noun,X,N
 2299,boss,,상사/사장,boss,noun,X,Y
 2300,cards,,카드,cards,noun,X,Y
 2301,changing,,바꾸는/변하는,changing,verb,X,N

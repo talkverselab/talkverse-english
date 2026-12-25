@@ -18,6 +18,9 @@
  "goal": "먼저 연락하는 용기",
  "speakers": {
   "A": "{name}",
+  "B": "Natalie"
+ },
+ "speakers_f": {
   "B": "Chris"
  },
  "register": "chat",

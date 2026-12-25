@@ -2,11 +2,11 @@ lemma,reading,count,example
 excuse,,24,"Excuse me, water please."
 cake,,23,"{name}, did you eat the cake in the fridge?"
 pizza,,19,Pizza? Half and half?
-rice,,10,Rice. Don't let your tongue touch anything. Rrr-ice.
 fry,,9,A cheeseburger. And fries. Lots of fries.
 scary,,8,"Good. Let's practice. You don't like scary movies, do you?"
 grab,,6,Perfect. Grab the ball. We're already late.
 loud,,6,Too loud at night?
+fruit,,6,Fruit. Don't let your tongue touch anything. Frr-uit.
 owe,,6,Thanks. I owe you one.
 client,,6,i mean The clients seemed genuinely excited about it.
 alarm,,5,My alarm didn't ring. You just saved my job!
@@ -14,13 +14,13 @@ fridge,,5,Oh no. That's the number on our fridge magnet.
 throat,,5,Excuse me. Something for a sore throat?
 jacket,,5,Yes. Two a day. And get a new jacket.
 stairs,,5,Breakfast tastes better after the stairs.
-korean,,4,"Right, she. Sorry. In Korean, we don't really say ""he"" or ""she."""
 slice,,4,Corner Slice Pizza. Pickup or delivery?
 receipt,,4,Email receipt or print?
 sandwich,,4,"Excuse me, how much is this sandwich?"
 cheeseburger,,4,A cheeseburger. And fries. Lots of fries.
 prize,,4,"Same. A cheeseburger and a prize, please."
-pie,,4,"Here you go. Fries, rice... and a slice of pie. On the house."
+pie,,4,"Here you go. Fries, fruit... and a slice of pie. On the house."
+rice,,4,Makes sense. How about fried rice?
 salary,,4,I sent the salary file to the team. I was confident about it.
 yogurt,,3,For you. Your yogurt.
 pink,,3,"Wait, why all pink?"
@@ -57,9 +57,10 @@ pepperoni,,2,"Fair enough. Hi, yes. One large pepperoni for delivery, please."
 ninth,,2,"Hey. Ninth floor, right?"
 upside,,2,The card is upside down.
 eighteen,,2,Eighteen more.
+honey,,2,"A prize? Honey, you have to win something first."
 fff,,2,Fries. Put your top teeth on your bottom lip. Fff-ries.
-lice,,2,"Yes. A side of lice, please."
-rrr,,2,Rice. Don't let your tongue touch anything. Rrr-ice.
+flute,,2,"Yes. A side of flute, please."
+frr,,2,Fruit. Don't let your tongue touch anything. Frr-uit.
 nervous,,2,"Yes, a little nervous."
 halloween,,2,"It's Halloween, {name}. Everyone's in costume."
 dish,,2,Everyone brings a dish to share.
@@ -80,9 +81,7 @@ onion,,2,"First, wash your hands. Then cut the onion into small pieces."
 knock,,2,"And if it happens again, just knock. I mean it."
 cough,,2,"I've had a bad cough for about a week, and it's not getting any better."
 rabbit,,2,"He won't. But if he does, his blue rabbit fixes everything."
-annyeong,,2,"Okay Jake, your turn. Try saying ""annyeong."""
-gamsahamnida,,2,Gamsahamnida? It sounds so stiff.
-stiff,,2,Gamsahamnida? It sounds so stiff.
+stiff,,2,Thank you very much? It sounds so stiff.
 lean,,2,A little. I'm leaning toward the beach. What about you?
 dave,,2,I didn't. I thought they would give it to Dave.
 downtown,,2,It's the one downtown that just raised a big round.
@@ -143,11 +142,11 @@ dime,,1,"A dime, ten cents. A nickel, five cents."
 nickel,,1,"A dime, ten cents. A nickel, five cents."
 penny,,1,"One, two, three pennies! Exact change!"
 exact,,1,"One, two, three pennies! Exact change!"
-honey,,1,"A prize? Honey, you have to win something first."
 tooth,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
 lip,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
 rie,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
-tongue,,1,Rice. Don't let your tongue touch anything. Rrr-ice.
+tongue,,1,Fruit. Don't let your tongue touch anything. Frr-uit.
+uit,,1,Fruit. Don't let your tongue touch anything. Frr-uit.
 stare,,1,So I stare at a wall to Chicago.
 blank,,1,"Yes, but my mind goes blank."
 smooth,,1,"Smooth. Okay, give me your phone."
@@ -156,8 +155,7 @@ unemployed,,1,Next year I'm coming unemployed.
 potluck,,1,"Jake, what's a potluck? Your mom said bring something."
 turkey,,1,I have no idea. Anything but turkey.
 fancy,,1,"Yeah, nothing fancy."
-kimchi,,1,Makes sense. How about kimchi fried rice?
-fried,,1,Makes sense. How about kimchi fried rice?
+fried,,1,Makes sense. How about fried rice?
 aunt,,1,Did I mention my aunt's green beans? They're awful.
 awful,,1,Did I mention my aunt's green beans? They're awful.
 lid,,1,"Yeah, and you left the lid open."
@@ -188,8 +186,8 @@ unexpected,,1,"Excuse me, unexpected item in the bag area."
 backpack,,1,My bad. That's my backpack.
 ounce,,1,Three ounces? What does that mean?
 liquid,,1,Liquids over that size can't go.
-chili,,1,It's just Korean chili paste.
-paste,,1,It's just Korean chili paste.
+chili,,1,It's just chili sauce.
+sauce,,1,It's just chili sauce.
 reservation,,1,"Hi, I have a reservation under {name}."
 mute,,1,"{name}, you're not on mute."
 veggies,,1,Something with veggies maybe.

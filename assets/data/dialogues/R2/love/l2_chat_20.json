@@ -18,6 +18,9 @@
  "goal": "마음 고백하기",
  "speakers": {
   "A": "{name}",
+  "B": "Audrey"
+ },
+ "speakers_f": {
   "B": "Dylan"
  },
  "register": "chat",

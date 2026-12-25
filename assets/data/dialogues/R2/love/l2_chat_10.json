@@ -18,6 +18,9 @@
  "goal": "관계를 정리하는 말",
  "speakers": {
   "A": "{name}",
+  "B": "Claire"
+ },
+ "speakers_f": {
   "B": "Owen"
  },
  "register": "chat",

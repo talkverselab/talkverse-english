@@ -14,7 +14,7 @@
  ],
  "title": "Language Exchange Secret",
  "emoji": "🗣️",
- "scene": "Doing English-Korean language exchange with Jake, who claimed he can't speak Korean but actually watches K-dramas without subtitles",
+ "scene": "제이크와 언어 교환을 한다. 제이크는 내 모국어를 못 한다고 했지만, 사실은 그 말로 된 드라마를 자막 없이 본다",
  "where": "School cafe",
  "goal": "Teach each other and correct mistakes",
  "speakers": {
@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "en": "Okay Jake, your turn. Try saying \"annyeong.\"",
-   "ko": "좋아, 제이크. 네 차례야. \"안녕\" 해 봐.",
+   "en": "Okay Jake, your turn. Say \"hello\" in my language.",
+   "ko": "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.",
    "note": "your turn = 네 차례",
    "tags": [],
    "new": [],
@@ -47,18 +47,13 @@
      ""
     ],
     [
-     "Try",
-     "try",
-     ""
-    ],
-    [
-     "saying",
+     "Say",
      "say",
      ""
     ],
     [
-     "annyeong",
-     "annyeong",
+     "language",
+     "language",
      ""
     ]
    ]
@@ -66,18 +61,13 @@
   {
    "num": 2,
    "speaker": "B",
-   "en": "Annyeong. Did that sound okay?",
+   "en": "Hello. Did that sound okay?",
    "ko": "안녕. 괜찮게 들렸어?",
    "note": "sound okay = 괜찮게 들리다",
    "tags": [],
    "new": [],
    "emotion": "neutral",
    "lemmas": [
-    [
-     "Annyeong",
-     "annyeong",
-     ""
-    ],
     [
      "sound",
      "sound",
@@ -88,8 +78,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "en": "Pretty good. Now say \"thank you\" in Korean.",
-   "ko": "꽤 좋아. 이제 한국어로 \"고마워\" 해 봐.",
+   "en": "Pretty good. Now say \"thank you.\"",
+   "ko": "꽤 좋아. 이제 \"고마워\" 해 봐.",
    "note": "pretty good = 꽤 좋다",
    "tags": [],
    "new": [],
@@ -114,27 +104,22 @@
      "thank",
      "thank",
      ""
-    ],
-    [
-     "Korean",
-     "korean",
-     ""
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "en": "Gamsahamnida? It sounds so stiff.",
-   "ko": "감사합니다? 너무 딱딱하게 들려.",
+   "en": "Thank you very much? It sounds so stiff.",
+   "ko": "대단히 감사합니다? 너무 딱딱하게 들려.",
    "note": "stiff = 딱딱한",
    "tags": [],
    "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
-     "Gamsahamnida",
-     "gamsahamnida",
+     "Thank",
+     "thank",
      ""
     ],
     [
@@ -275,8 +260,8 @@
   {
    "num": 9,
    "speaker": "A",
-   "en": "Wait. You just said \"gamsahamnida\" perfectly.",
-   "ko": "잠깐. 너 방금 \"감사합니다\" 완벽하게 했잖아.",
+   "en": "Wait. You just said \"thank you\" perfectly.",
+   "ko": "잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.",
    "note": "perfectly = 완벽하게",
    "tags": [],
    "new": [],
@@ -293,8 +278,8 @@
      ""
     ],
     [
-     "gamsahamnida",
-     "gamsahamnida",
+     "thank",
+     "thank",
      ""
     ],
     [

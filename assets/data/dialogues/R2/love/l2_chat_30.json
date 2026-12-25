@@ -18,6 +18,9 @@
  "goal": "기념일에 마음 전하기",
  "speakers": {
   "A": "{name}",
+  "B": "Jasmine"
+ },
+ "speakers_f": {
   "B": "Jay"
  },
  "register": "chat",

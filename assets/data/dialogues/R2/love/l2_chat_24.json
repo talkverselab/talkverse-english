@@ -18,6 +18,9 @@
  "goal": "보고 싶다는 말",
  "speakers": {
   "A": "{name}",
+  "B": "Bella"
+ },
+ "speakers_f": {
   "B": "Max"
  },
  "register": "chat",

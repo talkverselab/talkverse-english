@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """앱 단어장 assets/data/words/en_words.csv 를 확정한 절벽구간으로 만든다(사용자 확정 2026-12-02).
-  python3 tools/cliff_words_en.py
+  python3 tools/cliff_words_en.py   (주의: 단어장에 직접 고친 뜻이 있어 다시 돌리면 덮어쓴다 — 돌린 뒤 git diff 로 확인, 12-25)
 1~1,626위 = data/review/cliff/cliff_words_en.csv(공개 낱말 목록에서 만든 순위 — data/freq_src/README.md, CC BY-SA 4.0)의 학습 범위.
   구간(내부 키) R1 L0 ≤64(2026-12-03 L0A·L0B 를 L0 하나로 — 키 R2 는 쓰지 않음) · R3 L1 ≤435 · R4 L2 ≤1,136 · R5 L3 ≤1,353 · R6 L4 ≤1,626.
 그 뒤 = 수 낱말 24개(N, 그 목록에 없어 따로 붙임) · 옛 단어장에만 있던 낱말(X — 화면 목록에는 안 보이고 회화 낱말 칩·그림·뿌리 가족이 쓴다).
@@ -31,6 +31,8 @@ for w, ko in NUMS:
     row(w, 'N', ko)
 for w in old:
     if w not in seen: row(w, 'X')
+DROP = {'shit', 'fuck', 'fucking', 'bitch'}   # 욕설은 넣지 않는다(사용자 12-25 문화 점검) — 다른 낱말의 순위 번호는 그대로 둔다
+out = [r for r in out if r[1].lower() not in DROP]
 with open('assets/data/words/en_words.csv', 'w', newline='', encoding='utf-8') as f:
     wr = csv.writer(f, lineterminator='\n'); wr.writerow(['rank', 'word', 'reading', 'ko', 'en', 'pos', 'level', 'picturable']); wr.writerows(out)
 from collections import Counter

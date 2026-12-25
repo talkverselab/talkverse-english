@@ -119,7 +119,7 @@
    "speaker": "A",
    "en": "He was so nice. He had long blond hair and a green cardigan.",
    "ko": "그 사람 진짜 친절했어. 긴 금발에 초록색 카디건을 입었어.",
-   "note": "한국어로는 그냥 '그 사람'이지만 영어는 he와 she 중에 골라야 해요.",
+   "note": "처음 만난 사람 이야기를 할 때도 영어는 he와 she 중에 골라야 해요.",
    "lemmas": [
     [
      "nice",
@@ -211,7 +211,7 @@
    "speaker": "B",
    "en": "Then say \"she,\" {name}. She was nice. She had long hair.",
    "ko": "그럼 'she'라고 해야지, {name}. She was nice. She had long hair.",
-   "note": "남자는 he, 여자는 she. 한국어처럼 빼먹을 수 없어요.",
+   "note": "남자는 he, 여자는 she. 빼먹을 수 없어요.",
    "lemmas": [
     [
      "say",
@@ -238,9 +238,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "en": "Right, she. Sorry. In Korean, we don't really say \"he\" or \"she.\"",
-   "ko": "맞다, she. 미안. 한국어에서는 'he'나 'she'를 잘 안 쓰거든.",
-   "note": "",
+   "en": "Right, she. Sorry. I always mix up \"he\" and \"she.\"",
+   "ko": "맞다, she. 미안. 난 'he'랑 'she'를 맨날 헷갈려.",
+   "note": "mix up = 헷갈리다, 뒤섞다.",
    "lemmas": [
     [
      "Right",
@@ -253,18 +253,8 @@
      ""
     ],
     [
-     "Korean",
-     "korean",
-     ""
-    ],
-    [
-     "really",
-     "real",
-     ""
-    ],
-    [
-     "say",
-     "say",
+     "mix",
+     "mix",
      ""
     ]
    ]

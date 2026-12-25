@@ -3965,7 +3965,7 @@
 "kind": "line"
 },
 {
-"ko": "한국어로는 그냥 '그 사람'이지만 영어는 he와 she 중에 골라야 해요.",
+"ko": "처음 만난 사람 이야기를 할 때도 영어는 he와 she 중에 골라야 해요.",
 "en": "He was so nice. He had long blond hair and a green cardigan.",
 "kind": "note"
 },
@@ -3990,14 +3990,19 @@
 "kind": "line"
 },
 {
-"ko": "남자는 he, 여자는 she. 한국어처럼 빼먹을 수 없어요.",
+"ko": "남자는 he, 여자는 she. 빼먹을 수 없어요.",
 "en": "Then say \"she,\" {name}. She was nice. She had long hair.",
 "kind": "note"
 },
 {
-"ko": "맞다, she. 미안. 한국어에서는 'he'나 'she'를 잘 안 쓰거든.",
-"en": "Right, she. Sorry. In Korean, we don't really say \"he\" or \"she.\"",
+"ko": "맞다, she. 미안. 난 'he'랑 'she'를 맨날 헷갈려.",
+"en": "Right, she. Sorry. I always mix up \"he\" and \"she.\"",
 "kind": "line"
+},
+{
+"ko": "mix up = 헷갈리다, 뒤섞다.",
+"en": "Right, she. Sorry. I always mix up \"he\" and \"she.\"",
+"kind": "note"
 },
 {
 "ko": "정말? 알았어. 그래서 그 사람이 뭘 했는데?",
@@ -4080,7 +4085,7 @@
 "kind": "title"
 },
 {
-"ko": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 한국어 식으로 '네'라고 대답한다.",
+"ko": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 '네 말이 맞아'라는 뜻으로 Yes라고 대답한다.",
 "en": "{name}, you don't have plans on Friday, do you? / Yes. / Oh. You do. Okay... never mind.",
 "kind": "scene"
 },
@@ -4100,7 +4105,7 @@
 "kind": "line"
 },
 {
-"ko": "한국어로는 '응, 없어'지만 영어 Yes는 '있어'로 들려요.",
+"ko": "'네 말이 맞아, 없어'라는 뜻으로 말했지만, 영어 Yes는 '약속 있어'로 들려요.",
 "en": "Yes.",
 "kind": "note"
 },
@@ -4130,8 +4135,8 @@
 "kind": "note"
 },
 {
-"ko": "한국어에서 '응'은 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
-"en": "In Korean, \"yes\" means \"you're right.\" You're right. I have no plans.",
+"ko": "내 'yes'는 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
+"en": "My \"yes\" means \"you're right.\" You're right. I have no plans.",
 "kind": "line"
 },
 {
@@ -4165,7 +4170,7 @@
 "kind": "line"
 },
 {
-"ko": "좋아하면 Yes, I do. 한국어의 '아니, 좋아해'가 영어로는 Yes예요.",
+"ko": "좋아하면 Yes, I do. 묻는 말에 don't가 있어도, 좋아하는 게 사실이면 Yes예요.",
 "en": "Yes... wait. I like them. So, \"Yes, I do\"?",
 "kind": "note"
 },
@@ -6820,7 +6825,7 @@
 "kind": "title"
 },
 {
-"ko": "브루클린의 동네 다이너. 나와 제이크가 자리에 앉자 서버가 주문을 받으러 온다. 나는 감자튀김과 밥이 먹고 싶을 뿐이다.",
+"ko": "브루클린의 동네 다이너. 나와 제이크가 자리에 앉자 서버가 주문을 받으러 온다. 나는 감자튀김과 과일이 먹고 싶을 뿐이다.",
 "en": "Hi there. What can I get you? / A cheeseburger. And fries. Lots of fries. / And for you?",
 "kind": "scene"
 },
@@ -6890,58 +6895,58 @@
 "kind": "note"
 },
 {
-"ko": "네. 이도 한 접시 곁들여 주세요.",
-"en": "Yes. A side of lice, please.",
+"ko": "네. 플루트도 한 접시 곁들여 주세요.",
+"en": "Yes. A side of flute, please.",
 "kind": "line"
 },
 {
-"ko": "rice를 l로 소리 내면 lice(머릿니)로 들려요.",
-"en": "Yes. A side of lice, please.",
+"ko": "fruit을 l로 소리 내면 flute(플루트)로 들려요.",
+"en": "Yes. A side of flute, please.",
 "kind": "note"
 },
 {
-"ko": "이요? 우리 주방에는 없어야 할 텐데요.",
-"en": "Lice? Not in my kitchen, I hope.",
+"ko": "플루트요? 미안해요, 손님. 오늘 밤엔 라이브 연주가 없어요.",
+"en": "A flute? Sorry, honey. No live music tonight.",
 "kind": "line"
 },
 {
-"ko": "I hope. = 그러길 바라요.",
-"en": "Lice? Not in my kitchen, I hope.",
+"ko": "live music = 라이브 음악, 생음악.",
+"en": "A flute? Sorry, honey. No live music tonight.",
 "kind": "note"
 },
 {
-"ko": "라이스. 혀가 아무 데도 닿으면 안 돼. 르르-라이스.",
-"en": "Rice. Don't let your tongue touch anything. Rrr-ice.",
+"ko": "프루트. 혀가 아무 데도 닿으면 안 돼. 프르르-루트.",
+"en": "Fruit. Don't let your tongue touch anything. Frr-uit.",
 "kind": "line"
 },
 {
 "ko": "r = 혀끝이 입천장에 닿지 않아요. l = 혀끝을 윗니 뒤에 딱 붙여요.",
-"en": "Rice. Don't let your tongue touch anything. Rrr-ice.",
+"en": "Fruit. Don't let your tongue touch anything. Frr-uit.",
 "kind": "note"
 },
 {
-"ko": "르르… 라이스. 라이스! 감자튀김이랑 밥!",
-"en": "Rrr... rice. Rice! Fries and rice!",
+"ko": "프르르… 프루트. 프루트! 감자튀김이랑 과일!",
+"en": "Frr... fruit. Fruit! Fries and fruit!",
 "kind": "line"
 },
 {
-"ko": "완벽해요. 치즈버거 둘, 감자튀김, 밥 한 접시. 금방 나와요.",
-"en": "Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.",
+"ko": "완벽해요. 치즈버거 둘, 감자튀김, 과일 한 접시. 금방 나와요.",
+"en": "Perfect. Two cheeseburgers, fries, and a side of fruit. Coming right up.",
 "kind": "line"
 },
 {
 "ko": "a side of ~ = 곁들이는 ~. Coming right up. = 금방 가져다드릴게요.",
-"en": "Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.",
+"en": "Perfect. Two cheeseburgers, fries, and a side of fruit. Coming right up.",
 "kind": "note"
 },
 {
-"ko": "여기 나왔습니다. 감자튀김, 밥… 그리고 파이 한 조각. 서비스예요.",
-"en": "Here you go. Fries, rice... and a slice of pie. On the house.",
+"ko": "여기 나왔습니다. 감자튀김, 과일… 그리고 파이 한 조각. 서비스예요.",
+"en": "Here you go. Fries, fruit... and a slice of pie. On the house.",
 "kind": "line"
 },
 {
 "ko": "on the house = 가게가 그냥 주는, 서비스로.",
-"en": "Here you go. Fries, rice... and a slice of pie. On the house.",
+"en": "Here you go. Fries, fruit... and a slice of pie. On the house.",
 "kind": "note"
 },
 {
@@ -8380,13 +8385,13 @@
 "kind": "note"
 },
 {
-"ko": "이해돼. 김치볶음밥은 어때?",
-"en": "Makes sense. How about kimchi fried rice?",
+"ko": "이해돼. 볶음밥은 어때?",
+"en": "Makes sense. How about fried rice?",
 "kind": "line"
 },
 {
 "ko": "makes sense = 이해돼",
-"en": "Makes sense. How about kimchi fried rice?",
+"en": "Makes sense. How about fried rice?",
 "kind": "note"
 },
 {
@@ -11345,7 +11350,7 @@
 "kind": "note"
 },
 {
-"ko": "공항 보안검색대의 고추장",
+"ko": "공항 보안검색대의 칠리소스",
 "en": "Is this your bag? Step over here. / Yes, that's mine. / Open it please. What's this bottle?",
 "kind": "title"
 },
@@ -11405,13 +11410,13 @@
 "kind": "note"
 },
 {
-"ko": "그냥 한국 고추장이에요.",
-"en": "It's just Korean chili paste.",
+"ko": "그냥 칠리소스예요.",
+"en": "It's just chili sauce.",
 "kind": "line"
 },
 {
-"ko": "chili paste = 고추장",
-"en": "It's just Korean chili paste.",
+"ko": "chili sauce = 칠리소스",
+"en": "It's just chili sauce.",
 "kind": "note"
 },
 {
@@ -15325,38 +15330,43 @@
 "kind": "line"
 },
 {
-"ko": "좋아, 제이크. 네 차례야. \"안녕\" 해 봐.",
-"en": "Okay Jake, your turn. Try saying \"annyeong.\"",
+"ko": "제이크와 언어 교환을 한다. 제이크는 내 모국어를 못 한다고 했지만, 사실은 그 말로 된 드라마를 자막 없이 본다",
+"en": "Okay Jake, your turn. Say \"hello\" in my language. / Hello. Did that sound okay? / Pretty good. Now say \"thank you.\"",
+"kind": "scene"
+},
+{
+"ko": "좋아, 제이크. 네 차례야. 우리말로 \"안녕\" 해 봐.",
+"en": "Okay Jake, your turn. Say \"hello\" in my language.",
 "kind": "line"
 },
 {
 "ko": "안녕. 괜찮게 들렸어?",
-"en": "Annyeong. Did that sound okay?",
+"en": "Hello. Did that sound okay?",
 "kind": "line"
 },
 {
 "ko": "sound okay = 괜찮게 들리다",
-"en": "Annyeong. Did that sound okay?",
+"en": "Hello. Did that sound okay?",
 "kind": "note"
 },
 {
-"ko": "꽤 좋아. 이제 한국어로 \"고마워\" 해 봐.",
-"en": "Pretty good. Now say \"thank you\" in Korean.",
+"ko": "꽤 좋아. 이제 \"고마워\" 해 봐.",
+"en": "Pretty good. Now say \"thank you.\"",
 "kind": "line"
 },
 {
 "ko": "pretty good = 꽤 좋다",
-"en": "Pretty good. Now say \"thank you\" in Korean.",
+"en": "Pretty good. Now say \"thank you.\"",
 "kind": "note"
 },
 {
-"ko": "감사합니다? 너무 딱딱하게 들려.",
-"en": "Gamsahamnida? It sounds so stiff.",
+"ko": "대단히 감사합니다? 너무 딱딱하게 들려.",
+"en": "Thank you very much? It sounds so stiff.",
 "kind": "line"
 },
 {
 "ko": "stiff = 딱딱한",
-"en": "Gamsahamnida? It sounds so stiff.",
+"en": "Thank you very much? It sounds so stiff.",
 "kind": "note"
 },
 {
@@ -15395,13 +15405,13 @@
 "kind": "note"
 },
 {
-"ko": "잠깐. 너 방금 \"감사합니다\" 완벽하게 했잖아.",
-"en": "Wait. You just said \"gamsahamnida\" perfectly.",
+"ko": "잠깐. 너 방금 \"고마워\" 완벽하게 했잖아.",
+"en": "Wait. You just said \"thank you\" perfectly.",
 "kind": "line"
 },
 {
 "ko": "perfectly = 완벽하게",
-"en": "Wait. You just said \"gamsahamnida\" perfectly.",
+"en": "Wait. You just said \"thank you\" perfectly.",
 "kind": "note"
 },
 {

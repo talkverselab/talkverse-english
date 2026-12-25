@@ -129,6 +129,8 @@ class Dialogue {
   String get title => UiLang.tr(_title);
   String get scene => UiLang.tr(_scene);
   final Map<String, String> speakers;
+  /// 학습자가 여자일 때 바뀌는 상대 이름(편 파일의 `speakers_f`, 연애 회화 — 사용자 12-25). 비면 speakers 그대로.
+  final Map<String, String> speakersF;
   final String register;
   final int twist;
   final List<String> expressions;
@@ -151,6 +153,7 @@ class Dialogue {
     required this.emoji,
     required String scene,
     required this.speakers,
+    this.speakersF = const {},
     required this.register,
     required this.twist,
     required this.expressions,
@@ -173,6 +176,7 @@ class Dialogue {
         emoji: j['emoji'] as String? ?? '💬',
         scene: j['scene'] as String? ?? '',
         speakers: ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString())),
+        speakersF: ((j['speakers_f'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString())),
         register: j['register'] as String? ?? '',
         twist: j['twist'] as int? ?? 0,
         expressions: (j['expressions'] as List?)?.cast<String>() ?? const [],
@@ -189,7 +193,7 @@ class Dialogue {
   String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
   /// 화자 표시 이름: `{name}`(학습자 자리) → 「나」, 그 밖의 중괄호는 뗀다.
   String speakerName(String sp) {
-    final raw = speakers[sp] ?? sp;
+    final raw = (LearnerPrefs.isFemale ? speakersF[sp] : null) ?? speakers[sp] ?? sp;
     if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : UiLang.trWord('나');
     final name = raw.replaceAll(RegExp(r'[{}]'), '');
     final ko = _roleKo[name];   // 역할 이름(Stranger·Clerk…)은 화면 언어로, 사람 이름(Maya…)은 그대로 — uk 3차 리뷰 ⑤

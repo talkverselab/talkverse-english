@@ -43,7 +43,8 @@ def plan(ep, old=None):
             if old and old['turns'].get(str(t['num']), {}).get(g):
                 x[g] = old['turns'][str(t['num'])][g]
         turns[str(t['num'])] = x
-    return {'ep': ep, 'cast': cast, 'turns': turns}
+    cf = {k: CAST[n] for k, n in (d.get('speakers_f') or {}).items()}
+    return {'ep': ep, 'cast': cast, **({'cast_f': cf} if cf else {}), 'turns': turns}
 
 
 def main():

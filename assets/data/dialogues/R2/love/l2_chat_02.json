@@ -18,6 +18,9 @@
  "goal": "첫 문자 보내기",
  "speakers": {
   "A": "{name}",
+  "B": "Madison"
+ },
+ "speakers_f": {
   "B": "Ethan"
  },
  "register": "chat",

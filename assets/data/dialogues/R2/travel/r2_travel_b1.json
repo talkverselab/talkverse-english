@@ -11,7 +11,7 @@
  "domain": [
   "travel"
  ],
- "title": "공항 보안검색대의 고추장",
+ "title": "공항 보안검색대의 칠리소스",
  "emoji": "🛂",
  "scene": "공항 검색대에서 가방 속 소스 병 때문에 걸리고, 직원이 그 소스를 궁금해한다",
  "where": "공항 보안검색대",
@@ -153,26 +153,21 @@
   {
    "num": 6,
    "speaker": "A",
-   "en": "It's just Korean chili paste.",
-   "ko": "그냥 한국 고추장이에요.",
-   "note": "chili paste = 고추장",
+   "en": "It's just chili sauce.",
+   "ko": "그냥 칠리소스예요.",
+   "note": "chili sauce = 칠리소스",
    "tags": [],
    "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
-     "Korean",
-     "korean",
-     ""
-    ],
-    [
      "chili",
      "chili",
      ""
     ],
     [
-     "paste",
-     "paste",
+     "sauce",
+     "sauce",
      ""
     ]
    ]

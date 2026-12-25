@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:english_universe/services/dialogue_service.dart';
+import 'package:english_universe/services/learner_prefs.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// 토크버스 필수 회화(12-14): 편 파일의 `series` 만 보고 맨 위 줄에 올린다 — 서버 원고에서 빼면 내려간다(편 id 를 코드에 두지 않음).
@@ -32,5 +33,15 @@ void main() {
       expect(d.free, isTrue, reason: d.id);
       expect(d.turns.length, inInclusiveRange(14, 16), reason: d.id);
     }
+  });
+
+  test('연애 회화 상대: 남자 학습자는 speakers, 여자 학습자는 speakers_f', () {
+    final d = Dialogue.fromJson(jsonDecode(File('assets/data/dialogues/R2/love/l2_chat_20.json').readAsStringSync()) as Map<String, dynamic>);
+    addTearDown(() => LearnerPrefs.gender.value = 'male');
+    LearnerPrefs.gender.value = 'male';
+    expect(d.speakerName('B'), 'Audrey');
+    LearnerPrefs.gender.value = 'female';
+    expect(d.speakerName('B'), 'Dylan');
+    expect(Dialogue.fromJson(ep('zz_n')..['speakers'] = {'B': 'Maya'}).speakerName('B'), 'Maya'); // 칸이 없으면 그대로
   });
 }

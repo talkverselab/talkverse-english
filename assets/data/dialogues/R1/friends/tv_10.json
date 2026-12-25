@@ -10,7 +10,7 @@
  "draft": true,
  "title": "Yes와 No 필수 다이얼로그 · Yes, I Don't",
  "emoji": "🎬",
- "scene": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 한국어 식으로 '네'라고 대답한다.",
+ "scene": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 '네 말이 맞아'라는 뜻으로 Yes라고 대답한다.",
  "goal": "부정으로 묻는 말에 사실대로 Yes, I do. / No, I don't.로 답하고, Do you mind?에는 No가 '괜찮다'임을 안다.",
  "speakers": {
   "A": "{name}",
@@ -85,7 +85,7 @@
    "speaker": "A",
    "en": "Yes.",
    "ko": "응.",
-   "note": "한국어로는 '응, 없어'지만 영어 Yes는 '있어'로 들려요.",
+   "note": "'네 말이 맞아, 없어'라는 뜻으로 말했지만, 영어 Yes는 '약속 있어'로 들려요.",
    "lemmas": []
   },
   {
@@ -132,15 +132,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "en": "In Korean, \"yes\" means \"you're right.\" You're right. I have no plans.",
-   "ko": "한국어에서 '응'은 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
+   "en": "My \"yes\" means \"you're right.\" You're right. I have no plans.",
+   "ko": "내 'yes'는 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
    "note": "",
    "lemmas": [
-    [
-     "Korean",
-     "korean",
-     ""
-    ],
     [
      "means",
      "mean",
@@ -265,7 +260,7 @@
    "speaker": "A",
    "en": "Yes... wait. I like them. So, \"Yes, I do\"?",
    "ko": "응… 잠깐. 나 좋아하는데. 그럼 'Yes, I do'?",
-   "note": "좋아하면 Yes, I do. 한국어의 '아니, 좋아해'가 영어로는 Yes예요.",
+   "note": "좋아하면 Yes, I do. 묻는 말에 don't가 있어도, 좋아하는 게 사실이면 Yes예요.",
    "lemmas": [
     [
      "wait",

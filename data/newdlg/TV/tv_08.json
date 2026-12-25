@@ -10,7 +10,7 @@
   "draft": true,
   "title": "발음 필수 다이얼로그 · Fries, Not a Prize",
   "emoji": "🍟",
-  "scene": "브루클린의 동네 다이너. 나와 제이크가 자리에 앉자 서버가 주문을 받으러 온다. 나는 감자튀김과 밥이 먹고 싶을 뿐이다.",
+  "scene": "브루클린의 동네 다이너. 나와 제이크가 자리에 앉자 서버가 주문을 받으러 온다. 나는 감자튀김과 과일이 먹고 싶을 뿐이다.",
   "goal": "f와 p, r과 l을 구별해서 소리 내고, 식당에서 음식을 주문한다.",
   "speakers": {
     "A": "{name}",
@@ -21,7 +21,7 @@
   "twist": 1,
   "twist_note": "fries를 prize(상)로 잘못 말해 놀림을 받은 나에게, 서버가 주문하지 않은 파이 한 조각을 가져다준다. fries를 제대로 말한 '상'이다.",
   "twist_type": "punchline",
-  "why": "한국어에는 f와 r 소리가 없어서 fries가 prize로, rice가 lice로 들린다. 문법이 맞아도 소리 하나로 뜻이 바뀌는 것을 가장 흔한 주문 장면에서 겪게 하려고 골랐다.",
+  "why": "f와 p, r과 l 소리가 한 짝인 말을 쓰는 사람에게는 fries가 prize로, fruit이 flute로 나온다. 문법이 맞아도 소리 하나로 뜻이 바뀌는 것을 가장 흔한 주문 장면에서 겪게 하려고 골랐다. (12-25 문화 점검: rice/lice는 아시아인 말투를 놀리던 소재라 fruit/flute로 바꿈)",
   "keys": [
     {
       "expr": "fries",
@@ -34,14 +34,14 @@
       "ko": "상, 상품"
     },
     {
-      "expr": "rice / lice",
-      "def": "a white grain you eat / tiny bugs that live in hair",
-      "ko": "밥 / 이(벌레)"
+      "expr": "fruit / flute",
+      "def": "sweet food that grows on trees / a long thin instrument you blow",
+      "ko": "과일 / 플루트"
     },
     {
-      "expr": "a side of rice",
-      "def": "a small dish of rice with your main dish",
-      "ko": "곁들이는 밥 한 접시"
+      "expr": "a side of fruit",
+      "def": "a small dish of fruit with your main dish",
+      "ko": "곁들이는 과일 한 접시"
     },
     {
       "expr": "Anything else?",
@@ -57,8 +57,8 @@
   "expressions": [
     "fries",
     "prize",
-    "rice / lice",
-    "a side of rice",
+    "fruit / flute",
+    "a side of fruit",
     "Anything else?",
     "on the house"
   ],
@@ -122,43 +122,43 @@
     {
       "num": 9,
       "speaker": "A",
-      "en": "Yes. A side of lice, please.",
-      "ko": "네. 이도 한 접시 곁들여 주세요.",
-      "note": "rice를 l로 소리 내면 lice(머릿니)로 들려요."
+      "en": "Yes. A side of flute, please.",
+      "ko": "네. 플루트도 한 접시 곁들여 주세요.",
+      "note": "fruit을 l로 소리 내면 flute(플루트)로 들려요."
     },
     {
       "num": 10,
       "speaker": "B",
-      "en": "Lice? Not in my kitchen, I hope.",
-      "ko": "이요? 우리 주방에는 없어야 할 텐데요.",
-      "note": "I hope. = 그러길 바라요."
+      "en": "A flute? Sorry, honey. No live music tonight.",
+      "ko": "플루트요? 미안해요, 손님. 오늘 밤엔 라이브 연주가 없어요.",
+      "note": "live music = 라이브 음악, 생음악."
     },
     {
       "num": 11,
       "speaker": "C",
-      "en": "Rice. Don't let your tongue touch anything. Rrr-ice.",
-      "ko": "라이스. 혀가 아무 데도 닿으면 안 돼. 르르-라이스.",
+      "en": "Fruit. Don't let your tongue touch anything. Frr-uit.",
+      "ko": "프루트. 혀가 아무 데도 닿으면 안 돼. 프르르-루트.",
       "note": "r = 혀끝이 입천장에 닿지 않아요. l = 혀끝을 윗니 뒤에 딱 붙여요."
     },
     {
       "num": 12,
       "speaker": "A",
-      "en": "Rrr... rice. Rice! Fries and rice!",
-      "ko": "르르… 라이스. 라이스! 감자튀김이랑 밥!",
+      "en": "Frr... fruit. Fruit! Fries and fruit!",
+      "ko": "프르르… 프루트. 프루트! 감자튀김이랑 과일!",
       "note": ""
     },
     {
       "num": 13,
       "speaker": "B",
-      "en": "Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.",
-      "ko": "완벽해요. 치즈버거 둘, 감자튀김, 밥 한 접시. 금방 나와요.",
+      "en": "Perfect. Two cheeseburgers, fries, and a side of fruit. Coming right up.",
+      "ko": "완벽해요. 치즈버거 둘, 감자튀김, 과일 한 접시. 금방 나와요.",
       "note": "a side of ~ = 곁들이는 ~. Coming right up. = 금방 가져다드릴게요."
     },
     {
       "num": 14,
       "speaker": "B",
-      "en": "Here you go. Fries, rice... and a slice of pie. On the house.",
-      "ko": "여기 나왔습니다. 감자튀김, 밥… 그리고 파이 한 조각. 서비스예요.",
+      "en": "Here you go. Fries, fruit... and a slice of pie. On the house.",
+      "ko": "여기 나왔습니다. 감자튀김, 과일… 그리고 파이 한 조각. 서비스예요.",
       "note": "on the house = 가게가 그냥 주는, 서비스로."
     },
     {

@@ -8,7 +8,7 @@
    "segs": [
     [
      "neutral",
-     "Okay Jake, your turn. Try saying \"annyeong.\""
+     "Okay Jake, your turn. Say \"hello\" in my language."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "neutral",
-     "Annyeong. Did that sound okay?"
+     "Hello. Did that sound okay?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "neutral",
-     "Pretty good. Now say \"thank you\" in Korean."
+     "Pretty good. Now say \"thank you.\""
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "neutral",
-     "Gamsahamnida? I feel like I'm messing it up."
+     "Thank you very much? It sounds so stiff."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "surprised",
-     "Wait. You just said \"gamsahamnida\" perfectly."
+     "Wait. You just said \"thank you\" perfectly."
     ]
    ]
   },

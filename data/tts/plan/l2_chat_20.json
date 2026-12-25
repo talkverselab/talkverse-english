@@ -1,6 +1,9 @@
 {
  "ep": "l2_chat_20",
  "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
   "B": "man_y"
  },
  "turns": {

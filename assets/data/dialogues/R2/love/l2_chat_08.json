@@ -18,6 +18,9 @@
  "goal": "오해 풀기",
  "speakers": {
   "A": "{name}",
+  "B": "Lauren"
+ },
+ "speakers_f": {
   "B": "Lucas"
  },
  "register": "chat",
