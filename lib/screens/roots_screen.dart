@@ -239,7 +239,7 @@ class _RootCard extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text(UiLang.code == 'en' ? root.meaning : '${tr(root.ko)} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
+                  Text(UiLang.code == 'en' ? root.meaning : '${trWord(root.ko)} · ${root.meaning}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: AppColors.sumi)),
                   const SizedBox(height: 2),
                   Text(root.forms.join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.sumiLight)),
                   const SizedBox(height: 4),
@@ -292,7 +292,7 @@ class _FamilySheet extends StatelessWidget {
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                GradText(UiLang.code == 'en' ? root.meaning : tr(root.ko), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.1)),
+                GradText(UiLang.code == 'en' ? root.meaning : trWord(root.ko), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.1)),
                 const SizedBox(height: 4),
                 Text(UiLang.code == 'en' ? root.originKo : '${root.originKo} · ${root.meaning}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
                 const SizedBox(height: 4),

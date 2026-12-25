@@ -6,6 +6,28 @@ String tr(String ko) => UiLang.tr(ko);
 /// 낱말 뜻 — 화면 문구와 겹치는 낱말은 낱말 뜻을 먼저.
 String trWord(String ko) => UiLang.trWord(ko);
 
+/// 낱말 뜻을 갈래로 — 쉼표·가운뎃점·빗금에서 나누되 괄호 안은 나누지 않는다(「(산·나무를) 오르다」).
+List<String> glossParts(String s) {
+  final out = <String>[];
+  final b = StringBuffer();
+  var depth = 0;
+  for (final ch in s.split('')) {
+    if (ch == '(' || ch == '（') depth++;
+    if (ch == ')' || ch == '）') depth--;
+    if (depth <= 0 && ',;·/，、；・'.contains(ch)) {
+      out.add(b.toString().trim());
+      b.clear();
+    } else {
+      b.write(ch);
+    }
+  }
+  out.add(b.toString().trim());
+  return out.where((x) => x.isNotEmpty).toList();
+}
+
+/// 좁은 칸(타일·칩)에 보일 첫 뜻 — 화면 언어로 옮긴 것.
+String firstGloss(String ko) => glossParts(trWord(ko)).firstOrNull ?? '';
+
 /// 보간 문구 — 템플릿의 `{0}`, `{1}`… 자리에 값을 채운다. 템플릿을 먼저 옮기고 값을 채운다.
 String trf(String template, List<Object?> args) {
   var s = UiLang.tr(template);

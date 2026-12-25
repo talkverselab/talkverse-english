@@ -47,18 +47,30 @@ List<QuizQuestion> buildRound(List<EnWord> pool, {List<EnWord>? all, int size = 
   final picked = List<EnWord>.of(pool)..shuffle(r);
   final out = <QuizQuestion>[];
   for (final ans in picked.take(size)) {
-    final same = distractorPool.where((w) => w.word != ans.word && w.pos == ans.pos).toList()..shuffle(r);
-    final others = distractorPool.where((w) => w.word != ans.word && w.pos != ans.pos).toList()..shuffle(r);
-    final opts = <EnWord>[ans, ...same.take(choices - 1)];
-    for (final w in others) {
-      if (opts.length >= choices) break;
-      opts.add(w);
+    final cand = distractorPool.where((w) => w.word != ans.word).toList()..shuffle(r);
+    final opts = <EnWord>[ans];
+    final used = _meanings(ans);
+    // 뜻이 일부라도 겹치는 낱말은 한 문제에 같이 두지 않는다 — 답이 둘이 된다(uk 12-26). 모자랄 때만 넣는다.
+    for (final loose in [false, true]) {
+      for (final samePos in [true, false]) {
+        for (final w in cand) {
+          if (opts.length >= choices) break;
+          if ((w.pos == ans.pos) != samePos || opts.any((o) => o.word == w.word)) continue;
+          final m = _meanings(w);
+          if (!loose && m.any(used.contains)) continue;
+          opts.add(w);
+          used.addAll(m);
+        }
+      }
     }
     opts.shuffle(r);
     out.add(QuizQuestion(answer: ans, options: opts));
   }
   return out;
 }
+
+/// 한국어 뜻과 화면 언어 뜻의 갈래 — 겹침을 볼 때 쓴다.
+Set<String> _meanings(EnWord w) => {for (final p in [...glossParts(w.ko), ...glossParts(trWord(w.ko))]) p.toLowerCase()};
 
 class _WordQuizScreenState extends State<WordQuizScreen> {
   static const _levels = ['R1', 'R3', 'R4', 'R5', 'R6', 'ALL'];
@@ -273,7 +285,7 @@ class _Question extends StatelessWidget {
           duration: const Duration(milliseconds: 200),
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Text(
-              answered ? '${correct ? tr('맞았어요!') : tr('정답은')} ${q.answer.word} · ${q.answer.ko}' : ' ',
+              answered ? '${correct ? tr('맞았어요!') : tr('정답은')} ${q.answer.word} · ${trWord(q.answer.ko)}' : ' ',
               textAlign: TextAlign.center,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,

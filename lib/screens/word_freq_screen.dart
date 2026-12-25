@@ -359,7 +359,7 @@ class WordTile extends StatelessWidget {
               child: Center(child: FittedBox(child: WordArtThumb(word: w.word, size: 46, fallback: const SizedBox(width: 46, height: 8)))),
             ),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.shown, maxLines: 1, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
-            if (UiLang.gloss) Text(trWord(w.ko).split(RegExp(r'[,;·/，、；・]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
+            if (UiLang.gloss) Text(firstGloss(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
           ]),
         ),
       ),

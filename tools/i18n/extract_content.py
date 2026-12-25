@@ -39,7 +39,8 @@ def main():
             shown |= {x[1].lower() for x in t.get('lemmas', [])}
     with open(ROOT / 'assets/data/words/en_words.csv', encoding='utf-8') as f:
         # 구간 밖(X)이라도 회화 낱말 칩·「회화 단어」 묶음에 나오는 것은 옮긴다(12-26 — 66개가 한국어로 나오고 있었다)
-        put('words', [(r['ko'], r['word']) for r in csv.DictReader(f) if r['level'] != 'X' or r['word'].lower() in shown])
+        put('words', [(r['ko'], r['word']) for r in csv.DictReader(f) if r['level'] != 'X' or r['word'].lower() in shown] +
+            [(x['ko'], x['w']) for x in json.loads((ROOT / 'assets/data/toeic/toeic_words.json').read_text(encoding='utf-8'))['words']])  # 토익 단어(12-26)
     rows = []
     for q in sorted((ROOT / 'assets/data/dialogues').glob('R*/*/*.json')):
         d = json.loads(q.read_text(encoding='utf-8'))

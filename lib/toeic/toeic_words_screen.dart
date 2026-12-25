@@ -232,7 +232,7 @@ class _ToeicQuizScreenState extends State<ToeicQuizScreen> {
                     const SizedBox(height: 22),
                     for (var i = 0; i < q.options.length; i++) ...[
                       _Option(
-                        text: q.options[i].ko,
+                        text: trWord(q.options[i].ko),
                         state: _picked == null ? 0 : (q.options[i].word == q.answer.word ? 1 : (_picked == i ? 2 : 0)),
                         onTap: () => _pick(i),
                       ),
@@ -284,7 +284,7 @@ class _Result extends StatelessWidget {
             ListTile(
               dense: true,
               title: Text(w.word, style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
-              subtitle: Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis),
+              subtitle: Text(trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis),
               trailing: const Icon(Icons.volume_up, size: 18, color: AppColors.beni),
               onTap: () => showWordSheet(context, w),
             ),

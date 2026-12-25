@@ -390,11 +390,6 @@
 "kind": "hint"
 },
 {
-"ko": "기관/연구소",
-"en": "institute",
-"kind": "word"
-},
-{
 "ko": "안에(in) 세운 것 → 기관",
 "en": "institute",
 "kind": "hint"
@@ -680,11 +675,6 @@
 "kind": "hint"
 },
 {
-"ko": "예약하다/비축",
-"en": "reserve",
-"kind": "word"
-},
-{
 "ko": "뒤에(re) 지켜 두다 → 예약·비축하다",
 "en": "reserve",
 "kind": "hint"
@@ -778,11 +768,6 @@
 "ko": "밖으로(ex) 많이 치르는 → 비싼",
 "en": "expensive",
 "kind": "hint"
-},
-{
-"ko": "지출/쓰는",
-"en": "spending",
-"kind": "word"
 },
 {
 "ko": "지출",
@@ -1175,11 +1160,6 @@
 "kind": "hint"
 },
 {
-"ko": "~에 따르면",
-"en": "according",
-"kind": "word"
-},
-{
 "ko": "~에(ad) 마음을 맞춤 → ~에 따라",
 "en": "according",
 "kind": "hint"
@@ -1273,11 +1253,6 @@
 "ko": "더 작은 → 사소한",
 "en": "minor",
 "kind": "hint"
-},
-{
-"ko": "동료",
-"en": "companion",
-"kind": "root"
 },
 {
 "ko": "동료들의 → 사회적인",
@@ -1550,11 +1525,6 @@
 "kind": "hint"
 },
 {
-"ko": "묘사",
-"en": "description",
-"kind": "hint"
-},
-{
 "ko": "쓴 것 → 대본",
 "en": "script",
 "kind": "hint"
@@ -1668,11 +1638,6 @@
 "ko": "끝이 없는(in) → 무한한",
 "en": "infinite",
 "kind": "hint"
-},
-{
-"ko": "접다",
-"en": "fold",
-"kind": "root"
 },
 {
 "ko": "함께(co) 묶인(copula) 둘 → 한 쌍 — 사촌 뿌리",
@@ -1950,11 +1915,6 @@
 "kind": "hint"
 },
 {
-"ko": "집회/조립",
-"en": "assembly",
-"kind": "word"
-},
-{
 "ko": "~로(ad) 함께 모임 → 집회·조립",
 "en": "assembly",
 "kind": "hint"
@@ -2042,11 +2002,6 @@
 {
 "ko": "지역 전체의",
 "en": "regional",
-"kind": "word"
-},
-{
-"ko": "~에 관하여",
-"en": "regarding",
 "kind": "word"
 },
 {
@@ -2223,11 +2178,6 @@
 "ko": "sell 의 과거 — 모양만 닮은 영어 고유어",
 "en": "sold",
 "kind": "hint"
-},
-{
-"ko": "단단한/고체",
-"en": "solid",
-"kind": "word"
 },
 {
 "ko": "온전한·단단한",
@@ -2600,11 +2550,6 @@
 "kind": "hint"
 },
 {
-"ko": "분배/유통",
-"en": "distribution",
-"kind": "word"
-},
-{
 "ko": "따로따로(dis) 줌 → 분배·유통",
 "en": "distribution",
 "kind": "hint"
@@ -2755,11 +2700,6 @@
 "kind": "hint"
 },
 {
-"ko": "기업",
-"en": "corporation",
-"kind": "word"
-},
-{
 "ko": "한 몸으로 묶인 것 → 법인·기업",
 "en": "corporation",
 "kind": "hint"
@@ -2813,11 +2753,6 @@
 "ko": "땅을 돋운 곳 → 테라스",
 "en": "terrace",
 "kind": "hint"
-},
-{
-"ko": "도시의",
-"en": "urban",
-"kind": "word"
 },
 {
 "ko": "도시 아래·곁(sub) → 교외",
