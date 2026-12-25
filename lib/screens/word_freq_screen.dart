@@ -47,7 +47,7 @@ class EnWord {
 const _proper = {
   'i', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday',
   'january', 'february', 'april', 'june', 'july', 'august', 'september', 'october', 'november', 'december',
-  'english', 'christmas', 'halloween', 'thanksgiving', 'internet',
+  'english', 'christmas', 'halloween', 'thanksgiving', 'internet', 'mr',
 };
 
 /// I·요일·달·고유 이름 낱말만 첫 글자를 대문자로. may·march 는 흔한 뜻(~일지도·행진)이 있어 소문자 그대로.

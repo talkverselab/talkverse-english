@@ -104,9 +104,9 @@ void main() {
     expect(parseCsvLine('5,a,,"하나의, 어떤",a,det,R1,N'), ['5', 'a', '', '하나의, 어떤', 'a', 'det', 'R1', 'N']);
   });
 
-  testWidgets('절벽 단어: 단어장 2,805줄(욕설 4개 뺌), L0 64 · 학습 범위 1,626 · 수 24', (t) async {
+  testWidgets('절벽 단어: 단어장 2,802줄(욕설·속어 7개 뺌), L0 64 · 학습 범위 1,626 · 수 24', (t) async {
     final words = await t.runAsync(WordList.load);
-    expect(words!.length, 2805);
+    expect(words!.length, 2802);
     expect(words.where((w) => w.level == 'R1').length, 64);
     expect(words.where((w) => w.level.startsWith('R')).length, 1626);
     expect(words.where((w) => w.level == 'N').length, 24);

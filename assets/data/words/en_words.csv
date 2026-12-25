@@ -92,7 +92,7 @@ rank,word,reading,ko,en,pos,level,picturable
 91,much,,많은,much,adj,R3,N
 92,right,,옳은/오른쪽,right,adj,R3,N
 93,how,,어떻게,how,adv,R3,N
-94,back,,뒤/돌아오다,back,adv,R3,N
+94,back,,뒤로/되돌아,back,adv,R3,N
 95,mean,,의미하다/못된,mean,verb,R3,N
 96,even,,심지어,even,adv,R3,N
 97,may,,~일지도 모른다,may,aux,R3,N
@@ -580,7 +580,7 @@ rank,word,reading,ko,en,pos,level,picturable
 579,upon,,~위에,upon,prep,R4,N
 580,check,,확인하다,check,verb,R4,N
 581,complete,,완전한/끝내다,complete,adj,R4,N
-582,lie,,거짓말/눕다,lie,noun,R4,N
+582,lie,,거짓말하다/눕다,lie,verb,R4,N
 583,pick,,고르다/따다,pick,verb,R4,Y
 584,reduce,,줄이다,reduce,verb,R4,N
 585,personal,,개인의,personal,adj,R4,N
@@ -687,7 +687,7 @@ rank,word,reading,ko,en,pos,level,picturable
 686,attempt,,시도,attempt,noun,R4,N
 687,son,,아들,son,noun,R4,Y
 688,simple,,간단한,simple,adj,R4,N
-689,medium,,중간의/매체,medium,adj,R4,N
+689,medium,,중간의,medium,adj,R4,N
 690,average,,평균,average,noun,R4,N
 691,stock,,주식/재고,stock,noun,R4,N
 692,management,,관리,management,noun,R4,N
@@ -1881,7 +1881,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1883,terms,,조건/용어들,terms,noun,X,N
 1884,born,,태어난,born,adj,X,N
 1885,couldn't,,~할 수 없었다,couldn't,aux,X,N
-1886,damn,,젠장(욕),damn,intj,X,N
 1887,decided,,결정했다(decide 과거),decided,verb,X,N
 1888,french,,프랑스의/프랑스어,french,adj,X,N
 1889,january,,1월,january,noun,X,N
@@ -1959,7 +1958,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1961,plans,,계획들(plan 복수),plans,noun,X,N
 1962,russian,,러시아의/러시아어,russian,adj,X,N
 1963,western,,서쪽의,western,adj,X,N
-1964,ass,,엉덩이(속어),ass,noun,X,N
 1965,beginning,,시작,beginning,noun,X,N
 1966,california,,캘리포니아,california,noun,X,N
 1967,described,,설명했다(describe 과거),described,verb,X,N
@@ -2444,7 +2442,6 @@ rank,word,reading,ko,en,pos,level,picturable
 2447,command,,명령(하다),command,noun,X,N
 2448,crew,,승무원/팀,crew,noun,X,Y
 2449,dating,,데이트(하는),dating,verb,X,N
-2450,dick,,딕(남자 이름),dick,noun,X,N
 2451,elements,,요소/원소,elements,noun,X,N
 2452,enemy,,적,enemy,noun,X,Y
 2453,filled,,채웠다/가득 찬,filled,verb,X,Y

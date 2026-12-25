@@ -91,7 +91,7 @@ rank,word,reading,ko,en,pos,level,picturable
 90,any,,어떤/아무,any,det,R1,N
 91,then,,그때/그러면,then,adv,R1,N
 92,could,,~할 수 있었다,could,aux,R1,N
-93,back,,뒤/돌아오다,back,adv,R1,N
+93,back,,뒤로/되돌아,back,adv,R1,N
 94,these,,이것들,this,det,R1,N
 95,us,,우리를,we,pron,R1,N
 96,want,,원하다,want,verb,R1,N
@@ -1491,7 +1491,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1490,ideas,,생각들(idea 복수),idea,noun,R4,N
 1491,investment,,투자,investment,noun,R4,N
 1492,keeping,,유지하는(keep 진행),keep,verb,R4,N
-1493,lie,,거짓말/눕다,lie,noun,R4,N
+1493,lie,,거짓말하다/눕다,lie,verb,R4,N
 1494,notes,,메모들(note 복수),note,noun,R4,Y
 1495,partner,,동반자,partner,noun,R4,Y
 1496,plays,,논다/연극(play 3인칭/복수),play,verb,R4,Y
@@ -2409,7 +2409,7 @@ rank,word,reading,ko,en,pos,level,picturable
 2408,largely,,대체로,largely,adv,R4,N
 2409,laughing,,웃는(laugh ~ing),laugh,verb,R4,Y
 2410,markets,,시장들,market,noun,R4,Y
-2411,medium,,중간의/매체,medium,adj,R4,N
+2411,medium,,중간의,medium,adj,R4,N
 2412,ohio,,오하이오,ohio,noun,R4,N
 2413,opportunities,,기회,opportunity,noun,R4,N
 2414,papers,,종이/신문/논문,paper,noun,R4,Y

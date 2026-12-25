@@ -31,7 +31,7 @@ for w, ko in NUMS:
     row(w, 'N', ko)
 for w in old:
     if w not in seen: row(w, 'X')
-DROP = {'shit', 'fuck', 'fucking', 'bitch'}   # 욕설은 넣지 않는다(사용자 12-25 문화 점검) — 다른 낱말의 순위 번호는 그대로 둔다
+DROP = {'shit', 'fuck', 'fucking', 'bitch', 'ass', 'damn', 'dick'}   # 욕설·속어는 넣지 않는다(사용자 12-25 문화 점검 · 12-26 「모두 빼기」) — 다른 낱말의 순위 번호는 그대로 둔다
 out = [r for r in out if r[1].lower() not in DROP]
 with open('assets/data/words/en_words.csv', 'w', newline='', encoding='utf-8') as f:
     wr = csv.writer(f, lineterminator='\n'); wr.writerow(['rank', 'word', 'reading', 'ko', 'en', 'pos', 'level', 'picturable']); wr.writerows(out)
