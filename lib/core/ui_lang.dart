@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show Locale;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -82,19 +83,21 @@ class UiLang {
   }
 
   /// 단독 앱 첫 실행: 고르기 전에 뜨는 내려받기 화면을 기기 언어로 보인다(고른 것으로 저장하지는 않는다).
-  /// 기기가 영어면 영어 화면 문구, 목록에 있는 말이면 그 말, 아니면 한국어.
-  static Future<void> previewDevice() async {
+  /// 목록에 있는 말이면 그 말, 영어거나 목록에 없는 말이면 영어(2026-12-25 — 전에는 없는 말이 한국어로 나왔다).
+  static Future<void> previewDevice([Locale? device]) async {
     if (chosen) return;
-    final c = PlatformDispatcher.instance.locale.languageCode == 'en' ? 'en' : guess();
+    final c = previewCode(device ?? PlatformDispatcher.instance.locale);
     if (c == code) return;
     code = c;
     await _load(fetch: false);
     notifier.value = code;
   }
 
-  /// 기기 언어에서 짐작한 첫 제안(목록에 없는 말이면 한국어).
-  static String guess() {
-    final l = PlatformDispatcher.instance.locale;
+  static String previewCode(Locale l) => guess(l) == 'ko' && l.languageCode != 'ko' ? 'en' : guess(l);
+
+  /// 기기 언어에서 짐작한 첫 제안(목록에 없는 말이면 한국어 — 영어는 가르치는 말이라 고를 수 없다).
+  static String guess([Locale? device]) {
+    final l = device ?? PlatformDispatcher.instance.locale;
     if (l.languageCode == 'zh') return 'zh-Hant';
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'ko';
