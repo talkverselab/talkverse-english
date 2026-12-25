@@ -1,0 +1,202 @@
+{
+ "asOf": "2026-12",
+ "exams": {
+  "toeic": {
+   "note": "듣기 100문항 45분 · 읽기 100문항 75분, 990점 만점",
+   "parts": [
+    {
+     "id": "p5",
+     "name": "Part 5",
+     "title": "문장 빈칸 채우기",
+     "sub": "문법·어휘 · 실제 시험 30문항",
+     "seal": "P5"
+    },
+    {
+     "id": "p6",
+     "name": "Part 6",
+     "title": "글 빈칸 채우기",
+     "sub": "지문당 4문항, 문장 고르기 1개 · 실제 시험 16문항",
+     "seal": "P6"
+    },
+    {
+     "id": "p7",
+     "name": "Part 7",
+     "title": "독해",
+     "sub": "문자·채팅 · 문장 넣기 · 이중·삼중 지문 · 실제 시험 54문항",
+     "seal": "P7"
+    },
+    {
+     "id": "lc2",
+     "name": "Part 2",
+     "title": "질문 듣고 답 고르기",
+     "sub": "기기 음성 · 실제 시험 25문항",
+     "seal": "P2",
+     "listen": true,
+     "hideOptions": true
+    },
+    {
+     "id": "lc3",
+     "name": "Part 3",
+     "title": "대화 듣기",
+     "sub": "3인 대화 · 시각 자료 · 의도 파악 · 실제 시험 39문항",
+     "seal": "P3",
+     "listen": true
+    },
+    {
+     "id": "lc4",
+     "name": "Part 4",
+     "title": "담화 듣기",
+     "sub": "시각 자료 · 의도 파악 · 실제 시험 30문항",
+     "seal": "P4",
+     "listen": true
+    }
+   ]
+  },
+  "toeic_speaking": {
+   "note": "11문항 · 약 20분, 200점 만점",
+   "mock": {
+    "title": "실전 세트",
+    "sub": "11문항을 시험 시간 그대로 이어서"
+   },
+   "parts": [
+    {
+     "id": "read",
+     "name": "Q1-2",
+     "title": "지문 읽기",
+     "sub": "준비 45초 · 답변 45초",
+     "seal": "Q1",
+     "prep": 45,
+     "time": 45
+    },
+    {
+     "id": "scene",
+     "name": "Q3-4",
+     "title": "사진 묘사 — 장면 메모로 연습",
+     "sub": "준비 45초 · 답변 30초",
+     "seal": "Q3",
+     "prep": 45,
+     "time": 30
+    },
+    {
+     "id": "respond",
+     "name": "Q5-7",
+     "title": "질문에 답하기",
+     "sub": "준비 3초 · 답변 15·15·30초",
+     "seal": "Q5",
+     "prep": 3,
+     "times": [
+      15,
+      15,
+      30
+     ]
+    },
+    {
+     "id": "info",
+     "name": "Q8-10",
+     "title": "표 보고 답하기",
+     "sub": "표 읽기 45초 · 답변 15·15·30초",
+     "seal": "Q8",
+     "study": 45,
+     "prep": 3,
+     "times": [
+      15,
+      15,
+      30
+     ],
+     "hideQuestion": true,
+     "repeatLast": true
+    },
+    {
+     "id": "opinion",
+     "name": "Q11",
+     "title": "의견 말하기",
+     "sub": "준비 45초 · 답변 60초",
+     "seal": "Q11",
+     "prep": 45,
+     "time": 60
+    }
+   ]
+  },
+  "opic": {
+   "note": "12~15문항 · 40분, 고른 주제와 난이도에 맞춰 나옴",
+   "mock": {
+    "title": "콤보 세트",
+    "sub": "같은 주제로 이어지는 3문항 · 롤플레이 3단계"
+   },
+   "parts": [
+    {
+     "id": "intro",
+     "name": "1번",
+     "title": "자기소개",
+     "sub": "늘 처음에 나오는 질문",
+     "seal": "Hi",
+     "hideQuestion": true,
+     "guide": "1분 안팎"
+    },
+    {
+     "id": "describe",
+     "name": "묘사",
+     "title": "묘사하기",
+     "sub": "장소·사물·좋아하는 것",
+     "seal": "1",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "habit",
+     "name": "습관",
+     "title": "습관 말하기",
+     "sub": "얼마나 자주, 어떤 차례로",
+     "seal": "2",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "past",
+     "name": "경험",
+     "title": "과거 경험 말하기",
+     "sub": "기억에 남는 일",
+     "seal": "3",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "compare",
+     "name": "비교",
+     "title": "예전과 지금 견주기",
+     "sub": "달라진 점",
+     "seal": "4",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "role_ask",
+     "name": "롤플레이",
+     "title": "롤플레이 — 물어보기",
+     "sub": "전화하거나 직접 가서 서너 가지 묻기",
+     "seal": "R1",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "role_solve",
+     "name": "롤플레이",
+     "title": "롤플레이 — 문제 해결하기",
+     "sub": "사정을 설명하고 방법을 두세 가지 내놓기",
+     "seal": "R2",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    },
+    {
+     "id": "surprise",
+     "name": "돌발",
+     "title": "돌발 질문",
+     "sub": "고르지 않은 주제",
+     "seal": "!",
+     "hideQuestion": true,
+     "guide": "1~2분"
+    }
+   ]
+  }
+ }
+}

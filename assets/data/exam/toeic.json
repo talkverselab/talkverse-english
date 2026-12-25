@@ -1,0 +1,1671 @@
+{
+ "sets": [
+  {
+   "part": "p5",
+   "title": "문법 1 — 접속사·관계사·연결",
+   "qs": [
+    {
+     "tag": "blank",
+     "q": "The facilities manager has not decided _____ the lobby renovation will begin in March or April.",
+     "options": [
+      "because",
+      "what",
+      "whether",
+      "that"
+     ],
+     "ko": "「3월에 시작할지 4월에 시작할지」 — 둘 중 하나를 묻는 명사절이라 whether. that 은 정해진 사실에 쓴다.",
+     "answer": 2,
+     "id": "p5_01_1"
+    },
+    {
+     "tag": "blank",
+     "q": "_____ the elevator was out of service, visitors were asked to use the stairs.",
+     "options": [
+      "Because",
+      "During",
+      "Because of",
+      "Due to"
+     ],
+     "ko": "뒤에 주어(the elevator)와 동사(was)가 있으니 접속사 Because. 나머지는 전치사라 명사만 온다.",
+     "answer": 0,
+     "id": "p5_01_2"
+    },
+    {
+     "tag": "blank",
+     "q": "The new scheduling software is not only easy to use _____ compatible with all mobile devices.",
+     "options": [
+      "and also",
+      "nor",
+      "either",
+      "but also"
+     ],
+     "ko": "not only A but also B = A 뿐 아니라 B 도. 짝을 보고 고른다.",
+     "answer": 3,
+     "id": "p5_01_3"
+    },
+    {
+     "tag": "blank",
+     "q": "Ms. Harlan, _____ team designed the packaging, will present at the trade fair.",
+     "options": [
+      "whose",
+      "that",
+      "who",
+      "which"
+     ],
+     "ko": "「하런 씨의 팀」 — 빈칸 뒤 명사 team 의 주인을 나타내니 소유격 whose.",
+     "answer": 0,
+     "id": "p5_01_4"
+    },
+    {
+     "tag": "blank",
+     "q": "The venue can seat only 300 people; _____, registration will close once that number is reached.",
+     "options": [
+      "nevertheless",
+      "however",
+      "therefore",
+      "otherwise"
+     ],
+     "ko": "자리가 300석뿐이다 → 그러므로 마감한다. 원인과 결과를 잇는 therefore.",
+     "answer": 2,
+     "id": "p5_01_5"
+    },
+    {
+     "tag": "blank",
+     "q": "Of the two job candidates, one has sales experience and _____ has a background in finance.",
+     "options": [
+      "the other",
+      "another",
+      "each other",
+      "others"
+     ],
+     "ko": "둘 중 하나가 one 이면 남은 하나는 the other.",
+     "answer": 0,
+     "id": "p5_01_6"
+    }
+   ],
+   "id": "p5_01"
+  },
+  {
+   "part": "p5",
+   "title": "문법 2 — 명사·부사·전치사·형용사",
+   "qs": [
+    {
+     "tag": "blank",
+     "q": "Refunds are normally issued _____ five business days of receiving the returned item.",
+     "options": [
+      "by",
+      "until",
+      "within",
+      "since"
+     ],
+     "ko": "「5영업일 안에」 — 기간 안을 나타내는 within. by 는 시점(by Friday)에 쓴다.",
+     "answer": 2,
+     "id": "p5_02_1"
+    },
+    {
+     "tag": "blank",
+     "q": "The consultant provided useful _____ on reducing shipping costs.",
+     "options": [
+      "advice",
+      "advise",
+      "adviser",
+      "advices"
+     ],
+     "ko": "advice 는 셀 수 없는 명사라 s 를 붙이지 않는다. advise 는 동사, adviser 는 사람이라 관사가 필요하다.",
+     "answer": 0,
+     "id": "p5_02_2"
+    },
+    {
+     "tag": "blank",
+     "q": "The printer on the second floor has _____ not been repaired.",
+     "options": [
+      "yet",
+      "already",
+      "hardly",
+      "still"
+     ],
+     "ko": "have still not p.p. = 아직도 ~하지 않았다. yet 은 not 뒤(has not yet been)에 온다.",
+     "answer": 3,
+     "id": "p5_02_3"
+    },
+    {
+     "tag": "blank",
+     "q": "The committee was _____ of the volunteers' efforts to finish the project early.",
+     "options": [
+      "appreciating",
+      "appreciated",
+      "appreciable",
+      "appreciative"
+     ],
+     "ko": "be appreciative of = ~에 고마워하다. appreciable 은 「상당한」이라는 다른 뜻이다.",
+     "answer": 3,
+     "id": "p5_02_4"
+    },
+    {
+     "tag": "blank",
+     "q": "Analysts found the company's third-quarter results _____.",
+     "options": [
+      "surprising",
+      "surprise",
+      "surprisingly",
+      "surprised"
+     ],
+     "ko": "실적은 놀라움을 주는 쪽이라 surprising. 놀란 사람은 surprised.",
+     "answer": 0,
+     "id": "p5_02_5"
+    },
+    {
+     "tag": "blank",
+     "q": "Seldom _____ the warehouse received so many orders in a single day.",
+     "options": [
+      "does",
+      "is",
+      "has",
+      "have"
+     ],
+     "ko": "부정어 Seldom 이 앞에 오면 「조동사 + 주어」로 뒤집힌다. received 와 짝이 되고 주어가 단수라 has.",
+     "answer": 2,
+     "id": "p5_02_6"
+    }
+   ],
+   "id": "p5_02"
+  },
+  {
+   "part": "p5",
+   "title": "문법 3 — 동사",
+   "qs": [
+    {
+     "tag": "blank",
+     "q": "The company plans _____ a second distribution center next spring.",
+     "options": [
+      "opened",
+      "to open",
+      "open",
+      "opening"
+     ],
+     "ko": "plan 뒤에는 to 부정사가 온다.",
+     "answer": 1,
+     "id": "p5_03_1"
+    },
+    {
+     "tag": "blank",
+     "q": "Customers can avoid _____ in line by checking in online.",
+     "options": [
+      "waited",
+      "to wait",
+      "wait",
+      "waiting"
+     ],
+     "ko": "avoid 뒤에는 동명사(-ing)가 온다.",
+     "answer": 3,
+     "id": "p5_03_2"
+    },
+    {
+     "tag": "blank",
+     "q": "All employees _____ to the downtown office will receive a parking permit.",
+     "options": [
+      "assign",
+      "assigning",
+      "assigns",
+      "assigned"
+     ],
+     "ko": "「시내 사무실로 배정된」 직원 — 배정받는 쪽이라 과거분사. 문장의 동사는 will receive 하나다.",
+     "answer": 3,
+     "id": "p5_03_3"
+    },
+    {
+     "tag": "blank",
+     "q": "More than eighty managers _____ the leadership workshop last Thursday.",
+     "options": [
+      "participated",
+      "attended",
+      "registered",
+      "arrived"
+     ],
+     "ko": "목적어를 바로 받는 동사는 attended 뿐이다. 나머지는 in·at·for 가 필요하다.",
+     "answer": 1,
+     "id": "p5_03_4"
+    },
+    {
+     "tag": "blank",
+     "q": "The updated safety guidelines _____ to all warehouse staff yesterday.",
+     "options": [
+      "have distributed",
+      "are distributing",
+      "distributed",
+      "were distributed"
+     ],
+     "ko": "지침은 나누어지는 쪽이라 수동태, yesterday 가 있어 과거형 were distributed.",
+     "answer": 3,
+     "id": "p5_03_5"
+    },
+    {
+     "tag": "blank",
+     "q": "Mr. Okada _____ the Singapore office since it opened three years ago.",
+     "options": [
+      "will manage",
+      "managed",
+      "manages",
+      "has managed"
+     ],
+     "ko": "since(~부터 지금까지)가 있으면 현재완료.",
+     "answer": 3,
+     "id": "p5_03_6"
+    }
+   ],
+   "id": "p5_03"
+  },
+  {
+   "part": "p5",
+   "title": "어휘 1 — 품사와 전치사",
+   "qs": [
+    {
+     "tag": "blank",
+     "q": "The marketing team responded _____ to the sudden change in the event schedule.",
+     "options": [
+      "quick",
+      "quickness",
+      "quickly",
+      "quicker"
+     ],
+     "ko": "동사 responded 를 꾸미는 자리라 부사.",
+     "answer": 2,
+     "id": "p5_04_1"
+    },
+    {
+     "tag": "blank",
+     "q": "Thanks to its convenient _____, the hotel is popular with business travelers.",
+     "options": [
+      "located",
+      "locate",
+      "locally",
+      "location"
+     ],
+     "ko": "형용사 convenient 가 꾸미는 자리라 명사.",
+     "answer": 3,
+     "id": "p5_04_2"
+    },
+    {
+     "tag": "blank",
+     "q": "Applicants must provide a _____ copy of their professional license.",
+     "options": [
+      "validly",
+      "valid",
+      "validate",
+      "validity"
+     ],
+     "ko": "명사 copy 를 꾸미는 자리라 형용사.",
+     "answer": 1,
+     "id": "p5_04_3"
+    },
+    {
+     "tag": "blank",
+     "q": "Visitors must be accompanied _____ a staff member at all times.",
+     "options": [
+      "at",
+      "from",
+      "by",
+      "to"
+     ],
+     "ko": "be accompanied by = ~와 동행하다.",
+     "answer": 2,
+     "id": "p5_04_4"
+    },
+    {
+     "tag": "blank",
+     "q": "The cafeteria will remain closed _____ further notice.",
+     "options": [
+      "by",
+      "within",
+      "until",
+      "since"
+     ],
+     "ko": "until further notice = 따로 알릴 때까지. 통째로 외운다.",
+     "answer": 2,
+     "id": "p5_04_5"
+    },
+    {
+     "tag": "blank",
+     "q": "_____ addition to a base salary, sales staff receive monthly bonuses.",
+     "options": [
+      "With",
+      "On",
+      "In",
+      "By"
+     ],
+     "ko": "in addition to = ~에 더하여.",
+     "answer": 2,
+     "id": "p5_04_6"
+    }
+   ],
+   "id": "p5_04"
+  },
+  {
+   "part": "p5",
+   "title": "어휘 2 — 뜻으로 고르기",
+   "qs": [
+    {
+     "tag": "blank",
+     "q": "To _____ for the discount, members must spend at least fifty dollars.",
+     "options": [
+      "qualify",
+      "achieve",
+      "satisfy",
+      "deserve"
+     ],
+     "ko": "qualify for = ~을 받을 자격이 되다. 나머지는 for 없이 목적어를 받는다.",
+     "answer": 0,
+     "id": "p5_05_1"
+    },
+    {
+     "tag": "blank",
+     "q": "The technician will _____ a routine inspection of the heating system on Monday.",
+     "options": [
+      "arrive",
+      "result",
+      "conduct",
+      "behave"
+     ],
+     "ko": "conduct an inspection = 점검을 하다.",
+     "answer": 2,
+     "id": "p5_05_2"
+    },
+    {
+     "tag": "blank",
+     "q": "Please _____ the enclosed form and return it by mail.",
+     "options": [
+      "participate",
+      "complete",
+      "comply",
+      "arrive"
+     ],
+     "ko": "complete a form = 양식을 빠짐없이 적다.",
+     "answer": 1,
+     "id": "p5_05_3"
+    },
+    {
+     "tag": "blank",
+     "q": "Because of high _____, the store has extended its weekend hours.",
+     "options": [
+      "demand",
+      "intention",
+      "destination",
+      "permission"
+     ],
+     "ko": "high demand = 많은 수요. 찾는 사람이 많아서 시간을 늘렸다.",
+     "answer": 0,
+     "id": "p5_05_4"
+    },
+    {
+     "tag": "blank",
+     "q": "The museum offers _____ admission to children under six.",
+     "options": [
+      "complimentary",
+      "approximate",
+      "adjacent",
+      "reluctant"
+     ],
+     "ko": "complimentary = 무료의.",
+     "answer": 0,
+     "id": "p5_05_5"
+    },
+    {
+     "tag": "blank",
+     "q": "The two buildings are _____ identical in height, differing by only one meter.",
+     "options": [
+      "promptly",
+      "cautiously",
+      "recently",
+      "nearly"
+     ],
+     "ko": "1미터 차이뿐이니 「거의」 같다 — nearly.",
+     "answer": 3,
+     "id": "p5_05_6"
+    }
+   ],
+   "id": "p5_05"
+  },
+  {
+   "part": "p6",
+   "title": "이메일 — 주차장 공사",
+   "docs": [
+    {
+     "kind": "email",
+     "meta": [
+      "To: All tenants",
+      "Subject: Parking garage maintenance"
+     ],
+     "body": "Dear tenants,\n\nThe parking garage will be closed for cleaning and repainting from August 3 to August 5. During this time, vehicles (1) _____ on the premises. We have arranged for tenants to use the public lot on Fenton Street at no (2) _____. To enter the lot, simply show your building access card. (3) _____\n\nWe expect the work to be finished on schedule. (4) _____, heavy rain could cause a short delay. If that happens, we will notify you by e-mail.\n\nBuilding Management"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "grammar",
+     "q": "(1)",
+     "options": [
+      "have not left",
+      "were not left",
+      "may not be left",
+      "may not leave"
+     ],
+     "ko": "차는 「놓이는」 쪽이라 수동태이고, 공사 기간의 규칙을 알리니 may not be left(두면 안 된다).",
+     "answer": 2,
+     "id": "p6_01_1"
+    },
+    {
+     "tag": "vocab",
+     "q": "(2)",
+     "options": [
+      "value",
+      "charge",
+      "budget",
+      "price"
+     ],
+     "ko": "at no charge = 무료로.",
+     "answer": 1,
+     "id": "p6_01_2"
+    },
+    {
+     "tag": "sentence",
+     "q": "(3)",
+     "options": [
+      "Former tenants should return their keys.",
+      "The attendant will then direct you to an open space.",
+      "The paint will be available in several colors.",
+      "Your application has been forwarded to the owner."
+     ],
+     "ko": "바로 앞이 「출입 카드를 보여 주라」이니, 그다음 일(직원이 빈자리로 안내)이 이어진다. then 이 단서.",
+     "answer": 1,
+     "id": "p6_01_3"
+    },
+    {
+     "tag": "grammar",
+     "q": "(4)",
+     "options": [
+      "However",
+      "Therefore",
+      "Similarly",
+      "For example"
+     ],
+     "ko": "「제때 끝날 것이다」 ↔ 「비가 오면 늦어질 수 있다」 — 반대되는 내용이라 However.",
+     "answer": 0,
+     "id": "p6_01_4"
+    }
+   ],
+   "id": "p6_01"
+  },
+  {
+   "part": "p6",
+   "title": "공지 — 도서관 예약",
+   "docs": [
+    {
+     "kind": "notice",
+     "title": "Study Room Reservations",
+     "body": "Beginning October 1, visitors will be able to reserve study rooms through our Web site. (1) _____, rooms could be booked only at the front desk. The new system lets you see (2) _____ rooms are open at any time of day.\n\nEach reservation is limited to two hours. (3) _____ This policy gives everyone a fair chance to use the space. We hope the change makes your visit more (4) _____."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "vocab",
+     "q": "(1)",
+     "options": [
+      "Consequently",
+      "Previously",
+      "Eventually",
+      "Meanwhile"
+     ],
+     "ko": "뒤에 could be booked only(전에는 ~만 됐다)가 오니 「이전에는」.",
+     "answer": 1,
+     "id": "p6_02_1"
+    },
+    {
+     "tag": "grammar",
+     "q": "(2)",
+     "options": [
+      "which",
+      "where",
+      "that",
+      "whose"
+     ],
+     "ko": "「어느 방이 비었는지」 — 명사 rooms 앞에서 「어느」를 뜻하는 which.",
+     "answer": 0,
+     "id": "p6_02_2"
+    },
+    {
+     "tag": "sentence",
+     "q": "(3)",
+     "options": [
+      "Groups that need more time may extend their booking if no one is waiting.",
+      "Borrowed books can be returned at any branch.",
+      "The library was founded nearly eighty years ago.",
+      "Our Web site also lists job openings."
+     ],
+     "ko": "앞은 「한 번에 2시간」, 뒤는 「이 규칙은 모두에게 공평하다」. 이용 시간 이야기를 이어 가는 문장이 맞다.",
+     "answer": 0,
+     "id": "p6_02_3"
+    },
+    {
+     "tag": "grammar",
+     "q": "(4)",
+     "options": [
+      "conveniences",
+      "conveniently",
+      "convenient",
+      "convenience"
+     ],
+     "ko": "make + 목적어(your visit) + 형용사 = ~을 …하게 만들다.",
+     "answer": 2,
+     "id": "p6_02_4"
+    }
+   ],
+   "id": "p6_02"
+  },
+  {
+   "part": "p7",
+   "title": "문자 메시지 — 안내 책자",
+   "docs": [
+    {
+     "kind": "text_chain",
+     "lines": [
+      {
+       "who": "Dana Cole",
+       "time": "9:12 A.M.",
+       "text": "Hi, Marcus. I'm at the print shop to pick up the brochures for tomorrow's trade fair, but they've printed only 200."
+      },
+      {
+       "who": "Marcus Webb",
+       "time": "9:14 A.M.",
+       "text": "We ordered 500. What happened?"
+      },
+      {
+       "who": "Dana Cole",
+       "time": "9:15 A.M.",
+       "text": "A machine broke down last night. They say the rest will be ready by 4 P.M."
+      },
+      {
+       "who": "Marcus Webb",
+       "time": "9:17 A.M.",
+       "text": "That's cutting it close. The van leaves for the convention center at 4:30."
+      },
+      {
+       "who": "Dana Cole",
+       "time": "9:18 A.M.",
+       "text": "I could wait here and take them straight to the venue in my own car."
+      },
+      {
+       "who": "Marcus Webb",
+       "time": "9:19 A.M.",
+       "text": "That would work. I'll let Lena at the booth know to expect you."
+      }
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "tag": "detail",
+     "q": "What problem does Ms. Cole mention?",
+     "options": [
+      "A trade fair has been postponed.",
+      "An order is incomplete.",
+      "A brochure contains an error.",
+      "A van has broken down."
+     ],
+     "ko": "500부를 주문했는데 200부만 나왔다. 고장 난 것은 밴이 아니라 인쇄기다.",
+     "answer": 1,
+     "id": "p7_01_1"
+    },
+    {
+     "tag": "intent",
+     "q": "At 9:17 A.M., what does Mr. Webb most likely mean?",
+     "options": [
+      "There will be little time before the van leaves.",
+      "The print shop is near the convention center.",
+      "Some brochures should be trimmed to a smaller size.",
+      "The printing costs are nearly over budget."
+     ],
+     "ko": "4시에 나오고 밴은 4시 30분에 떠난다 — 시간이 빠듯하다는 뜻. 바로 뒤 문장이 단서다.",
+     "answer": 0,
+     "quote": "That's cutting it close.",
+     "id": "p7_01_2"
+    }
+   ],
+   "id": "p7_01"
+  },
+  {
+   "part": "p7",
+   "title": "온라인 채팅 — 발표 앞당기기",
+   "docs": [
+    {
+     "kind": "chat",
+     "lines": [
+      {
+       "who": "Priya Nand",
+       "time": "1:02 P.M.",
+       "text": "Hi, everyone. Our client at Halden Foods has asked to move the presentation from Thursday to Wednesday at 10. Can we be ready?"
+      },
+      {
+       "who": "Tom Reyes",
+       "time": "1:04 P.M.",
+       "text": "My slides are nearly finished. I just need the final sales figures."
+      },
+      {
+       "who": "Julia Brandt",
+       "time": "1:05 P.M.",
+       "text": "I'll have those by the end of today. The regional offices sent in their numbers this morning."
+      },
+      {
+       "who": "Priya Nand",
+       "time": "1:07 P.M.",
+       "text": "Great. What about the product samples?"
+      },
+      {
+       "who": "Tom Reyes",
+       "time": "1:08 P.M.",
+       "text": "That's another story. The courier is scheduled to deliver them Wednesday afternoon."
+      },
+      {
+       "who": "Julia Brandt",
+       "time": "1:10 P.M.",
+       "text": "The warehouse is only forty minutes away. I can drive over tomorrow and pick them up myself."
+      },
+      {
+       "who": "Priya Nand",
+       "time": "1:11 P.M.",
+       "text": "Thank you, Julia. Then I'll tell the client that Wednesday works. Let's do a practice run tomorrow at 4 in Room 6."
+      },
+      {
+       "who": "Tom Reyes",
+       "time": "1:12 P.M.",
+       "text": "I'll book the room."
+      }
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "tag": "main",
+     "q": "Why did Ms. Nand start the discussion?",
+     "options": [
+      "To find out whether an earlier meeting is possible",
+      "To request a larger budget",
+      "To introduce a new client",
+      "To assign a new sales region"
+     ],
+     "ko": "고객이 목요일 발표를 수요일로 옮기자고 했고, 준비가 되는지 물었다.",
+     "answer": 0,
+     "id": "p7_02_1"
+    },
+    {
+     "tag": "detail",
+     "q": "What will Ms. Brandt provide today?",
+     "options": [
+      "Product samples",
+      "Sales data",
+      "A room key",
+      "A delivery address"
+     ],
+     "ko": "톰이 필요한 final sales figures 를 오늘 안에 주겠다고 했다. 샘플은 내일 가지러 간다.",
+     "answer": 1,
+     "id": "p7_02_2"
+    },
+    {
+     "tag": "intent",
+     "q": "At 1:08 P.M., what does Mr. Reyes most likely mean?",
+     "options": [
+      "The samples will not arrive in time.",
+      "He wants to discuss a different client.",
+      "He has changed the content of his slides.",
+      "The samples have already been used."
+     ],
+     "ko": "발표는 수요일 오전 10시, 배송은 수요일 오후 — 「그건 이야기가 다르다」는 제때 못 온다는 뜻.",
+     "answer": 0,
+     "quote": "That's another story.",
+     "id": "p7_02_3"
+    },
+    {
+     "tag": "infer",
+     "q": "What will most likely happen tomorrow afternoon?",
+     "options": [
+      "A client will visit the warehouse.",
+      "Regional offices will send their numbers.",
+      "A courier will deliver samples.",
+      "The team will rehearse a presentation."
+     ],
+     "ko": "practice run = 연습. 내일 4시에 6번 방에서 한다.",
+     "answer": 3,
+     "id": "p7_02_4"
+    }
+   ],
+   "id": "p7_02"
+  },
+  {
+   "part": "p7",
+   "title": "기사 — 빵집 2호점",
+   "docs": [
+    {
+     "kind": "article",
+     "title": "Local Bakery to Open Second Shop",
+     "body": "MILLFORD (May 14)—Hearth & Grain, a family-run bakery that has served Millford for eleven years, will open a second shop on Canal Street this July. — [1] — Owner Nadia Perrin says the decision came after customers from the north side of town repeatedly asked for a closer location. — [2] —\n\nThe new shop will occupy a former post office that has been empty for several years. \"We fell in love with the high ceilings and the big front windows,\" Ms. Perrin said. — [3] — The building required new wiring and plumbing, however, and the work took longer than planned.\n\nMs. Perrin expects to hire twelve people, most of them from the neighborhood. — [4] — Those interested can apply in person at the original shop on Elm Street through June 10."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "main",
+     "q": "What is the purpose of the article?",
+     "options": [
+      "To review a new restaurant",
+      "To report a business's expansion",
+      "To advertise a property for rent",
+      "To announce the closing of a post office"
+     ],
+     "ko": "첫 문장: 2호점을 연다. 글의 목적은 대개 첫 문단에 있다.",
+     "answer": 1,
+     "id": "p7_03_1"
+    },
+    {
+     "tag": "detail",
+     "q": "What is indicated about the building on Canal Street?",
+     "options": [
+      "It is still used by the post office.",
+      "It needed repair work.",
+      "It was built eleven years ago.",
+      "It is smaller than the shop on Elm Street."
+     ],
+     "ko": "전기 배선과 배관을 새로 해야 했다. 11년은 빵집이 영업한 기간이다.",
+     "answer": 1,
+     "id": "p7_03_2"
+    },
+    {
+     "tag": "synonym",
+     "q": "The word \"original\" in the last paragraph is closest in meaning to",
+     "options": [
+      "first",
+      "unusual",
+      "genuine",
+      "creative"
+     ],
+     "ko": "2호점과 견주어 「원래 있던 첫」 가게라는 뜻으로 쓰였다. 낱말 뜻이 아니라 문장 속 뜻을 고른다.",
+     "answer": 0,
+     "quote": "at the original shop on Elm Street",
+     "id": "p7_03_3"
+    },
+    {
+     "tag": "insert",
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ko": "all new staff 가 나오니 직원을 뽑는다는 이야기 바로 뒤, 지원 방법 앞이 맞다.",
+     "answer": 3,
+     "quote": "No baking experience is necessary, since all new staff will be trained on-site.",
+     "id": "p7_03_4"
+    }
+   ],
+   "id": "p7_03"
+  },
+  {
+   "part": "p7",
+   "title": "이중 지문 — 회의실 빌리기",
+   "docs": [
+    {
+     "kind": "ad",
+     "title": "Brightside Meeting Rooms",
+     "body": "All rooms include Wi-Fi and a projector. Coffee service is available for an additional fee. Bookings made at least 30 days in advance receive a 10 percent discount. Payments cannot be refunded for cancellations made less than 7 days before an event.",
+     "table": {
+      "cols": [
+       "Room",
+       "Capacity",
+       "Rate per day"
+      ],
+      "rows": [
+       [
+        "Maple Room",
+        "Up to 10",
+        "$90"
+       ],
+       [
+        "Cedar Room",
+        "Up to 25",
+        "$160"
+       ],
+       [
+        "Birch Room",
+        "Up to 40",
+        "$230"
+       ],
+       [
+        "Oak Hall",
+        "Up to 120",
+        "$480"
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "email",
+     "meta": [
+      "To: Brightside Meeting Rooms",
+      "From: Owen Tate",
+      "Date: March 2",
+      "Subject: Room for April 20"
+     ],
+     "body": "Hello,\n\nI would like to reserve a room for a one-day training session on April 20. We expect 32 participants. They will be working in small groups, so could the tables be arranged in circles rather than in rows? We would also like coffee to be served at 10 A.M.\n\nPlease send the invoice to our accounting department, which will need it before the end of this month. I attended an event at your facility last year and was impressed by how helpful your staff were.\n\nOwen Tate"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "detail",
+     "q": "According to the advertisement, what is included with every room?",
+     "options": [
+      "Use of a projector",
+      "A parking space",
+      "Printed materials",
+      "Coffee service"
+     ],
+     "ko": "모든 방에 와이파이와 프로젝터. 커피는 돈을 더 낸다.",
+     "answer": 0,
+     "id": "p7_04_1"
+    },
+    {
+     "tag": "cross",
+     "q": "Which room will Mr. Tate most likely reserve?",
+     "options": [
+      "Birch Room",
+      "Maple Room",
+      "Cedar Room",
+      "Oak Hall"
+     ],
+     "ko": "이메일의 32명 + 광고의 정원 — 25명 방은 작고 40명 방이면 맞다. 두 글을 함께 봐야 한다.",
+     "answer": 0,
+     "id": "p7_04_2"
+    },
+    {
+     "tag": "cross",
+     "q": "What is suggested about Mr. Tate's reservation?",
+     "options": [
+      "It includes free coffee.",
+      "It cannot be canceled.",
+      "It must be paid for in cash.",
+      "It qualifies for a discount."
+     ],
+     "ko": "3월 2일에 4월 20일 방을 잡으니 30일보다 이르다 → 10% 할인.",
+     "answer": 3,
+     "id": "p7_04_3"
+    },
+    {
+     "tag": "detail",
+     "q": "What does Mr. Tate ask Brightside to do?",
+     "options": [
+      "Provide group instructors",
+      "Stay open later than usual",
+      "Lower the daily rate",
+      "Set up tables in a certain way"
+     ],
+     "ko": "줄이 아니라 둥글게 놓아 달라고 했다.",
+     "answer": 3,
+     "id": "p7_04_4"
+    },
+    {
+     "tag": "infer",
+     "q": "What is indicated about Mr. Tate?",
+     "options": [
+      "He is a professional event planner.",
+      "He works in an accounting department.",
+      "He recently hired 32 employees.",
+      "He has visited the facility before."
+     ],
+     "ko": "지난해 그곳 행사에 참석했다고 적었다.",
+     "answer": 3,
+     "id": "p7_04_5"
+    }
+   ],
+   "id": "p7_04"
+  },
+  {
+   "part": "p7",
+   "title": "삼중 지문 — 걷기 투어",
+   "docs": [
+    {
+     "kind": "web",
+     "title": "Harborview Walking Tours",
+     "body": "Each tour lasts about two hours and costs $18 per person. Groups of eight or more pay $15 per person. Tours are held rain or shine, so please dress for the weather.",
+     "table": {
+      "cols": [
+       "Tour",
+       "Guide",
+       "Day and time"
+      ],
+      "rows": [
+       [
+        "Old Market",
+        "Tomas",
+        "Saturday, 9:00 A.M."
+       ],
+       [
+        "Lighthouse Path",
+        "Ingrid",
+        "Saturday, 2:00 P.M."
+       ],
+       [
+        "Garden District",
+        "Felix",
+        "Sunday, 10:00 A.M."
+       ],
+       [
+        "Street Art",
+        "Marguerite",
+        "Sunday, 3:00 P.M."
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "email",
+     "meta": [
+      "To: Colette Dunn",
+      "From: Harborview Walking Tours",
+      "Date: June 11",
+      "Subject: Your booking"
+     ],
+     "body": "Dear Ms. Dunn,\n\nThank you for booking places for your group of ten on this Saturday's morning tour. Unfortunately, your guide has a family commitment that day, so Ingrid will lead both of Saturday's tours. The route and the starting time will not change. Please meet in front of the clock tower ten minutes early.\n\nHarborview Walking Tours"
+    },
+    {
+     "kind": "review",
+     "title": "Customer review — Colette Dunn, June 16",
+     "body": "Last weekend I brought my coworkers on a tour. It rained the entire time, but our guide kept everyone smiling and had a story about every stall and shop. My one complaint is that we had trouble hearing her near the busy fountain; a small microphone would help. I would gladly book again."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "main",
+     "q": "What is the purpose of the e-mail?",
+     "options": [
+      "To change a meeting time",
+      "To announce a change of guide",
+      "To confirm a cancellation",
+      "To request a payment"
+     ],
+     "ko": "원래 안내자에게 일이 생겨 잉그리드가 대신한다. 길과 시간은 그대로다.",
+     "answer": 1,
+     "id": "p7_05_1"
+    },
+    {
+     "tag": "cross",
+     "q": "How much did each person in Ms. Dunn's group most likely pay?",
+     "options": [
+      "$20",
+      "$18",
+      "$9",
+      "$15"
+     ],
+     "ko": "이메일의 10명 + 안내의 「8명 이상은 1인 15달러」.",
+     "answer": 3,
+     "id": "p7_05_2"
+    },
+    {
+     "tag": "cross",
+     "q": "Which tour did Ms. Dunn's group take?",
+     "options": [
+      "Lighthouse Path",
+      "Old Market",
+      "Garden District",
+      "Street Art"
+     ],
+     "ko": "이메일의 토요일 아침 투어를 표에서 찾으면 Old Market.",
+     "answer": 1,
+     "id": "p7_05_3"
+    },
+    {
+     "tag": "detail",
+     "q": "What does Ms. Dunn suggest in her review?",
+     "options": [
+      "Adding more guides",
+      "Using sound equipment",
+      "Moving the tour indoors",
+      "Choosing a shorter route"
+     ],
+     "ko": "작은 마이크가 있으면 좋겠다고 했다.",
+     "answer": 1,
+     "id": "p7_05_4"
+    },
+    {
+     "tag": "synonym",
+     "q": "In the review, the word \"complaint\" is closest in meaning to",
+     "options": [
+      "illness",
+      "legal case",
+      "criticism",
+      "request for payment"
+     ],
+     "ko": "「아쉬운 점 하나」 — 여기서는 불만·지적이라는 뜻.",
+     "answer": 2,
+     "quote": "My one complaint is that we had trouble hearing her",
+     "id": "p7_05_5"
+    }
+   ],
+   "id": "p7_05"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 1",
+   "turns": [
+    {
+     "s": "M",
+     "en": "When will the new office chairs arrive?",
+     "ko": "새 사무실 의자는 언제 오나요?"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "Sometime next week, I think.",
+      "They're very comfortable.",
+      "In the storage room."
+     ],
+     "optionsKo": [
+      "다음 주쯤일 거예요.",
+      "아주 편해요.",
+      "창고에요."
+     ],
+     "ko": "When(언제)을 물었으니 때로 답한 것. 두 번째는 Where 의 답이다.",
+     "answer": 0,
+     "id": "lc2_01_1"
+    }
+   ],
+   "id": "lc2_01"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 2",
+   "turns": [
+    {
+     "s": "W",
+     "en": "Where should I put these boxes?",
+     "ko": "이 상자들을 어디에 둘까요?"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "At two o'clock.",
+      "Didn't Karen leave a note on the door?",
+      "Yes, I bought three."
+     ],
+     "optionsKo": [
+      "두 시에요.",
+      "캐런이 문에 쪽지를 남기지 않았어요?",
+      "네, 세 개 샀어요."
+     ],
+     "ko": "장소를 바로 말하지 않고 「쪽지에 적혀 있을 것」이라고 돌려 답했다. 요즘 자주 나오는 꼴이다.",
+     "answer": 1,
+     "id": "lc2_02_1"
+    }
+   ],
+   "id": "lc2_02"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 3",
+   "turns": [
+    {
+     "s": "M",
+     "en": "Could you look over my report before lunch?",
+     "ko": "점심 전에 제 보고서를 좀 봐 주실래요?"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "It's on the lunch menu.",
+      "The reporter called earlier.",
+      "I'm about to leave for a meeting."
+     ],
+     "optionsKo": [
+      "점심 메뉴에 있어요.",
+      "기자가 아까 전화했어요.",
+      "지금 막 회의에 가려던 참이에요."
+     ],
+     "ko": "못 한다는 말을 이유로 대신했다. lunch·report 처럼 같은 소리가 들리는 보기는 함정.",
+     "answer": 2,
+     "id": "lc2_03_1"
+    }
+   ],
+   "id": "lc2_03"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 4",
+   "turns": [
+    {
+     "s": "W",
+     "en": "Isn't the workshop supposed to start at nine?",
+     "ko": "워크숍은 9시에 시작하기로 하지 않았나요?"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "I bought a new watch.",
+      "At the community center.",
+      "The speaker's flight was delayed."
+     ],
+     "optionsKo": [
+      "새 시계를 샀어요.",
+      "주민 센터에서요.",
+      "강연자의 비행기가 늦어졌어요."
+     ],
+     "ko": "「9시 시작 아니었나요?」 → 늦어지는 까닭으로 답했다.",
+     "answer": 2,
+     "id": "lc2_04_1"
+    }
+   ],
+   "id": "lc2_04"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 5",
+   "turns": [
+    {
+     "s": "M",
+     "en": "Would you rather drive or take the train to the conference?",
+     "ko": "학회에 차로 갈래요, 기차로 갈래요?"
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "Parking there is really expensive.",
+      "Yes, it was a great conference.",
+      "The training lasts two days."
+     ],
+     "optionsKo": [
+      "거기는 주차비가 정말 비싸요.",
+      "네, 좋은 학회였어요.",
+      "교육은 이틀이에요."
+     ],
+     "ko": "주차가 비싸다 = 기차를 타겠다. 둘 중 고르는 질문에는 Yes 로 답하지 않는다.",
+     "answer": 0,
+     "id": "lc2_05_1"
+    }
+   ],
+   "id": "lc2_05"
+  },
+  {
+   "part": "lc2",
+   "title": "질문 6",
+   "turns": [
+    {
+     "s": "W",
+     "en": "I can't get this projector to work.",
+     "ko": "이 프로젝터가 안 켜져요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "response",
+     "q": "",
+     "options": [
+      "I work on the third floor.",
+      "Have you checked the cable?",
+      "It's a long-term project."
+     ],
+     "optionsKo": [
+      "저는 3층에서 일해요.",
+      "선은 확인해 보셨어요?",
+      "장기 프로젝트예요."
+     ],
+     "ko": "질문이 아닌 말에는 해결 방법을 되묻는 답이 자연스럽다.",
+     "answer": 1,
+     "id": "lc2_06_1"
+    }
+   ],
+   "id": "lc2_06"
+  },
+  {
+   "part": "lc3",
+   "title": "3인 대화 — 사무실 난방",
+   "turns": [
+    {
+     "s": "W",
+     "en": "Hi, Eric. Hi, Daniel. Do you have a minute? The heating in our office has stopped working again.",
+     "ko": "에릭, 대니얼, 잠깐 시간 있어요? 우리 사무실 난방이 또 멈췄어요."
+    },
+    {
+     "s": "M1",
+     "en": "Again? We had it repaired just last month.",
+     "ko": "또요? 바로 지난달에 고쳤는데요."
+    },
+    {
+     "s": "M2",
+     "en": "I noticed it was cold this morning. Should we call the same repair company?",
+     "ko": "아침에 춥다 싶었어요. 같은 수리 업체를 부를까요?"
+    },
+    {
+     "s": "W",
+     "en": "I'd rather try a different one. Last time, they came two days late.",
+     "ko": "다른 데로 해 보고 싶어요. 지난번에 이틀이나 늦게 왔잖아요."
+    },
+    {
+     "s": "M1",
+     "en": "My sister manages a hotel, and she's very happy with the company they use.",
+     "ko": "제 누나가 호텔을 운영하는데, 거기서 쓰는 업체가 아주 좋대요."
+    },
+    {
+     "s": "M2",
+     "en": "Could you get their number, Eric? We have clients visiting tomorrow.",
+     "ko": "에릭, 그 번호 좀 알아봐 줄래요? 내일 고객이 오거든요."
+    },
+    {
+     "s": "M1",
+     "en": "Sure. I'll call her right now.",
+     "ko": "그럼요. 지금 바로 전화할게요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "main",
+     "q": "What problem are the speakers discussing?",
+     "options": [
+      "A hotel is fully booked.",
+      "A heating system is not working.",
+      "A client has canceled a visit.",
+      "An office is too small."
+     ],
+     "ko": "첫마디에 난방이 또 멈췄다고 했다.",
+     "answer": 1,
+     "id": "lc3_01_1"
+    },
+    {
+     "tag": "detail",
+     "q": "Why does the woman want to use a different company?",
+     "options": [
+      "The previous one arrived late.",
+      "The previous one damaged some furniture.",
+      "The previous one charged too much.",
+      "The previous one has gone out of business."
+     ],
+     "ko": "지난번에 이틀 늦게 왔다.",
+     "answer": 0,
+     "id": "lc3_01_2"
+    },
+    {
+     "tag": "next",
+     "q": "What will Eric most likely do next?",
+     "options": [
+      "Contact a client",
+      "Call a family member",
+      "Check the heating system",
+      "Reserve a hotel room"
+     ],
+     "ko": "누나에게 지금 전화하겠다고 했다. 3인 대화는 이름을 불러 사람을 가려 준다.",
+     "answer": 1,
+     "id": "lc3_01_3"
+    }
+   ],
+   "id": "lc3_01"
+  },
+  {
+   "part": "lc3",
+   "title": "시각 자료 — 기차 시간",
+   "turns": [
+    {
+     "s": "M",
+     "en": "Excuse me. I missed the one-fifteen express to Weston. When does the next train leave?",
+     "ko": "실례합니다. 1시 15분 웨스턴행 급행을 놓쳤어요. 다음 기차는 언제 떠나요?"
+    },
+    {
+     "s": "W",
+     "en": "The next one is a local, but it makes eleven stops. If you're in a hurry, I'd wait for the next express.",
+     "ko": "다음은 완행인데 열한 번 서요. 급하시면 다음 급행을 기다리세요."
+    },
+    {
+     "s": "M",
+     "en": "I have a job interview at three-thirty, so I'll take the express.",
+     "ko": "3시 반에 면접이 있으니 급행을 탈게요."
+    },
+    {
+     "s": "W",
+     "en": "Good idea. It'll get you there before three. And your ticket is still valid, so you don't need to buy a new one.",
+     "ko": "좋아요. 3시 전에 도착할 거예요. 표도 아직 쓸 수 있으니 새로 안 사셔도 돼요."
+    },
+    {
+     "s": "M",
+     "en": "That's a relief. Is there somewhere I can get a sandwich while I wait?",
+     "ko": "다행이네요. 기다리는 동안 샌드위치 살 데가 있나요?"
+    },
+    {
+     "s": "W",
+     "en": "There's a café just past the main entrance.",
+     "ko": "정문을 지나면 바로 카페가 있어요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "detail",
+     "q": "Why is the man going to Weston?",
+     "options": [
+      "For an interview",
+      "For a sales meeting",
+      "For a vacation",
+      "For a medical appointment"
+     ],
+     "ko": "3시 반에 면접이 있다.",
+     "answer": 0,
+     "id": "lc3_02_1"
+    },
+    {
+     "tag": "graphic",
+     "q": "Look at the graphic. Which platform will the man most likely go to?",
+     "options": [
+      "Platform 6",
+      "Platform 3",
+      "Platform 5",
+      "Platform 2"
+     ],
+     "ko": "1시 15분 급행은 놓쳤으니 다음 급행인 2시 5분 차 — 2번 승강장. 들은 것과 표를 맞춰 본다.",
+     "answer": 3,
+     "id": "lc3_02_2"
+    },
+    {
+     "tag": "detail",
+     "q": "What does the woman say about the man's ticket?",
+     "options": [
+      "It must be exchanged.",
+      "It can still be used.",
+      "It is for a local train.",
+      "It includes a meal."
+     ],
+     "ko": "still valid = 아직 쓸 수 있다.",
+     "answer": 1,
+     "id": "lc3_02_3"
+    }
+   ],
+   "graphic": {
+    "cols": [
+     "Train",
+     "Departs",
+     "Platform"
+    ],
+    "rows": [
+     [
+      "Express",
+      "1:15",
+      "3"
+     ],
+     [
+      "Local",
+      "1:40",
+      "5"
+     ],
+     [
+      "Express",
+      "2:05",
+      "2"
+     ],
+     [
+      "Local",
+      "2:30",
+      "6"
+     ]
+    ]
+   },
+   "id": "lc3_02"
+  },
+  {
+   "part": "lc3",
+   "title": "의도 파악 — 진열창",
+   "turns": [
+    {
+     "s": "W",
+     "en": "Raj, how's the window display coming along?",
+     "ko": "라지, 진열창은 어떻게 되어 가요?"
+    },
+    {
+     "s": "M",
+     "en": "I finished it this morning. I used the new autumn jackets, as you suggested.",
+     "ko": "오늘 아침에 끝냈어요. 말씀하신 대로 새 가을 재킷을 썼어요."
+    },
+    {
+     "s": "W",
+     "en": "I saw it on my way in. Three people had stopped to take pictures.",
+     "ko": "들어오면서 봤어요. 세 사람이 멈춰서 사진을 찍고 있던데요."
+    },
+    {
+     "s": "M",
+     "en": "Really? I wasn't sure about the lighting.",
+     "ko": "정말요? 조명이 괜찮은지 자신이 없었어요."
+    },
+    {
+     "s": "W",
+     "en": "I wouldn't change a thing. In fact, could you do the display for our Baker Street store, too?",
+     "ko": "하나도 안 바꿔도 돼요. 베이커 거리 매장 진열도 해 줄 수 있어요?"
+    },
+    {
+     "s": "M",
+     "en": "I'd love to. When would you need it?",
+     "ko": "좋죠. 언제까지 필요하세요?"
+    },
+    {
+     "s": "W",
+     "en": "By Friday, if possible. I'll ask the manager there to send you photos of the space.",
+     "ko": "되면 금요일까지요. 그쪽 매니저에게 자리 사진을 보내 달라고 할게요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "detail",
+     "q": "Where do the speakers most likely work?",
+     "options": [
+      "At a lighting company",
+      "At a photography studio",
+      "At a travel agency",
+      "At a clothing store"
+     ],
+     "ko": "가을 재킷을 진열창에 걸었다.",
+     "answer": 3,
+     "id": "lc3_03_1"
+    },
+    {
+     "tag": "intent",
+     "q": "What does the woman imply when she says, \"I wouldn't change a thing\"?",
+     "options": [
+      "She disagrees with a suggestion.",
+      "She is worried about the cost.",
+      "She does not want to buy new lights.",
+      "She is pleased with the man's work."
+     ],
+     "ko": "조명이 걱정된다는 말에 「손댈 데가 없다」 — 마음에 든다는 뜻.",
+     "answer": 3,
+     "id": "lc3_03_2"
+    },
+    {
+     "tag": "next",
+     "q": "What will the woman ask a store manager to do?",
+     "options": [
+      "Hire an assistant",
+      "Postpone an opening",
+      "Order more jackets",
+      "Send some photographs"
+     ],
+     "ko": "마지막 말: 자리 사진을 보내 달라고 하겠다.",
+     "answer": 3,
+     "id": "lc3_03_3"
+    }
+   ],
+   "id": "lc3_03"
+  },
+  {
+   "part": "lc4",
+   "title": "안내 방송 — 박물관",
+   "turns": [
+    {
+     "s": "W",
+     "en": "Good morning, and welcome to the Alder Museum. Before you begin, please note one change today.",
+     "ko": "안녕하세요, 올더 박물관에 오신 것을 환영합니다. 둘러보시기 전에 오늘 바뀐 점 한 가지를 알려 드립니다."
+    },
+    {
+     "s": "W",
+     "en": "The gallery on the third floor is closed while we install new lighting. It will reopen on Monday.",
+     "ko": "3층 전시실은 새 조명을 다느라 닫혀 있습니다. 월요일에 다시 엽니다."
+    },
+    {
+     "s": "W",
+     "en": "To make up for this, everyone who visits today will receive a ten percent discount at the gift shop. Just show your ticket at the register.",
+     "ko": "대신 오늘 오신 모든 분께 기념품점에서 10% 깎아 드립니다. 계산대에서 표를 보여 주세요."
+    },
+    {
+     "s": "W",
+     "en": "Also, a guided tour of the photography collection begins at eleven. Space is limited, so if you'd like to join, please sign up at the information desk.",
+     "ko": "또 11시에 사진 전시 해설이 시작됩니다. 자리가 많지 않으니 함께하실 분은 안내 데스크에서 신청해 주세요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "graphic",
+     "q": "Look at the graphic. Which exhibit is unavailable today?",
+     "options": [
+      "Modern Sculpture",
+      "Landscape Paintings",
+      "Ancient Tools",
+      "Photography"
+     ],
+     "ko": "3층이 닫혔다 → 안내표의 3층은 Modern Sculpture.",
+     "answer": 0,
+     "id": "lc4_01_1"
+    },
+    {
+     "tag": "detail",
+     "q": "What will visitors receive today?",
+     "options": [
+      "A discount at a shop",
+      "A second ticket",
+      "A free audio guide",
+      "A printed map"
+     ],
+     "ko": "기념품점 10% 할인.",
+     "answer": 0,
+     "id": "lc4_01_2"
+    },
+    {
+     "tag": "detail",
+     "q": "How can listeners join a tour?",
+     "options": [
+      "By signing up at a desk",
+      "By calling a guide",
+      "By going to the third floor",
+      "By paying at the gift shop"
+     ],
+     "ko": "안내 데스크에서 신청한다.",
+     "answer": 0,
+     "id": "lc4_01_3"
+    }
+   ],
+   "graphic": {
+    "cols": [
+     "Floor",
+     "Exhibit"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ancient Tools"
+     ],
+     [
+      "2",
+      "Landscape Paintings"
+     ],
+     [
+      "3",
+      "Modern Sculpture"
+     ],
+     [
+      "4",
+      "Photography"
+     ]
+    ]
+   },
+   "id": "lc4_01"
+  },
+  {
+   "part": "lc4",
+   "title": "직원 회의 — 여름 준비",
+   "turns": [
+    {
+     "s": "M",
+     "en": "Thanks for coming in a few minutes early, everyone. I have good news. Last month, we served more guests than in any month since we opened.",
+     "ko": "몇 분 일찍 와 줘서 고마워요. 좋은 소식이 있어요. 지난달에 문 연 뒤로 가장 많은 손님을 모셨어요."
+    },
+    {
+     "s": "M",
+     "en": "Now, the summer festival starts next week, and we expect the dining room to be full every night.",
+     "ko": "이제 다음 주에 여름 축제가 시작돼서, 매일 밤 자리가 꽉 찰 거예요."
+    },
+    {
+     "s": "M",
+     "en": "I know what you're thinking. We only have six servers. Well, two new people start on Monday, and both have worked in restaurants before.",
+     "ko": "무슨 생각 하는지 알아요. 서빙 직원이 여섯뿐이죠. 월요일에 두 사람이 새로 와요. 둘 다 식당 일을 해 봤어요."
+    },
+    {
+     "s": "M",
+     "en": "Finally, the new summer menu is on the back table. Please take a copy and read it before your shift.",
+     "ko": "끝으로, 새 여름 메뉴가 뒤쪽 탁자에 있어요. 한 부씩 가져가서 근무 전에 읽어 주세요."
+    }
+   ],
+   "qs": [
+    {
+     "tag": "detail",
+     "q": "Where do the listeners most likely work?",
+     "options": [
+      "At a restaurant",
+      "At a hotel laundry",
+      "At a printing company",
+      "At a festival office"
+     ],
+     "ko": "dining room, servers, menu 가 단서.",
+     "answer": 0,
+     "id": "lc4_02_1"
+    },
+    {
+     "tag": "intent",
+     "q": "Why does the speaker say, \"We only have six servers\"?",
+     "options": [
+      "To explain why an event was canceled",
+      "To ask some listeners to leave early",
+      "To praise a small team",
+      "To show that he understands a concern"
+     ],
+     "ko": "「무슨 생각 하는지 안다」 뒤에 나온 말 — 손이 모자랄까 걱정하는 것을 안다는 뜻. 이어서 해결책을 말한다.",
+     "answer": 3,
+     "id": "lc4_02_2"
+    },
+    {
+     "tag": "detail",
+     "q": "What does the speaker ask the listeners to do before their shift?",
+     "options": [
+      "Read a menu",
+      "Train a new employee",
+      "Clean the tables",
+      "Sign a schedule"
+     ],
+     "ko": "새 메뉴를 한 부 가져가 읽으라고 했다.",
+     "answer": 0,
+     "id": "lc4_02_3"
+    }
+   ],
+   "id": "lc4_02"
+  }
+ ]
+}

@@ -1,0 +1,2366 @@
+{
+ "sets": [
+  {
+   "id": "op_intro",
+   "part": "intro",
+   "title": "자기소개",
+   "qs": [
+    {
+     "q": "Let's start the interview now. Tell me something about yourself.",
+     "qKo": "이제 인터뷰를 시작하겠습니다. 자신에 대해 이야기해 주세요.",
+     "basic": [
+      {
+       "en": "Hi, my name is {name}.",
+       "ko": "안녕하세요, 제 이름은 {name}입니다."
+      },
+      {
+       "en": "I'm {job}, and I live in {city}.",
+       "ko": "저는 {job}이고, {city}에 삽니다."
+      },
+      {
+       "en": "In my free time, I like {hobby}.",
+       "ko": "시간이 나면 {hobby}[을/를] 즐깁니다."
+      },
+      {
+       "en": "I'm a little nervous, but I'm happy to talk with you.",
+       "ko": "조금 떨리지만 이야기하게 되어 기쁩니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Hi, I'm {name}. It's nice to meet you.",
+       "ko": "안녕하세요, {name}입니다. 만나서 반갑습니다."
+      },
+      {
+       "en": "I'm {job}, and I've lived in {city} for quite a long time.",
+       "ko": "저는 {job}이고, {city}에 꽤 오래 살았습니다."
+      },
+      {
+       "en": "My friends say I'm easy to talk to, although I'm quiet at first.",
+       "ko": "처음에는 조용하지만, 친구들은 저를 이야기하기 편한 사람이라고 합니다."
+      },
+      {
+       "en": "When I have some free time, I'm really into {hobby}.",
+       "ko": "시간이 나면 {hobby}에 푹 빠집니다."
+      },
+      {
+       "en": "It helps me clear my head after a long day.",
+       "ko": "긴 하루 뒤에 머리를 식히는 데 도움이 됩니다."
+      },
+      {
+       "en": "I'm studying English because I want to travel on my own someday.",
+       "ko": "언젠가 혼자 여행하고 싶어서 영어를 공부하고 있습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "name",
+     "ask": "이름이 무엇인가요? (로마자로)"
+    },
+    {
+     "id": "job",
+     "ask": "무슨 일을 하나요?",
+     "options": [
+      {
+       "ko": "회사원",
+       "en": "an office worker"
+      },
+      {
+       "ko": "대학생",
+       "en": "a college student"
+      },
+      {
+       "ko": "취업 준비생",
+       "en": "looking for a job"
+      },
+      {
+       "ko": "교사",
+       "en": "a teacher"
+      },
+      {
+       "ko": "엔지니어",
+       "en": "an engineer"
+      },
+      {
+       "ko": "자영업자",
+       "en": "a business owner"
+      }
+     ]
+    },
+    {
+     "id": "city",
+     "ask": "어디에 사나요?",
+     "options": [
+      {
+       "ko": "서울",
+       "en": "Seoul"
+      },
+      {
+       "ko": "부산",
+       "en": "Busan"
+      },
+      {
+       "ko": "인천",
+       "en": "Incheon"
+      },
+      {
+       "ko": "대구",
+       "en": "Daegu"
+      },
+      {
+       "ko": "대전",
+       "en": "Daejeon"
+      },
+      {
+       "ko": "광주",
+       "en": "Gwangju"
+      }
+     ]
+    },
+    {
+     "id": "hobby",
+     "ask": "무엇을 즐기나요?",
+     "options": [
+      {
+       "ko": "영화",
+       "en": "watching movies"
+      },
+      {
+       "ko": "음악",
+       "en": "listening to music"
+      },
+      {
+       "ko": "운동",
+       "en": "working out"
+      },
+      {
+       "ko": "요리",
+       "en": "cooking"
+      },
+      {
+       "ko": "독서",
+       "en": "reading books"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "이름과 하는 일을 말했다",
+    "외운 티가 나지 않게 쉬어 가며 말했다",
+    "1분 안팎으로 말했다"
+   ]
+  },
+  {
+   "id": "op_home_desc",
+   "part": "describe",
+   "title": "집 — 어떤 곳",
+   "qs": [
+    {
+     "q": "I'd like to know about where you live. What does your home look like? Which room do you like the most?",
+     "qKo": "사는 곳에 대해 알고 싶습니다. 집은 어떻게 생겼나요? 어느 방을 가장 좋아하나요?",
+     "basic": [
+      {
+       "en": "I live in {type}.",
+       "ko": "저는 {type}에 삽니다."
+      },
+      {
+       "en": "It's not very big, but it's clean and bright.",
+       "ko": "아주 크지는 않지만 깨끗하고 밝습니다."
+      },
+      {
+       "en": "My favorite room is {room}.",
+       "ko": "제가 가장 좋아하는 곳은 {room}입니다."
+      },
+      {
+       "en": "I feel relaxed when I am there.",
+       "ko": "거기 있으면 마음이 편합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I live in {type} in a quiet neighborhood.",
+       "ko": "저는 조용한 동네의 {type}에 삽니다."
+      },
+      {
+       "en": "When you walk in, the first thing you notice is a big window that lets in a lot of light.",
+       "ko": "들어서면 햇빛이 잘 드는 큰 창이 먼저 눈에 띕니다."
+      },
+      {
+       "en": "Out of all the rooms, I like {room} the most.",
+       "ko": "여러 공간 가운데 {room}[을/를] 가장 좋아합니다."
+      },
+      {
+       "en": "There's a comfortable chair and a small lamp, so it feels really cozy.",
+       "ko": "편한 의자와 작은 등이 있어서 정말 아늑합니다."
+      },
+      {
+       "en": "Honestly, once I sit down there, I don't want to get up.",
+       "ko": "솔직히 한번 앉으면 일어나기 싫습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "type",
+     "ask": "어떤 집에 사나요?",
+     "options": [
+      {
+       "ko": "아파트",
+       "en": "an apartment"
+      },
+      {
+       "ko": "빌라",
+       "en": "a small apartment building"
+      },
+      {
+       "ko": "원룸",
+       "en": "a studio apartment"
+      },
+      {
+       "ko": "단독 주택",
+       "en": "a house"
+      }
+     ]
+    },
+    {
+     "id": "room",
+     "ask": "어느 공간을 가장 좋아하나요?",
+     "options": [
+      {
+       "ko": "침실",
+       "en": "my bedroom"
+      },
+      {
+       "ko": "거실",
+       "en": "the living room"
+      },
+      {
+       "ko": "부엌",
+       "en": "the kitchen"
+      },
+      {
+       "ko": "서재",
+       "en": "my study"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_home_habit",
+   "part": "habit",
+   "title": "집 — 집안일",
+   "qs": [
+    {
+     "q": "What kind of housework do you do? How often do you do it, and who helps you?",
+     "qKo": "어떤 집안일을 하나요? 얼마나 자주 하고, 누가 돕나요?",
+     "basic": [
+      {
+       "en": "I usually {chore} at home.",
+       "ko": "집에서 보통 {chore}[을/를] 합니다."
+      },
+      {
+       "en": "I do it {freq}.",
+       "ko": "{freq} 합니다."
+      },
+      {
+       "en": "On weekends, I clean the whole house.",
+       "ko": "주말에는 집 전체를 청소합니다."
+      },
+      {
+       "en": "It takes about an hour.",
+       "ko": "한 시간쯤 걸립니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'm usually the one who has to {chore} in my home.",
+       "ko": "우리 집에서 {chore}[은/는] 보통 제 담당입니다."
+      },
+      {
+       "en": "I do it {freq}, normally in the evening.",
+       "ko": "{freq}, 보통 저녁에 합니다."
+      },
+      {
+       "en": "On Saturday mornings, I put on some music and clean the whole place.",
+       "ko": "토요일 아침에는 음악을 틀고 집 전체를 청소합니다."
+      },
+      {
+       "en": "First I open the windows, then I vacuum, and after that I wipe the floor.",
+       "ko": "먼저 창문을 열고, 청소기를 돌리고, 그다음 바닥을 닦습니다."
+      },
+      {
+       "en": "It's tiring, but I feel great when everything is clean.",
+       "ko": "힘들지만 다 깨끗해지면 기분이 아주 좋습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "chore",
+     "ask": "어떤 집안일을 하나요?",
+     "options": [
+      {
+       "ko": "설거지",
+       "en": "do the dishes"
+      },
+      {
+       "ko": "빨래",
+       "en": "do the laundry"
+      },
+      {
+       "ko": "쓰레기 버리기",
+       "en": "take out the trash"
+      },
+      {
+       "ko": "요리",
+       "en": "do the cooking"
+      }
+     ]
+    },
+    {
+     "id": "freq",
+     "ask": "얼마나 자주 하나요?",
+     "options": [
+      {
+       "ko": "매일",
+       "en": "every day"
+      },
+      {
+       "ko": "이틀에 한 번",
+       "en": "every other day"
+      },
+      {
+       "ko": "일주일에 두 번",
+       "en": "twice a week"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_home_past",
+   "part": "past",
+   "title": "집 — 기억에 남는 일",
+   "qs": [
+    {
+     "q": "Tell me about a problem you had at home. What happened, and how did you solve it?",
+     "qKo": "집에서 생긴 문제에 대해 이야기해 주세요. 무슨 일이 있었고, 어떻게 해결했나요?",
+     "basic": [
+      {
+       "en": "Last winter, {thing} broke.",
+       "ko": "지난겨울에 {thing}[이/가] 고장 났습니다."
+      },
+      {
+       "en": "It was very cold that day.",
+       "ko": "그날은 무척 추웠습니다."
+      },
+      {
+       "en": "I called a repair person, and he came the next morning.",
+       "ko": "수리 기사를 불렀고, 다음 날 아침에 왔습니다."
+      },
+      {
+       "en": "He fixed it in thirty minutes.",
+       "ko": "30분 만에 고쳤습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'll never forget the day {thing} stopped working.",
+       "ko": "{thing}[이/가] 멈춘 날을 잊을 수 없습니다."
+      },
+      {
+       "en": "It was the coldest night of last winter, and I was home alone.",
+       "ko": "지난겨울 가장 추운 밤이었고, 집에 혼자 있었습니다."
+      },
+      {
+       "en": "At first, I tried to fix it myself, but I only made it worse.",
+       "ko": "처음에는 직접 고치려다가 더 망가뜨렸습니다."
+      },
+      {
+       "en": "In the end, I called a repair person, and it felt like the longest night of my life.",
+       "ko": "결국 수리 기사를 불렀고, 제 인생에서 가장 긴 밤 같았습니다."
+      },
+      {
+       "en": "He came early the next morning and fixed it in half an hour.",
+       "ko": "기사님이 다음 날 일찍 와서 30분 만에 고쳤습니다."
+      },
+      {
+       "en": "Now I can laugh about it, but it was awful at the time.",
+       "ko": "지금은 웃을 수 있지만 그때는 끔찍했습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "thing",
+     "ask": "무엇이 고장 났나요?",
+     "options": [
+      {
+       "ko": "보일러",
+       "en": "the heater"
+      },
+      {
+       "ko": "세탁기",
+       "en": "the washing machine"
+      },
+      {
+       "ko": "냉장고",
+       "en": "the refrigerator"
+      },
+      {
+       "ko": "현관 잠금장치",
+       "en": "the front door lock"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_music_desc",
+   "part": "describe",
+   "title": "음악 — 좋아하는 음악",
+   "qs": [
+    {
+     "q": "You indicated that you like listening to music. What kind of music do you like, and why?",
+     "qKo": "음악 듣기를 좋아한다고 했습니다. 어떤 음악을 왜 좋아하나요?",
+     "basic": [
+      {
+       "en": "I like {genre}.",
+       "ko": "저는 {genre}[을/를] 좋아합니다."
+      },
+      {
+       "en": "The melodies are beautiful, and they are easy to remember.",
+       "ko": "가락이 아름답고 외우기 쉽습니다."
+      },
+      {
+       "en": "When I am tired, music gives me energy.",
+       "ko": "피곤할 때 음악은 힘을 줍니다."
+      },
+      {
+       "en": "That is why I listen to it every day.",
+       "ko": "그래서 매일 듣습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I listen to all kinds of music, but I'm a big fan of {genre}.",
+       "ko": "여러 음악을 듣지만 {genre}[을/를] 아주 좋아합니다."
+      },
+      {
+       "en": "What I like most about it is the mood it creates.",
+       "ko": "가장 좋은 점은 그 음악이 만드는 분위기입니다."
+      },
+      {
+       "en": "Whenever I feel stressed, I put on my headphones and forget about everything.",
+       "ko": "스트레스를 받을 때마다 헤드폰을 쓰고 다 잊습니다."
+      },
+      {
+       "en": "There's one song I've listened to hundreds of times, and I'm still not tired of it.",
+       "ko": "수백 번 들은 노래가 하나 있는데 아직도 질리지 않습니다."
+      },
+      {
+       "en": "I guess music is like a good friend to me.",
+       "ko": "저에게 음악은 좋은 친구 같습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "genre",
+     "ask": "어떤 음악을 좋아하나요?",
+     "options": [
+      {
+       "ko": "발라드",
+       "en": "ballads"
+      },
+      {
+       "ko": "힙합",
+       "en": "hip-hop"
+      },
+      {
+       "ko": "댄스 음악",
+       "en": "dance music"
+      },
+      {
+       "ko": "클래식",
+       "en": "classical music"
+      },
+      {
+       "ko": "재즈",
+       "en": "jazz"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_music_habit",
+   "part": "habit",
+   "title": "음악 — 언제 어떻게 듣나",
+   "qs": [
+    {
+     "q": "When and where do you usually listen to music? How do you listen to it?",
+     "qKo": "보통 언제, 어디서 음악을 듣나요? 어떻게 듣나요?",
+     "basic": [
+      {
+       "en": "I usually listen to music {when}.",
+       "ko": "보통 {when} 음악을 듣습니다."
+      },
+      {
+       "en": "I use my phone and wireless earphones.",
+       "ko": "휴대폰과 무선 이어폰을 씁니다."
+      },
+      {
+       "en": "At home, I use a small speaker.",
+       "ko": "집에서는 작은 스피커를 씁니다."
+      },
+      {
+       "en": "I often listen for about an hour a day.",
+       "ko": "하루에 한 시간쯤 들을 때가 많습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I almost always listen to music {when}.",
+       "ko": "거의 늘 {when} 음악을 듣습니다."
+      },
+      {
+       "en": "I just open an app on my phone, put in my earphones, and press play.",
+       "ko": "휴대폰 앱을 열고 이어폰을 끼고 재생을 누르면 됩니다."
+      },
+      {
+       "en": "I have different playlists for different moods.",
+       "ko": "기분에 따라 다른 재생 목록이 있습니다."
+      },
+      {
+       "en": "For example, I listen to something calm in the morning and something loud when I need energy.",
+       "ko": "예를 들어 아침에는 잔잔한 것을, 힘이 필요할 때는 신나는 것을 듣습니다."
+      },
+      {
+       "en": "At home, I connect my phone to a speaker, and sometimes I even dance a little.",
+       "ko": "집에서는 스피커에 연결하고, 가끔은 춤도 조금 춥니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "when",
+     "ask": "언제 듣나요?",
+     "options": [
+      {
+       "ko": "출퇴근길에",
+       "en": "on my way to and from work"
+      },
+      {
+       "ko": "등하굣길에",
+       "en": "on my way to and from school"
+      },
+      {
+       "ko": "운동하면서",
+       "en": "while I work out"
+      },
+      {
+       "ko": "자기 전에",
+       "en": "before I go to bed"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_music_compare",
+   "part": "compare",
+   "title": "음악 — 예전과 지금",
+   "qs": [
+    {
+     "q": "How has the way people listen to music changed over the years? Compare the past and the present.",
+     "qKo": "사람들이 음악을 듣는 방법은 어떻게 달라졌나요? 예전과 지금을 견주어 보세요.",
+     "basic": [
+      {
+       "en": "In the past, people used to buy CDs.",
+       "ko": "예전에는 CD를 샀습니다."
+      },
+      {
+       "en": "Now, most people use apps on their phones.",
+       "ko": "지금은 대부분 휴대폰 앱을 씁니다."
+      },
+      {
+       "en": "It is much easier and cheaper than before.",
+       "ko": "전보다 훨씬 쉽고 쌉니다."
+      },
+      {
+       "en": "But sometimes I miss my old CDs.",
+       "ko": "하지만 가끔 옛 CD가 그립습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The way we listen to music has changed a lot since I was young.",
+       "ko": "제가 어렸을 때와 견주면 음악을 듣는 방법이 많이 달라졌습니다."
+      },
+      {
+       "en": "Back then, I used to save my money to buy one CD, and I listened to it from beginning to end.",
+       "ko": "그때는 돈을 모아 CD 한 장을 사서 처음부터 끝까지 들었습니다."
+      },
+      {
+       "en": "These days, I can find almost any song in a few seconds on my phone.",
+       "ko": "요즘은 휴대폰으로 거의 모든 노래를 몇 초 만에 찾습니다."
+      },
+      {
+       "en": "It's definitely more convenient, and it costs less, too.",
+       "ko": "확실히 더 편하고 돈도 덜 듭니다."
+      },
+      {
+       "en": "On the other hand, I think I paid more attention to each song in the past.",
+       "ko": "반면에 예전에는 노래 한 곡 한 곡을 더 귀 기울여 들은 것 같습니다."
+      },
+      {
+       "en": "If I had to choose, I'd still take the modern way.",
+       "ko": "그래도 고르라면 요즘 방식을 고르겠습니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "예전과 지금을 둘 다 말했다",
+    "used to 와 now 로 때를 나눴다",
+    "더 좋은 쪽과 이유를 말했다"
+   ]
+  },
+  {
+   "id": "op_movie_desc",
+   "part": "describe",
+   "title": "영화 — 좋아하는 영화",
+   "qs": [
+    {
+     "q": "You indicated that you like going to the movies. What types of movies do you enjoy? Describe the theater you often visit.",
+     "qKo": "영화 보러 가기를 좋아한다고 했습니다. 어떤 영화를 즐기나요? 자주 가는 극장도 묘사해 주세요.",
+     "basic": [
+      {
+       "en": "I enjoy {genre}.",
+       "ko": "저는 {genre}[을/를] 즐깁니다."
+      },
+      {
+       "en": "I often go to a theater near my home.",
+       "ko": "집 근처 극장에 자주 갑니다."
+      },
+      {
+       "en": "It has big screens and comfortable seats.",
+       "ko": "화면이 크고 좌석이 편합니다."
+      },
+      {
+       "en": "The popcorn there is delicious.",
+       "ko": "거기 팝콘은 맛있습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'm open to almost anything, but {genre} are my favorite.",
+       "ko": "거의 다 보지만 {genre}[을/를] 가장 좋아합니다."
+      },
+      {
+       "en": "I love the feeling of forgetting about real life for two hours.",
+       "ko": "두 시간 동안 현실을 잊는 느낌이 정말 좋습니다."
+      },
+      {
+       "en": "I usually go to a theater that's about ten minutes from my place.",
+       "ko": "보통 집에서 10분쯤 걸리는 극장에 갑니다."
+      },
+      {
+       "en": "It's on the top floor of a shopping mall, and the seats go all the way back.",
+       "ko": "쇼핑몰 맨 위층에 있고, 좌석이 끝까지 젖혀집니다."
+      },
+      {
+       "en": "The moment I walk in, I can smell the popcorn, so I always end up buying some.",
+       "ko": "들어서자마자 팝콘 냄새가 나서 결국 늘 삽니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "genre",
+     "ask": "어떤 영화를 좋아하나요?",
+     "options": [
+      {
+       "ko": "액션 영화",
+       "en": "action movies"
+      },
+      {
+       "ko": "코미디 영화",
+       "en": "comedies"
+      },
+      {
+       "ko": "로맨스 영화",
+       "en": "romantic movies"
+      },
+      {
+       "ko": "공포 영화",
+       "en": "horror movies"
+      },
+      {
+       "ko": "애니메이션",
+       "en": "animated movies"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_movie_habit",
+   "part": "habit",
+   "title": "영화 — 보기 전과 뒤",
+   "qs": [
+    {
+     "q": "What do you usually do before and after you watch a movie at the theater?",
+     "qKo": "극장에서 영화를 보기 전과 본 뒤에 보통 무엇을 하나요?",
+     "basic": [
+      {
+       "en": "Before the movie, I buy tickets on my phone.",
+       "ko": "영화 보기 전에 휴대폰으로 표를 삽니다."
+      },
+      {
+       "en": "Then I meet {who} and get some popcorn.",
+       "ko": "그리고 {who}[과/와] 만나 팝콘을 삽니다."
+      },
+      {
+       "en": "After the movie, we usually {after}.",
+       "ko": "영화가 끝나면 보통 {after}[을/를] 합니다."
+      },
+      {
+       "en": "We talk about our favorite scenes.",
+       "ko": "좋았던 장면을 이야기합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Before I go, I always check the reviews and book good seats on my phone.",
+       "ko": "가기 전에 늘 평을 보고 휴대폰으로 좋은 자리를 잡습니다."
+      },
+      {
+       "en": "I usually go with {who}, and we get there about twenty minutes early.",
+       "ko": "보통 {who}[과/와] 가고, 20분쯤 일찍 도착합니다."
+      },
+      {
+       "en": "We buy popcorn, go to the restroom, and turn off our phones.",
+       "ko": "팝콘을 사고, 화장실에 가고, 휴대폰을 끕니다."
+      },
+      {
+       "en": "When the movie is over, we like to {after}.",
+       "ko": "영화가 끝나면 {after}[을/를] 즐깁니다."
+      },
+      {
+       "en": "Sometimes we argue about the ending, and that is actually the best part.",
+       "ko": "가끔 결말을 두고 다투는데, 사실 그게 가장 재미있습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "who",
+     "ask": "누구와 가나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    },
+    {
+     "id": "after",
+     "ask": "끝나고 무엇을 하나요?",
+     "options": [
+      {
+       "ko": "저녁 식사",
+       "en": "have dinner together"
+      },
+      {
+       "ko": "커피 한잔",
+       "en": "have a cup of coffee"
+      },
+      {
+       "ko": "산책",
+       "en": "take a walk"
+      },
+      {
+       "ko": "쇼핑",
+       "en": "go shopping"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_movie_past",
+   "part": "past",
+   "title": "영화 — 기억에 남는 영화",
+   "qs": [
+    {
+     "q": "Tell me about a memorable experience you had at a movie theater. When was it, and what made it special?",
+     "qKo": "극장에서 겪은 기억에 남는 일을 이야기해 주세요. 언제였고, 무엇이 특별했나요?",
+     "basic": [
+      {
+       "en": "Last year, I went to the movies with {who}.",
+       "ko": "작년에 {who}[과/와] 영화를 보러 갔습니다."
+      },
+      {
+       "en": "The movie was very sad.",
+       "ko": "영화가 아주 슬펐습니다."
+      },
+      {
+       "en": "We both cried a lot.",
+       "ko": "둘 다 많이 울었습니다."
+      },
+      {
+       "en": "Then we looked at each other and laughed.",
+       "ko": "그러다 서로 보고 웃었습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The one I remember best was last year, when I went to see a movie with {who}.",
+       "ko": "가장 기억에 남는 것은 작년에 {who}[과/와] 영화를 보러 간 일입니다."
+      },
+      {
+       "en": "We thought it was a comedy because the poster was so bright.",
+       "ko": "포스터가 아주 밝아서 코미디인 줄 알았습니다."
+      },
+      {
+       "en": "It turned out to be one of the saddest movies I had ever seen.",
+       "ko": "알고 보니 제가 본 영화 중 가장 슬픈 축에 들었습니다."
+      },
+      {
+       "en": "Halfway through, we were both crying, and we had no tissues.",
+       "ko": "중간쯤부터 둘 다 울고 있었는데 휴지가 없었습니다."
+      },
+      {
+       "en": "We had to use the popcorn napkins!",
+       "ko": "팝콘 냅킨을 써야 했습니다!"
+      },
+      {
+       "en": "Even now, we laugh whenever we talk about that day.",
+       "ko": "지금도 그날 이야기를 하면 웃습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "who",
+     "ask": "누구와 갔나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_park_desc",
+   "part": "describe",
+   "title": "공원 — 자주 가는 공원",
+   "qs": [
+    {
+     "q": "You indicated that you like going to parks. Describe a park you often visit. What does it look like?",
+     "qKo": "공원에 가기를 좋아한다고 했습니다. 자주 가는 공원을 묘사해 주세요. 어떻게 생겼나요?",
+     "basic": [
+      {
+       "en": "There is a nice park near my home.",
+       "ko": "집 근처에 좋은 공원이 있습니다."
+      },
+      {
+       "en": "It has a lot of trees and {thing}.",
+       "ko": "나무가 많고 {thing}[이/가] 있습니다."
+      },
+      {
+       "en": "Many people walk their dogs there.",
+       "ko": "많은 사람이 개를 산책시킵니다."
+      },
+      {
+       "en": "I like it because it is quiet.",
+       "ko": "조용해서 좋습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "There's a park about five minutes from my home, and I go there all the time.",
+       "ko": "집에서 5분쯤 거리에 공원이 있는데, 자주 갑니다."
+      },
+      {
+       "en": "As soon as you enter, you can see tall trees on both sides of the path.",
+       "ko": "들어서면 길 양쪽으로 키 큰 나무들이 보입니다."
+      },
+      {
+       "en": "In the middle, there's {thing}, and that's where everyone takes pictures.",
+       "ko": "가운데에 {thing}[이/가] 있는데, 모두 거기서 사진을 찍습니다."
+      },
+      {
+       "en": "You can always see children running around and older people playing chess.",
+       "ko": "뛰노는 아이들과 장기 두는 어르신들을 늘 볼 수 있습니다."
+      },
+      {
+       "en": "It's not famous, but to me it's the best place in the city.",
+       "ko": "유명하지는 않지만 저에게는 이 도시에서 가장 좋은 곳입니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "thing",
+     "ask": "공원에 무엇이 있나요?",
+     "options": [
+      {
+       "ko": "작은 호수",
+       "en": "a small lake"
+      },
+      {
+       "ko": "분수",
+       "en": "a fountain"
+      },
+      {
+       "ko": "꽃밭",
+       "en": "a flower garden"
+      },
+      {
+       "ko": "운동장",
+       "en": "a sports field"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_park_habit",
+   "part": "habit",
+   "title": "공원 — 하는 일",
+   "qs": [
+    {
+     "q": "What do you usually do when you go to the park? Who do you go with, and how long do you stay?",
+     "qKo": "공원에 가면 보통 무엇을 하나요? 누구와 가고, 얼마나 있나요?",
+     "basic": [
+      {
+       "en": "I usually go to the park with {who}.",
+       "ko": "보통 {who}[과/와] 공원에 갑니다."
+      },
+      {
+       "en": "We walk and talk for about an hour.",
+       "ko": "한 시간쯤 걸으며 이야기합니다."
+      },
+      {
+       "en": "Then we sit on a bench and drink coffee.",
+       "ko": "그다음 긴 의자에 앉아 커피를 마십니다."
+      },
+      {
+       "en": "We go there once a week.",
+       "ko": "일주일에 한 번 갑니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I normally go there with {who} on weekend mornings.",
+       "ko": "주말 아침에 보통 {who}[과/와] 갑니다."
+      },
+      {
+       "en": "We start by walking around the park twice, which takes about forty minutes.",
+       "ko": "먼저 공원을 두 바퀴 도는데, 40분쯤 걸립니다."
+      },
+      {
+       "en": "After that, we grab some coffee and sit on our favorite bench.",
+       "ko": "그다음 커피를 사서 늘 앉는 자리에 앉습니다."
+      },
+      {
+       "en": "We don't do anything special. We just watch people and talk.",
+       "ko": "특별한 것은 하지 않습니다. 그냥 사람들을 보며 이야기합니다."
+      },
+      {
+       "en": "Before we know it, two hours have passed.",
+       "ko": "어느새 두 시간이 지나 있습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "who",
+     "ask": "누구와 가나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_park_past",
+   "part": "past",
+   "title": "공원 — 기억에 남는 일",
+   "qs": [
+    {
+     "q": "Tell me about something interesting or unexpected that happened to you at a park.",
+     "qKo": "공원에서 겪은 재미있거나 뜻밖의 일을 이야기해 주세요.",
+     "basic": [
+      {
+       "en": "Last spring, I was eating a sandwich in the park.",
+       "ko": "지난봄에 공원에서 샌드위치를 먹고 있었습니다."
+      },
+      {
+       "en": "Suddenly, a big dog ran to me.",
+       "ko": "갑자기 큰 개가 저에게 달려왔습니다."
+      },
+      {
+       "en": "It took my sandwich and ran away.",
+       "ko": "제 샌드위치를 물고 달아났습니다."
+      },
+      {
+       "en": "The owner said sorry and bought me lunch.",
+       "ko": "주인이 미안하다고 하고 점심을 사 주었습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Something really funny happened to me last spring.",
+       "ko": "지난봄에 정말 웃긴 일이 있었습니다."
+      },
+      {
+       "en": "I was sitting on the grass and just about to eat my sandwich.",
+       "ko": "잔디에 앉아 막 샌드위치를 먹으려던 참이었습니다."
+      },
+      {
+       "en": "All of a sudden, a huge dog came running and took it right out of my hand.",
+       "ko": "갑자기 커다란 개가 달려와 제 손에서 그대로 가져갔습니다."
+      },
+      {
+       "en": "I was so surprised that I could not even shout.",
+       "ko": "너무 놀라서 소리도 못 질렀습니다."
+      },
+      {
+       "en": "The owner kept apologizing and insisted on buying me lunch.",
+       "ko": "주인은 계속 사과하더니 꼭 점심을 사겠다고 했습니다."
+      },
+      {
+       "en": "We're still friends today, and yes, the dog still likes sandwiches.",
+       "ko": "우리는 지금도 친구이고, 그 개는 여전히 샌드위치를 좋아합니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_trip_desc",
+   "part": "describe",
+   "title": "국내 여행 — 좋아하는 곳",
+   "qs": [
+    {
+     "q": "You indicated that you travel within your country. Where do you like to go, and what is it like there?",
+     "qKo": "국내 여행을 한다고 했습니다. 어디에 가기를 좋아하고, 그곳은 어떤가요?",
+     "basic": [
+      {
+       "en": "I like to go to {place}.",
+       "ko": "저는 {place}에 가는 것을 좋아합니다."
+      },
+      {
+       "en": "The scenery is beautiful, and the food is great.",
+       "ko": "경치가 아름답고 음식이 아주 맛있습니다."
+      },
+      {
+       "en": "The people are friendly, too.",
+       "ko": "사람들도 친절합니다."
+      },
+      {
+       "en": "I want to go there again this year.",
+       "ko": "올해 또 가고 싶습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "If I had to pick one place, it would be {place}.",
+       "ko": "한 곳만 고르라면 {place}입니다."
+      },
+      {
+       "en": "I've been there several times, and I never get bored.",
+       "ko": "여러 번 갔는데 한 번도 지루하지 않았습니다."
+      },
+      {
+       "en": "The scenery changes with every season, so it always feels new.",
+       "ko": "철마다 경치가 달라져서 늘 새롭습니다."
+      },
+      {
+       "en": "And the food! I usually gain a kilo or two every time I go.",
+       "ko": "그리고 음식! 갈 때마다 보통 1~2킬로는 찝니다."
+      },
+      {
+       "en": "It's the perfect place to slow down and take a deep breath.",
+       "ko": "천천히 쉬면서 숨을 돌리기에 딱 좋은 곳입니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "place",
+     "ask": "어디를 좋아하나요?",
+     "options": [
+      {
+       "ko": "제주도",
+       "en": "Jeju Island"
+      },
+      {
+       "ko": "부산",
+       "en": "Busan"
+      },
+      {
+       "ko": "강릉",
+       "en": "Gangneung"
+      },
+      {
+       "ko": "경주",
+       "en": "Gyeongju"
+      },
+      {
+       "ko": "여수",
+       "en": "Yeosu"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_trip_habit",
+   "part": "habit",
+   "title": "국내 여행 — 준비",
+   "qs": [
+    {
+     "q": "How do you prepare for a trip? What do you always take with you?",
+     "qKo": "여행을 어떻게 준비하나요? 꼭 챙기는 것은 무엇인가요?",
+     "basic": [
+      {
+       "en": "First, I book a hotel and a train.",
+       "ko": "먼저 호텔과 기차를 예약합니다."
+      },
+      {
+       "en": "Then I look for good restaurants.",
+       "ko": "그다음 맛집을 찾습니다."
+      },
+      {
+       "en": "I always take {item}.",
+       "ko": "저는 늘 {item}[을/를] 챙깁니다."
+      },
+      {
+       "en": "I pack my bag the night before.",
+       "ko": "전날 밤에 가방을 쌉니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'm a planner, so I start preparing about two weeks before the trip.",
+       "ko": "저는 계획을 세우는 편이라 2주쯤 전부터 준비합니다."
+      },
+      {
+       "en": "The first thing I do is book a train and a place to stay.",
+       "ko": "가장 먼저 기차와 묵을 곳을 예약합니다."
+      },
+      {
+       "en": "Next, I make a list of restaurants, because food is half of the trip for me.",
+       "ko": "다음으로 식당 목록을 만듭니다. 저에게 음식은 여행의 절반이니까요."
+      },
+      {
+       "en": "The one thing I never forget is {item}.",
+       "ko": "절대 잊지 않는 것은 {item}입니다."
+      },
+      {
+       "en": "I once left it at home, and the whole trip was a disaster.",
+       "ko": "한번 집에 두고 갔다가 여행을 통째로 망쳤습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "item",
+     "ask": "꼭 챙기는 것은?",
+     "options": [
+      {
+       "ko": "휴대폰 충전기",
+       "en": "my phone charger"
+      },
+      {
+       "ko": "편한 신발",
+       "en": "a pair of comfortable shoes"
+      },
+      {
+       "ko": "우산",
+       "en": "an umbrella"
+      },
+      {
+       "ko": "카메라",
+       "en": "my camera"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_trip_past",
+   "part": "past",
+   "title": "국내 여행 — 기억에 남는 여행",
+   "qs": [
+    {
+     "q": "Tell me about a trip that you remember well. Where did you go, who were you with, and what happened?",
+     "qKo": "기억에 남는 여행을 이야기해 주세요. 어디에 누구와 갔고, 무슨 일이 있었나요?",
+     "basic": [
+      {
+       "en": "Two years ago, I went to {place} with {who}.",
+       "ko": "2년 전에 {who}[과/와] {place}에 갔습니다."
+      },
+      {
+       "en": "It rained all day, so we stayed in a small café.",
+       "ko": "하루 종일 비가 와서 작은 카페에 있었습니다."
+      },
+      {
+       "en": "We talked for five hours.",
+       "ko": "다섯 시간 동안 이야기했습니다."
+      },
+      {
+       "en": "It was the best trip of my life.",
+       "ko": "제 인생에서 가장 좋은 여행이었습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The trip I remember most is when I went to {place} with {who} two years ago.",
+       "ko": "가장 기억에 남는 여행은 2년 전 {who}[과/와] {place}에 간 것입니다."
+      },
+      {
+       "en": "We had planned everything perfectly, but it started to pour as soon as we arrived.",
+       "ko": "모든 것을 완벽하게 계획했는데, 도착하자마자 비가 쏟아졌습니다."
+      },
+      {
+       "en": "We ran into a tiny café and ended up staying there for five hours.",
+       "ko": "작은 카페로 뛰어 들어가 결국 다섯 시간을 있었습니다."
+      },
+      {
+       "en": "The owner gave us free soup and told us stories about the town.",
+       "ko": "주인이 수프를 그냥 주며 동네 이야기를 들려주었습니다."
+      },
+      {
+       "en": "We didn't see a single tourist spot that day.",
+       "ko": "그날 관광지는 한 곳도 못 봤습니다."
+      },
+      {
+       "en": "Still, it's the trip we talk about the most.",
+       "ko": "그래도 우리가 가장 많이 이야기하는 여행입니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "place",
+     "ask": "어디에 갔나요?",
+     "options": [
+      {
+       "ko": "제주도",
+       "en": "Jeju Island"
+      },
+      {
+       "ko": "부산",
+       "en": "Busan"
+      },
+      {
+       "ko": "강릉",
+       "en": "Gangneung"
+      },
+      {
+       "ko": "경주",
+       "en": "Gyeongju"
+      },
+      {
+       "ko": "여수",
+       "en": "Yeosu"
+      }
+     ]
+    },
+    {
+     "id": "who",
+     "ask": "누구와 갔나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_food_desc",
+   "part": "describe",
+   "title": "음식점 — 자주 가는 곳",
+   "qs": [
+    {
+     "q": "Describe a restaurant you often go to. What kind of food does it serve, and what does it look like?",
+     "qKo": "자주 가는 음식점을 묘사해 주세요. 어떤 음식을 팔고, 어떻게 생겼나요?",
+     "basic": [
+      {
+       "en": "I often go to a small restaurant near my home.",
+       "ko": "집 근처 작은 음식점에 자주 갑니다."
+      },
+      {
+       "en": "It is famous for {food}.",
+       "ko": "{food}[으로/로] 유명합니다."
+      },
+      {
+       "en": "There are only six tables.",
+       "ko": "탁자가 여섯 개뿐입니다."
+      },
+      {
+       "en": "The food is cheap and delicious.",
+       "ko": "음식이 싸고 맛있습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "There's a little place around the corner that I go to at least once a week.",
+       "ko": "모퉁이를 돌면 일주일에 한 번은 꼭 가는 작은 가게가 있습니다."
+      },
+      {
+       "en": "It's known for its {food}, and people line up for it on weekends.",
+       "ko": "{food}[이/가] 유명해서 주말이면 사람들이 줄을 섭니다."
+      },
+      {
+       "en": "Inside, there are only six tables, and the walls are covered with photos of customers.",
+       "ko": "안에는 탁자가 여섯 개뿐이고, 벽은 손님들 사진으로 가득합니다."
+      },
+      {
+       "en": "Mine is up there, too, right next to the kitchen.",
+       "ko": "제 사진도 부엌 바로 옆에 있습니다."
+      },
+      {
+       "en": "The owner knows my order, so I just sit down and wait.",
+       "ko": "주인이 제가 먹는 것을 알아서, 앉아서 기다리기만 하면 됩니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "food",
+     "ask": "무엇이 유명한가요?",
+     "options": [
+      {
+       "ko": "삼겹살",
+       "en": "grilled pork belly"
+      },
+      {
+       "ko": "파스타",
+       "en": "pasta"
+      },
+      {
+       "ko": "초밥",
+       "en": "sushi"
+      },
+      {
+       "ko": "냉면",
+       "en": "cold noodles"
+      },
+      {
+       "ko": "비빔밥",
+       "en": "bibimbap"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무엇에 대한 답인지 첫 문장에서 말했다",
+    "모습을 둘 이상 자세히 말했다",
+    "현재형으로 말했다",
+    "느낌을 한마디 붙였다"
+   ]
+  },
+  {
+   "id": "op_food_habit",
+   "part": "habit",
+   "title": "음식점 — 외식 습관",
+   "qs": [
+    {
+     "q": "How often do you eat out? Who do you usually go with, and how do you choose a restaurant?",
+     "qKo": "얼마나 자주 외식하나요? 보통 누구와 가고, 음식점은 어떻게 고르나요?",
+     "basic": [
+      {
+       "en": "I eat out about twice a week.",
+       "ko": "일주일에 두 번쯤 외식합니다."
+      },
+      {
+       "en": "I usually go with {who}.",
+       "ko": "보통 {who}[과/와] 갑니다."
+      },
+      {
+       "en": "We read reviews on our phones.",
+       "ko": "휴대폰으로 후기를 봅니다."
+      },
+      {
+       "en": "Then we choose a place that is close.",
+       "ko": "그리고 가까운 곳을 고릅니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'd say I eat out about twice a week, mostly on weekends.",
+       "ko": "일주일에 두 번쯤, 주로 주말에 외식합니다."
+      },
+      {
+       "en": "Most of the time, I go with {who}.",
+       "ko": "대개 {who}[과/와] 갑니다."
+      },
+      {
+       "en": "We always spend way too long deciding what to eat.",
+       "ko": "무엇을 먹을지 정하는 데 늘 너무 오래 걸립니다."
+      },
+      {
+       "en": "Usually, one of us picks the food, and the other picks the restaurant.",
+       "ko": "보통 한 사람이 음식을, 다른 사람이 가게를 고릅니다."
+      },
+      {
+       "en": "If there's a long line, we just try the place next door, and that's how we've found some great ones.",
+       "ko": "줄이 길면 옆집에 가 보는데, 그렇게 좋은 곳을 여럿 찾았습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "who",
+     "ask": "누구와 가나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "얼마나 자주, 언제인지 말했다",
+    "하는 일을 차례대로 말했다",
+    "usually · often 같은 말을 썼다"
+   ]
+  },
+  {
+   "id": "op_food_past",
+   "part": "past",
+   "title": "음식점 — 최근에 간 곳",
+   "qs": [
+    {
+     "q": "Tell me about the last time you went to a restaurant. What did you eat, and how was it?",
+     "qKo": "마지막으로 음식점에 간 때를 이야기해 주세요. 무엇을 먹었고, 어땠나요?",
+     "basic": [
+      {
+       "en": "Last Friday, I went to a restaurant with {who}.",
+       "ko": "지난 금요일에 {who}[과/와] 음식점에 갔습니다."
+      },
+      {
+       "en": "We ordered {food}.",
+       "ko": "{food}[을/를] 시켰습니다."
+      },
+      {
+       "en": "It was a little salty, but it tasted good.",
+       "ko": "조금 짰지만 맛있었습니다."
+      },
+      {
+       "en": "We had ice cream after dinner.",
+       "ko": "저녁을 먹고 아이스크림을 먹었습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The last time I ate out was last Friday, with {who}.",
+       "ko": "마지막 외식은 지난 금요일, {who}[과/와] 함께였습니다."
+      },
+      {
+       "en": "We were celebrating the end of a long week, so we ordered a lot of {food}.",
+       "ko": "긴 한 주가 끝난 것을 축하하느라 {food}[을/를] 잔뜩 시켰습니다."
+      },
+      {
+       "en": "The server brought us the wrong dish first, but it looked so good that we kept it.",
+       "ko": "종업원이 처음에 다른 음식을 가져왔는데, 너무 맛있어 보여서 그냥 먹었습니다."
+      },
+      {
+       "en": "In the end, we ate everything on the table.",
+       "ko": "결국 상에 있는 것을 다 먹었습니다."
+      },
+      {
+       "en": "I could hardly walk home, but I didn't regret it at all.",
+       "ko": "집에 걸어가기도 힘들었지만 조금도 후회하지 않았습니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "who",
+     "ask": "누구와 갔나요?",
+     "options": [
+      {
+       "ko": "친구",
+       "en": "my friend"
+      },
+      {
+       "ko": "엄마",
+       "en": "my mom"
+      },
+      {
+       "ko": "동생",
+       "en": "my younger sibling"
+      },
+      {
+       "ko": "회사 동료",
+       "en": "my coworker"
+      }
+     ]
+    },
+    {
+     "id": "food",
+     "ask": "무엇을 먹었나요?",
+     "options": [
+      {
+       "ko": "삼겹살",
+       "en": "grilled pork belly"
+      },
+      {
+       "ko": "파스타",
+       "en": "pasta"
+      },
+      {
+       "ko": "초밥",
+       "en": "sushi"
+      },
+      {
+       "ko": "냉면",
+       "en": "cold noodles"
+      },
+      {
+       "ko": "비빔밥",
+       "en": "bibimbap"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_role_hotel_1",
+   "part": "role_ask",
+   "title": "호텔 1 — 전화로 묻기",
+   "qs": [
+    {
+     "q": "I'm going to give you a situation and ask you to act it out. You want to stay at a hotel this weekend. Call the hotel and ask three or four questions about the rooms.",
+     "qKo": "상황을 드릴 테니 연기해 주세요. 이번 주말에 호텔에 묵으려고 합니다. 호텔에 전화해 방에 대해 서너 가지를 물어보세요.",
+     "basic": [
+      {
+       "en": "Hello, I'd like to book a room for this weekend.",
+       "ko": "안녕하세요, 이번 주말에 방을 예약하고 싶어요."
+      },
+      {
+       "en": "Do you have any rooms for two people?",
+       "ko": "2인용 방이 있나요?"
+      },
+      {
+       "en": "How much is it per night?",
+       "ko": "하룻밤에 얼마인가요?"
+      },
+      {
+       "en": "Is breakfast included?",
+       "ko": "아침 식사가 포함되나요?"
+      },
+      {
+       "en": "Thank you for your help.",
+       "ko": "도와주셔서 감사합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Hi there. I'm calling to ask about a room for this weekend.",
+       "ko": "안녕하세요. 이번 주말에 묵을 방을 여쭤보려고 전화했어요."
+      },
+      {
+       "en": "Do you still have a room for two people from Friday to Sunday?",
+       "ko": "금요일부터 일요일까지 2인용 방이 아직 있나요?"
+      },
+      {
+       "en": "Great. Could you tell me how much it costs per night and whether breakfast is included?",
+       "ko": "잘됐네요. 하룻밤에 얼마인지, 아침 식사가 포함되는지 알려 주시겠어요?"
+      },
+      {
+       "en": "Oh, one more thing. We'll arrive quite late, so what time does the front desk close?",
+       "ko": "아, 하나 더요. 꽤 늦게 도착할 텐데, 프런트는 몇 시에 닫나요?"
+      },
+      {
+       "en": "That's perfect. I'll talk to my friend and call you back. Thanks a lot.",
+       "ko": "딱 좋네요. 친구와 이야기하고 다시 전화드릴게요. 정말 감사합니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "인사와 용건부터 말했다",
+    "질문을 서너 개 했다",
+    "실제 통화처럼 끝인사를 했다"
+   ]
+  },
+  {
+   "id": "op_role_hotel_2",
+   "part": "role_solve",
+   "title": "호텔 2 — 문제 해결하기",
+   "qs": [
+    {
+     "q": "I'm sorry, but there is a problem I need you to resolve. When you arrive at the hotel, your room is not ready and is not the one you booked. Explain the situation to the front desk and suggest two or three solutions.",
+     "qKo": "죄송하지만 해결해야 할 문제가 있습니다. 호텔에 도착하니 방이 준비되지 않았고, 예약한 방도 아닙니다. 프런트에 상황을 설명하고 해결 방법을 두세 가지 내놓으세요.",
+     "basic": [
+      {
+       "en": "Excuse me. There is a problem with my room.",
+       "ko": "실례합니다. 제 방에 문제가 있어요."
+      },
+      {
+       "en": "I booked a room with two beds, but this room has only one.",
+       "ko": "침대 두 개인 방을 예약했는데, 이 방은 하나뿐이에요."
+      },
+      {
+       "en": "Can I move to another room?",
+       "ko": "다른 방으로 옮길 수 있을까요?"
+      },
+      {
+       "en": "If not, can I get some money back?",
+       "ko": "안 되면 돈을 일부 돌려받을 수 있을까요?"
+      },
+      {
+       "en": "Please let me know.",
+       "ko": "알려 주세요."
+      }
+     ],
+     "up": [
+      {
+       "en": "Hi, I'm sorry to bother you, but I think there's been a mistake with my reservation.",
+       "ko": "안녕하세요, 번거롭게 해서 죄송한데 예약에 착오가 있는 것 같아요."
+      },
+      {
+       "en": "I booked a room with two beds, but the one I was given has a single bed, and it hasn't been cleaned yet.",
+       "ko": "침대 두 개인 방을 예약했는데, 받은 방은 침대가 하나이고 아직 청소도 안 됐어요."
+      },
+      {
+       "en": "Would it be possible to move us to another room? We don't mind a different floor.",
+       "ko": "다른 방으로 옮겨 주실 수 있을까요? 다른 층이어도 괜찮아요."
+      },
+      {
+       "en": "If you're fully booked, maybe you could bring in an extra bed and give us a discount.",
+       "ko": "방이 다 찼으면 침대를 하나 더 넣어 주시고 값을 깎아 주셔도 좋겠어요."
+      },
+      {
+       "en": "Or, if that doesn't work, could you help us find a room at a hotel nearby?",
+       "ko": "그것도 안 되면 근처 호텔 방을 찾는 것을 도와주시겠어요?"
+      },
+      {
+       "en": "I really appreciate your help.",
+       "ko": "도와주시면 정말 감사하겠습니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무슨 일이 생겼는지 설명했다",
+    "해결 방법을 둘 이상 내놓았다",
+    "정중하게 부탁했다"
+   ]
+  },
+  {
+   "id": "op_role_hotel_3",
+   "part": "past",
+   "title": "호텔 3 — 비슷한 경험",
+   "qs": [
+    {
+     "q": "That's the end of the situation. Have you ever had a problem while you were traveling? Tell me what happened and how you dealt with it.",
+     "qKo": "상황극은 끝났습니다. 여행하다가 문제가 생긴 적이 있나요? 무슨 일이었고 어떻게 해결했는지 이야기해 주세요.",
+     "basic": [
+      {
+       "en": "Yes. Last summer, I lost my wallet on a trip.",
+       "ko": "네. 지난여름 여행 중에 지갑을 잃어버렸습니다."
+      },
+      {
+       "en": "I looked for it everywhere.",
+       "ko": "여기저기 다 찾아봤습니다."
+      },
+      {
+       "en": "Finally, a taxi driver called me.",
+       "ko": "마침내 택시 기사님이 전화를 주셨습니다."
+      },
+      {
+       "en": "He had found it in his car.",
+       "ko": "차 안에서 찾으셨다고 했습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Yes, something like that happened to me last summer.",
+       "ko": "네, 지난여름에 비슷한 일이 있었습니다."
+      },
+      {
+       "en": "I had just checked in at my hotel when I realized my wallet was gone.",
+       "ko": "호텔에 막 들어섰을 때 지갑이 없어진 것을 알았습니다."
+      },
+      {
+       "en": "I went back to the restaurant and the station, but nobody had seen it.",
+       "ko": "식당과 역에 다시 가 봤지만 아무도 못 봤다고 했습니다."
+      },
+      {
+       "en": "Just when I was about to give up, my phone rang. It was the taxi driver!",
+       "ko": "막 포기하려던 참에 전화가 울렸습니다. 택시 기사님이었습니다!"
+      },
+      {
+       "en": "He drove all the way back to give it to me and refused to take any money.",
+       "ko": "일부러 돌아와서 건네주시고는 돈도 받지 않으셨습니다."
+      },
+      {
+       "en": "Since then, I always check the seat before I get out of a taxi.",
+       "ko": "그 뒤로는 택시에서 내리기 전에 늘 자리를 살핍니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_role_phone_1",
+   "part": "role_ask",
+   "title": "휴대폰 1 — 가게에서 묻기",
+   "qs": [
+    {
+     "q": "I'm going to give you a situation and ask you to act it out. You want to buy a new phone. Go to a store and ask the clerk three or four questions.",
+     "qKo": "상황을 드릴 테니 연기해 주세요. 새 휴대폰을 사려고 합니다. 가게에 가서 점원에게 서너 가지를 물어보세요.",
+     "basic": [
+      {
+       "en": "Hello, I'm looking for a new phone.",
+       "ko": "안녕하세요, 새 휴대폰을 찾고 있어요."
+      },
+      {
+       "en": "Which model is popular these days?",
+       "ko": "요즘 어떤 모델이 인기 있나요?"
+      },
+      {
+       "en": "How long does the battery last?",
+       "ko": "배터리는 얼마나 가나요?"
+      },
+      {
+       "en": "Do you have a cheaper one?",
+       "ko": "더 싼 것도 있나요?"
+      },
+      {
+       "en": "Thank you. I will think about it.",
+       "ko": "고맙습니다. 생각해 볼게요."
+      }
+     ],
+     "up": [
+      {
+       "en": "Hi, I was hoping you could help me. My phone is almost five years old, and it's finally dying.",
+       "ko": "안녕하세요, 좀 도와주셨으면 해요. 제 휴대폰이 5년쯤 돼서 드디어 수명이 다한 것 같아요."
+      },
+      {
+       "en": "Could you recommend one with a good camera?",
+       "ko": "카메라가 좋은 것으로 추천해 주시겠어요?"
+      },
+      {
+       "en": "This one looks nice. How long does the battery last if I watch videos all day?",
+       "ko": "이거 좋아 보이네요. 하루 종일 영상을 보면 배터리가 얼마나 가나요?"
+      },
+      {
+       "en": "I see. And can I get a discount if I trade in my old phone?",
+       "ko": "그렇군요. 쓰던 휴대폰을 반납하면 할인이 되나요?"
+      },
+      {
+       "en": "Okay, last question. If I don't like it, how many days do I have to return it?",
+       "ko": "네, 마지막 질문이에요. 마음에 안 들면 며칠 안에 반품할 수 있나요?"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "인사와 용건부터 말했다",
+    "질문을 서너 개 했다",
+    "실제 통화처럼 끝인사를 했다"
+   ]
+  },
+  {
+   "id": "op_role_phone_2",
+   "part": "role_solve",
+   "title": "휴대폰 2 — 문제 해결하기",
+   "qs": [
+    {
+     "q": "I'm sorry, but there is a problem I need you to resolve. The phone you bought yesterday does not work properly. Call the store, explain the problem, and suggest two or three solutions.",
+     "qKo": "죄송하지만 해결해야 할 문제가 있습니다. 어제 산 휴대폰이 제대로 되지 않습니다. 가게에 전화해 문제를 설명하고 해결 방법을 두세 가지 내놓으세요.",
+     "basic": [
+      {
+       "en": "Hello, I bought a phone at your store yesterday.",
+       "ko": "안녕하세요, 어제 그 가게에서 휴대폰을 샀어요."
+      },
+      {
+       "en": "But the screen turns off again and again.",
+       "ko": "그런데 화면이 자꾸 꺼져요."
+      },
+      {
+       "en": "Can I exchange it for a new one?",
+       "ko": "새것으로 바꿀 수 있을까요?"
+      },
+      {
+       "en": "Or can I get my money back?",
+       "ko": "아니면 환불받을 수 있을까요?"
+      },
+      {
+       "en": "I can visit you this afternoon.",
+       "ko": "오늘 오후에 갈 수 있어요."
+      }
+     ],
+     "up": [
+      {
+       "en": "Hi, I bought a phone from you yesterday, and I'm afraid something is wrong with it.",
+       "ko": "안녕하세요, 어제 거기서 휴대폰을 샀는데 뭔가 잘못된 것 같아요."
+      },
+      {
+       "en": "The screen goes black every few minutes, even when the battery is full.",
+       "ko": "배터리가 가득 차 있어도 몇 분마다 화면이 꺼져요."
+      },
+      {
+       "en": "I've already tried turning it off and on, but that didn't help.",
+       "ko": "껐다 켜 봤지만 소용이 없었어요."
+      },
+      {
+       "en": "Could I bring it in today and exchange it for a new one?",
+       "ko": "오늘 가져가서 새것으로 바꿀 수 있을까요?"
+      },
+      {
+       "en": "If you don't have the same model, I'd be happy with a refund.",
+       "ko": "같은 모델이 없으면 환불해 주셔도 좋아요."
+      },
+      {
+       "en": "Or, if it has to be repaired, could you lend me a phone until it's ready? I need one for work.",
+       "ko": "수리해야 한다면, 될 때까지 쓸 휴대폰을 빌려주시겠어요? 일할 때 필요해서요."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "무슨 일이 생겼는지 설명했다",
+    "해결 방법을 둘 이상 내놓았다",
+    "정중하게 부탁했다"
+   ]
+  },
+  {
+   "id": "op_role_phone_3",
+   "part": "past",
+   "title": "휴대폰 3 — 비슷한 경험",
+   "qs": [
+    {
+     "q": "That's the end of the situation. Have you ever bought something that had a problem? What was it, and what did you do?",
+     "qKo": "상황극은 끝났습니다. 산 물건에 문제가 있었던 적이 있나요? 무엇이었고, 어떻게 했나요?",
+     "basic": [
+      {
+       "en": "Yes. I once bought a coffee machine online.",
+       "ko": "네. 온라인으로 커피 기계를 산 적이 있습니다."
+      },
+      {
+       "en": "It was broken when it arrived.",
+       "ko": "도착했을 때 고장 나 있었습니다."
+      },
+      {
+       "en": "I sent a photo to the store.",
+       "ko": "가게에 사진을 보냈습니다."
+      },
+      {
+       "en": "They sent me a new one in two days.",
+       "ko": "이틀 만에 새것을 보내 주었습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Yes, that actually happened to me a few months ago.",
+       "ko": "네, 몇 달 전에 실제로 그런 일이 있었습니다."
+      },
+      {
+       "en": "I ordered a coffee machine online because I was spending too much at cafés.",
+       "ko": "카페에서 돈을 너무 많이 써서 커피 기계를 온라인으로 주문했습니다."
+      },
+      {
+       "en": "When I opened the box, there was a big crack on the side.",
+       "ko": "상자를 열어 보니 옆면이 크게 금 가 있었습니다."
+      },
+      {
+       "en": "I took some photos and sent them to the seller right away.",
+       "ko": "바로 사진을 찍어 판매자에게 보냈습니다."
+      },
+      {
+       "en": "To my surprise, they apologized and sent a new one without asking for the old one.",
+       "ko": "놀랍게도 사과하고는, 쓰던 것을 돌려 달라는 말도 없이 새것을 보내 주었습니다."
+      },
+      {
+       "en": "I've been a loyal customer ever since.",
+       "ko": "그 뒤로 그 가게의 단골입니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "언제, 누구와인지 먼저 말했다",
+    "과거형을 끝까지 지켰다",
+    "왜 기억에 남는지 말했다"
+   ]
+  },
+  {
+   "id": "op_sur_recycle",
+   "part": "surprise",
+   "title": "돌발 — 재활용",
+   "qs": [
+    {
+     "q": "I'd like to know about recycling in your country. What do people recycle, and how do they do it?",
+     "qKo": "여러분 나라의 재활용에 대해 알고 싶습니다. 무엇을, 어떻게 재활용하나요?",
+     "basic": [
+      {
+       "en": "In Korea, everyone has to recycle.",
+       "ko": "한국에서는 모두가 재활용을 해야 합니다."
+      },
+      {
+       "en": "We separate paper, plastic, glass, and cans.",
+       "ko": "종이, 플라스틱, 유리, 캔을 나눕니다."
+      },
+      {
+       "en": "In my building, we do it every Tuesday.",
+       "ko": "우리 건물에서는 화요일마다 합니다."
+      },
+      {
+       "en": "It takes time, but it is good for the environment.",
+       "ko": "시간이 걸리지만 환경에 좋습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "That's an interesting question. In Korea, recycling is part of everyday life.",
+       "ko": "재미있는 질문이네요. 한국에서 재활용은 일상입니다."
+      },
+      {
+       "en": "We have to separate paper, plastic, glass, and cans, and there are different bins for each.",
+       "ko": "종이, 플라스틱, 유리, 캔을 나눠야 하고, 통이 따로 있습니다."
+      },
+      {
+       "en": "We even throw away food waste separately.",
+       "ko": "음식물 쓰레기도 따로 버립니다."
+      },
+      {
+       "en": "In my building, Tuesday is recycling day, so you can see everyone going down with boxes.",
+       "ko": "우리 건물은 화요일이 재활용 날이라, 모두 상자를 들고 내려가는 것을 볼 수 있습니다."
+      },
+      {
+       "en": "To be honest, it can be annoying, but I feel good after I finish.",
+       "ko": "솔직히 귀찮을 때도 있지만, 끝내고 나면 뿌듯합니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "당황하지 않고 아는 것부터 말했다",
+    "우리나라에서는 어떤지 말했다",
+    "내 경험을 하나 보탰다"
+   ]
+  },
+  {
+   "id": "op_sur_weather",
+   "part": "surprise",
+   "title": "돌발 — 날씨",
+   "qs": [
+    {
+     "q": "What is the weather like in your country? Tell me about the different seasons.",
+     "qKo": "여러분 나라의 날씨는 어떤가요? 철마다 어떻게 다른지 이야기해 주세요.",
+     "basic": [
+      {
+       "en": "Korea has four seasons.",
+       "ko": "한국에는 네 계절이 있습니다."
+      },
+      {
+       "en": "Spring is warm, and summer is hot and rainy.",
+       "ko": "봄은 따뜻하고, 여름은 덥고 비가 많이 옵니다."
+      },
+      {
+       "en": "Fall is cool, and winter is very cold.",
+       "ko": "가을은 시원하고, 겨울은 아주 춥습니다."
+      },
+      {
+       "en": "I like {season} the most.",
+       "ko": "저는 {season}[을/를] 가장 좋아합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Korea has four seasons, and each one feels like a different country.",
+       "ko": "한국에는 네 계절이 있는데, 저마다 다른 나라 같습니다."
+      },
+      {
+       "en": "Spring is mild and full of flowers, although it is getting shorter every year.",
+       "ko": "봄은 포근하고 꽃이 가득하지만 해마다 짧아지고 있습니다."
+      },
+      {
+       "en": "Summers are hot and humid, and it rains for weeks in July.",
+       "ko": "여름은 덥고 습하며, 7월에는 몇 주 동안 비가 옵니다."
+      },
+      {
+       "en": "Winters are so cold and dry that my face hurts when I go outside.",
+       "ko": "겨울은 너무 춥고 건조해서 밖에 나가면 얼굴이 아플 정도입니다."
+      },
+      {
+       "en": "Personally, my favorite season is {season}.",
+       "ko": "개인적으로는 {season}[을/를] 가장 좋아합니다."
+      },
+      {
+       "en": "That's when I take the most pictures.",
+       "ko": "사진을 가장 많이 찍는 때입니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "season",
+     "ask": "어느 계절을 좋아하나요?",
+     "options": [
+      {
+       "ko": "가을",
+       "en": "fall"
+      },
+      {
+       "ko": "봄",
+       "en": "spring"
+      },
+      {
+       "ko": "여름",
+       "en": "summer"
+      },
+      {
+       "ko": "겨울",
+       "en": "winter"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "당황하지 않고 아는 것부터 말했다",
+    "우리나라에서는 어떤지 말했다",
+    "내 경험을 하나 보탰다"
+   ]
+  },
+  {
+   "id": "op_sur_internet",
+   "part": "surprise",
+   "title": "돌발 — 인터넷",
+   "qs": [
+    {
+     "q": "What do you usually do on the Internet? What websites or apps do you use the most?",
+     "qKo": "인터넷으로 보통 무엇을 하나요? 어떤 사이트나 앱을 가장 많이 쓰나요?",
+     "basic": [
+      {
+       "en": "I use the Internet every day.",
+       "ko": "저는 매일 인터넷을 씁니다."
+      },
+      {
+       "en": "I usually {act}.",
+       "ko": "보통 {act}[을/를] 합니다."
+      },
+      {
+       "en": "I also use a map app when I go to a new place.",
+       "ko": "새로운 곳에 갈 때는 지도 앱도 씁니다."
+      },
+      {
+       "en": "I spend about three hours a day online.",
+       "ko": "하루에 세 시간쯤 씁니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'm online pretty much from the moment I wake up.",
+       "ko": "저는 눈뜨는 순간부터 거의 인터넷에 접속해 있습니다."
+      },
+      {
+       "en": "Most of the time, I use it to {act}.",
+       "ko": "대부분은 {act}[을/를] 하는 데 씁니다."
+      },
+      {
+       "en": "Besides that, I pay my bills, order food, and look up directions.",
+       "ko": "그 밖에 요금을 내고, 음식을 시키고, 길을 찾습니다."
+      },
+      {
+       "en": "The app I use the most is probably my messenger, because everyone I know is on it.",
+       "ko": "가장 많이 쓰는 앱은 아마 메신저입니다. 아는 사람이 모두 쓰니까요."
+      },
+      {
+       "en": "I know I should cut down, so I leave my phone in another room at night.",
+       "ko": "줄여야 한다는 것을 알아서, 밤에는 휴대폰을 다른 방에 둡니다."
+      }
+     ]
+    }
+   ],
+   "slots": [
+    {
+     "id": "act",
+     "ask": "주로 무엇을 하나요?",
+     "options": [
+      {
+       "ko": "영상 보기",
+       "en": "watch videos"
+      },
+      {
+       "ko": "뉴스 읽기",
+       "en": "read the news"
+      },
+      {
+       "ko": "쇼핑",
+       "en": "do my shopping"
+      },
+      {
+       "ko": "친구와 대화",
+       "en": "chat with my friends"
+      }
+     ]
+    }
+   ],
+   "check": [
+    "당황하지 않고 아는 것부터 말했다",
+    "우리나라에서는 어떤지 말했다",
+    "내 경험을 하나 보탰다"
+   ]
+  }
+ ],
+ "mocks": [
+  {
+   "id": "op_combo_home",
+   "title": "집 3문항",
+   "items": [
+    "op_home_desc",
+    "op_home_habit",
+    "op_home_past"
+   ]
+  },
+  {
+   "id": "op_combo_music",
+   "title": "음악 3문항",
+   "items": [
+    "op_music_desc",
+    "op_music_habit",
+    "op_music_compare"
+   ]
+  },
+  {
+   "id": "op_combo_movie",
+   "title": "영화 3문항",
+   "items": [
+    "op_movie_desc",
+    "op_movie_habit",
+    "op_movie_past"
+   ]
+  },
+  {
+   "id": "op_combo_park",
+   "title": "공원 3문항",
+   "items": [
+    "op_park_desc",
+    "op_park_habit",
+    "op_park_past"
+   ]
+  },
+  {
+   "id": "op_combo_trip",
+   "title": "국내 여행 3문항",
+   "items": [
+    "op_trip_desc",
+    "op_trip_habit",
+    "op_trip_past"
+   ]
+  },
+  {
+   "id": "op_combo_food",
+   "title": "음식점 3문항",
+   "items": [
+    "op_food_desc",
+    "op_food_habit",
+    "op_food_past"
+   ]
+  },
+  {
+   "id": "op_combo_hotel",
+   "title": "롤플레이 — 호텔",
+   "items": [
+    "op_role_hotel_1",
+    "op_role_hotel_2",
+    "op_role_hotel_3"
+   ]
+  },
+  {
+   "id": "op_combo_phone",
+   "title": "롤플레이 — 휴대폰",
+   "items": [
+    "op_role_phone_1",
+    "op_role_phone_2",
+    "op_role_phone_3"
+   ]
+  }
+ ]
+}

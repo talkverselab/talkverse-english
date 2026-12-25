@@ -84,6 +84,7 @@ flutter:
     - assets/images/map/
     - assets/data/map_places.json
     - assets/data/toeic/
+    - assets/data/exam/
     - assets/data/toeic/dialogues/T1/office/
     - assets/data/version.json
     - assets/curriculum_en.json

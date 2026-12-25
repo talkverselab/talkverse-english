@@ -4,6 +4,7 @@ import '../core/app_flavor.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
+import '../exam/exam_menu.dart';
 import '../screens/dialogue_screen.dart' show DialogueHomeScreen;
 import '../screens/main_screen.dart' show EmptyNote, MainScreen, MeTab, NavRow, RootsNavRow, SoundChartNavRow, sectionTitle;
 import '../services/achievement_service.dart';
@@ -41,7 +42,7 @@ class _ToeicLearnTab extends StatelessWidget {
           const SizedBox(height: 6),
           const GradText('TOEIC', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, letterSpacing: -0.5)),
           const SizedBox(height: 2),
-          Text(tr('단어부터 — 매일 한 단원 20어'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
+          Text(tr('단어 · 문법 · 독해 · 듣기'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
           sectionTitle(tr('기초')),
           const SoundChartNavRow(),
           sectionTitle(tr('단어')),
@@ -75,12 +76,12 @@ class _ToeicLearnTab extends StatelessWidget {
             subtitle: tr('편마다 문법 하나 · 밑줄·빨간 글씨 · 끝에 빈칸 문제'),
             onTap: () => openPane(context, (_) => const DialogueHomeScreen()),
           ),
-          // 「독해 · 듣기」(RC·LC)는 내용이 생기면 여기에 — 빈 「준비 중」 칸은 심사에서 미완성으로 보여 두지 않는다(2026-11-23)
+          const ExamMenu(exam: 'toeic'), // 읽기·듣기 유형별 문제(2026-12-25) — 문제가 있는 유형만 보인다
         ],
       );
 }
 
-/// 토익스피킹·OPIc 배우기 — 말하기 내용은 준비 중, 지금은 공용 엔진(플래시카드·뿌리 단어)으로 어휘부터.
+/// 토익스피킹·OPIc 배우기 — 유형별 말하기 연습(lib/exam/, 2026-12-25) + 공용 엔진(플래시카드·뿌리 단어).
 class _SpeakingLearnTab extends StatelessWidget {
   const _SpeakingLearnTab();
 
@@ -93,7 +94,8 @@ class _SpeakingLearnTab extends StatelessWidget {
         const SizedBox(height: 6),
         GradText(speaking ? 'TOEIC Speaking' : 'OPIc', style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, letterSpacing: -0.5)),
         const SizedBox(height: 2),
-        Text(tr('말하기에 쓰는 기본 단어 · 뿌리 단어'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
+        Text(speaking ? tr('유형별 말하기 · 실전 세트') : tr('유형별 말하기 · 콤보 세트'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w500)),
+        ExamMenu(exam: AppFlavor.current.id),
         sectionTitle(tr('기초')),
         const SoundChartNavRow(),
         sectionTitle(tr('단어')),
@@ -105,7 +107,6 @@ class _SpeakingLearnTab extends StatelessWidget {
           onTap: () => openFull(context, (_) => FlashcardDeck(title: tr('말하기 기본 단어'), deckId: 'cliff', loader: () async => (await WordList.load()).where((w) => w.rank <= kWordCap).toList())),
         ),
         const RootsNavRow(),
-        // 말하기(문항 유형별·주제별) 내용이 생기면 여기에 — 빈 「준비 중」 칸은 두지 않는다(심사 정리 2026-11-23)
       ],
     );
   }
@@ -135,6 +136,7 @@ class _ToeicReviewTab extends StatelessWidget {
                 subtitle: trf('{0}개 · 맞히면 빠져요', [missed.length]),
                 onTap: () => openFull(context, (_) => ToeicQuizScreen(words: missed)),
               ),
+            if (AppFlavor.current == AppFlavor.toeic) const ExamReviewRows(exam: 'toeic'),
             sectionTitle(tr('복습')),
             NavRow(
               seal: 'Quiz',

@@ -24,10 +24,9 @@ enum AppFlavor {
   /// 짧은 소개 한 줄(앱 가족 목록·앱 소개).
   String get tagline => switch (this) {
         AppFlavor.english => '절벽 단어 · 회화 · 뿌리 단어',
-        AppFlavor.toeic => '토익 단어 익히기 · RC',
-        // 실제 내용(단어 카드·뿌리 단어)에 맞춘다 — 말하기 내용이 생기면 다시(외부 리뷰 12-13)
-        AppFlavor.toeicSpeaking => '토익스피킹 기본 단어 · 뿌리 단어',
-        AppFlavor.opic => 'OPIc 기본 단어 · 뿌리 단어',
+        AppFlavor.toeic => '토익 단어 · 문법 · 독해 · 듣기',
+        AppFlavor.toeicSpeaking => '유형별 말하기 연습 · 실전 세트',
+        AppFlavor.opic => '주제별 질문 · 내 답안 만들기',
       };
 
   static const String _define = String.fromEnvironment('APP', defaultValue: 'english');

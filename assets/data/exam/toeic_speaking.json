@@ -1,0 +1,995 @@
+{
+ "sets": [
+  {
+   "id": "ts_read_1",
+   "part": "read",
+   "title": "매장 안내 방송",
+   "qs": [
+    {
+     "q": "",
+     "qKo": "",
+     "basic": [
+      {
+       "en": "Attention, Fairway Market shoppers. For today only, fresh fruit, baked goods, and frozen meals are all twenty percent off. If you need help finding an item, please speak with any employee in a green apron. Thank you for shopping with us, and have a wonderful afternoon.",
+       "ko": "페어웨이 마켓 손님 여러분께 알립니다. 오늘 하루, 신선한 과일과 빵, 냉동식품이 모두 20% 할인입니다. 찾으시는 물건이 있으면 초록 앞치마를 한 직원에게 말씀해 주세요. 찾아 주셔서 감사하고, 좋은 오후 보내세요."
+      }
+     ],
+     "up": []
+    }
+   ],
+   "text": "Attention, Fairway Market shoppers. For today only, fresh fruit, baked goods, and frozen meals are all twenty percent off. If you need help finding an item, please speak with any employee in a green apron. Thank you for shopping with us, and have a wonderful afternoon.",
+   "check": [
+    "끊어 읽을 곳에서 쉬었다",
+    "이름과 숫자를 또박또박 읽었다",
+    "나열할 때 끝을 올렸다가 마지막에 내렸다"
+   ],
+   "tip": "fresh fruit↗, baked goods↗, and frozen meals↘ — 세 가지를 늘어놓을 때의 높낮이."
+  },
+  {
+   "id": "ts_read_2",
+   "part": "read",
+   "title": "일기 예보",
+   "qs": [
+    {
+     "q": "",
+     "qKo": "",
+     "basic": [
+      {
+       "en": "Good morning, and here is your weekend weather report. Saturday will begin with heavy clouds, but expect clear skies, warm temperatures, and light winds by noon. On Sunday, rain is likely in the evening, so remember to take an umbrella if you plan to be outdoors.",
+       "ko": "안녕하세요, 주말 날씨입니다. 토요일은 구름이 많이 낀 채 시작하지만, 정오쯤에는 하늘이 맑고 따뜻하며 바람도 약하겠습니다. 일요일 저녁에는 비가 올 듯하니, 밖에 나갈 계획이면 우산을 챙기세요."
+      }
+     ],
+     "up": []
+    }
+   ],
+   "text": "Good morning, and here is your weekend weather report. Saturday will begin with heavy clouds, but expect clear skies, warm temperatures, and light winds by noon. On Sunday, rain is likely in the evening, so remember to take an umbrella if you plan to be outdoors.",
+   "check": [
+    "끊어 읽을 곳에서 쉬었다",
+    "이름과 숫자를 또박또박 읽었다",
+    "나열할 때 끝을 올렸다가 마지막에 내렸다"
+   ],
+   "tip": "Saturday 와 Sunday 를 힘주어 읽어 날짜가 바뀌는 것을 들려준다."
+  },
+  {
+   "id": "ts_read_3",
+   "part": "read",
+   "title": "자동 응답",
+   "qs": [
+    {
+     "q": "",
+     "qKo": "",
+     "basic": [
+      {
+       "en": "Thank you for calling Linden Dental Clinic. Our office is currently closed. We are open Monday through Friday from nine A.M. to six P.M. To make, change, or cancel an appointment, please leave your name, phone number, and preferred time after the tone.",
+       "ko": "린든 치과에 전화해 주셔서 감사합니다. 지금은 진료 시간이 아닙니다. 월요일부터 금요일까지 오전 9시에서 오후 6시에 문을 엽니다. 예약을 하거나 바꾸거나 취소하시려면, 신호음 뒤에 이름과 전화번호, 원하는 시간을 남겨 주세요."
+      }
+     ],
+     "up": []
+    }
+   ],
+   "text": "Thank you for calling Linden Dental Clinic. Our office is currently closed. We are open Monday through Friday from nine A.M. to six P.M. To make, change, or cancel an appointment, please leave your name, phone number, and preferred time after the tone.",
+   "check": [
+    "끊어 읽을 곳에서 쉬었다",
+    "이름과 숫자를 또박또박 읽었다",
+    "나열할 때 끝을 올렸다가 마지막에 내렸다"
+   ],
+   "tip": "make, change, or cancel — 쉼표마다 짧게 쉰다."
+  },
+  {
+   "id": "ts_read_4",
+   "part": "read",
+   "title": "행사 소개",
+   "qs": [
+    {
+     "q": "",
+     "qKo": "",
+     "basic": [
+      {
+       "en": "Welcome to the tenth annual Lakeside Music Festival. This evening, you will hear performances by local singers, student orchestras, and a very special guest. While you wait, why not visit the food stands near the south entrance? The first show starts in fifteen minutes.",
+       "ko": "제10회 레이크사이드 음악 축제에 오신 것을 환영합니다. 오늘 저녁에는 지역 가수들과 학생 관현악단, 그리고 아주 특별한 손님의 공연이 있습니다. 기다리시는 동안 남쪽 입구 옆 먹거리 가게에 들러 보시면 어떨까요? 첫 공연은 15분 뒤에 시작합니다."
+      }
+     ],
+     "up": []
+    }
+   ],
+   "text": "Welcome to the tenth annual Lakeside Music Festival. This evening, you will hear performances by local singers, student orchestras, and a very special guest. While you wait, why not visit the food stands near the south entrance? The first show starts in fifteen minutes.",
+   "check": [
+    "끊어 읽을 곳에서 쉬었다",
+    "이름과 숫자를 또박또박 읽었다",
+    "나열할 때 끝을 올렸다가 마지막에 내렸다"
+   ],
+   "tip": "why not ~? 은 권하는 말이라 부드럽게. tenth 의 th 소리를 놓치지 않는다."
+  },
+  {
+   "id": "ts_scene_1",
+   "part": "scene",
+   "title": "사무실 회의",
+   "qs": [
+    {
+     "q": "Describe the scene in as much detail as you can.",
+     "qKo": "장면을 될 수 있는 대로 자세히 묘사하세요.",
+     "basic": [
+      {
+       "en": "This is a picture of a meeting room.",
+       "ko": "회의실 사진입니다."
+      },
+      {
+       "en": "In the middle, a woman is pointing at a screen.",
+       "ko": "가운데에서 여자가 화면을 가리키고 있습니다."
+      },
+      {
+       "en": "On the left, two men are typing on their laptops.",
+       "ko": "왼쪽에서 남자 둘이 노트북을 치고 있습니다."
+      },
+      {
+       "en": "It looks like a busy workday.",
+       "ko": "바쁜 근무일인 것 같습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "This picture was taken in a meeting room with a long table.",
+       "ko": "긴 탁자가 있는 회의실에서 찍은 사진입니다."
+      },
+      {
+       "en": "The first thing I notice is a woman standing in the middle and pointing at a screen.",
+       "ko": "가장 먼저 보이는 것은 가운데 서서 화면을 가리키는 여자입니다."
+      },
+      {
+       "en": "On the left, two men are sitting side by side and taking notes on their laptops.",
+       "ko": "왼쪽에는 남자 둘이 나란히 앉아 노트북에 적고 있습니다."
+      },
+      {
+       "en": "In the background, I can see a large window and a potted plant.",
+       "ko": "뒤쪽에는 큰 창문과 화분이 보입니다."
+      },
+      {
+       "en": "Overall, everyone seems to be paying close attention.",
+       "ko": "전체적으로 모두 집중하고 있는 것 같습니다."
+      }
+     ]
+    }
+   ],
+   "memo": [
+    "장소: 회의실, 긴 탁자",
+    "가운데: 여자가 서서 화면을 가리킴",
+    "왼쪽: 남자 둘이 앉아 노트북에 적음",
+    "뒤: 큰 창문, 화분"
+   ],
+   "check": [
+    "첫 문장에서 장소를 말했다",
+    "가장 눈에 띄는 사람이나 물건부터 말했다",
+    "동작을 「be + -ing」로 말했다",
+    "마지막에 느낌 한마디를 붙였다"
+   ]
+  },
+  {
+   "id": "ts_scene_2",
+   "part": "scene",
+   "title": "야외 시장",
+   "qs": [
+    {
+     "q": "Describe the scene in as much detail as you can.",
+     "qKo": "장면을 될 수 있는 대로 자세히 묘사하세요.",
+     "basic": [
+      {
+       "en": "This is a picture of an outdoor market.",
+       "ko": "야외 시장 사진입니다."
+      },
+      {
+       "en": "In the front, a man in an apron is putting vegetables in a bag.",
+       "ko": "앞쪽에서 앞치마를 한 남자가 채소를 봉지에 담고 있습니다."
+      },
+      {
+       "en": "On the right, a woman is choosing tomatoes.",
+       "ko": "오른쪽에서 여자가 토마토를 고르고 있습니다."
+      },
+      {
+       "en": "The market looks lively.",
+       "ko": "시장이 활기차 보입니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "This picture shows an outdoor market on a sunny day.",
+       "ko": "맑은 날의 야외 시장을 보여 주는 사진입니다."
+      },
+      {
+       "en": "In the foreground, a man wearing an apron is putting vegetables into a paper bag.",
+       "ko": "앞쪽에서 앞치마를 한 남자가 종이봉투에 채소를 담고 있습니다."
+      },
+      {
+       "en": "Next to him, a woman in a hat is picking out some tomatoes.",
+       "ko": "그 옆에서 모자 쓴 여자가 토마토를 고르고 있습니다."
+      },
+      {
+       "en": "Behind them, people are walking past stands with striped tents.",
+       "ko": "그 뒤로 사람들이 줄무늬 천막 가게들을 지나가고 있습니다."
+      },
+      {
+       "en": "It seems like a pleasant place to spend a weekend morning.",
+       "ko": "주말 아침을 보내기 좋은 곳 같습니다."
+      }
+     ]
+    }
+   ],
+   "memo": [
+    "장소: 야외 시장",
+    "앞: 앞치마를 한 남자가 채소를 봉지에 담음",
+    "오른쪽: 모자 쓴 여자가 토마토를 고름",
+    "뒤: 줄무늬 천막, 걸어 다니는 사람들"
+   ],
+   "check": [
+    "첫 문장에서 장소를 말했다",
+    "가장 눈에 띄는 사람이나 물건부터 말했다",
+    "동작을 「be + -ing」로 말했다",
+    "마지막에 느낌 한마디를 붙였다"
+   ]
+  },
+  {
+   "id": "ts_scene_3",
+   "part": "scene",
+   "title": "공항 대합실",
+   "qs": [
+    {
+     "q": "Describe the scene in as much detail as you can.",
+     "qKo": "장면을 될 수 있는 대로 자세히 묘사하세요.",
+     "basic": [
+      {
+       "en": "This is a picture of an airport.",
+       "ko": "공항 사진입니다."
+      },
+      {
+       "en": "In the middle, a family is sitting next to their suitcases.",
+       "ko": "가운데에 가족이 여행 가방 옆에 앉아 있습니다."
+      },
+      {
+       "en": "On the left, a man is looking up at a screen.",
+       "ko": "왼쪽에서 남자가 화면을 올려다보고 있습니다."
+      },
+      {
+       "en": "I think they are waiting for a flight.",
+       "ko": "비행기를 기다리는 것 같습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I believe this picture was taken in the waiting area of an airport.",
+       "ko": "공항 대기 구역에서 찍은 사진인 것 같습니다."
+      },
+      {
+       "en": "In the center, a family is sitting beside their suitcases, and the child is reading a book.",
+       "ko": "가운데에 가족이 여행 가방 옆에 앉아 있고, 아이는 책을 읽고 있습니다."
+      },
+      {
+       "en": "On the left side, a man is looking up at the departure board.",
+       "ko": "왼쪽에서는 남자가 출발 안내판을 올려다보고 있습니다."
+      },
+      {
+       "en": "Through the window in the back, I can see an airplane.",
+       "ko": "뒤쪽 창문으로 비행기가 보입니다."
+      },
+      {
+       "en": "They are probably about to go on a vacation.",
+       "ko": "아마 곧 휴가를 떠나는 것 같습니다."
+      }
+     ]
+    }
+   ],
+   "memo": [
+    "장소: 공항, 탑승 기다리는 곳",
+    "가운데: 가족이 여행 가방 옆에 앉음, 아이는 책을 봄",
+    "왼쪽: 남자가 안내 화면을 올려다봄",
+    "뒤: 창밖에 비행기"
+   ],
+   "check": [
+    "첫 문장에서 장소를 말했다",
+    "가장 눈에 띄는 사람이나 물건부터 말했다",
+    "동작을 「be + -ing」로 말했다",
+    "마지막에 느낌 한마디를 붙였다"
+   ]
+  },
+  {
+   "id": "ts_scene_4",
+   "part": "scene",
+   "title": "공원",
+   "qs": [
+    {
+     "q": "Describe the scene in as much detail as you can.",
+     "qKo": "장면을 될 수 있는 대로 자세히 묘사하세요.",
+     "basic": [
+      {
+       "en": "This is a picture of a park.",
+       "ko": "공원 사진입니다."
+      },
+      {
+       "en": "In the middle, two people are riding bicycles.",
+       "ko": "가운데에서 두 사람이 자전거를 타고 있습니다."
+      },
+      {
+       "en": "On the right, an elderly woman is feeding some birds.",
+       "ko": "오른쪽에서 할머니가 새에게 먹이를 주고 있습니다."
+      },
+      {
+       "en": "The park looks peaceful.",
+       "ko": "공원이 평화로워 보입니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "This is a picture of a park with a lot of trees.",
+       "ko": "나무가 많은 공원 사진입니다."
+      },
+      {
+       "en": "In the middle of the picture, two people are riding bicycles along a path.",
+       "ko": "사진 가운데에서 두 사람이 길을 따라 자전거를 타고 있습니다."
+      },
+      {
+       "en": "On the right, an elderly woman is sitting on a bench and feeding some birds.",
+       "ko": "오른쪽에는 할머니가 긴 의자에 앉아 새에게 먹이를 주고 있습니다."
+      },
+      {
+       "en": "There is also a small lake in the background.",
+       "ko": "뒤쪽에는 작은 호수도 있습니다."
+      },
+      {
+       "en": "Judging from their clothes, I think it is spring.",
+       "ko": "옷차림을 보니 봄인 것 같습니다."
+      }
+     ]
+    }
+   ],
+   "memo": [
+    "장소: 나무가 많은 공원",
+    "가운데: 두 사람이 자전거를 탐",
+    "오른쪽: 할머니가 긴 의자에서 새에게 먹이를 줌",
+    "뒤: 작은 호수"
+   ],
+   "check": [
+    "첫 문장에서 장소를 말했다",
+    "가장 눈에 띄는 사람이나 물건부터 말했다",
+    "동작을 「be + -ing」로 말했다",
+    "마지막에 느낌 한마디를 붙였다"
+   ]
+  },
+  {
+   "id": "ts_respond_1",
+   "part": "respond",
+   "title": "운동 습관",
+   "qs": [
+    {
+     "q": "How often do you exercise, and where do you usually do it?",
+     "qKo": "운동을 얼마나 자주, 보통 어디에서 하나요?",
+     "basic": [
+      {
+       "en": "I exercise twice a week, usually at a gym near my home.",
+       "ko": "일주일에 두 번, 보통 집 근처 헬스장에서 합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I exercise twice a week, usually at a gym near my home.",
+       "ko": "일주일에 두 번, 보통 집 근처 헬스장에서 합니다."
+      },
+      {
+       "en": "It is only five minutes away, so it is easy to go after work.",
+       "ko": "5분 거리라서 퇴근하고 가기 쉽습니다."
+      }
+     ]
+    },
+    {
+     "q": "Do you prefer to exercise alone or with other people?",
+     "qKo": "혼자 운동하는 것과 함께 하는 것 중 무엇이 더 좋나요?",
+     "basic": [
+      {
+       "en": "I prefer to exercise alone because I can go at my own pace.",
+       "ko": "제 속도대로 할 수 있어서 혼자 하는 것이 더 좋습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I prefer to exercise alone because I can go at my own pace.",
+       "ko": "제 속도대로 할 수 있어서 혼자 하는 것이 더 좋습니다."
+      },
+      {
+       "en": "I also like listening to music while I run.",
+       "ko": "달리면서 음악 듣는 것도 좋아합니다."
+      }
+     ]
+    },
+    {
+     "q": "If a new fitness center opened in your area, what would make you want to join it?",
+     "qKo": "동네에 새 운동 시설이 생긴다면, 무엇이 있어야 등록하고 싶을까요?",
+     "basic": [
+      {
+       "en": "I would join if the price were reasonable.",
+       "ko": "값이 알맞으면 등록하겠습니다."
+      },
+      {
+       "en": "I would also want it to be open late because I work until seven.",
+       "ko": "7시까지 일해서 늦게까지 여는 곳이면 좋겠습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The most important thing for me would be the opening hours.",
+       "ko": "저에게 가장 중요한 것은 여는 시간입니다."
+      },
+      {
+       "en": "I work until seven, so I would need a place that stays open late.",
+       "ko": "7시까지 일해서 늦게까지 여는 곳이어야 합니다."
+      },
+      {
+       "en": "Also, a free trial would help me decide.",
+       "ko": "또 무료 체험이 있으면 정하기 쉽겠습니다."
+      },
+      {
+       "en": "If I liked the trainers and the equipment, I would sign up right away.",
+       "ko": "트레이너와 기구가 마음에 들면 바로 등록하겠습니다."
+      }
+     ]
+    }
+   ],
+   "intro": "Imagine that a health magazine is doing research in your area. You have agreed to take part in a telephone interview about exercise.",
+   "introKo": "건강 잡지가 여러분 동네에서 조사를 하고 있습니다. 운동에 대한 전화 인터뷰에 응하기로 했습니다.",
+   "check": [
+    "첫 문장에서 질문에 바로 답했다",
+    "질문의 낱말을 살려 답했다",
+    "마지막 질문에서 이유를 하나 이상 말했다"
+   ]
+  },
+  {
+   "id": "ts_respond_2",
+   "part": "respond",
+   "title": "온라인 쇼핑",
+   "qs": [
+    {
+     "q": "When was the last time you bought something online, and what did you buy?",
+     "qKo": "마지막으로 온라인에서 산 것은 언제, 무엇인가요?",
+     "basic": [
+      {
+       "en": "I bought a pair of shoes online last weekend.",
+       "ko": "지난 주말에 온라인으로 신발을 샀습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The last time was last weekend, when I bought a pair of running shoes.",
+       "ko": "마지막은 지난 주말이고, 운동화를 샀습니다."
+      },
+      {
+       "en": "They arrived the very next day.",
+       "ko": "바로 다음 날 왔습니다."
+      }
+     ]
+    },
+    {
+     "q": "Do you usually read customer reviews before you buy something? Why or why not?",
+     "qKo": "물건을 사기 전에 보통 후기를 읽나요? 왜 그런가요?",
+     "basic": [
+      {
+       "en": "Yes, I do, because reviews show me the real quality.",
+       "ko": "네, 후기를 보면 실제 품질을 알 수 있어서 읽습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Yes, I always read them because photos can be misleading.",
+       "ko": "네, 사진과 다를 수 있어서 늘 읽습니다."
+      },
+      {
+       "en": "Reviews help me choose the right size, too.",
+       "ko": "크기를 고르는 데도 도움이 됩니다."
+      }
+     ]
+    },
+    {
+     "q": "What are the advantages of shopping in a store instead of online?",
+     "qKo": "온라인 대신 가게에서 사는 것의 좋은 점은 무엇인가요?",
+     "basic": [
+      {
+       "en": "In a store, I can try things on before I buy them.",
+       "ko": "가게에서는 사기 전에 입어 볼 수 있습니다."
+      },
+      {
+       "en": "I can also take them home right away.",
+       "ko": "바로 집에 가져갈 수도 있습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The biggest advantage is that I can see and touch the product.",
+       "ko": "가장 큰 장점은 물건을 보고 만져 볼 수 있다는 것입니다."
+      },
+      {
+       "en": "For example, I once ordered a jacket online, and the color was completely different.",
+       "ko": "예를 들어 재킷을 온라인으로 샀는데 색이 전혀 달랐던 적이 있습니다."
+      },
+      {
+       "en": "In a store, that would not happen.",
+       "ko": "가게에서는 그런 일이 없습니다."
+      },
+      {
+       "en": "Besides, I do not have to wait for delivery.",
+       "ko": "게다가 배송을 기다리지 않아도 됩니다."
+      }
+     ]
+    }
+   ],
+   "intro": "Imagine that a marketing company is doing research in your country. You have agreed to take part in a telephone interview about online shopping.",
+   "introKo": "마케팅 회사가 여러분 나라에서 조사를 하고 있습니다. 온라인 쇼핑에 대한 전화 인터뷰에 응하기로 했습니다.",
+   "check": [
+    "첫 문장에서 질문에 바로 답했다",
+    "질문의 낱말을 살려 답했다",
+    "마지막 질문에서 이유를 하나 이상 말했다"
+   ]
+  },
+  {
+   "id": "ts_info_1",
+   "part": "info",
+   "title": "교육 일정표",
+   "qs": [
+    {
+     "q": "What time does the first session start, and where will the training be held?",
+     "qKo": "첫 순서는 몇 시에 시작하고, 교육은 어디에서 하나요?",
+     "basic": [
+      {
+       "en": "It starts at nine A.M. in Hall B of the Garnet Center.",
+       "ko": "오전 9시에 가넷 센터 B홀에서 시작합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "The first session starts at nine A.M.",
+       "ko": "첫 순서는 오전 9시에 시작합니다."
+      },
+      {
+       "en": "The training will be held in Hall B of the Garnet Center.",
+       "ko": "교육은 가넷 센터 B홀에서 열립니다."
+      }
+     ]
+    },
+    {
+     "q": "I heard that I need to bring my own lunch. Is that right?",
+     "qKo": "점심을 싸 가야 한다고 들었는데, 맞나요?",
+     "basic": [
+      {
+       "en": "No, you do not. Lunch will be provided.",
+       "ko": "아닙니다. 점심은 드립니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Actually, that is not correct.",
+       "ko": "사실 그렇지 않습니다."
+      },
+      {
+       "en": "Lunch will be provided at noon, so you do not need to bring anything.",
+       "ko": "정오에 점심을 드리니 가져오실 것이 없습니다."
+      }
+     ]
+    },
+    {
+     "q": "Could you tell me about all the sessions after lunch?",
+     "qKo": "점심 뒤에 있는 순서를 모두 알려 주시겠어요?",
+     "basic": [
+      {
+       "en": "There are two sessions after lunch.",
+       "ko": "점심 뒤에는 순서가 두 개 있습니다."
+      },
+      {
+       "en": "At one P.M., Alan Price will lead a session on handling complaints.",
+       "ko": "오후 1시에 앨런 프라이스가 불만 응대를 맡습니다."
+      },
+      {
+       "en": "At two thirty, there will be a role-play practice with Mina Sato.",
+       "ko": "2시 반에는 미나 사토와 역할 연습이 있습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "Sure. There are two sessions scheduled for the afternoon.",
+       "ko": "그럼요. 오후에는 순서가 두 개 잡혀 있습니다."
+      },
+      {
+       "en": "First, from one to two thirty P.M., Alan Price will lead a session called Handling Complaints.",
+       "ko": "먼저 오후 1시부터 2시 반까지 앨런 프라이스가 「불만 응대」를 진행합니다."
+      },
+      {
+       "en": "After that, from two thirty to four, you will join a role-play practice led by Mina Sato.",
+       "ko": "그다음 2시 반부터 4시까지 미나 사토가 이끄는 역할 연습에 참여합니다."
+      }
+     ]
+    }
+   ],
+   "table": {
+    "title": "Customer Service Training",
+    "meta": [
+     "Friday, March 8 · Garnet Center, Hall B",
+     "Lunch provided"
+    ],
+    "cols": [
+     "Time",
+     "Session",
+     "Leader"
+    ],
+    "rows": [
+     [
+      "9:00–10:30",
+      "Welcoming Customers",
+      "Mina Sato"
+     ],
+     [
+      "10:30–12:00",
+      "Answering the Phone",
+      "Peter Lang"
+     ],
+     [
+      "12:00–1:00",
+      "Lunch",
+      ""
+     ],
+     [
+      "1:00–2:30",
+      "Handling Complaints",
+      "Alan Price"
+     ],
+     [
+      "2:30–4:00",
+      "Role-Play Practice",
+      "Mina Sato"
+     ]
+    ]
+   },
+   "intro": "Hello, I'm attending the customer service training on Friday, and I have a few questions about the schedule.",
+   "introKo": "안녕하세요, 금요일 고객 응대 교육에 가는데 일정에 대해 몇 가지 여쭤보고 싶어요.",
+   "check": [
+    "표에 있는 정보로만 답했다",
+    "날짜와 시간을 정확히 말했다",
+    "잘못 아는 것은 「아닙니다」 뒤에 바로잡았다",
+    "마지막 답에서 항목을 빠짐없이 차례로 말했다"
+   ]
+  },
+  {
+   "id": "ts_info_2",
+   "part": "info",
+   "title": "출장 일정표",
+   "qs": [
+    {
+     "q": "What time does my flight leave on Monday, and what is the flight number?",
+     "qKo": "월요일 비행기는 몇 시에 떠나고, 편명이 무엇인가요?",
+     "basic": [
+      {
+       "en": "Your flight leaves at eight fifteen A.M., and the number is KX 204.",
+       "ko": "오전 8시 15분에 떠나고, 편명은 KX 204입니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "On Monday, your flight leaves Chicago at eight fifteen A.M.",
+       "ko": "월요일 비행기는 오전 8시 15분에 시카고를 떠납니다."
+      },
+      {
+       "en": "The flight number is KX 204.",
+       "ko": "편명은 KX 204입니다."
+      }
+     ]
+    },
+    {
+     "q": "I'll be visiting the factory on Monday afternoon, right?",
+     "qKo": "공장은 월요일 오후에 가는 것이 맞지요?",
+     "basic": [
+      {
+       "en": "No. The factory tour is on Tuesday at ten A.M.",
+       "ko": "아닙니다. 공장 견학은 화요일 오전 10시입니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I'm sorry, but that's not right.",
+       "ko": "죄송하지만 그렇지 않습니다."
+      },
+      {
+       "en": "The factory tour is on Tuesday at ten A.M. On Monday afternoon, you will meet the Denver sales team.",
+       "ko": "공장 견학은 화요일 오전 10시입니다. 월요일 오후에는 덴버 영업팀을 만납니다."
+      }
+     ]
+    },
+    {
+     "q": "What is on my schedule for Tuesday?",
+     "qKo": "화요일 일정에는 무엇이 있나요?",
+     "basic": [
+      {
+       "en": "You have three things on Tuesday.",
+       "ko": "화요일에는 일정이 세 개 있습니다."
+      },
+      {
+       "en": "There is a factory tour at ten and lunch with Ms. Ortega at twelve thirty.",
+       "ko": "10시에 공장 견학, 12시 반에 오르테가 씨와 점심이 있습니다."
+      },
+      {
+       "en": "Your flight home leaves at five forty P.M.",
+       "ko": "돌아오는 비행기는 오후 5시 40분입니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "On Tuesday, there are three things on your schedule.",
+       "ko": "화요일에는 일정이 세 개 있습니다."
+      },
+      {
+       "en": "First, you will take a factory tour at ten A.M.",
+       "ko": "먼저 오전 10시에 공장을 견학합니다."
+      },
+      {
+       "en": "Then, at twelve thirty, you will have lunch with Ms. Ortega, the plant manager.",
+       "ko": "그다음 12시 반에 공장장 오르테가 씨와 점심을 먹습니다."
+      },
+      {
+       "en": "Finally, your flight back to Chicago leaves at five forty P.M.",
+       "ko": "끝으로 시카고로 돌아오는 비행기가 오후 5시 40분에 떠납니다."
+      }
+     ]
+    }
+   ],
+   "table": {
+    "title": "Business Trip: Denver",
+    "meta": [
+     "Traveler: Sam Whitfield",
+     "Hotel: Aspen Court Inn"
+    ],
+    "cols": [
+     "Day",
+     "Time",
+     "Plan"
+    ],
+    "rows": [
+     [
+      "Mon.",
+      "8:15 A.M.",
+      "Flight KX 204 (Chicago–Denver)"
+     ],
+     [
+      "Mon.",
+      "2:00 P.M.",
+      "Meeting: Denver sales team"
+     ],
+     [
+      "Tue.",
+      "10:00 A.M.",
+      "Factory tour"
+     ],
+     [
+      "Tue.",
+      "12:30 P.M.",
+      "Lunch: Ms. Ortega (plant manager)"
+     ],
+     [
+      "Tue.",
+      "5:40 P.M.",
+      "Flight KX 311 (Denver–Chicago)"
+     ]
+    ]
+   },
+   "intro": "Hi, this is Sam Whitfield. I left my travel schedule at home, so I'm hoping you can help me with some details.",
+   "introKo": "안녕하세요, 샘 휘트필드입니다. 출장 일정표를 집에 두고 와서 몇 가지 알려 주셨으면 해요.",
+   "check": [
+    "표에 있는 정보로만 답했다",
+    "날짜와 시간을 정확히 말했다",
+    "잘못 아는 것은 「아닙니다」 뒤에 바로잡았다",
+    "마지막 답에서 항목을 빠짐없이 차례로 말했다"
+   ]
+  },
+  {
+   "id": "ts_opinion_1",
+   "part": "opinion",
+   "title": "재택근무",
+   "qs": [
+    {
+     "q": "Do you agree or disagree with the following statement? People work better at home than in an office. Give specific reasons or examples to support your opinion.",
+     "qKo": "다음 말에 찬성하나요, 반대하나요? 사람은 사무실보다 집에서 일을 더 잘한다. 구체적인 이유나 보기를 드세요.",
+     "basic": [
+      {
+       "en": "I agree that people work better at home.",
+       "ko": "집에서 일을 더 잘한다는 데 찬성합니다."
+      },
+      {
+       "en": "First, they save time because they do not have to travel to work.",
+       "ko": "첫째, 출근하지 않아도 되니 시간을 아낍니다."
+      },
+      {
+       "en": "Second, it is quiet at home, so it is easy to focus.",
+       "ko": "둘째, 집은 조용해서 집중하기 쉽습니다."
+      },
+      {
+       "en": "For these reasons, I think working at home is better.",
+       "ko": "이런 이유로 집에서 일하는 것이 낫다고 생각합니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I agree that people work better at home than in an office.",
+       "ko": "사무실보다 집에서 일을 더 잘한다는 데 찬성합니다."
+      },
+      {
+       "en": "The main reason is that they do not waste time and energy on commuting.",
+       "ko": "가장 큰 이유는 출퇴근에 시간과 힘을 쓰지 않기 때문입니다."
+      },
+      {
+       "en": "For example, I used to spend two hours a day on the subway, and I was already tired when I arrived.",
+       "ko": "예를 들어 저는 하루 두 시간을 지하철에서 보냈고, 도착하면 벌써 피곤했습니다."
+      },
+      {
+       "en": "When I started working from home, I finished my reports much faster.",
+       "ko": "집에서 일하기 시작하자 보고서를 훨씬 빨리 끝냈습니다."
+      },
+      {
+       "en": "Also, there are fewer interruptions at home.",
+       "ko": "또 집에서는 방해가 적습니다."
+      },
+      {
+       "en": "That is why I believe working at home is more productive.",
+       "ko": "그래서 집에서 일하는 것이 더 효율적이라고 생각합니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "첫 문장에서 내 생각을 밝혔다",
+    "이유를 말했다",
+    "내 경험이나 보기를 하나 들었다",
+    "마지막에 내 생각을 다시 말했다"
+   ]
+  },
+  {
+   "id": "ts_opinion_2",
+   "part": "opinion",
+   "title": "직장 고르기",
+   "qs": [
+    {
+     "q": "When choosing a job, which is more important: a high salary or friendly coworkers? Give specific reasons or examples to support your opinion.",
+     "qKo": "직장을 고를 때 높은 월급과 좋은 동료 중 무엇이 더 중요한가요? 구체적인 이유나 보기를 드세요.",
+     "basic": [
+      {
+       "en": "I think friendly coworkers are more important.",
+       "ko": "좋은 동료가 더 중요하다고 생각합니다."
+      },
+      {
+       "en": "We spend a lot of time with our coworkers.",
+       "ko": "우리는 동료와 많은 시간을 보냅니다."
+      },
+      {
+       "en": "If they are kind, we feel less stress.",
+       "ko": "동료가 친절하면 스트레스가 적습니다."
+      },
+      {
+       "en": "So, I would choose friendly coworkers.",
+       "ko": "그래서 저는 좋은 동료를 고르겠습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "In my opinion, friendly coworkers are more important than a high salary.",
+       "ko": "제 생각에는 높은 월급보다 좋은 동료가 더 중요합니다."
+      },
+      {
+       "en": "This is because we spend most of the day with the people at work.",
+       "ko": "하루 대부분을 직장 사람들과 보내기 때문입니다."
+      },
+      {
+       "en": "At my first job, the pay was not great, but my team always helped me when I made mistakes.",
+       "ko": "첫 직장은 월급이 많지 않았지만, 실수하면 팀이 늘 도와주었습니다."
+      },
+      {
+       "en": "Thanks to them, I learned quickly and enjoyed going to work.",
+       "ko": "덕분에 빨리 배웠고 출근이 즐거웠습니다."
+      },
+      {
+       "en": "On the other hand, a friend of mine quit a high-paying job because of the atmosphere.",
+       "ko": "반대로 제 친구는 분위기 때문에 월급 많은 직장을 그만두었습니다."
+      },
+      {
+       "en": "Therefore, I would choose good coworkers over money.",
+       "ko": "그러므로 저는 돈보다 좋은 동료를 고르겠습니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "첫 문장에서 내 생각을 밝혔다",
+    "이유를 말했다",
+    "내 경험이나 보기를 하나 들었다",
+    "마지막에 내 생각을 다시 말했다"
+   ]
+  },
+  {
+   "id": "ts_opinion_3",
+   "part": "opinion",
+   "title": "온라인 수업",
+   "qs": [
+    {
+     "q": "What are the advantages of taking classes online instead of in a classroom? Give specific reasons or examples to support your opinion.",
+     "qKo": "교실 대신 온라인으로 수업을 듣는 것의 좋은 점은 무엇인가요? 구체적인 이유나 보기를 드세요.",
+     "basic": [
+      {
+       "en": "There are some advantages to taking classes online.",
+       "ko": "온라인 수업에는 좋은 점이 몇 가지 있습니다."
+      },
+      {
+       "en": "First, I can study anytime and anywhere.",
+       "ko": "첫째, 언제 어디서나 공부할 수 있습니다."
+      },
+      {
+       "en": "Second, I can watch difficult parts again.",
+       "ko": "둘째, 어려운 부분을 다시 볼 수 있습니다."
+      },
+      {
+       "en": "So, online classes are very useful.",
+       "ko": "그래서 온라인 수업은 아주 쓸모 있습니다."
+      }
+     ],
+     "up": [
+      {
+       "en": "I think there are two main advantages to taking classes online.",
+       "ko": "온라인 수업에는 크게 두 가지 장점이 있다고 생각합니다."
+      },
+      {
+       "en": "First of all, students can learn on their own schedule.",
+       "ko": "무엇보다 자기 일정에 맞춰 배울 수 있습니다."
+      },
+      {
+       "en": "For instance, I took a computer course at night because I was working during the day.",
+       "ko": "예를 들어 저는 낮에 일해서 밤에 컴퓨터 강의를 들었습니다."
+      },
+      {
+       "en": "In addition, it is possible to stop the video and watch it again.",
+       "ko": "게다가 영상을 멈추고 다시 볼 수 있습니다."
+      },
+      {
+       "en": "That helped me a lot when the lesson was difficult.",
+       "ko": "수업이 어려울 때 큰 도움이 됐습니다."
+      },
+      {
+       "en": "For these reasons, online classes are a great choice for busy people.",
+       "ko": "이런 이유로 온라인 수업은 바쁜 사람에게 아주 좋은 선택입니다."
+      }
+     ]
+    }
+   ],
+   "check": [
+    "첫 문장에서 내 생각을 밝혔다",
+    "이유를 말했다",
+    "내 경험이나 보기를 하나 들었다",
+    "마지막에 내 생각을 다시 말했다"
+   ]
+  }
+ ],
+ "mocks": [
+  {
+   "id": "ts_mock_1",
+   "title": "실전 세트 1",
+   "items": [
+    "ts_read_1",
+    "ts_read_2",
+    "ts_scene_1",
+    "ts_scene_2",
+    "ts_respond_1",
+    "ts_info_1",
+    "ts_opinion_1"
+   ]
+  },
+  {
+   "id": "ts_mock_2",
+   "title": "실전 세트 2",
+   "items": [
+    "ts_read_3",
+    "ts_read_4",
+    "ts_scene_3",
+    "ts_scene_4",
+    "ts_respond_2",
+    "ts_info_2",
+    "ts_opinion_2"
+   ]
+  }
+ ]
+}

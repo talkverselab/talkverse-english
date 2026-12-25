@@ -206,6 +206,10 @@
 "dialogues/R3/work/l3_scene_33.json": "505439df87b1",
 "dialogues/R3/work/r3_work_c1.json": "7c8a6838208f",
 "dialogues/R4/work/r4_work_d1.json": "395442d6e23a",
+"exam/formats.json": "c280634a8faf",
+"exam/opic.json": "4c3b33ee0f8e",
+"exam/toeic.json": "ce0b9a7decd9",
+"exam/toeic_speaking.json": "dc762853d3c5",
 "grammar/sense_course.json": "c3caf3541abf",
 "i18n/de.json": "2e00cc2be6bb",
 "i18n/en.json": "5307b4ef3442",
@@ -249,5 +253,5 @@
 "toeic/dialogues/T1/office/t1_office_g8.json": "338e8d2215a8",
 "toeic/dialogues/T1/office/t1_office_g9.json": "01018afa0a22"
 },
-"rev": 21
+"rev": 22
 }

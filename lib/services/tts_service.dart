@@ -116,12 +116,12 @@ class TtsService {
   }
 
   /// 화자 성별에 맞춰 읽기. gender: 'male' | 'female'
-  Future<void> speakAs(String text, {required String gender, double? rate}) async {
+  Future<void> speakAs(String text, {required String gender, double? rate, double? pitch}) async {
     await _scanVoices();
     final male = gender == 'male';
     final voice = male ? _maleVoice : _femaleVoice;
-    final pitch = voice != null ? 1.0 : (male ? 0.75 : 1.12);
-    await _speakWith(text, voice, pitch, rate: rate);
+    final p = (voice != null ? 1.0 : (male ? 0.75 : 1.12)) * (pitch ?? 1.0); // [pitch] = 같은 성별 화자가 둘일 때 높낮이로 가르기(3인 대화)
+    await _speakWith(text, voice, p, rate: rate);
   }
 
   Future<void> _speakWith(String text, Map<String, String>? voice, double pitch, {double? rate}) async {
