@@ -37,7 +37,6 @@ class WordSheet extends StatelessWidget {
           Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
             WordArtThumb(
               word: w.word,
-              rank: w.rank,
               size: 92,
               fallback: Container(
                 width: 92,

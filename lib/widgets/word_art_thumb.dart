@@ -8,16 +8,15 @@ import '../services/content_sync.dart';
 /// 그림 DB 에 있으면 둥근 그림, 없으면 [fallback](이모지 등)이나 빈 자리. 실패해도 화면은 멀쩡해야 한다.
 class WordArtThumb extends StatelessWidget {
   final String word;
-  final int? rank;
   final double size;
   final Widget? fallback;
   final BoxFit fit;
-  const WordArtThumb({super.key, required this.word, this.rank, this.size = 44, this.fallback, this.fit = BoxFit.cover});
+  const WordArtThumb({super.key, required this.word, this.size = 44, this.fallback, this.fit = BoxFit.cover});
 
   @override
   Widget build(BuildContext context) {
     return FutureBuilder<String?>(
-      future: ArtService.instance.urlFor(word), // 순위로는 찾지 않는다 — 단어장 순위가 그림 목록의 순위와 다르다(2026-12-02)
+      future: ArtService.instance.urlFor(word),
       builder: (context, snap) {
         final url = snap.data;
         if (url == null) return fallback ?? SizedBox(width: size, height: size);

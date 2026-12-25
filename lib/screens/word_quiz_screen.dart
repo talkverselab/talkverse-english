@@ -239,7 +239,6 @@ class _Question extends StatelessWidget {
         child: WordArtThumb(
           key: ValueKey('quiz:${q.answer.rank}'),
           word: q.answer.word,
-          rank: q.answer.rank,
           size: artSize,
           fit: BoxFit.contain,
           fallback: Container(
@@ -398,7 +397,7 @@ class _Result extends StatelessWidget {
                 onTap: () => TtsService.instance.speak(w.word),
                 borderRadius: BorderRadius.circular(12),
                 child: Row(children: [
-                  WordArtThumb(word: w.word, rank: w.rank, size: 44),
+                  WordArtThumb(word: w.word, size: 44),
                   const SizedBox(width: 12),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
