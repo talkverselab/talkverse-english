@@ -56,6 +56,12 @@ void main() {
     expect(again.rev, 3);
     expect(await again.load(a), newA);
 
+    // 켤 때는 서버 확인·번역·회화 목록이 나란히 부른다 — 먼저 부른 쪽이 읽는 중이어도 옛 원고(앱 안 것)로 새지 않는다
+    final par = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    final first = par.init();
+    expect(await par.load(a), newA);
+    await first;
+
     // rev 3 을 실은 새 빌드를 깔면 받은 것을 버린다
     final newer = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(3));
     await newer.init();

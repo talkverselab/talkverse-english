@@ -39,7 +39,7 @@ class ScriptSync {
   Future<String?> Function(String url)? _fetch;
 
   Directory? _dir;
-  bool _ready = false;
+  Future<void>? _init;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -58,10 +58,14 @@ class ScriptSync {
   /// 앱 안에 없는 새 파일(새 회화 편).
   Iterable<String> get added => _over.keys.where((p) => !_base.containsKey(p));
 
-  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
-  Future<void> init() async {
-    if (_ready) return;
-    _ready = true;
+  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만 — 나란히 불러도 모두 다 읽을 때까지 기다린다.
+  Future<void> init() {
+    // 위젯 테스트의 가짜 시계에서는 앞 테스트가 읽다 만 것이 끝나지 않는다 — 거기서만 기다리지 않는다
+    if (_init != null && _testDir == null && Platform.environment.containsKey('FLUTTER_TEST')) return Future.value();
+    return _init ??= _readState();
+  }
+
+  Future<void> _readState() async {
     try {
       final b = _testBaseline ?? json.decode(utf8.decode((await rootBundle.load(assetPath(_kBaseline))).buffer.asUint8List())) as Map<String, dynamic>;
       baseRev = (b['rev'] as int?) ?? 0;

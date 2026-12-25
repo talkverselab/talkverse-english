@@ -329,12 +329,14 @@ class _LearnTabState extends State<LearnTab> {
   void initState() {
     super.initState();
     UiLang.contentRev.addListener(_redraw);
+    DialogueService.instance.revision.addListener(_load); // 서버 원고가 늦게 오면 오늘의 편도 새 것으로
     _load();
   }
 
   @override
   void dispose() {
     UiLang.contentRev.removeListener(_redraw);
+    DialogueService.instance.revision.removeListener(_load);
     super.dispose();
   }
 

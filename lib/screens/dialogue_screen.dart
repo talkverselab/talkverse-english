@@ -279,7 +279,8 @@ class EssentialListScreen extends StatelessWidget {
         style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15),
       ),
     ),
-    body: _EpisodeList(list: DialogueService.instance.essentials()),
+    // 목록을 연 채로 서버 원고가 새로 오면 다시 그린다
+    body: ValueListenableBuilder(valueListenable: DialogueService.instance.revision, builder: (_, _, _) => _EpisodeList(list: DialogueService.instance.essentials())),
   );
 }
 
@@ -322,7 +323,6 @@ class DialogueListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island).where((d) => !d.essential).toList();
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
@@ -331,7 +331,7 @@ class DialogueListScreen extends StatelessWidget {
           style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15),
         ),
       ),
-      body: _EpisodeList(list: list),
+      body: ValueListenableBuilder(valueListenable: DialogueService.instance.revision, builder: (_, _, _) => _EpisodeList(list: DialogueService.instance.list(region: region, island: island).where((d) => !d.essential).toList())),
     );
   }
 }
