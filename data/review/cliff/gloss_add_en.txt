@@ -8,7 +8,7 @@ arrive|도착하다|verb|N
 prepare|준비하다|verb|N
 suppose|~라고 생각하다, 가정하다|verb|N
 compare|비교하다|verb|N
-employee|직원|noun|N
+employee|직원(한 사람)|noun|N
 manage|해내다, 관리하다|verb|N
 relate|관련짓다|verb|N
 pause|잠시 멈추다; 멈춤|verb|N
@@ -83,7 +83,7 @@ reply|대답하다; 답장|verb|N
 intend|~할 생각이다|verb|N
 respond|답하다, 반응하다|verb|N
 reveal|드러내다, 밝히다|verb|N
-percentage|비율|noun|N
+percentage|비율(퍼센트)|noun|N
 decline|줄어들다, 거절하다|verb|N
 decade|10년|noun|N
 warn|경고하다|verb|N
@@ -108,7 +108,7 @@ shift|옮기다; 근무 시간대|verb|N
 category|범주, 종류|noun|N
 introduction|소개, 도입|noun|N
 requirement|필요한 조건|noun|N
-confirm|확인하다|verb|N
+confirm|확인해 주다/확정하다|verb|N
 refuse|거절하다|verb|N
 emerge|나타나다, 드러나다|verb|N
 reform|개혁; 고치다|noun|N
@@ -118,7 +118,7 @@ neighbor|이웃|noun|Y
 technique|기법, 기술|noun|N
 improvement|나아짐, 개선|noun|N
 tool|도구|noun|Y
-consequence|결과|noun|N
+consequence|(뒤따르는) 결과|noun|N
 circumstance|상황, 형편|noun|N
 lesson|수업, 교훈|noun|N
 contribute|기여하다, 보태다|verb|N
@@ -151,7 +151,7 @@ settle|자리 잡다, 해결하다|verb|N
 delay|늦추다; 지연|verb|N
 engineer|기술자, 엔지니어|noun|Y
 nurse|간호사|noun|Y
-divide|나누다|verb|N
+divide|(여러 부분으로) 나누다|verb|N
 package|소포, 꾸러미|noun|Y
 expand|넓히다, 커지다|verb|N
 commit|저지르다, 약속하다|verb|N
@@ -199,7 +199,7 @@ guest|손님|noun|N
 anybody|누구든, 아무나|pron|N
 bedroom|침실|noun|Y
 quote|인용하다; 견적|verb|N
-climb|오르다|verb|Y
+climb|(산·나무를) 오르다|verb|Y
 noise|시끄러운 소리|noun|N
 manner|방식, 태도|noun|N
 occasion|때, 특별한 날|noun|N

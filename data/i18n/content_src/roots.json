@@ -120,11 +120,6 @@
 "kind": "hint"
 },
 {
-"ko": "아파트",
-"en": "apartment",
-"kind": "word"
-},
-{
 "ko": "나뉜 거처 → 아파트",
 "en": "apartment",
 "kind": "hint"
@@ -143,11 +138,6 @@
 "ko": "글자로 쓴 것 → 문학",
 "en": "literature",
 "kind": "hint"
-},
-{
-"ko": "문자 그대로",
-"en": "literally",
-"kind": "word"
 },
 {
 "ko": "글자 그대로 → 말 그대로",
@@ -293,11 +283,6 @@
 "ko": "안으로(im) 운반 → 수입",
 "en": "import",
 "kind": "hint"
-},
-{
-"ko": "공항",
-"en": "airport",
-"kind": "word"
 },
 {
 "ko": "공중(air)의 항구 → 공항",
@@ -705,11 +690,6 @@
 "kind": "hint"
 },
 {
-"ko": "~할 자격이 있다",
-"en": "deserve",
-"kind": "word"
-},
-{
 "ko": "끝까지(de) 섬겨 받을 만하다 → ~할 자격이 있다",
 "en": "deserve",
 "kind": "hint"
@@ -1018,11 +998,6 @@
 "ko": "교육의",
 "en": "educational",
 "kind": "word"
-},
-{
-"ko": "붙잡다",
-"en": "hold",
-"kind": "root"
 },
 {
 "ko": "함께(con) 붙잡아 이어 가다 → 계속하다",
@@ -2065,6 +2040,11 @@
 "kind": "hint"
 },
 {
+"ko": "지역 전체의",
+"en": "regional",
+"kind": "word"
+},
+{
 "ko": "~에 관하여",
 "en": "regarding",
 "kind": "word"
@@ -2118,11 +2098,6 @@
 "ko": "가운데에서 전하는 것 → 매체",
 "en": "media",
 "kind": "hint"
-},
-{
-"ko": "약/의학",
-"en": "medicine",
-"kind": "word"
 },
 {
 "ko": "치료 → 의학·약 — medicus 에서",
@@ -2203,11 +2178,6 @@
 "ko": "사이에서(inter) 골라 읽는 힘 → 지능",
 "en": "intelligence",
 "kind": "hint"
-},
-{
-"ko": "불법의",
-"en": "illegal",
-"kind": "word"
 },
 {
 "ko": "법이 아닌(in) → 불법의",
@@ -2500,6 +2470,11 @@
 "kind": "hint"
 },
 {
+"ko": "신앙/믿음",
+"en": "faith",
+"kind": "word"
+},
+{
 "ko": "앞으로(pro) 걸음 → 진보",
 "en": "progress",
 "kind": "hint"
@@ -2735,6 +2710,11 @@
 "kind": "hint"
 },
 {
+"ko": "관여한",
+"en": "involved",
+"kind": "word"
+},
+{
 "ko": "안으로(in) 굴려 넣은 → 관련된",
 "en": "involved",
 "kind": "hint"
@@ -2813,11 +2793,6 @@
 "ko": "민중 위에(epi) 퍼진 → 유행병",
 "en": "epidemic",
 "kind": "hint"
-},
-{
-"ko": "끔찍한",
-"en": "terrible",
-"kind": "word"
 },
 {
 "ko": "떨게(terrere) 하는 → 끔찍한 — 땅이 아니라 「떨다」 뿌리",

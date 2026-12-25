@@ -135,7 +135,7 @@ rank,word,reading,ko,en,pos,level,picturable
 134,ask,,묻다,ask,verb,R3,Y
 135,meet,,만나다,meet,verb,R3,Y
 136,start,,시작하다,start,verb,R3,N
-137,talk,,말하다,talk,verb,R3,Y
+137,talk,,이야기하다,talk,verb,R3,Y
 138,something,,무언가,something,pron,R3,N
 139,put,,놓다,put,verb,R3,Y
 140,another,,또 다른,another,det,R3,N
@@ -147,7 +147,7 @@ rank,word,reading,ko,en,pos,level,picturable
 146,school,,학교,school,noun,R3,Y
 147,late,,늦은,late,adj,R3,Y
 148,high,,높은,high,adj,R3,Y
-149,different,,다른,different,adj,R3,N
+149,different,,서로 다른,different,adj,R3,N
 150,off,,떨어져/꺼진,off,adv,R3,N
 151,next,,다음의,next,adj,R3,N
 152,end,,끝,end,noun,R3,N
@@ -158,7 +158,7 @@ rank,word,reading,ko,en,pos,level,picturable
 157,week,,주,week,noun,R3,N
 158,play,,놀다/연주하다,play,verb,R3,Y
 159,might,,~일지도 모른다,might,aux,R3,N
-160,must,,~해야 한다,must,aux,R3,N
+160,must,,반드시 ~해야 한다,must,aux,R3,N
 161,home,,집/가정,home,noun,R3,Y
 162,never,,결코 ~않다,never,adv,R3,N
 163,include,,포함하다,include,verb,R3,N
@@ -235,7 +235,7 @@ rank,word,reading,ko,en,pos,level,picturable
 234,away,,멀리,away,adv,R3,N
 235,example,,예,example,noun,R3,N
 236,happen,,일어나다,happen,verb,R3,N
-237,offer,,제안하다,offer,verb,R3,N
+237,offer,,제공하다/제안하다,offer,verb,R3,N
 238,young,,젊은,young,adj,R3,Y
 239,close,,닫다/가까운,close,verb,R3,Y
 240,program,,프로그램,program,noun,R3,N
@@ -282,7 +282,7 @@ rank,word,reading,ko,en,pos,level,picturable
 281,least,,가장 적은,least,adj,R3,N
 282,age,,나이,age,noun,R3,N
 283,low,,낮은,low,adj,R3,Y
-284,speak,,말하다,speak,verb,R3,Y
+284,speak,,(언어를) 말하다,speak,verb,R3,Y
 285,within,,~이내에,within,prep,R3,N
 286,process,,과정,process,noun,R3,N
 287,public,,공공의,public,adj,R3,N
@@ -362,7 +362,7 @@ rank,word,reading,ko,en,pos,level,picturable
 361,subject,,주제/과목,subject,noun,R3,N
 362,class,,수업,class,noun,R3,Y
 363,development,,개발/발달,development,noun,R3,N
-364,town,,마을,town,noun,R3,Y
+364,town,,읍/소도시,town,noun,R3,Y
 365,half,,절반,half,noun,R3,N
 366,minute,,분,minute,noun,R3,N
 367,food,,음식,food,noun,R3,Y
@@ -370,7 +370,7 @@ rank,word,reading,ko,en,pos,level,picturable
 369,clear,,맑은/분명한,clear,adj,R3,N
 370,future,,미래,future,noun,R3,N
 371,either,,둘 중 하나,either,det,R3,N
-372,ago,,~전에,ago,adv,R3,N
+372,ago,,(지금부터) ~전에,ago,adv,R3,N
 373,per,,~당,per,prep,R3,N
 374,remain,,남아 있다,remain,verb,R3,N
 375,top,,꼭대기,top,noun,R3,Y
@@ -384,7 +384,7 @@ rank,word,reading,ko,en,pos,level,picturable
 383,across,,~을 가로질러,across,prep,R3,N
 384,note,,메모/기록하다,note,noun,R3,Y
 385,history,,역사,history,noun,R3,N
-386,create,,만들다,create,verb,R3,N
+386,create,,새로 만들다,create,verb,R3,N
 387,drive,,운전하다,drive,verb,R3,Y
 388,along,,~을 따라,along,prep,R3,N
 389,type,,종류,type,noun,R3,N
@@ -438,7 +438,7 @@ rank,word,reading,ko,en,pos,level,picturable
 437,shop,,가게,shop,noun,R4,Y
 438,major,,주요한/전공,major,adj,R4,N
 439,someone,,누군가,someone,pron,R4,N
-440,above,,~위에,above,prep,R4,N
+440,above,,~보다 위에,above,prep,R4,N
 441,design,,디자인,design,noun,R4,N
 442,event,,행사,event,noun,R4,N
 443,special,,특별한,special,adj,R4,N
@@ -571,7 +571,7 @@ rank,word,reading,ko,en,pos,level,picturable
 570,demand,,요구/수요,demand,noun,R4,N
 571,material,,재료/자료,material,noun,R4,N
 572,limit,,한계/제한하다,limit,noun,R4,N
-573,listen,,듣다,listen,verb,R4,Y
+573,listen,,귀 기울여 듣다,listen,verb,R4,Y
 574,due,,~할 예정인,due,adj,R4,N
 575,wrong,,틀린,wrong,adj,R4,N
 576,foot,,발,foot,noun,R4,Y
@@ -622,7 +622,7 @@ rank,word,reading,ko,en,pos,level,picturable
 621,arm,,팔,arm,noun,R4,Y
 622,heart,,심장/마음,heart,noun,R4,Y
 623,source,,출처,source,noun,R4,N
-624,employee,,직원,employee,noun,R4,N
+624,employee,,직원(한 사람),employee,noun,R4,N
 625,manage,,"해내다, 관리하다",manage,verb,R4,N
 626,simply,,단순히,simply,adv,R4,N
 627,bank,,은행,bank,noun,R4,Y
@@ -673,7 +673,7 @@ rank,word,reading,ko,en,pos,level,picturable
 672,paint,,"칠하다, 그리다; 페인트",paint,verb,R4,Y
 673,worker,,"일하는 사람, 노동자",worker,noun,R4,Y
 674,press,,누르다/언론,press,verb,R4,N
-675,whatever,,무엇이든,whatever,pron,R4,N
+675,whatever,,무엇이든 간에,whatever,pron,R4,N
 676,necessary,,필요한,necessary,adj,R4,N
 677,region,,지역,region,noun,R4,N
 678,growth,,성장,growth,noun,R4,N
@@ -681,7 +681,7 @@ rank,word,reading,ko,en,pos,level,picturable
 680,influence,,영향(을 주다),influence,noun,R4,N
 681,respect,,존경/존중하다,respect,noun,R4,N
 682,various,,다양한,various,adj,R4,N
-683,catch,,잡다,catch,verb,R4,Y
+683,catch,,붙잡다,catch,verb,R4,Y
 684,thus,,따라서,thus,adv,R4,N
 685,skill,,"기술, 솜씨",skill,noun,R4,N
 686,attempt,,시도,attempt,noun,R4,N
@@ -704,7 +704,7 @@ rank,word,reading,ko,en,pos,level,picturable
 703,yesterday,,어제,yesterday,noun,R4,N
 704,image,,이미지,image,noun,R4,Y
 705,size,,크기,size,noun,R4,N
-706,behavior,,행동,behavior,noun,R4,N
+706,behavior,,행동 방식,behavior,noun,R4,N
 707,addition,,추가,addition,noun,R4,N
 708,determine,,결정하다/알아내다,determine,verb,R4,N
 709,station,,역/방송국,station,noun,R4,Y
@@ -898,7 +898,7 @@ rank,word,reading,ko,en,pos,level,picturable
 897,throughout,,도처에,throughout,prep,R4,N
 898,oil,,기름,oil,noun,R4,Y
 899,dress,,드레스/옷을 입다,dress,noun,R4,Y
-900,profit,,이익,profit,noun,R4,N
+900,profit,,이윤,profit,noun,R4,N
 901,guess,,추측하다,guess,verb,R4,N
 902,fun,,재미있는/재미,fun,noun,R4,N
 903,protect,,보호하다,protect,verb,R4,N
@@ -920,7 +920,7 @@ rank,word,reading,ko,en,pos,level,picturable
 919,restaurant,,식당,restaurant,noun,R4,Y
 920,income,,소득,income,noun,R4,N
 921,property,,재산,property,noun,R4,N
-922,previous,,이전의,previous,adj,R4,N
+922,previous,,바로 앞의,previous,adj,R4,N
 923,dark,,어두운,dark,adj,R4,Y
 924,imagine,,상상하다,imagine,verb,R4,N
 925,okay,,괜찮은/좋아,okay,adj,R4,N
@@ -936,7 +936,7 @@ rank,word,reading,ko,en,pos,level,picturable
 935,perform,,공연하다/수행하다,perform,verb,R4,N
 936,professional,,전문적인/전문가,professional,adj,R4,N
 937,mine,,나의 것/광산,mine,pron,R4,N
-938,debate,,토론,debate,noun,R4,N
+938,debate,,찬반 토론,debate,noun,R4,N
 939,memory,,기억,memory,noun,R4,N
 940,green,,초록색의,green,adj,R4,Y
 941,song,,노래,song,noun,R4,Y
@@ -966,7 +966,7 @@ rank,word,reading,ko,en,pos,level,picturable
 965,rock,,바위/록 음악,rock,noun,R4,Y
 966,dream,,꿈,dream,noun,R4,Y
 967,nor,,~도 아니다,nor,conj,R4,N
-968,university,,대학,university,noun,R4,Y
+968,university,,대학교,university,noun,R4,Y
 969,easily,,쉽게,easily,adv,R4,N
 970,agency,,기관,agency,noun,R4,N
 971,dollar,,달러,dollar,noun,R4,Y
@@ -1103,7 +1103,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1102,truth,,진실,truth,noun,R4,N
 1103,nobody,,아무도 ~않다,nobody,pron,R4,N
 1104,examine,,"살펴보다, 검사하다",examine,verb,R4,N
-1105,lay,,놓다/눕혔다(lie 과거),lay,verb,R4,Y
+1105,lay,,놓다/누웠다(lie 과거),lay,verb,R4,Y
 1106,speed,,속도,speed,noun,R4,N
 1107,politics,,정치,politics,noun,R4,N
 1108,reply,,대답하다; 답장,reply,verb,R4,N
@@ -1123,7 +1123,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1122,suit,,정장/어울리다,suit,noun,R4,Y
 1123,federal,,연방의,federal,adj,R4,N
 1124,reveal,,"드러내다, 밝히다",reveal,verb,R4,N
-1125,percentage,,비율,percentage,noun,R4,N
+1125,percentage,,비율(퍼센트),percentage,noun,R4,N
 1126,peace,,평화,peace,noun,R4,N
 1127,status,,지위/상태,status,noun,R4,N
 1128,crime,,범죄,crime,noun,R4,N
@@ -1189,7 +1189,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1188,corner,,모퉁이,corner,noun,R5,Y
 1189,gas,,가스/휘발유,gas,noun,R5,Y
 1190,shift,,옮기다; 근무 시간대,shift,verb,R5,N
-1191,net,,그물/순수한,net,noun,R5,Y
+1191,net,,그물/(세금 등을 뺀) 순-,net,noun,R5,Y
 1192,category,,"범주, 종류",category,noun,R5,N
 1193,secretary,,비서,secretary,noun,R5,Y
 1194,defense,,방어,defense,noun,R5,N
@@ -1204,7 +1204,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1203,introduction,,"소개, 도입",introduction,noun,R5,N
 1204,requirement,,필요한 조건,requirement,noun,R5,N
 1205,north,,북쪽,north,noun,R5,N
-1206,confirm,,확인하다,confirm,verb,R5,N
+1206,confirm,,확인해 주다/확정하다,confirm,verb,R5,N
 1207,senior,,선배의/노인,senior,adj,R5,N
 1208,photo,,사진,photo,noun,R5,Y
 1209,refuse,,거절하다,refuse,verb,R5,N
@@ -1226,7 +1226,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1225,traffic,,교통,traffic,noun,R5,Y
 1226,improvement,,"나아짐, 개선",improvement,noun,R5,N
 1227,tool,,도구,tool,noun,R5,Y
-1228,consequence,,결과,consequence,noun,R5,N
+1228,consequence,,(뒤따르는) 결과,consequence,noun,R5,N
 1229,circumstance,,"상황, 형편",circumstance,noun,R5,N
 1230,smoke,,연기/담배 피우다,smoke,noun,R5,Y
 1231,reaction,,반응,reaction,noun,R5,N
@@ -1293,7 +1293,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1292,promote,,"승진시키다, 홍보하다",promote,verb,R5,N
 1293,currently,,현재,currently,adv,R5,N
 1294,employ,,고용하다,employ,verb,R5,N
-1295,path,,길,path,noun,R5,Y
+1295,path,,오솔길/길,path,noun,R5,Y
 1296,topic,,"주제, 화제",topic,noun,R5,N
 1297,beach,,해변,beach,noun,R5,Y
 1298,attract,,"끌다, 끌어들이다",attract,verb,R5,N
@@ -1302,7 +1302,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1301,flower,,꽃,flower,noun,R5,Y
 1302,crisis,,위기,crisis,noun,R5,N
 1303,settle,,"자리 잡다, 해결하다",settle,verb,R5,N
-1304,boat,,배,boat,noun,R5,Y
+1304,boat,,작은 배,boat,noun,R5,Y
 1305,aid,,도움/지원,aid,noun,R5,N
 1306,fan,,팬/선풍기,fan,noun,R5,Y
 1307,kitchen,,부엌,kitchen,noun,R5,Y
@@ -1314,7 +1314,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1313,quiet,,조용한,quiet,adj,R5,Y
 1314,insurance,,보험,insurance,noun,R5,N
 1315,nurse,,간호사,nurse,noun,R5,Y
-1316,divide,,나누다,divide,verb,R5,N
+1316,divide,,(여러 부분으로) 나누다,divide,verb,R5,N
 1317,length,,길이,length,noun,R5,N
 1318,investigation,,조사/수사,investigation,noun,R5,N
 1319,package,,"소포, 꾸러미",package,noun,R5,Y
@@ -1414,13 +1414,13 @@ rank,word,reading,ko,en,pos,level,picturable
 1413,taste,,맛/맛보다,taste,noun,R6,Y
 1414,tonight,,오늘 밤,tonight,adv,R6,N
 1415,fashion,,패션,fashion,noun,R6,Y
-1416,danger,,위험,danger,noun,R6,N
+1416,danger,,위험(한 것),danger,noun,R6,N
 1417,bomb,,폭탄,bomb,noun,R6,Y
 1418,army,,군대,army,noun,R6,Y
 1419,dangerous,,위험한,dangerous,adj,R6,Y
 1420,decrease,,"줄다, 줄이다",decrease,verb,R6,N
 1421,hurt,,다치게 하다/아프다,hurt,verb,R6,Y
-1422,council,,위원회,council,noun,R6,N
+1422,council,,의회/협의회,council,noun,R6,N
 1423,editor,,편집자,editor,noun,R6,Y
 1424,normally,,보통은,normally,adv,R6,N
 1425,sight,,"보는 것, 시야, 광경",sight,noun,R6,N
@@ -1432,7 +1432,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1431,anybody,,"누구든, 아무나",anybody,pron,R6,N
 1432,bedroom,,침실,bedroom,noun,R6,Y
 1433,quote,,인용하다; 견적,quote,verb,R6,N
-1434,climb,,오르다,climb,verb,R6,Y
+1434,climb,,(산·나무를) 오르다,climb,verb,R6,Y
 1435,basically,,기본적으로,basically,adv,R6,N
 1436,violence,,폭력,violence,noun,R6,N
 1437,minister,,장관/목사,minister,noun,R6,N
@@ -1555,7 +1555,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1554,ice,,얼음,ice,noun,R6,Y
 1555,principal,,교장; 주된,principal,noun,R6,N
 1556,master,,주인/숙달하다,master,noun,R6,N
-1557,definitely,,분명히,definitely,adv,R6,N
+1557,definitely,,확실히,definitely,adv,R6,N
 1558,session,,회기/시간,session,noun,R6,N
 1559,grade,,등급/학년,grade,noun,R6,N
 1560,nevertheless,,그럼에도,nevertheless,adv,R6,N
@@ -1844,7 +1844,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1846,became,,되었다(become 과거),became,verb,X,N
 1847,books,,책들,books,noun,X,Y
 1848,giving,,주는 중(give),giving,verb,X,Y
-1849,meeting,,회의,meeting,noun,X,Y
+1849,meeting,,회의/모임,meeting,noun,X,Y
 1850,questions,,질문들,questions,noun,X,N
 1851,september,,9월,september,noun,X,N
 1852,lives,,산다/삶들,lives,verb,X,N
@@ -1874,7 +1874,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1876,august,,8월,august,noun,X,N
 1877,china,,중국,china,noun,X,N
 1878,hell,,지옥,hell,noun,X,N
-1879,involved,,관련된,involved,adj,X,N
+1879,involved,,관여한,involved,adj,X,N
 1880,lord,,주(主)/귀족,lord,noun,X,N
 1881,november,,11월,november,noun,X,N
 1882,related,,관련된,related,adj,X,N
@@ -2192,7 +2192,7 @@ rank,word,reading,ko,en,pos,level,picturable
 2196,click,,클릭하다,click,verb,X,Y
 2197,estate,,부동산/재산,estate,noun,X,N
 2198,failed,,실패했다(fail 과거),failed,verb,X,N
-2199,faith,,믿음,faith,noun,X,N
+2199,faith,,신앙/믿음,faith,noun,X,N
 2200,hearing,,듣는/청력(hear 진행),hearing,verb,X,N
 2201,hill,,언덕,hill,noun,X,Y
 2202,jack,,잭(이름)/잭 도구,jack,noun,X,N
@@ -2397,7 +2397,7 @@ rank,word,reading,ko,en,pos,level,picturable
 2402,pieces,,조각,pieces,noun,X,Y
 2403,prince,,왕자,prince,noun,X,Y
 2404,providing,,제공하는(provide ~ing),providing,verb,X,N
-2405,regional,,지역의,regional,adj,X,N
+2405,regional,,지역 전체의,regional,adj,X,N
 2406,scott,,스콧(남자 이름),scott,noun,X,N
 2407,sky,,하늘,sky,noun,X,Y
 2408,teaching,,가르침/가르치는,teaching,verb,X,Y
