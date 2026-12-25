@@ -1,19 +1,26 @@
 lemma,reading,count,example
 excuse,,24,"Excuse me, water please."
+cake,,23,"{name}, did you eat the cake in the fridge?"
 pizza,,19,Pizza? Half and half?
-cake,,10,"So, cake or pizza for Maya's party?"
-scary,,7,Can I tell you something a little scary?
+rice,,10,Rice. Don't let your tongue touch anything. Rrr-ice.
+fry,,9,A cheeseburger. And fries. Lots of fries.
+scary,,8,"Good. Let's practice. You don't like scary movies, do you?"
 grab,,6,Perfect. Grab the ball. We're already late.
 loud,,6,Too loud at night?
 owe,,6,Thanks. I owe you one.
 client,,6,i mean The clients seemed genuinely excited about it.
 alarm,,5,My alarm didn't ring. You just saved my job!
+fridge,,5,Oh no. That's the number on our fridge magnet.
 throat,,5,Excuse me. Something for a sore throat?
 jacket,,5,Yes. Two a day. And get a new jacket.
 stairs,,5,Breakfast tastes better after the stairs.
+korean,,4,"Right, she. Sorry. In Korean, we don't really say ""he"" or ""she."""
+slice,,4,Corner Slice Pizza. Pickup or delivery?
 receipt,,4,Email receipt or print?
 sandwich,,4,"Excuse me, how much is this sandwich?"
-rice,,4,Makes sense. How about kimchi fried rice?
+cheeseburger,,4,A cheeseburger. And fries. Lots of fries.
+prize,,4,"Same. A cheeseburger and a prize, please."
+pie,,4,"Here you go. Fries, rice... and a slice of pie. On the house."
 salary,,4,I sent the salary file to the team. I was confident about it.
 yogurt,,3,For you. Your yogurt.
 pink,,3,"Wait, why all pink?"
@@ -23,8 +30,6 @@ costume,,3,Costume? This is just my normal clothes.
 brunch,,3,"Brunch time, right?"
 bagel,,3,Door's open. Get bagels.
 ha,,3,Ha! You were right behind me.
-slice,,3,Corner Slice Pizza. Pickup or delivery?
-fridge,,3,Oh no. That's the number on our fridge magnet.
 chip,,3,I'm here. Five bags of chips.
 tag,,3,Five forty-three? But the price tag says four ninety-nine!
 skip,,3,So skip those.
@@ -45,11 +50,16 @@ caf,,2,"Maya, I'm at the café. Where are you?"
 taco,,2,Literally twelve hours. Nobody eats tacos at seven in the morning.
 basketball,,2,"Jake, let's play basketball this week. Are you free on Monday?"
 wednesday,,2,Wednesday?
+bookstore,,2,Maya! I met someone at the bookstore today.
+blond,,2,He was so nice. He had long blond hair and a green cardigan.
 toast,,2,Smoke alarm. Your toast.
 pepperoni,,2,"Fair enough. Hi, yes. One large pepperoni for delivery, please."
 ninth,,2,"Hey. Ninth floor, right?"
 upside,,2,The card is upside down.
 eighteen,,2,Eighteen more.
+fff,,2,Fries. Put your top teeth on your bottom lip. Fff-ries.
+lice,,2,"Yes. A side of lice, please."
+rrr,,2,Rice. Don't let your tongue touch anything. Rrr-ice.
 nervous,,2,"Yes, a little nervous."
 halloween,,2,"It's Halloween, {name}. Everyone's in costume."
 dish,,2,Everyone brings a dish to share.
@@ -59,7 +69,6 @@ presentation,,2,"Guys, presentation's Thursday. Who's doing what?"
 deadline,,2,Deadline's tomorrow. We need that research.
 sore,,2,Excuse me. Something for a sore throat?
 banana,,2,Just a few bananas.
-korean,,2,It's just Korean chili paste.
 upgrade,,2,Found it. We upgraded you for free.
 elevator,,2,Great. Where's the elevator?
 umbrella,,2,You don't have an umbrella?
@@ -107,6 +116,7 @@ roof,,1,Okay... and onto the roof.
 sharp,,1,"Yes. Seven p.m. sharp. And {name}? Call me at a quarter to seven tomorrow morning, too."
 laundry,,1,"Monday is laundry day. No clean socks, no basketball."
 socks,,1,"Monday is laundry day. No clean socks, no basketball."
+cardigan,,1,He was so nice. He had long blond hair and a green cardigan.
 burnt,,1,Just a little burnt.
 firefighters,,1,Bring the toast. Firefighters want to see it.
 downstairs,,1,Hi there. I live downstairs.
@@ -118,6 +128,7 @@ magnet,,1,Oh no. That's the number on our fridge magnet.
 memorize,,1,"You memorized the pizza place's number, not your own?"
 sixteen,,1,Same thing. So it's sixteen hundred each.
 math,,1,More than five hundred slices. I did the math.
+candle,,1,It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece.
 leash,,1,Maybe too friendly. Look at the leashes.
 tangled,,1,"Yeah, totally tangled."
 shy,,1,Quite shy. From another country.
@@ -132,6 +143,11 @@ dime,,1,"A dime, ten cents. A nickel, five cents."
 nickel,,1,"A dime, ten cents. A nickel, five cents."
 penny,,1,"One, two, three pennies! Exact change!"
 exact,,1,"One, two, three pennies! Exact change!"
+honey,,1,"A prize? Honey, you have to win something first."
+tooth,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
+lip,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
+rie,,1,Fries. Put your top teeth on your bottom lip. Fff-ries.
+tongue,,1,Rice. Don't let your tongue touch anything. Rrr-ice.
 stare,,1,So I stare at a wall to Chicago.
 blank,,1,"Yes, but my mind goes blank."
 smooth,,1,"Smooth. Okay, give me your phone."
@@ -198,7 +214,6 @@ burger,,1,Burgers and stuff. Easy.
 mosquito,,1,"Mosquito spray. Rain jackets. And text when you arrive, my daughter."
 spray,,1,"Mosquito spray. Rain jackets. And text when you arrive, my daughter."
 soup,,1,Already packed. I'll bring soup for everyone.
-prize,,1,Ten? You should get a prize for that.
 whoever,,1,How about this? Whoever cooks doesn't have to clean.
 mild,,1,"A little, but we can make it mild for you."
 hurry,,1,No problem. I'm not in a hurry.
@@ -281,7 +296,6 @@ freight,,1,Twenty chairs plus freight. Shipping became the most expensive item.
 maintenance,,1,The elevator broke down because they scheduled maintenance this morning.
 staircase,,1,Despite the staircase right next to it?
 hostage,,1,That's not a poll. That's basically a hostage deal.
-pie,,1,Both the regional manager and the client want their own pies.
 cleaner,,1,"That covers everyone on this floor, cleaners included."
 wipe,,1,Hold on. Someone's wiping her mouth by the copier right now.
 routine,,1,It expired yesterday. Call it a routine fridge inspection.

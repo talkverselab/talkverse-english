@@ -23,9 +23,9 @@ void main() {
     expect(svc.essentials().map((d) => d.id), ['zz_a']);
   });
 
-  test('앱에 든 필수 회화 5편: tv_01~05, 무료, 줄 14~16', () {
-    final files = Directory('assets/data/dialogues/R1').listSync(recursive: true).whereType<File>().where((f) => f.path.contains('/tv_0')).toList();
-    expect(files.length, 5);
+  test('앱에 든 필수 회화 10편: tv_01~10, 무료, 줄 14~16', () {
+    final files = Directory('assets/data/dialogues/R1').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'/tv_\d+\.json$').hasMatch(f.path)).toList();
+    expect(files.length, 10);
     for (final f in files) {
       final d = Dialogue.fromJson(jsonDecode(f.readAsStringSync()) as Map<String, dynamic>);
       expect(d.essential, isTrue, reason: d.id);

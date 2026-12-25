@@ -2,6 +2,12 @@
 
 _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 정리 종료(uk 전달 사용자 지시 "완료가 된 애들은 M6에 세션을 닫아달라고"). Grab(`~/talkverse/en`)과는 별개 앱._
 
+## 2026-12-25 필수 회화 10편 번역 — 서버 올림 남음
+- tv_01~10 의 뜻·메모·제목·장면 281건을 20개 언어로 번역(Opus 5.6, `tools/i18n/tr_missing_opus.py` — 빠진 것만 채움). 화면 문구 vi 1건도 채움. 영어(en) 묶음은 비어 있는 것이 정상.
+- tv_06~10 을 앱 데이터 `assets/data/dialogues/R1/` 에 넣음(시험 80개 통과).
+- **아직 서버에 안 올림**(서버 rev 15 그대로): `python3 tools/i18n/pack_content.py --upload` → `python3 tools/script_publish.py --publish`(rev 16) → `assets/data/script_rev.json` 커밋 → 서버에서 다시 읽어 확인. 되돌리기 = 커밋 5e6c40c 의 원고(rev 15).
+- tv_06~10 은 그림·음성이 없다. 앱 빌드는 사용자가 말할 때.
+
 ## 2026-12-21 필수 회화 — Fable 판 10편
 - **tv_01~05**: Fable 이 새로 씀 + 제미나이 검수 반영, 서버 원고 rev 15(커밋 e87cabc). 빌드 없음. 그림 요청서 `~/talkverse/READY/en_tv_scene_request_20261221.md`(39컷, 12-14 Opus 판은 폐기 표시) — 그리는 때는 uk·사용자 지시.
 - **tv_06~10**(a/the · he/she/they · 발음 f/p r/l · How are you? · Yes/No): Fable 작성 + 제미나이 검수. **원고만** `data/newdlg/TV/` 에 있고 앱·서버에는 없다 — 서버 올림·태그·빌드·번역·음성·그림 요청은 사용자가 말할 때(uk 전달 RELAY_tv_from_ko_20261221).

@@ -1,0 +1,427 @@
+{
+ "id": "tv_09",
+ "written_by": "fable",
+ "by": "fable",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "draft": true,
+ "title": "How are you? 필수 다이얼로그 · Good, You?",
+ "emoji": "🛒",
+ "scene": "브루클린 동네 슈퍼 계산대. 계산원이 웃으며 인사하자 나는 질문을 받았다고 생각하고 성실하게 대답하기 시작한다. 뒤에 서 있던 마야가 끼어든다.",
+ "goal": "How are you?를 인사로 알아듣고 Good, you?로 짧게 받는다. What's up?에는 Not much.라고 답한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Cashier",
+  "C": "Maya"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_note": "How are you?는 그냥 인사라서 아무도 진짜로 대답하지 않는다고 가르친 마야가, 정작 내가 물어보자 한 시간짜리 하소연을 시작한다.",
+ "twist_type": "punchline",
+ "keys": [
+  {
+   "expr": "How are you?",
+   "def": "a greeting; it usually just means hello",
+   "ko": "안녕하세요 (인사)"
+  },
+  {
+   "expr": "Good, you?",
+   "def": "the short, normal answer to How are you?",
+   "ko": "좋아요, 그쪽은요?"
+  },
+  {
+   "expr": "I'm sorry to hear that.",
+   "def": "said when someone tells you bad news",
+   "ko": "그것참 안됐네요"
+  },
+  {
+   "expr": "She's just saying hi.",
+   "def": "she is only greeting you",
+   "ko": "그냥 인사하는 거야"
+  },
+  {
+   "expr": "What's up?",
+   "def": "a casual hello between friends",
+   "ko": "안녕, 별일 없어?"
+  },
+  {
+   "expr": "Not much.",
+   "def": "the normal answer to What's up?",
+   "ko": "별일 없어"
+  }
+ ],
+ "expressions": [
+  "How are you?",
+  "Good, you?",
+  "I'm sorry to hear that.",
+  "She's just saying hi.",
+  "What's up?",
+  "Not much."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "Hi, how are you today?",
+   "ko": "안녕하세요, 오늘 어떠세요?",
+   "note": "가게 계산대에서 거의 매번 듣는 인사예요.",
+   "lemmas": [
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Not so good. I slept for only four hours, and my back hurts.",
+   "ko": "별로 안 좋아요. 네 시간밖에 못 잤고, 허리도 아파요.",
+   "note": "My ~ hurts. = ~가 아파요.",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ],
+    [
+     "slept",
+     "sleep",
+     ""
+    ],
+    [
+     "hours",
+     "hour",
+     ""
+    ],
+    [
+     "hurts",
+     "hurt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Oh. Um... I'm sorry to hear that. Do you need a bag?",
+   "ko": "아. 음… 그것참 안됐네요. 봉투 필요하세요?",
+   "note": "I'm sorry to hear that. = 안 좋은 소식을 들었을 때 하는 말.",
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "hear",
+     "hear",
+     ""
+    ],
+    [
+     "need",
+     "need",
+     ""
+    ],
+    [
+     "bag",
+     "bag",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "And my phone screen broke this morning. So, how am I? Hmm...",
+   "ko": "그리고 오늘 아침에 휴대폰 액정이 깨졌어요. 그러니까 제가 어떠냐면, 음…",
+   "note": "",
+   "lemmas": [
+    [
+     "phone",
+     "phone",
+     ""
+    ],
+    [
+     "screen",
+     "screen",
+     ""
+    ],
+    [
+     "broke",
+     "break",
+     ""
+    ],
+    [
+     "morning",
+     "morning",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "en": "{name}, stop. She's not really asking. She's just saying hi.",
+   "ko": "{name}, 그만. 진짜로 묻는 게 아니야. 그냥 인사하는 거야.",
+   "note": "say hi = 인사하다.",
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "asking",
+     "ask",
+     ""
+    ],
+    [
+     "saying",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "But she asked, \"How are you?\"",
+   "ko": "근데 '어떠세요?' 하고 물어봤잖아.",
+   "note": "",
+   "lemmas": [
+    [
+     "asked",
+     "ask",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "en": "It means \"hello.\" You say, \"Good, you?\" That's it.",
+   "ko": "그건 '안녕하세요'라는 뜻이야. 'Good, you?' 하면 돼. 그게 끝이야.",
+   "note": "Good, you? = Good, how are you?를 줄인 말. That's it. = 그게 다야.",
+   "lemmas": [
+    [
+     "means",
+     "mean",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "Good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "Even if I'm not good?",
+   "ko": "내가 안 좋아도?",
+   "note": "even if ~ = ~라고 해도.",
+   "lemmas": [
+    [
+     "good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "en": "Even if your kitchen is on fire. \"Good, you?\"",
+   "ko": "너희 집 부엌에 불이 났어도. 'Good, you?'",
+   "note": "on fire = 불이 난.",
+   "lemmas": [
+    [
+     "kitchen",
+     "kitchen",
+     ""
+    ],
+    [
+     "fire",
+     "fire",
+     ""
+    ],
+    [
+     "Good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "Let's try that again. Hi, how are you today?",
+   "ko": "우리 다시 해 봐요. 안녕하세요, 오늘 어떠세요?",
+   "note": "",
+   "lemmas": [
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "try",
+     "try",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "Good, you?",
+   "ko": "좋아요, 그쪽은요?",
+   "note": "",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Good, thanks! Have a nice day.",
+   "ko": "좋아요, 고마워요! 좋은 하루 보내세요.",
+   "note": "여기까지가 인사 한 세트예요. 서로 Good 하고 끝.",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "thanks",
+     "thank",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "day",
+     "day",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "en": "See? And if someone says, \"What's up?\" you say, \"Not much.\"",
+   "ko": "봤지? 그리고 누가 'What's up?' 하면 'Not much.' 하면 돼.",
+   "note": "What's up? = 친구 사이의 인사. 위를 쳐다보지 마세요. 답은 Not much.",
+   "lemmas": [
+    [
+     "See",
+     "see",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "en": "Not much. Got it. So, Maya... how are you?",
+   "ko": "Not much. 알았어. 그럼 마야… 넌 어때?",
+   "note": "",
+   "lemmas": [
+    [
+     "Got",
+     "get",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "en": "Literally the worst. Sit down. This is going to take an hour.",
+   "ko": "말 그대로 최악이야. 앉아 봐. 이거 한 시간 걸려.",
+   "note": "친한 친구가 따로 물으면 진짜 대답이 돌아와요. the worst = 최악.",
+   "lemmas": [
+    [
+     "Literally",
+     "literally",
+     ""
+    ],
+    [
+     "worst",
+     "bad",
+     ""
+    ],
+    [
+     "Sit",
+     "sit",
+     ""
+    ],
+    [
+     "going",
+     "going",
+     ""
+    ],
+    [
+     "take",
+     "take",
+     ""
+    ],
+    [
+     "hour",
+     "hour",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-21 (fable 반영)"
+}

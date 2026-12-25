@@ -1,0 +1,388 @@
+{
+ "id": "tv_10",
+ "written_by": "fable",
+ "by": "fable",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "title": "Yes와 No 필수 다이얼로그 · Yes, I Don't",
+ "emoji": "🎬",
+ "scene": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 한국어 식으로 '네'라고 대답한다.",
+ "goal": "부정으로 묻는 말에 사실대로 Yes, I do. / No, I don't.로 답하고, Do you mind?에는 No가 '괜찮다'임을 안다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emma"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_note": "Yes · No 연습인 줄 알았던 질문이 사실은 에마의 영화 데이트 신청이었고, 이번에는 내가 'No'가 가장 반가운 대답이 되는 질문을 에마에게 되돌려 준다.",
+ "twist_type": "punchline",
+ "keys": [
+  {
+   "expr": "You don't have plans, do you?",
+   "def": "a question that checks something you think is true",
+   "ko": "약속 없지, 그렇지?"
+  },
+  {
+   "expr": "No, I don't.",
+   "def": "the answer when the fact is negative",
+   "ko": "응, 없어 / 아니, 안 해"
+  },
+  {
+   "expr": "Yes, I do.",
+   "def": "the answer when the fact is positive",
+   "ko": "아니, 있어 / 응, 해"
+  },
+  {
+   "expr": "Never mind.",
+   "def": "forget what I said",
+   "ko": "아니야, 됐어"
+  },
+  {
+   "expr": "I'm free on Friday.",
+   "def": "I have time on Friday",
+   "ko": "금요일에 시간 돼"
+  },
+  {
+   "expr": "I don't mind.",
+   "def": "it is okay with me",
+   "ko": "난 괜찮아, 상관없어"
+  }
+ ],
+ "expressions": [
+  "You don't have plans, do you?",
+  "No, I don't.",
+  "Yes, I do.",
+  "Never mind.",
+  "I'm free on Friday.",
+  "I don't mind."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "{name}, you don't have plans on Friday, do you?",
+   "ko": "{name}, 금요일에 약속 없지, 그렇지?",
+   "note": "~, do you? = 그렇지? 하고 확인하는 말. plans = 약속, 계획.",
+   "lemmas": [
+    [
+     "plans",
+     "plan",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Yes.",
+   "ko": "응.",
+   "note": "한국어로는 '응, 없어'지만 영어 Yes는 '있어'로 들려요.",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "Oh. You do. Okay... never mind.",
+   "ko": "아. 있구나. 알았어… 아니야, 됐어.",
+   "note": "Never mind. = 됐어, 신경 쓰지 마.",
+   "lemmas": [
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "No, no! I mean, yes, I don't have plans.",
+   "ko": "아니, 아니! 내 말은, 응, 약속 없다고.",
+   "note": "",
+   "lemmas": [
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "plans",
+     "plan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "\"Yes, I don't\"? So... which one is it?",
+   "ko": "'응, 없어'? 그래서… 둘 중에 어느 쪽이야?",
+   "note": "영어에는 Yes, I don't.라는 대답이 없어요.",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "In Korean, \"yes\" means \"you're right.\" You're right. I have no plans.",
+   "ko": "한국어에서 '응'은 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
+   "note": "",
+   "lemmas": [
+    [
+     "Korean",
+     "korean",
+     ""
+    ],
+    [
+     "means",
+     "mean",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "right",
+     "right",
+     ""
+    ],
+    [
+     "plans",
+     "plan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "Oh! In English, forget my question. Just say what's true. \"No, I don't.\"",
+   "ko": "아! 영어에서는 내 질문은 잊어. 사실만 말해. 'No, I don't.'",
+   "note": "질문이 긍정이든 부정이든, 사실이 '없다'면 No, '있다'면 Yes.",
+   "lemmas": [
+    [
+     "English",
+     "english",
+     ""
+    ],
+    [
+     "forget",
+     "forget",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "what's",
+     "what",
+     ""
+    ],
+    [
+     "true",
+     "true",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No, I don't. I'm free on Friday.",
+   "ko": "아니, 없어. 금요일에 시간 돼.",
+   "note": "I'm free. = 시간 돼.",
+   "lemmas": [
+    [
+     "free",
+     "free",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "Good. Let's practice. You don't like scary movies, do you?",
+   "ko": "좋아. 연습해 보자. 너 무서운 영화 안 좋아하지, 그렇지?",
+   "note": "",
+   "lemmas": [
+    [
+     "Good",
+     "better",
+     ""
+    ],
+    [
+     "Let's",
+     "let",
+     ""
+    ],
+    [
+     "practice",
+     "practice",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ],
+    [
+     "scary",
+     "scary",
+     ""
+    ],
+    [
+     "movies",
+     "movie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "Yes... wait. I like them. So, \"Yes, I do\"?",
+   "ko": "응… 잠깐. 나 좋아하는데. 그럼 'Yes, I do'?",
+   "note": "좋아하면 Yes, I do. 한국어의 '아니, 좋아해'가 영어로는 Yes예요.",
+   "lemmas": [
+    [
+     "wait",
+     "wait",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Yes, you do. Perfect. One more. Don't you want to see one with me on Friday? I mean... if you...",
+   "ko": "그래, 좋아하는 거지. 완벽해. 하나만 더. 금요일에 나랑 한 편 보고 싶지 않아? 아니 그러니까… 네가 혹시…",
+   "note": "Don't you want to ~? = ~하고 싶지 않아? one = a scary movie.",
+   "lemmas": [
+    [
+     "Perfect",
+     "perfect",
+     ""
+    ],
+    [
+     "want",
+     "want",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "Friday",
+     "friday",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "Yes! Yes, I do!",
+   "ko": "보고 싶어! 응, 보고 싶어!",
+   "note": "",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Wait. Is that the English \"yes\"?",
+   "ko": "잠깐. 그거 영어 'yes' 맞아?",
+   "note": "",
+   "lemmas": [
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "English",
+     "english",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "en": "The English one. And you don't mind sitting next to me, do you?",
+   "ko": "영어 yes야. 그리고 너, 내 옆에 앉아도 괜찮지, 그렇지?",
+   "note": "mind = 꺼리다, 싫어하다. mind로 물으면 No가 '괜찮아'예요.",
+   "lemmas": [
+    [
+     "English",
+     "english",
+     ""
+    ],
+    [
+     "mind",
+     "mind",
+     ""
+    ],
+    [
+     "sitting",
+     "sit",
+     ""
+    ],
+    [
+     "next",
+     "next",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "...No. I don't mind at all.",
+   "ko": "…응. 전혀 안 싫어.",
+   "note": "No, I don't mind. = 응, 괜찮아. not ~ at all = 전혀 ~ 않다.",
+   "lemmas": [
+    [
+     "mind",
+     "mind",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-21 (fable 반영)"
+}

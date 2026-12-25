@@ -1,0 +1,476 @@
+{
+ "id": "tv_06",
+ "written_by": "fable",
+ "by": "fable",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "title": "a와 the 필수 다이얼로그 · A Cake or the Cake?",
+ "emoji": "🎂",
+ "scene": "밤, 셰어하우스 부엌. 냉장고를 연 대니얼이 흰 상자가 가벼워진 것을 알아챈다. 나는 오늘 케이크를 먹긴 먹었다.",
+ "goal": "아무거나 하나는 a, 서로 아는 바로 그것은 the로 말하고, 처음 말할 때 a · 다시 말할 때 the를 쓴다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_note": "내가 몰래 먹은 '그 케이크'는 대니얼이 내일 내 생일에 주려고 사 둔 깜짝 케이크였다. 대니얼은 남은 한 조각에 초를 꽂아 주겠다고 한다.",
+ "twist_type": "punchline",
+ "keys": [
+  {
+   "expr": "a cake",
+   "def": "any cake; one cake, not a special one",
+   "ko": "(아무) 케이크 하나"
+  },
+  {
+   "expr": "the cake",
+   "def": "the one cake we both know about",
+   "ko": "(서로 아는) 그 케이크"
+  },
+  {
+   "expr": "What's the difference?",
+   "def": "a question to ask how two things are not the same",
+   "ko": "뭐가 달라?"
+  },
+  {
+   "expr": "the whole cake",
+   "def": "all of the cake",
+   "ko": "케이크 전부, 통째로"
+  },
+  {
+   "expr": "a piece",
+   "def": "one part of something",
+   "ko": "한 조각"
+  },
+  {
+   "expr": "It says ...",
+   "def": "used to tell what is written on something",
+   "ko": "~라고 쓰여 있다"
+  }
+ ],
+ "expressions": [
+  "a cake",
+  "the cake",
+  "What's the difference?",
+  "the whole cake",
+  "a piece",
+  "It says ..."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "en": "{name}, did you eat the cake in the fridge?",
+   "ko": "{name}, 냉장고에 있던 그 케이크 네가 먹었어?",
+   "note": "the cake = 둘 다 아는 '그 케이크'. 냉장고도 집에 하나뿐이라 the fridge.",
+   "lemmas": [
+    [
+     "eat",
+     "eat",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "fridge",
+     "fridge",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "en": "Cake? Yes. I ate a cake today.",
+   "ko": "케이크? 응. 오늘 케이크 하나 먹었어.",
+   "note": "a cake = 어떤 케이크 하나.",
+   "lemmas": [
+    [
+     "Cake",
+     "cake",
+     ""
+    ],
+    [
+     "ate",
+     "eat",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "en": "A cake, or the cake?",
+   "ko": "아무 케이크야, 그 케이크야?",
+   "note": "",
+   "lemmas": [
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "en": "What's the difference? Cake is cake.",
+   "ko": "뭐가 달라? 케이크가 케이크지.",
+   "note": "What's the difference? = 뭐가 달라?",
+   "lemmas": [
+    [
+     "What's",
+     "what",
+     ""
+    ],
+    [
+     "difference",
+     "difference",
+     ""
+    ],
+    [
+     "Cake",
+     "cake",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "en": "\"A cake\" is any cake. \"The cake\" is the one in our fridge. In the white box.",
+   "ko": "'a cake'는 아무 케이크나. 'the cake'는 우리 냉장고에 있던 그거. 흰 상자에 든 거.",
+   "note": "a = 여러 개 중 아무거나 하나, the = 너도 나도 아는 바로 그것. 한국어의 '그'에 가까워요.",
+   "lemmas": [
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "fridge",
+     "fridge",
+     ""
+    ],
+    [
+     "white",
+     "white",
+     ""
+    ],
+    [
+     "box",
+     "box",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "en": "Oh. Then... I ate the cake.",
+   "ko": "아. 그럼… 그 케이크 먹었어.",
+   "note": "",
+   "lemmas": [
+    [
+     "ate",
+     "eat",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "en": "The whole cake?",
+   "ko": "통째로 다?",
+   "note": "whole = 전부, 통째로.",
+   "lemmas": [
+    [
+     "whole",
+     "whole",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "en": "No, no! There's a piece left.",
+   "ko": "아니, 아니! 한 조각 남았어.",
+   "note": "a piece = 한 조각. cake를 조각으로 셀 때는 a piece of cake.",
+   "lemmas": [
+    [
+     "piece",
+     "piece",
+     ""
+    ],
+    [
+     "left",
+     "leave",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "en": "I see it. It's a very small piece.",
+   "ko": "보이네. 아주 작은 조각이.",
+   "note": "",
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "small",
+     "small",
+     ""
+    ],
+    [
+     "piece",
+     "piece",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "en": "I'm so sorry. I'll buy you a new cake tomorrow.",
+   "ko": "진짜 미안해. 내일 새 케이크 하나 사 줄게.",
+   "note": "아직 정해지지 않은 새것이라 a new cake.",
+   "lemmas": [
+    [
+     "sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "buy",
+     "buy",
+     ""
+    ],
+    [
+     "new",
+     "new",
+     ""
+    ],
+    [
+     "cake",
+     "cake",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "en": "Did you see a note on the box?",
+   "ko": "상자에 쪽지 붙어 있는 거 봤어?",
+   "note": "처음 말하는 것은 a: a note. note = 쪽지, 메모.",
+   "lemmas": [
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "note",
+     "note",
+     ""
+    ],
+    [
+     "box",
+     "box",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "en": "I saw the note. I didn't read it. You put your name on everything.",
+   "ko": "쪽지는 봤지. 읽진 않았어. 넌 뭐에든 네 이름을 써 붙이잖아.",
+   "note": "방금 말한 그 쪽지라서 the note. 처음엔 a, 다시 말할 땐 the.",
+   "lemmas": [
+    [
+     "saw",
+     "see",
+     ""
+    ],
+    [
+     "note",
+     "note",
+     ""
+    ],
+    [
+     "read",
+     "read",
+     ""
+    ],
+    [
+     "put",
+     "put",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "en": "Read it now.",
+   "ko": "지금 읽어 봐.",
+   "note": "",
+   "lemmas": [
+    [
+     "Read",
+     "read",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "en": "It says... \"Happy birthday, {name}.\" Wait. That's my name.",
+   "ko": "'생일 축하해, {name}'… 잠깐. 이거 내 이름인데.",
+   "note": "It says ~ = ~라고 쓰여 있다.",
+   "lemmas": [
+    [
+     "says",
+     "say",
+     ""
+    ],
+    [
+     "Happy",
+     "happy",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ],
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "name",
+     "name",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "en": "It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece.",
+   "ko": "내일 주려던 깜짝 선물이었어. 생일 축하해. 그 조각에 꽂을 초 하나 가져올게.",
+   "note": "a candle(초 아무거나 하나) + the piece(남은 바로 그 조각). 한 문장에 a와 the가 다 있어요.",
+   "lemmas": [
+    [
+     "surprise",
+     "surprise",
+     ""
+    ],
+    [
+     "tomorrow",
+     "tomorrow",
+     ""
+    ],
+    [
+     "Happy",
+     "happy",
+     ""
+    ],
+    [
+     "birthday",
+     "birthday",
+     ""
+    ],
+    [
+     "get",
+     "get",
+     ""
+    ],
+    [
+     "candle",
+     "candle",
+     ""
+    ],
+    [
+     "piece",
+     "piece",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-21 (fable 반영)"
+}

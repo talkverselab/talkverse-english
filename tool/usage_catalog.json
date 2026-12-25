@@ -271,6 +271,16 @@
    "title": "요일 외우기 필수 다이얼로그 · Are You Free on Monday?"
   },
   {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "he와 she 필수 다이얼로그 · He? She? They?"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "Yes와 No 필수 다이얼로그 · Yes, I Don't"
+  },
+  {
    "page": "l1_chat_19",
    "tier": "free",
    "title": "오늘 아파"
@@ -351,6 +361,11 @@
    "title": "큰 숫자 필수 다이얼로그 · Let's Buy the Building"
   },
   {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "a와 the 필수 다이얼로그 · A Cake or the Cake?"
+  },
+  {
    "page": "l1_chat_23",
    "tier": "free",
    "title": "커피 한잔 할래?"
@@ -429,6 +444,16 @@
    "page": "tv_04",
    "tier": "free",
    "title": "돈 세기 필수 다이얼로그 · Exact Change"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "발음 필수 다이얼로그 · Fries, Not a Prize"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "How are you? 필수 다이얼로그 · Good, You?"
   },
   {
    "page": "l1_chat_40",

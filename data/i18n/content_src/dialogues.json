@@ -3935,6 +3935,281 @@
 "kind": "note"
 },
 {
+"ko": "he와 she 필수 다이얼로그 · He? She? They?",
+"en": "Maya! I met someone at the bookstore today. / Oh my god. Tell me everything. / He was so nice. He had long blond hair and a green cardigan.",
+"kind": "title"
+},
+{
+"ko": "마야가 일하는 카페 계산대. 내가 오늘 서점에서 만난 사람 이야기를 꺼내는데, he와 she가 자꾸 뒤섞인다.",
+"en": "Maya! I met someone at the bookstore today. / Oh my god. Tell me everything. / He was so nice. He had long blond hair and a green cardigan.",
+"kind": "scene"
+},
+{
+"ko": "마야! 나 오늘 서점에서 누구 만났어.",
+"en": "Maya! I met someone at the bookstore today.",
+"kind": "line"
+},
+{
+"ko": "someone = 어떤 사람, 누군가.",
+"en": "Maya! I met someone at the bookstore today.",
+"kind": "note"
+},
+{
+"ko": "세상에. 하나도 빼지 말고 다 말해.",
+"en": "Oh my god. Tell me everything.",
+"kind": "line"
+},
+{
+"ko": "그 사람 진짜 친절했어. 긴 금발에 초록색 카디건을 입었어.",
+"en": "He was so nice. He had long blond hair and a green cardigan.",
+"kind": "line"
+},
+{
+"ko": "한국어로는 그냥 '그 사람'이지만 영어는 he와 she 중에 골라야 해요.",
+"en": "He was so nice. He had long blond hair and a green cardigan.",
+"kind": "note"
+},
+{
+"ko": "긴 금발 남자라. 좋아, 마음에 들어.",
+"en": "A guy with long blond hair. Okay, I like it.",
+"kind": "line"
+},
+{
+"ko": "guy = 남자.",
+"en": "A guy with long blond hair. Okay, I like it.",
+"kind": "note"
+},
+{
+"ko": "남자? 아니, 아니. 그 사람 여자야.",
+"en": "A guy? No, no. He is a woman.",
+"kind": "line"
+},
+{
+"ko": "그럼 'she'라고 해야지, {name}. She was nice. She had long hair.",
+"en": "Then say \"she,\" {name}. She was nice. She had long hair.",
+"kind": "line"
+},
+{
+"ko": "남자는 he, 여자는 she. 한국어처럼 빼먹을 수 없어요.",
+"en": "Then say \"she,\" {name}. She was nice. She had long hair.",
+"kind": "note"
+},
+{
+"ko": "맞다, she. 미안. 한국어에서는 'he'나 'she'를 잘 안 쓰거든.",
+"en": "Right, she. Sorry. In Korean, we don't really say \"he\" or \"she.\"",
+"kind": "line"
+},
+{
+"ko": "정말? 알았어. 그래서 그 사람이 뭘 했는데?",
+"en": "Really? Okay. So what did she do?",
+"kind": "line"
+},
+{
+"ko": "그 사람이 (그 남자) 책을 떨어뜨려서 내가 주워 줬어.",
+"en": "She dropped his book, and I picked it up.",
+"kind": "line"
+},
+{
+"ko": "his = 그 남자의, her = 그 여자의. 여기서는 her book이 맞아요.",
+"en": "She dropped his book, and I picked it up.",
+"kind": "note"
+},
+{
+"ko": "'그 남자' 책? 누구 책? 남자도 있었어?",
+"en": "His book? Whose book? Was there a guy, too?",
+"kind": "line"
+},
+{
+"ko": "Whose ~? = 누구의 ~?",
+"en": "His book? Whose book? Was there a guy, too?",
+"kind": "note"
+},
+{
+"ko": "아니! 자기 책. 자기 책을 떨어뜨렸어. 그리고 나한테 자기 번호를 줬어.",
+"en": "No! Her book. She dropped her book. Then she gave me her number.",
+"kind": "line"
+},
+{
+"ko": "she → her로 맞춰요: She dropped her book.",
+"en": "No! Her book. She dropped her book. Then she gave me her number.",
+"kind": "note"
+},
+{
+"ko": "어디 봐. 오오오, 공일구팔… 잠깐. 이거 내 친구 에마잖아!",
+"en": "Let me see. Five five five, oh one nine eight... Wait. That's my friend Emma!",
+"kind": "line"
+},
+{
+"ko": "그 남자를 알아? 아니, 그 여자. 그 사람을 알아?",
+"en": "You know him? I mean, her. You know her?",
+"kind": "line"
+},
+{
+"ko": "주어는 he / she, 목적어는 him / her. I mean, ~ = 아니 그러니까.",
+"en": "You know him? I mean, her. You know her?",
+"kind": "note"
+},
+{
+"ko": "방금 나한테 문자 왔어. '오늘 서점에서 누구 만났어. 그 사람 너무 귀여웠어.'",
+"en": "She just texted me. \"I met someone at the bookstore today. They were so cute.\"",
+"kind": "line"
+},
+{
+"ko": "text = 문자를 보내다.",
+"en": "She just texted me. \"I met someone at the bookstore today. They were so cute.\"",
+"kind": "note"
+},
+{
+"ko": "They? 한 사람이 더 있었어?",
+"en": "They? Was there another person?",
+"kind": "line"
+},
+{
+"ko": "아니. 'he'라고도 'she'라고도 안 하니까 'they'인 거야. 그리고 그 'they'가 바로 너야, {name}.",
+"en": "No. She didn't say \"he\" or \"she,\" so it's \"they.\" And \"they\" is you, {name}.",
+"kind": "line"
+},
+{
+"ko": "성별을 말하지 않거나 모를 때는 한 사람이어도 they를 써요.",
+"en": "No. She didn't say \"he\" or \"she,\" so it's \"they.\" And \"they\" is you, {name}.",
+"kind": "note"
+},
+{
+"ko": "Yes와 No 필수 다이얼로그 · Yes, I Don't",
+"en": "{name}, you don't have plans on Friday, do you? / Yes. / Oh. You do. Okay... never mind.",
+"kind": "title"
+},
+{
+"ko": "서점 안 카페. 에마가 책을 품에 안은 채 나에게 금요일 계획을 묻는다. 나는 한국어 식으로 '네'라고 대답한다.",
+"en": "{name}, you don't have plans on Friday, do you? / Yes. / Oh. You do. Okay... never mind.",
+"kind": "scene"
+},
+{
+"ko": "{name}, 금요일에 약속 없지, 그렇지?",
+"en": "{name}, you don't have plans on Friday, do you?",
+"kind": "line"
+},
+{
+"ko": "~, do you? = 그렇지? 하고 확인하는 말. plans = 약속, 계획.",
+"en": "{name}, you don't have plans on Friday, do you?",
+"kind": "note"
+},
+{
+"ko": "응.",
+"en": "Yes.",
+"kind": "line"
+},
+{
+"ko": "한국어로는 '응, 없어'지만 영어 Yes는 '있어'로 들려요.",
+"en": "Yes.",
+"kind": "note"
+},
+{
+"ko": "아. 있구나. 알았어… 아니야, 됐어.",
+"en": "Oh. You do. Okay... never mind.",
+"kind": "line"
+},
+{
+"ko": "Never mind. = 됐어, 신경 쓰지 마.",
+"en": "Oh. You do. Okay... never mind.",
+"kind": "note"
+},
+{
+"ko": "아니, 아니! 내 말은, 응, 약속 없다고.",
+"en": "No, no! I mean, yes, I don't have plans.",
+"kind": "line"
+},
+{
+"ko": "'응, 없어'? 그래서… 둘 중에 어느 쪽이야?",
+"en": "\"Yes, I don't\"? So... which one is it?",
+"kind": "line"
+},
+{
+"ko": "영어에는 Yes, I don't.라는 대답이 없어요.",
+"en": "\"Yes, I don't\"? So... which one is it?",
+"kind": "note"
+},
+{
+"ko": "한국어에서 '응'은 '네 말이 맞아'라는 뜻이야. 네 말이 맞아. 약속 없어.",
+"en": "In Korean, \"yes\" means \"you're right.\" You're right. I have no plans.",
+"kind": "line"
+},
+{
+"ko": "아! 영어에서는 내 질문은 잊어. 사실만 말해. 'No, I don't.'",
+"en": "Oh! In English, forget my question. Just say what's true. \"No, I don't.\"",
+"kind": "line"
+},
+{
+"ko": "질문이 긍정이든 부정이든, 사실이 '없다'면 No, '있다'면 Yes.",
+"en": "Oh! In English, forget my question. Just say what's true. \"No, I don't.\"",
+"kind": "note"
+},
+{
+"ko": "아니, 없어. 금요일에 시간 돼.",
+"en": "No, I don't. I'm free on Friday.",
+"kind": "line"
+},
+{
+"ko": "I'm free. = 시간 돼.",
+"en": "No, I don't. I'm free on Friday.",
+"kind": "note"
+},
+{
+"ko": "좋아. 연습해 보자. 너 무서운 영화 안 좋아하지, 그렇지?",
+"en": "Good. Let's practice. You don't like scary movies, do you?",
+"kind": "line"
+},
+{
+"ko": "응… 잠깐. 나 좋아하는데. 그럼 'Yes, I do'?",
+"en": "Yes... wait. I like them. So, \"Yes, I do\"?",
+"kind": "line"
+},
+{
+"ko": "좋아하면 Yes, I do. 한국어의 '아니, 좋아해'가 영어로는 Yes예요.",
+"en": "Yes... wait. I like them. So, \"Yes, I do\"?",
+"kind": "note"
+},
+{
+"ko": "그래, 좋아하는 거지. 완벽해. 하나만 더. 금요일에 나랑 한 편 보고 싶지 않아? 아니 그러니까… 네가 혹시…",
+"en": "Yes, you do. Perfect. One more. Don't you want to see one with me on Friday? I mean... if you...",
+"kind": "line"
+},
+{
+"ko": "Don't you want to ~? = ~하고 싶지 않아? one = a scary movie.",
+"en": "Yes, you do. Perfect. One more. Don't you want to see one with me on Friday? I mean... if you...",
+"kind": "note"
+},
+{
+"ko": "보고 싶어! 응, 보고 싶어!",
+"en": "Yes! Yes, I do!",
+"kind": "line"
+},
+{
+"ko": "잠깐. 그거 영어 'yes' 맞아?",
+"en": "Wait. Is that the English \"yes\"?",
+"kind": "line"
+},
+{
+"ko": "영어 yes야. 그리고 너, 내 옆에 앉아도 괜찮지, 그렇지?",
+"en": "The English one. And you don't mind sitting next to me, do you?",
+"kind": "line"
+},
+{
+"ko": "mind = 꺼리다, 싫어하다. mind로 물으면 No가 '괜찮아'예요.",
+"en": "The English one. And you don't mind sitting next to me, do you?",
+"kind": "note"
+},
+{
+"ko": "…응. 전혀 안 싫어.",
+"en": "...No. I don't mind at all.",
+"kind": "line"
+},
+{
+"ko": "No, I don't mind. = 응, 괜찮아. not ~ at all = 전혀 ~ 않다.",
+"en": "...No. I don't mind at all.",
+"kind": "note"
+},
+{
 "ko": "오늘 아파",
 "en": "I can't come today. I'm sick. / Oh no. Is it bad? / Not too bad. I just need to sleep.",
 "kind": "title"
@@ -5097,6 +5372,146 @@
 {
 "ko": "sign = 표지판, 문패. just in case = 혹시 몰라서.",
 "en": "We pay the rent. But I already made a sign for the front door. Just in case.",
+"kind": "note"
+},
+{
+"ko": "a와 the 필수 다이얼로그 · A Cake or the Cake?",
+"en": "{name}, did you eat the cake in the fridge? / Cake? Yes. I ate a cake today. / A cake, or the cake?",
+"kind": "title"
+},
+{
+"ko": "밤, 셰어하우스 부엌. 냉장고를 연 대니얼이 흰 상자가 가벼워진 것을 알아챈다. 나는 오늘 케이크를 먹긴 먹었다.",
+"en": "{name}, did you eat the cake in the fridge? / Cake? Yes. I ate a cake today. / A cake, or the cake?",
+"kind": "scene"
+},
+{
+"ko": "{name}, 냉장고에 있던 그 케이크 네가 먹었어?",
+"en": "{name}, did you eat the cake in the fridge?",
+"kind": "line"
+},
+{
+"ko": "the cake = 둘 다 아는 '그 케이크'. 냉장고도 집에 하나뿐이라 the fridge.",
+"en": "{name}, did you eat the cake in the fridge?",
+"kind": "note"
+},
+{
+"ko": "케이크? 응. 오늘 케이크 하나 먹었어.",
+"en": "Cake? Yes. I ate a cake today.",
+"kind": "line"
+},
+{
+"ko": "a cake = 어떤 케이크 하나.",
+"en": "Cake? Yes. I ate a cake today.",
+"kind": "note"
+},
+{
+"ko": "아무 케이크야, 그 케이크야?",
+"en": "A cake, or the cake?",
+"kind": "line"
+},
+{
+"ko": "뭐가 달라? 케이크가 케이크지.",
+"en": "What's the difference? Cake is cake.",
+"kind": "line"
+},
+{
+"ko": "What's the difference? = 뭐가 달라?",
+"en": "What's the difference? Cake is cake.",
+"kind": "note"
+},
+{
+"ko": "'a cake'는 아무 케이크나. 'the cake'는 우리 냉장고에 있던 그거. 흰 상자에 든 거.",
+"en": "\"A cake\" is any cake. \"The cake\" is the one in our fridge. In the white box.",
+"kind": "line"
+},
+{
+"ko": "a = 여러 개 중 아무거나 하나, the = 너도 나도 아는 바로 그것. 한국어의 '그'에 가까워요.",
+"en": "\"A cake\" is any cake. \"The cake\" is the one in our fridge. In the white box.",
+"kind": "note"
+},
+{
+"ko": "아. 그럼… 그 케이크 먹었어.",
+"en": "Oh. Then... I ate the cake.",
+"kind": "line"
+},
+{
+"ko": "통째로 다?",
+"en": "The whole cake?",
+"kind": "line"
+},
+{
+"ko": "whole = 전부, 통째로.",
+"en": "The whole cake?",
+"kind": "note"
+},
+{
+"ko": "아니, 아니! 한 조각 남았어.",
+"en": "No, no! There's a piece left.",
+"kind": "line"
+},
+{
+"ko": "a piece = 한 조각. cake를 조각으로 셀 때는 a piece of cake.",
+"en": "No, no! There's a piece left.",
+"kind": "note"
+},
+{
+"ko": "보이네. 아주 작은 조각이.",
+"en": "I see it. It's a very small piece.",
+"kind": "line"
+},
+{
+"ko": "진짜 미안해. 내일 새 케이크 하나 사 줄게.",
+"en": "I'm so sorry. I'll buy you a new cake tomorrow.",
+"kind": "line"
+},
+{
+"ko": "아직 정해지지 않은 새것이라 a new cake.",
+"en": "I'm so sorry. I'll buy you a new cake tomorrow.",
+"kind": "note"
+},
+{
+"ko": "상자에 쪽지 붙어 있는 거 봤어?",
+"en": "Did you see a note on the box?",
+"kind": "line"
+},
+{
+"ko": "처음 말하는 것은 a: a note. note = 쪽지, 메모.",
+"en": "Did you see a note on the box?",
+"kind": "note"
+},
+{
+"ko": "쪽지는 봤지. 읽진 않았어. 넌 뭐에든 네 이름을 써 붙이잖아.",
+"en": "I saw the note. I didn't read it. You put your name on everything.",
+"kind": "line"
+},
+{
+"ko": "방금 말한 그 쪽지라서 the note. 처음엔 a, 다시 말할 땐 the.",
+"en": "I saw the note. I didn't read it. You put your name on everything.",
+"kind": "note"
+},
+{
+"ko": "지금 읽어 봐.",
+"en": "Read it now.",
+"kind": "line"
+},
+{
+"ko": "'생일 축하해, {name}'… 잠깐. 이거 내 이름인데.",
+"en": "It says... \"Happy birthday, {name}.\" Wait. That's my name.",
+"kind": "line"
+},
+{
+"ko": "It says ~ = ~라고 쓰여 있다.",
+"en": "It says... \"Happy birthday, {name}.\" Wait. That's my name.",
+"kind": "note"
+},
+{
+"ko": "내일 주려던 깜짝 선물이었어. 생일 축하해. 그 조각에 꽂을 초 하나 가져올게.",
+"en": "It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece.",
+"kind": "line"
+},
+{
+"ko": "a candle(초 아무거나 하나) + the piece(남은 바로 그 조각). 한 문장에 a와 the가 다 있어요.",
+"en": "It was a surprise for tomorrow. Happy birthday. I'll get a candle for the piece.",
 "kind": "note"
 },
 {
@@ -6397,6 +6812,291 @@
 {
 "ko": "free = 공짜인. 여기서는 '손으로 들고 가면 돈이 안 든다'는 농담.",
 "en": "No problem. Hands are free.",
+"kind": "note"
+},
+{
+"ko": "발음 필수 다이얼로그 · Fries, Not a Prize",
+"en": "Hi there. What can I get you? / A cheeseburger. And fries. Lots of fries. / And for you?",
+"kind": "title"
+},
+{
+"ko": "브루클린의 동네 다이너. 나와 제이크가 자리에 앉자 서버가 주문을 받으러 온다. 나는 감자튀김과 밥이 먹고 싶을 뿐이다.",
+"en": "Hi there. What can I get you? / A cheeseburger. And fries. Lots of fries. / And for you?",
+"kind": "scene"
+},
+{
+"ko": "어서 오세요. 뭐 드릴까요?",
+"en": "Hi there. What can I get you?",
+"kind": "line"
+},
+{
+"ko": "What can I get you? = 주문받을 때 쓰는 말.",
+"en": "Hi there. What can I get you?",
+"kind": "note"
+},
+{
+"ko": "치즈버거요. 그리고 감자튀김. 감자튀김 많이요.",
+"en": "A cheeseburger. And fries. Lots of fries.",
+"kind": "line"
+},
+{
+"ko": "손님은요?",
+"en": "And for you?",
+"kind": "line"
+},
+{
+"ko": "같은 걸로요. 치즈버거랑 상 하나 주세요.",
+"en": "Same. A cheeseburger and a prize, please.",
+"kind": "line"
+},
+{
+"ko": "fries를 p로 소리 내면 prize(상)로 들려요.",
+"en": "Same. A cheeseburger and a prize, please.",
+"kind": "note"
+},
+{
+"ko": "상이요? 손님, 상은 뭘 이겨야 받죠.",
+"en": "A prize? Honey, you have to win something first.",
+"kind": "line"
+},
+{
+"ko": "win = 이기다, (상을) 타다.",
+"en": "A prize? Honey, you have to win something first.",
+"kind": "note"
+},
+{
+"ko": "프라이즈. 윗니를 아랫입술에 대. 프프-라이즈.",
+"en": "Fries. Put your top teeth on your bottom lip. Fff-ries.",
+"kind": "line"
+},
+{
+"ko": "f = 윗니를 아랫입술에 살짝 대고 바람을 내요. p = 두 입술을 붙였다 떼요.",
+"en": "Fries. Put your top teeth on your bottom lip. Fff-ries.",
+"kind": "note"
+},
+{
+"ko": "프프… 프라이즈. 치즈버거랑 감자튀김 주세요.",
+"en": "Fff... fries. A cheeseburger and fries, please.",
+"kind": "line"
+},
+{
+"ko": "그렇죠. 더 필요한 거 있으세요?",
+"en": "There you go. Anything else?",
+"kind": "line"
+},
+{
+"ko": "There you go. = 바로 그거예요. Anything else? = 더 필요한 거 있어요?",
+"en": "There you go. Anything else?",
+"kind": "note"
+},
+{
+"ko": "네. 이도 한 접시 곁들여 주세요.",
+"en": "Yes. A side of lice, please.",
+"kind": "line"
+},
+{
+"ko": "rice를 l로 소리 내면 lice(머릿니)로 들려요.",
+"en": "Yes. A side of lice, please.",
+"kind": "note"
+},
+{
+"ko": "이요? 우리 주방에는 없어야 할 텐데요.",
+"en": "Lice? Not in my kitchen, I hope.",
+"kind": "line"
+},
+{
+"ko": "I hope. = 그러길 바라요.",
+"en": "Lice? Not in my kitchen, I hope.",
+"kind": "note"
+},
+{
+"ko": "라이스. 혀가 아무 데도 닿으면 안 돼. 르르-라이스.",
+"en": "Rice. Don't let your tongue touch anything. Rrr-ice.",
+"kind": "line"
+},
+{
+"ko": "r = 혀끝이 입천장에 닿지 않아요. l = 혀끝을 윗니 뒤에 딱 붙여요.",
+"en": "Rice. Don't let your tongue touch anything. Rrr-ice.",
+"kind": "note"
+},
+{
+"ko": "르르… 라이스. 라이스! 감자튀김이랑 밥!",
+"en": "Rrr... rice. Rice! Fries and rice!",
+"kind": "line"
+},
+{
+"ko": "완벽해요. 치즈버거 둘, 감자튀김, 밥 한 접시. 금방 나와요.",
+"en": "Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.",
+"kind": "line"
+},
+{
+"ko": "a side of ~ = 곁들이는 ~. Coming right up. = 금방 가져다드릴게요.",
+"en": "Perfect. Two cheeseburgers, fries, and a side of rice. Coming right up.",
+"kind": "note"
+},
+{
+"ko": "여기 나왔습니다. 감자튀김, 밥… 그리고 파이 한 조각. 서비스예요.",
+"en": "Here you go. Fries, rice... and a slice of pie. On the house.",
+"kind": "line"
+},
+{
+"ko": "on the house = 가게가 그냥 주는, 서비스로.",
+"en": "Here you go. Fries, rice... and a slice of pie. On the house.",
+"kind": "note"
+},
+{
+"ko": "파이요? 저 파이는 안 시켰는데요.",
+"en": "Pie? But I didn't order pie.",
+"kind": "line"
+},
+{
+"ko": "order = 주문하다.",
+"en": "Pie? But I didn't order pie.",
+"kind": "note"
+},
+{
+"ko": "'fries'를 세 번이나 말해서 제대로 해냈잖아요. 그게 손님 상이에요.",
+"en": "You said \"fries\" three times to get it right. That's your prize.",
+"kind": "line"
+},
+{
+"ko": "get it right = 제대로 해내다. 이번엔 진짜 prize(상).",
+"en": "You said \"fries\" three times to get it right. That's your prize.",
+"kind": "note"
+},
+{
+"ko": "How are you? 필수 다이얼로그 · Good, You?",
+"en": "Hi, how are you today? / Not so good. I slept for only four hours, and my back hurts. / Oh. Um... I'm sorry to hear that. Do you need a bag?",
+"kind": "title"
+},
+{
+"ko": "브루클린 동네 슈퍼 계산대. 계산원이 웃으며 인사하자 나는 질문을 받았다고 생각하고 성실하게 대답하기 시작한다. 뒤에 서 있던 마야가 끼어든다.",
+"en": "Hi, how are you today? / Not so good. I slept for only four hours, and my back hurts. / Oh. Um... I'm sorry to hear that. Do you need a bag?",
+"kind": "scene"
+},
+{
+"ko": "안녕하세요, 오늘 어떠세요?",
+"en": "Hi, how are you today?",
+"kind": "line"
+},
+{
+"ko": "가게 계산대에서 거의 매번 듣는 인사예요.",
+"en": "Hi, how are you today?",
+"kind": "note"
+},
+{
+"ko": "별로 안 좋아요. 네 시간밖에 못 잤고, 허리도 아파요.",
+"en": "Not so good. I slept for only four hours, and my back hurts.",
+"kind": "line"
+},
+{
+"ko": "My ~ hurts. = ~가 아파요.",
+"en": "Not so good. I slept for only four hours, and my back hurts.",
+"kind": "note"
+},
+{
+"ko": "아. 음… 그것참 안됐네요. 봉투 필요하세요?",
+"en": "Oh. Um... I'm sorry to hear that. Do you need a bag?",
+"kind": "line"
+},
+{
+"ko": "I'm sorry to hear that. = 안 좋은 소식을 들었을 때 하는 말.",
+"en": "Oh. Um... I'm sorry to hear that. Do you need a bag?",
+"kind": "note"
+},
+{
+"ko": "그리고 오늘 아침에 휴대폰 액정이 깨졌어요. 그러니까 제가 어떠냐면, 음…",
+"en": "And my phone screen broke this morning. So, how am I? Hmm...",
+"kind": "line"
+},
+{
+"ko": "{name}, 그만. 진짜로 묻는 게 아니야. 그냥 인사하는 거야.",
+"en": "{name}, stop. She's not really asking. She's just saying hi.",
+"kind": "line"
+},
+{
+"ko": "say hi = 인사하다.",
+"en": "{name}, stop. She's not really asking. She's just saying hi.",
+"kind": "note"
+},
+{
+"ko": "근데 '어떠세요?' 하고 물어봤잖아.",
+"en": "But she asked, \"How are you?\"",
+"kind": "line"
+},
+{
+"ko": "그건 '안녕하세요'라는 뜻이야. 'Good, you?' 하면 돼. 그게 끝이야.",
+"en": "It means \"hello.\" You say, \"Good, you?\" That's it.",
+"kind": "line"
+},
+{
+"ko": "Good, you? = Good, how are you?를 줄인 말. That's it. = 그게 다야.",
+"en": "It means \"hello.\" You say, \"Good, you?\" That's it.",
+"kind": "note"
+},
+{
+"ko": "내가 안 좋아도?",
+"en": "Even if I'm not good?",
+"kind": "line"
+},
+{
+"ko": "even if ~ = ~라고 해도.",
+"en": "Even if I'm not good?",
+"kind": "note"
+},
+{
+"ko": "너희 집 부엌에 불이 났어도. 'Good, you?'",
+"en": "Even if your kitchen is on fire. \"Good, you?\"",
+"kind": "line"
+},
+{
+"ko": "on fire = 불이 난.",
+"en": "Even if your kitchen is on fire. \"Good, you?\"",
+"kind": "note"
+},
+{
+"ko": "우리 다시 해 봐요. 안녕하세요, 오늘 어떠세요?",
+"en": "Let's try that again. Hi, how are you today?",
+"kind": "line"
+},
+{
+"ko": "좋아요, 그쪽은요?",
+"en": "Good, you?",
+"kind": "line"
+},
+{
+"ko": "좋아요, 고마워요! 좋은 하루 보내세요.",
+"en": "Good, thanks! Have a nice day.",
+"kind": "line"
+},
+{
+"ko": "여기까지가 인사 한 세트예요. 서로 Good 하고 끝.",
+"en": "Good, thanks! Have a nice day.",
+"kind": "note"
+},
+{
+"ko": "봤지? 그리고 누가 'What's up?' 하면 'Not much.' 하면 돼.",
+"en": "See? And if someone says, \"What's up?\" you say, \"Not much.\"",
+"kind": "line"
+},
+{
+"ko": "What's up? = 친구 사이의 인사. 위를 쳐다보지 마세요. 답은 Not much.",
+"en": "See? And if someone says, \"What's up?\" you say, \"Not much.\"",
+"kind": "note"
+},
+{
+"ko": "Not much. 알았어. 그럼 마야… 넌 어때?",
+"en": "Not much. Got it. So, Maya... how are you?",
+"kind": "line"
+},
+{
+"ko": "말 그대로 최악이야. 앉아 봐. 이거 한 시간 걸려.",
+"en": "Literally the worst. Sit down. This is going to take an hour.",
+"kind": "line"
+},
+{
+"ko": "친한 친구가 따로 물으면 진짜 대답이 돌아와요. the worst = 최악.",
+"en": "Literally the worst. Sit down. This is going to take an hour.",
 "kind": "note"
 },
 {

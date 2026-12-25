@@ -1,0 +1,490 @@
+{
+ "id": "tv_07",
+ "written_by": "fable",
+ "by": "fable",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "title": "he와 she 필수 다이얼로그 · He? She? They?",
+ "emoji": "📚",
+ "scene": "마야가 일하는 카페 계산대. 내가 오늘 서점에서 만난 사람 이야기를 꺼내는데, he와 she가 자꾸 뒤섞인다.",
+ "goal": "남자는 he · his, 여자는 she · her로 가리키고, 성별을 말하지 않을 때는 they를 쓴다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maya"
+ },
+ "register": "casual",
+ "twist": 1,
+ "twist_note": "내가 번호를 받은 그 사람은 마야의 친구 에마였고, 에마도 방금 마야에게 '서점에서 만난 사람이 귀여웠다'고 문자를 보냈다. 그 문자 속 they가 바로 내가다.",
+ "twist_type": "punchline",
+ "keys": [
+  {
+   "expr": "he / she",
+   "def": "he for a man or boy, she for a woman or girl",
+   "ko": "그 (남자) / 그 (여자)"
+  },
+  {
+   "expr": "his / her",
+   "def": "belonging to him / belonging to her",
+   "ko": "그 남자의 / 그 여자의"
+  },
+  {
+   "expr": "Whose book?",
+   "def": "a question to ask who something belongs to",
+   "ko": "누구 책?"
+  },
+  {
+   "expr": "they",
+   "def": "one person, when you don't say he or she",
+   "ko": "그 사람 (성별을 말하지 않을 때)"
+  },
+  {
+   "expr": "Tell me everything.",
+   "def": "said when you want to hear the whole story",
+   "ko": "전부 다 말해 봐"
+  },
+  {
+   "expr": "I mean, ...",
+   "def": "used to correct what you just said",
+   "ko": "아니 그러니까, 내 말은"
+  }
+ ],
+ "expressions": [
+  "he / she",
+  "his / her",
+  "Whose book?",
+  "they",
+  "Tell me everything.",
+  "I mean, ..."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "en": "Maya! I met someone at the bookstore today.",
+   "ko": "마야! 나 오늘 서점에서 누구 만났어.",
+   "note": "someone = 어떤 사람, 누군가.",
+   "lemmas": [
+    [
+     "met",
+     "meet",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "bookstore",
+     "bookstore",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "en": "Oh my god. Tell me everything.",
+   "ko": "세상에. 하나도 빼지 말고 다 말해.",
+   "note": "",
+   "lemmas": [
+    [
+     "god",
+     "god",
+     ""
+    ],
+    [
+     "Tell",
+     "tell",
+     ""
+    ],
+    [
+     "everything",
+     "everything",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "en": "He was so nice. He had long blond hair and a green cardigan.",
+   "ko": "그 사람 진짜 친절했어. 긴 금발에 초록색 카디건을 입었어.",
+   "note": "한국어로는 그냥 '그 사람'이지만 영어는 he와 she 중에 골라야 해요.",
+   "lemmas": [
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "blond",
+     "blond",
+     ""
+    ],
+    [
+     "hair",
+     "hair",
+     ""
+    ],
+    [
+     "green",
+     "green",
+     ""
+    ],
+    [
+     "cardigan",
+     "cardigan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "en": "A guy with long blond hair. Okay, I like it.",
+   "ko": "긴 금발 남자라. 좋아, 마음에 들어.",
+   "note": "guy = 남자.",
+   "lemmas": [
+    [
+     "guy",
+     "guy",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "blond",
+     "blond",
+     ""
+    ],
+    [
+     "hair",
+     "hair",
+     ""
+    ],
+    [
+     "like",
+     "like",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "en": "A guy? No, no. He is a woman.",
+   "ko": "남자? 아니, 아니. 그 사람 여자야.",
+   "note": "",
+   "lemmas": [
+    [
+     "guy",
+     "guy",
+     ""
+    ],
+    [
+     "woman",
+     "woman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "en": "Then say \"she,\" {name}. She was nice. She had long hair.",
+   "ko": "그럼 'she'라고 해야지, {name}. She was nice. She had long hair.",
+   "note": "남자는 he, 여자는 she. 한국어처럼 빼먹을 수 없어요.",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ],
+    [
+     "nice",
+     "nice",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "hair",
+     "hair",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "en": "Right, she. Sorry. In Korean, we don't really say \"he\" or \"she.\"",
+   "ko": "맞다, she. 미안. 한국어에서는 'he'나 'she'를 잘 안 쓰거든.",
+   "note": "",
+   "lemmas": [
+    [
+     "Right",
+     "right",
+     ""
+    ],
+    [
+     "Sorry",
+     "sorry",
+     ""
+    ],
+    [
+     "Korean",
+     "korean",
+     ""
+    ],
+    [
+     "really",
+     "real",
+     ""
+    ],
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "en": "Really? Okay. So what did she do?",
+   "ko": "정말? 알았어. 그래서 그 사람이 뭘 했는데?",
+   "note": "",
+   "lemmas": [
+    [
+     "Really",
+     "real",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "en": "She dropped his book, and I picked it up.",
+   "ko": "그 사람이 (그 남자) 책을 떨어뜨려서 내가 주워 줬어.",
+   "note": "his = 그 남자의, her = 그 여자의. 여기서는 her book이 맞아요.",
+   "lemmas": [
+    [
+     "dropped",
+     "drop",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "picked",
+     "pick",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "en": "His book? Whose book? Was there a guy, too?",
+   "ko": "'그 남자' 책? 누구 책? 남자도 있었어?",
+   "note": "Whose ~? = 누구의 ~?",
+   "lemmas": [
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "guy",
+     "guy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "en": "No! Her book. She dropped her book. Then she gave me her number.",
+   "ko": "아니! 자기 책. 자기 책을 떨어뜨렸어. 그리고 나한테 자기 번호를 줬어.",
+   "note": "she → her로 맞춰요: She dropped her book.",
+   "lemmas": [
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "dropped",
+     "drop",
+     ""
+    ],
+    [
+     "book",
+     "book",
+     ""
+    ],
+    [
+     "gave",
+     "give",
+     ""
+    ],
+    [
+     "number",
+     "number",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "en": "Let me see. Five five five, oh one nine eight... Wait. That's my friend Emma!",
+   "ko": "어디 봐. 오오오, 공일구팔… 잠깐. 이거 내 친구 에마잖아!",
+   "note": "",
+   "lemmas": [
+    [
+     "Let",
+     "let",
+     ""
+    ],
+    [
+     "see",
+     "see",
+     ""
+    ],
+    [
+     "Wait",
+     "wait",
+     ""
+    ],
+    [
+     "friend",
+     "friend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "en": "You know him? I mean, her. You know her?",
+   "ko": "그 남자를 알아? 아니, 그 여자. 그 사람을 알아?",
+   "note": "주어는 he / she, 목적어는 him / her. I mean, ~ = 아니 그러니까.",
+   "lemmas": [
+    [
+     "know",
+     "know",
+     ""
+    ],
+    [
+     "mean",
+     "mean",
+     ""
+    ],
+    [
+     "know",
+     "know",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "en": "She just texted me. \"I met someone at the bookstore today. They were so cute.\"",
+   "ko": "방금 나한테 문자 왔어. '오늘 서점에서 누구 만났어. 그 사람 너무 귀여웠어.'",
+   "note": "text = 문자를 보내다.",
+   "lemmas": [
+    [
+     "texted",
+     "text",
+     ""
+    ],
+    [
+     "met",
+     "meet",
+     ""
+    ],
+    [
+     "someone",
+     "someone",
+     ""
+    ],
+    [
+     "bookstore",
+     "bookstore",
+     ""
+    ],
+    [
+     "today",
+     "today",
+     ""
+    ],
+    [
+     "cute",
+     "cute",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "en": "They? Was there another person?",
+   "ko": "They? 한 사람이 더 있었어?",
+   "note": "",
+   "lemmas": [
+    [
+     "person",
+     "person",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "en": "No. She didn't say \"he\" or \"she,\" so it's \"they.\" And \"they\" is you, {name}.",
+   "ko": "아니. 'he'라고도 'she'라고도 안 하니까 'they'인 거야. 그리고 그 'they'가 바로 너야, {name}.",
+   "note": "성별을 말하지 않거나 모를 때는 한 사람이어도 they를 써요.",
+   "lemmas": [
+    [
+     "say",
+     "say",
+     ""
+    ]
+   ]
+  }
+ ],
+ "reviewed": "gemini 2026-12-21 (fable 반영)"
+}
