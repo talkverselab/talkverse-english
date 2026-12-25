@@ -112,11 +112,6 @@
           ""
         ],
         [
-          "bill",
-          "bill",
-          ""
-        ],
-        [
           "go",
           "go",
           ""
@@ -266,11 +261,6 @@
       "note": "quarter = 25센트 동전(1달러의 4분의 1).",
       "lemmas": [
         [
-          "quarter",
-          "quarter",
-          ""
-        ],
-        [
           "twenty",
           "twenty",
           ""
@@ -348,11 +338,6 @@
         [
           "Exact",
           "exact",
-          ""
-        ],
-        [
-          "change",
-          "change",
           ""
         ]
       ]

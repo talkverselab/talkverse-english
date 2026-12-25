@@ -72,11 +72,6 @@
    "dict": true,
    "lemmas": [
     [
-     "Well",
-     "well",
-     ""
-    ],
-    [
      "train",
      "train",
      ""
@@ -338,7 +333,7 @@
    "lemmas": [
     [
      "bad",
-     "worse",
+     "bad",
      ""
     ]
    ]

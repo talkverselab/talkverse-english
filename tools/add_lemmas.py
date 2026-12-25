@@ -18,7 +18,8 @@ except ImportError:  # wordfreq 가 없으면 단어장만으로 판단
         return 3.0 if w in VOCAB else 0.0
 
 VAR = re.compile(r'\{[a-z_]+\}')
-TOKEN = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?")
+TOKEN = re.compile(r"[A-Za-zÀ-ÿ]+(?:'[A-Za-z]+)?")
+FIX = json.loads((ROOT / 'data/lemma_fix.json').read_text(encoding='utf-8'))  # {편id#턴: {표면형: 바른 기본형 또는 null(칩을 뺌)}} — 문장마다 본 것
 
 FUNCTION = set('''a an the this that these those my your his her its our their me him us them i you he she it we they
 to of for at in on by from with as into about than and but or so if because when while where who whom whose which what how why
@@ -143,13 +144,15 @@ wife wives
 leaf leaves
 half halves
 shelf shelves
-better good best
-worse bad worst
-further far farther'''.splitlines():
+good better best
+bad worse worst
+far further farther'''.splitlines():
     parts = line.split()
     for p in parts[1:]:
         IRREGULAR.setdefault(p, parts[0])
-IRREGULAR.update({'better': 'good', 'best': 'good', 'worse': 'bad', 'worst': 'bad', 'left': 'leave', 'lives': 'life', 'leaves': 'leave', 'bit': 'bit'})  # a bit 이 bite 로 가지 않게(2026-11-22)
+IRREGULAR.update({'better': 'good', 'best': 'good', 'worse': 'bad', 'worst': 'bad', 'left': 'leave', 'lives': 'life', 'leaves': 'leave', 'bit': 'bit',
+    # 줄이면 다른 낱말이 되는 것(uk 12-26 WORDCHECK2 다 — news>new, staring>star …)
+    'staring': 'stare', 'stared': 'stare', 'added': 'add', 'adding': 'add', **{w: w for w in 'news bowling lively stuck hardly stuffed parking career goods accounting folder missing'.split()}})  # a bit 이 bite 로 가지 않게(2026-11-22)
 
 def load_vocab():
     out = {}
@@ -222,6 +225,8 @@ def main():
         d = json.load(open(f, encoding='utf-8')); ch = False
         for t in d['turns']:
             out = lemmas(t.get('tl') or t.get('en') or '')
+            fx = FIX.get(f"{d['id']}#{t['num']}", {})
+            out = [[s, fx.get(s) or b, r] for s, b, r in out if fx.get(s, b) is not None]
             for s, b, _ in out:
                 tot += 1
                 if b in VOCAB: hit += 1

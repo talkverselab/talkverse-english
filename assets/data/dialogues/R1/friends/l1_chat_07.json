@@ -169,7 +169,7 @@
    "lemmas": [
     [
      "good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -200,13 +200,7 @@
    "ui": "bubble",
    "emotion": "cheerful",
    "key": true,
-   "lemmas": [
-    [
-     "works",
-     "work",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 8,

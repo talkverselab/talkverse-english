@@ -121,11 +121,6 @@
    "key": true,
    "lemmas": [
     [
-     "cover",
-     "cover",
-     ""
-    ],
-    [
      "sister",
      "sister",
      ""
@@ -205,11 +200,6 @@
    "key": true,
    "lemmas": [
     [
-     "afraid",
-     "afraid",
-     ""
-    ],
-    [
      "parents",
      "parent",
      ""
@@ -222,11 +212,6 @@
     [
      "visit",
      "visit",
-     ""
-    ],
-    [
-     "booked",
-     "book",
      ""
     ],
     [
@@ -334,11 +319,6 @@
     [
      "ask",
      "ask",
-     ""
-    ],
-    [
-     "right",
-     "right",
      ""
     ]
    ]

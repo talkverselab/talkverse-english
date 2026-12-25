@@ -181,13 +181,7 @@
    "ui": "bubble",
    "emotion": "gentle",
    "key": true,
-   "lemmas": [
-    [
-     "Poor",
-     "poor",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 7,
@@ -221,7 +215,7 @@
    "lemmas": [
     [
      "Good",
-     "better",
+     "good",
      ""
     ],
     [

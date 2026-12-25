@@ -133,11 +133,6 @@
      ""
     ],
     [
-     "course",
-     "course",
-     ""
-    ],
-    [
      "remember",
      "remember",
      ""
@@ -280,13 +275,7 @@
    "new": [],
    "ui": "bubble",
    "emotion": "surprised",
-   "lemmas": [
-    [
-     "Right",
-     "right",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 10,

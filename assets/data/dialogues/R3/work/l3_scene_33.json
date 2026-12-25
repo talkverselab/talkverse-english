@@ -205,11 +205,6 @@
    "key": true,
    "lemmas": [
     [
-     "used",
-     "used",
-     ""
-    ],
-    [
      "new",
      "new",
      ""
@@ -271,7 +266,7 @@
     ],
     [
      "good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -455,11 +450,6 @@
    "key": true,
    "lemmas": [
     [
-     "Well",
-     "well",
-     ""
-    ],
-    [
      "said",
      "say",
      ""
@@ -467,11 +457,6 @@
     [
      "stays",
      "stay",
-     ""
-    ],
-    [
-     "right",
-     "right",
      ""
     ]
    ]

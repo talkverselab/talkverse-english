@@ -130,7 +130,7 @@
     ],
     [
      "good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -151,11 +151,6 @@
    "emotion": "neutral",
    "key": true,
    "lemmas": [
-    [
-     "moving",
-     "move",
-     ""
-    ],
     [
      "next",
      "next",
@@ -223,18 +218,8 @@
      ""
     ],
     [
-     "work",
-     "work",
-     ""
-    ],
-    [
      "great",
      "great",
-     ""
-    ],
-    [
-     "shape",
-     "shape",
      ""
     ]
    ]

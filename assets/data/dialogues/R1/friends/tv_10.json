@@ -94,13 +94,7 @@
    "en": "Oh. You do. Okay... never mind.",
    "ko": "아. 있구나. 알았어… 아니야, 됐어.",
    "note": "Never mind. = 됐어, 신경 쓰지 마.",
-   "lemmas": [
-    [
-     "mind",
-     "mind",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 4,
@@ -225,7 +219,7 @@
    "lemmas": [
     [
      "Good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -348,11 +342,6 @@
      ""
     ],
     [
-     "mind",
-     "mind",
-     ""
-    ],
-    [
      "sitting",
      "sit",
      ""
@@ -370,13 +359,7 @@
    "en": "...No. I don't mind at all.",
    "ko": "…응. 전혀 안 싫어.",
    "note": "No, I don't mind. = 응, 괜찮아. not ~ at all = 전혀 ~ 않다.",
-   "lemmas": [
-    [
-     "mind",
-     "mind",
-     ""
-    ]
-   ]
+   "lemmas": []
   }
  ],
  "reviewed": "gemini 2026-12-21 (fable 반영)"

@@ -52,11 +52,6 @@
      ""
     ],
     [
-     "meaning",
-     "mean",
-     ""
-    ],
-    [
      "bring",
      "bring",
      ""
@@ -213,7 +208,7 @@
    "lemmas": [
     [
      "good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -355,11 +350,6 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "mind",
-     "mind",
-     ""
-    ],
-    [
      "asking",
      "ask",
      ""
@@ -394,11 +384,6 @@
     [
      "big",
      "big",
-     ""
-    ],
-    [
-     "round",
-     "round",
      ""
     ]
    ]
@@ -526,11 +511,6 @@
    "new": [],
    "emotion": "teasing",
    "lemmas": [
-    [
-     "booked",
-     "book",
-     ""
-    ],
     [
      "big",
      "big",

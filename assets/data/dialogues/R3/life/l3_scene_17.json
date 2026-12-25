@@ -91,11 +91,6 @@
      "week",
      "week",
      ""
-    ],
-    [
-     "work",
-     "work",
-     ""
     ]
    ]
   },
@@ -245,11 +240,6 @@
    "dict": true,
    "lemmas": [
     [
-     "right",
-     "right",
-     ""
-    ],
-    [
      "like",
      "like",
      ""
@@ -276,18 +266,7 @@
    "new": [],
    "emotion": "worried",
    "key": true,
-   "lemmas": [
-    [
-     "course",
-     "course",
-     ""
-    ],
-    [
-     "afraid",
-     "afraid",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 9,

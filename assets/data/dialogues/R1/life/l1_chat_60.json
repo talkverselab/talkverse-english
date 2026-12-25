@@ -101,11 +101,6 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "times",
-     "time",
-     ""
-    ],
-    [
      "result",
      "result",
      ""
@@ -143,11 +138,6 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "course",
-     "course",
-     ""
-    ],
-    [
      "power",
      "power",
      ""
@@ -178,11 +168,6 @@
    "emotion": "flustered",
    "key": true,
    "lemmas": [
-    [
-     "works",
-     "work",
-     ""
-    ],
     [
      "Forget",
      "forget",

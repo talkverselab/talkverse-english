@@ -175,13 +175,7 @@
    "ui": "bubble",
    "emotion": "gentle",
    "heart": true,
-   "lemmas": [
-    [
-     "right",
-     "right",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 8,

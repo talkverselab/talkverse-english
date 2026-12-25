@@ -39,13 +39,7 @@
    "tags": [],
    "new": [],
    "emotion": "neutral",
-   "lemmas": [
-    [
-     "set",
-     "set",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 2,
@@ -112,16 +106,6 @@
    "new": [],
    "emotion": "neutral",
    "lemmas": [
-    [
-     "Hot",
-     "hot",
-     ""
-    ],
-    [
-     "dogs",
-     "dog",
-     ""
-    ],
     [
      "dollar",
      "dollar",

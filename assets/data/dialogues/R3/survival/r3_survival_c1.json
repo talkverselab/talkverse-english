@@ -46,18 +46,8 @@
      ""
     ],
     [
-     "return",
-     "return",
-     ""
-    ],
-    [
      "jacket",
      "jacket",
-     ""
-    ],
-    [
-     "way",
-     "way",
      ""
     ],
     [
@@ -124,11 +114,6 @@
     [
      "need",
      "need",
-     ""
-    ],
-    [
-     "returns",
-     "return",
      ""
     ]
    ]
@@ -378,7 +363,7 @@
    "lemmas": [
     [
      "left",
-     "leave",
+     "left",
      ""
     ],
     [

@@ -103,13 +103,7 @@
    "tags": [],
    "new": [],
    "emotion": "worried",
-   "lemmas": [
-    [
-     "course",
-     "course",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 3,
@@ -347,7 +341,7 @@
     ],
     [
      "bad",
-     "worse",
+     "bad",
      ""
     ],
     [

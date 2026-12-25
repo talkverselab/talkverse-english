@@ -1,0 +1,594 @@
+{
+"r0_love_a1#2": {
+"hard": null
+},
+"r0_love_a2#3": {
+"treat": null
+},
+"r0_study_a1#2": {
+"course": null
+},
+"r0_travel_a1#2": {
+"course": null
+},
+"r0_work_a1#1": {
+"work": null
+},
+"r0_work_a1#5": {
+"time": null
+},
+"l1_chat_16#6": {
+"taste": null
+},
+"l1_chat_46#4": {
+"point": null
+},
+"l1_chat_49#2": {
+"course": null
+},
+"l1_chat_03#7": {
+"right": null
+},
+"l1_chat_07#7": {
+"works": null
+},
+"l1_chat_15#6": {
+"Poor": null
+},
+"l1_chat_18#3": {
+"course": null
+},
+"l1_chat_24#7": {
+"right": null
+},
+"r1_friends_c2#7": {
+"kidding": null
+},
+"r1_friends_c3#3": {
+"live": null
+},
+"r1_friends_c3#4": {
+"Live": null
+},
+"tv_03#12": {
+"works": null
+},
+"tv_10#3": {
+"mind": null
+},
+"tv_10#14": {
+"mind": null
+},
+"tv_10#15": {
+"mind": null
+},
+"l1_chat_34#1": {
+"moved": null
+},
+"l1_chat_44#3": {
+"lives": "live"
+},
+"l1_chat_48#4": {
+"time": null
+},
+"l1_chat_60#3": {
+"times": null
+},
+"l1_chat_60#5": {
+"course": null
+},
+"l1_chat_60#7": {
+"works": null
+},
+"tv_01#8": {
+"type": null
+},
+"tv_01#15": {
+"Well": null
+},
+"tv_06#8": {
+"left": null
+},
+"r1_love_a1#2": {
+"kidding": null,
+"right": null
+},
+"r1_love_a1#5": {
+"times": null
+},
+"r1_survival_s1#1": {
+"set": null
+},
+"r1_survival_s1#5": {
+"Hot": null,
+"dogs": null
+},
+"r1_survival_s3#4": {
+"right": null
+},
+"r1_survival_s5#1": {
+"work": null
+},
+"tv_04#3": {
+"bill": null
+},
+"tv_04#9": {
+"quarter": null
+},
+"tv_04#13": {
+"change": null
+},
+"tv_08#9": {
+"side": null
+},
+"tv_08#10": {
+"live": null
+},
+"tv_08#13": {
+"side": null,
+"right": null
+},
+"tv_08#14": {
+"house": null
+},
+"tv_08#16": {
+"times": null
+},
+"r1_travel_a2#2": {
+"course": null
+},
+"r1_work_a2#2": {
+"course": null
+},
+"l2_talk_09#2": {
+"left": null
+},
+"r2_culture_b1#5": {
+"works": null
+},
+"r2_friends_b1#8": {
+"left": null
+},
+"r2_friends_b1#10": {
+"Case": null
+},
+"r2_friends_b2#4": {
+"mind": null
+},
+"l2_talk_21#2": {
+"way": null
+},
+"l2_talk_21#3": {
+"right": null
+},
+"l2_talk_21#4": {
+"moved": null
+},
+"l2_chat_04#5": {
+"Well": null
+},
+"l2_chat_12#9": {
+"times": null
+},
+"l2_chat_22#8": {
+"sweet": null
+},
+"l2_chat_22#10": {
+"right": null
+},
+"l2_chat_24#4": {
+"left": null
+},
+"l2_chat_28#5": {
+"right": null
+},
+"l2_chat_30#4": {
+"course": null
+},
+"l2_chat_30#9": {
+"Right": null
+},
+"l2_talk_01#4": {
+"around": null
+},
+"l2_talk_05#2": {
+"sweet": null
+},
+"l2_talk_05#4": {
+"seeing": null,
+"right": null
+},
+"l2_talk_05#8": {
+"course": null
+},
+"l2_talk_25#10": {
+"right": null
+},
+"l2_talk_27#5": {
+"times": null
+},
+"r2_love_b1#1": {
+"Well": null
+},
+"r2_love_b2#3": {
+"Mind": null
+},
+"r2_love_b2#4": {
+"left": null
+},
+"r2_love_b3#5": {
+"deal": null
+},
+"r2_survival_b1#2": {
+"right": null
+},
+"r2_survival_b1#4": {
+"regular": null
+},
+"r2_travel_b1#8": {
+"kidding": null
+},
+"r2_travel_b1#9": {
+"check": null
+},
+"l3_scene_10#5": {
+"right": null
+},
+"l3_scene_10#8": {
+"leaves": null
+},
+"l3_scene_35#3": {
+"point": null
+},
+"r3_culture_c1#5": {
+"bits": null
+},
+"r3_culture_c1#7": {
+"alone": null
+},
+"r3_culture_c1#11": {
+"right": null
+},
+"r3_culture_c1#14": {
+"hot": null,
+"dogs": null
+},
+"l3_scene_08#8": {
+"right": null
+},
+"l3_scene_18#7": {
+"Poor": null
+},
+"l3_scene_24#10": {
+"right": null
+},
+"l3_scene_32#2": {
+"course": null
+},
+"l3_scene_40#1": {
+"Well": null
+},
+"r3_friends_c2#8": {
+"right": null
+},
+"l3_scene_01#9": {
+"left": null
+},
+"l3_scene_05#7": {
+"deal": null
+},
+"l3_scene_06#4": {
+"meaning": null
+},
+"l3_scene_06#10": {
+"right": null
+},
+"l3_scene_06#12": {
+"right": null
+},
+"l3_scene_07#2": {
+"course": null
+},
+"l3_scene_07#8": {
+"move": null
+},
+"l3_scene_07#12": {
+"move": null,
+"time": null
+},
+"l3_scene_16#4": {
+"hot": null
+},
+"l3_scene_17#1": {
+"work": null
+},
+"l3_scene_17#7": {
+"right": null
+},
+"l3_scene_17#8": {
+"course": null,
+"afraid": null
+},
+"l3_scene_19#6": {
+"times": null
+},
+"l3_scene_27#3": {
+"around": null
+},
+"l3_scene_28#3": {
+"right": null
+},
+"l3_scene_29#3": {
+"course": null
+},
+"l3_scene_29#8": {
+"works": null
+},
+"l3_scene_31#4": {
+"moving": null
+},
+"l3_scene_31#6": {
+"work": null,
+"shape": null
+},
+"l3_scene_38#7": {
+"moved": null
+},
+"l3_scene_38#10": {
+"Well": null
+},
+"r3_life_c1#7": {
+"right": null
+},
+"r3_life_c2#3": {
+"right": null
+},
+"r3_life_c2#10": {
+"leave": null
+},
+"l3_scene_30#2": {
+"times": null
+},
+"l3_scene_30#3": {
+"times": null
+},
+"l3_scene_30#9": {
+"sweet": null
+},
+"r3_love_b1#11": {
+"hot": null,
+"dog": null
+},
+"r3_love_c1#3": {
+"Well": null
+},
+"l3_scene_02#2": {
+"Mark": null
+},
+"l3_scene_02#3": {
+"right": null
+},
+"l3_scene_39#10": {
+"Well": null
+},
+"r3_study_c1#11": {
+"way": null
+},
+"r3_study_c1#14": {
+"correct": null
+},
+"r3_survival_c1#1": {
+"return": null,
+"way": null
+},
+"r3_survival_c1#4": {
+"returns": null
+},
+"r3_survival_c1#14": {
+"left": "left"
+},
+"r3_survival_c2#8": {
+"last": null
+},
+"l3_scene_03#5": {
+"kidding": null
+},
+"l3_scene_03#6": {
+"left": "left"
+},
+"l3_scene_03#7": {
+"left": "left"
+},
+"l3_scene_03#8": {
+"right": null
+},
+"l3_scene_09#5": {
+"point": null
+},
+"l3_scene_09#9": {
+"book": null
+},
+"l3_scene_21#12": {
+"change": null
+},
+"l3_scene_22#1": {
+"booked": null
+},
+"l3_scene_22#5": {
+"mind": null
+},
+"l3_scene_22#7": {
+"works": null
+},
+"l3_scene_22#8": {
+"afraid": null
+},
+"l3_scene_23#1": {
+"mind": null
+},
+"l3_scene_34#2": {
+"charge": null
+},
+"l3_scene_36#2": {
+"afraid": null
+},
+"l3_scene_36#12": {
+"meant": null
+},
+"r3_travel_c1#1": {
+"left": null
+},
+"r3_travel_c1#3": {
+"mind": null
+},
+"r3_travel_c1#11": {
+"left": null
+},
+"r3_travel_c1#12": {
+"right": null
+},
+"l3_scene_11#1": {
+"right": null
+},
+"l3_scene_11#5": {
+"Well": null
+},
+"l3_scene_12#3": {
+"cover": null
+},
+"l3_scene_12#6": {
+"afraid": null,
+"booked": null
+},
+"l3_scene_12#9": {
+"right": null
+},
+"l3_scene_13#6": {
+"sign": null
+},
+"l3_scene_14#1": {
+"heading": null
+},
+"l3_scene_26#4": {
+"move": null
+},
+"l3_scene_33#5": {
+"used": null
+},
+"l3_scene_33#12": {
+"Well": null,
+"right": null
+},
+"r3_work_c1#2": {
+"right": null
+},
+"r4_work_d1#1": {
+"meaning": null
+},
+"r4_work_d1#10": {
+"mind": null
+},
+"r4_work_d1#11": {
+"round": null
+},
+"r4_work_d1#16": {
+"booked": null
+},
+"t1_office_g1#1": {
+"Mind": null,
+"leave": null
+},
+"t1_office_g1#3": {
+"supposed": null
+},
+"t1_office_g1#7": {
+"fine": null
+},
+"t1_office_g10#7": {
+"kidding": null
+},
+"t1_office_g10#8": {
+"recall": null
+},
+"t1_office_g11#5": {
+"terms": null
+},
+"t1_office_g11#6": {
+"left": "left"
+},
+"t1_office_g12#1": {
+"mind": null
+},
+"t1_office_g13#6": {
+"presented": null
+},
+"t1_office_g14#1": {
+"shipped": null
+},
+"t1_office_g14#2": {
+"shipping": null
+},
+"t1_office_g14#3": {
+"returned": null
+},
+"t1_office_g14#4": {
+"return": null
+},
+"t1_office_g14#5": {
+"returns": null
+},
+"t1_office_g14#8": {
+"shipped": null
+},
+"t1_office_g15#6": {
+"terms": null
+},
+"t1_office_g15#7": {
+"kidding": null
+},
+"t1_office_g15#8": {
+"course": null
+},
+"t1_office_g18#1": {
+"way": null
+},
+"t1_office_g18#5": {
+"Shipping": null
+},
+"t1_office_g18#7": {
+"Shipping": null
+},
+"t1_office_g2#5": {
+"right": null
+},
+"t1_office_g2#7": {
+"kidding": null
+},
+"t1_office_g4#2": {
+"left": null
+},
+"t1_office_g4#6": {
+"right": null
+},
+"t1_office_g5#1": {
+"board": null
+},
+"t1_office_g5#8": {
+"after": null
+},
+"t1_office_g6#3": {
+"covering": null
+},
+"t1_office_g6#7": {
+"handing": null
+},
+"t1_office_g7#7": {
+"right": null
+},
+"t1_office_g8#3": {
+"ship": null
+},
+"t1_office_g9#8": {
+"right": null
+}
+}

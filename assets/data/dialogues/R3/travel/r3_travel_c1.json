@@ -50,11 +50,6 @@
      "space",
      "space",
      ""
-    ],
-    [
-     "left",
-     "leave",
-     ""
     ]
    ]
   },
@@ -105,11 +100,6 @@
    "new": [],
    "emotion": "polite",
    "lemmas": [
-    [
-     "mind",
-     "mind",
-     ""
-    ],
     [
      "putting",
      "put",
@@ -342,11 +332,6 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "left",
-     "leave",
-     ""
-    ],
-    [
      "second",
      "second",
      ""
@@ -381,11 +366,6 @@
     [
      "move",
      "move",
-     ""
-    ],
-    [
-     "right",
-     "right",
      ""
     ]
    ]

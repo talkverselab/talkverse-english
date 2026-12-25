@@ -102,11 +102,6 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "course",
-     "course",
-     ""
-    ],
-    [
      "tell",
      "tell",
      ""
@@ -314,11 +309,6 @@
      ""
     ],
     [
-     "move",
-     "move",
-     ""
-    ],
-    [
      "twice",
      "twice",
      ""
@@ -358,7 +348,7 @@
     ],
     [
      "bad",
-     "worse",
+     "bad",
      ""
     ],
     [
@@ -390,7 +380,7 @@
     ],
     [
      "bad",
-     "worse",
+     "bad",
      ""
     ],
     [
@@ -448,18 +438,8 @@
      ""
     ],
     [
-     "move",
-     "move",
-     ""
-    ],
-    [
      "third",
      "third",
-     ""
-    ],
-    [
-     "time",
-     "time",
      ""
     ]
    ]

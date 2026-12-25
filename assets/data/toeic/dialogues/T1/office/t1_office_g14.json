@@ -60,13 +60,8 @@
      ""
     ],
     [
-     "shipped",
-     "ship",
-     ""
-    ],
-    [
      "goods",
-     "good",
+     "goods",
      ""
     ],
     [
@@ -100,11 +95,6 @@
    },
    "emotion": "neutral",
    "lemmas": [
-    [
-     "shipping",
-     "ship",
-     ""
-    ],
     [
      "staff",
      "staff",
@@ -145,11 +135,6 @@
      "client",
      "client",
      ""
-    ],
-    [
-     "returned",
-     "return",
-     ""
     ]
    ]
   },
@@ -166,11 +151,6 @@
     [
      "go",
      "go",
-     ""
-    ],
-    [
-     "return",
-     "return",
      ""
     ],
     [
@@ -210,11 +190,6 @@
     [
      "handling",
      "handle",
-     ""
-    ],
-    [
-     "returns",
-     "return",
      ""
     ],
     [
@@ -344,11 +319,6 @@
     [
      "notices",
      "notice",
-     ""
-    ],
-    [
-     "shipped",
-     "ship",
      ""
     ],
     [

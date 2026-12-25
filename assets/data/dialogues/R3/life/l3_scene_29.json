@@ -71,7 +71,7 @@
    "lemmas": [
     [
      "Good",
-     "better",
+     "good",
      ""
     ],
     [
@@ -141,11 +141,6 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "course",
-     "course",
-     ""
-    ],
-    [
      "seems",
      "seem",
      ""
@@ -171,7 +166,7 @@
    "lemmas": [
     [
      "bad",
-     "worse",
+     "bad",
      ""
     ],
     [
@@ -297,11 +292,6 @@
     [
      "Tomorrow",
      "tomorrow",
-     ""
-    ],
-    [
-     "works",
-     "work",
      ""
     ],
     [

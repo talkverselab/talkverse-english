@@ -90,11 +90,6 @@
      ""
     ],
     [
-     "Mind",
-     "mind",
-     ""
-    ],
-    [
      "wait",
      "wait",
      ""
@@ -110,13 +105,7 @@
    "tags": [],
    "new": [],
    "emotion": "neutral",
-   "lemmas": [
-    [
-     "left",
-     "leave",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 5,

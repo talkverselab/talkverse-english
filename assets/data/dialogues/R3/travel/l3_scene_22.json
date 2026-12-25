@@ -77,11 +77,6 @@
      ""
     ],
     [
-     "booked",
-     "book",
-     ""
-    ],
-    [
      "under",
      "under",
      ""
@@ -219,11 +214,6 @@
      ""
     ],
     [
-     "mind",
-     "mind",
-     ""
-    ],
-    [
      "smaller",
      "small",
      ""
@@ -288,11 +278,6 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "works",
-     "work",
-     ""
-    ],
-    [
      "view",
      "view",
      ""
@@ -311,17 +296,12 @@
    "lemmas": [
     [
      "parking",
-     "park",
+     "parking",
      ""
     ],
     [
      "lot",
      "lot",
-     ""
-    ],
-    [
-     "afraid",
-     "afraid",
      ""
     ],
     [
@@ -349,7 +329,7 @@
     ],
     [
      "good",
-     "better",
+     "good",
      ""
     ],
     [
