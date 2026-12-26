@@ -60,17 +60,24 @@ class ArtService {
     return MapEntry(best, _base.endsWith('/') ? '$_base$key' : '$_base/$key');
   }
 
-  /// 편의 장면 컷 URL(턴 번호 1부터 → 컷 (num+1)~/2). 없으면 null. 편당 한 번만 받아 둔다(실패해도 조용히 null).
-  Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
-    final n = (turnNum + 1) ~/ 2;
+  /// 대사 [turnNum](1부터)에 보일 컷 번호 — 대사 [total] 줄을 컷 [cuts] 장으로 고르게 나눈다(모든 언어앱 같은 규칙, 2026-12-26).
+  /// 그림은 대화를 넷으로 나눠 그렸다. 두 줄에 한 컷씩 넘기면 9줄이 넘는 편은 그림이 대사보다 앞서간다.
+  static int cutNo(int turnNum, int total, int cuts) => ((turnNum - 1) * cuts ~/ total + 1).clamp(1, cuts);
+
+  /// 편의 장면 컷 URL(턴 번호 1부터, [total] = 그 편의 대사 줄 수). 없으면 null. 편당 한 번만 받아 둔다(실패해도 조용히 null).
+  Future<String?> sceneCut(String episodeId, int turnNum, {required int total, bool large = false}) async {
+    String? pick(Map<int, String> cuts) {
+      if (cuts.isEmpty) return null;
+      final n = cutNo(turnNum, total, cuts.keys.reduce((a, b) => a > b ? a : b));
+      return cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)]; // 빠진 컷은 가장 가까운 컷
+    }
+
     // 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f', 2026-11-04)을 먼저 — 없으면 기본 컷
     if (LearnerPrefs.gender.value == 'female') {
-      final f = await _sceneCuts('${episodeId}_f', large: large);
-      if (f[n] != null) return f[n];
+      final f = pick(await _sceneCuts('${episodeId}_f', large: large));
+      if (f != null) return f;
     }
-    final cuts = await _sceneCuts(episodeId, large: large);
-    if (cuts.isEmpty) return null;
-    return cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
+    return pick(await _sceneCuts(episodeId, large: large));
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {
