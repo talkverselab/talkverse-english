@@ -419,3 +419,6 @@ _최종 2026-12-13 12:0x KST(맨 위 절). 2026-11-09 11:4x: 영어앱 세션 �
 - **뜻풀이**: 원본 `content_src/dialogues.json` 3,227문장. 끝 = ja·zh-Hant·es·th(각 5,031/5,031). vi·id 는 낱말·문장 1,804 만 있고 회화 남음. 나머지 14개(de fr pt it nl ms fil hi kk mn uz km lo my)는 전부 남음. Sonnet 에이전트 2개씩, 언어당 약 25만(회화만) 토큰.
 - **남은 순서(사용자가 다시 하라고 하면)**: 번역 → `pack_content.py --upload` → `script_publish.py --publish` → 빌드(CI)·Zealot → `~/talkverse/TR_DONE.tsv`·uk 한 줄.
 - 번역에서 나온 원문 의심: 약국 장면 「이 선생님이요?」(영어 This one?), 메모 「sounds = 좋다」, 언어교환 「딱딱해? 무슨 소리야?」.
+
+## 12-26 낱말 sexual 뺌 (uk WORDFIX4)
+- 단어장(영어·비즈니스)에서 `sexual` 을 뺌(사용자 결정 「욕설·성 낱말만 빼기」, `tools/cliff_words_en.py` DROP). 순위 번호는 당기지 않아 1,609위가 비고 학습 범위는 1,625개. 옛 앱이 쓰는 뜻 키 「성적인」은 `old_words.json` 에 남겨 서버 번역은 그대로. db 19(비즈니스 8). 다음 빌드부터.
