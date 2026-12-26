@@ -1061,7 +1061,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1060,chair,,의자,chair,noun,R4,Y
 1061,expensive,,비싼,expensive,adj,R4,Y
 1062,sample,,"견본, 표본",sample,noun,R4,N
-1063,sex,,성별/성관계,sex,noun,R4,N
+1063,sex,,성별,sex,noun,R4,N
 1064,deliver,,"배달하다, 전하다",deliver,verb,R4,N
 1065,video,,영상,video,noun,R4,Y
 1066,connection,,연결,connection,noun,R4,N

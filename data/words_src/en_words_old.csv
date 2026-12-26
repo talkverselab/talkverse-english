@@ -590,7 +590,7 @@ rank,word,reading,ko,en,pos,level,picturable
 589,land,,땅,land,noun,R3,Y
 590,miss,,그리워하다/놓치다,miss,verb,R3,N
 591,project,,프로젝트,project,noun,R3,N
-592,sex,,성별/성관계,sex,noun,R3,N
+592,sex,,성별,sex,noun,R3,N
 593,shot,,쏘았다(shoot 과거)/한 방,shoot,verb,R3,N
 594,site,,장소/사이트,site,noun,R3,N
 595,strong,,강한,strong,adj,R3,Y
@@ -1440,7 +1440,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1439,attempt,,시도,attempt,noun,R4,N
 1440,broke,,부러졌다(break 과거),break,verb,R4,Y
 1441,channel,,채널,channel,noun,R4,N
-1442,distance,,거리,distance,noun,R4,N
+1442,distance,,거리 (떨어진 정도),distance,noun,R4,N
 1443,eating,,먹는(eat 진행),eat,verb,R4,Y
 1444,exchange,,교환,exchange,noun,R4,N
 1445,fat,,뚱뚱한/지방,fat,adj,R4,Y
@@ -1705,7 +1705,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1704,wood,,나무/목재,wood,noun,R4,Y
 1705,background,,배경,background,noun,R4,N
 1706,birth,,출생,birth,noun,R4,N
-1707,bridge,,다리,bridge,noun,R4,Y
+1707,bridge,,다리 (건너는),bridge,noun,R4,Y
 1708,carried,,운반했다(carry 과거),carry,verb,R4,Y
 1709,charles,,찰스(남자 이름),charles,noun,R4,N
 1710,classes,,수업/반,class,noun,R4,Y
