@@ -31,8 +31,19 @@ enum AppFlavor {
 
   static const String _define = String.fromEnvironment('APP', defaultValue: 'english');
 
+  static final AppFlavor _built = AppFlavor.values.firstWhere((f) => f.id == _define, orElse: () => AppFlavor.english);
+
+  /// 시험에서만 — 다른 앱인 것처럼 본다.
+  static AppFlavor? debugCurrent;
+
   /// 지금 빌드된 앱.
-  static final AppFlavor current = AppFlavor.values.firstWhere((f) => f.id == _define, orElse: () => AppFlavor.english);
+  static AppFlavor get current => debugCurrent ?? _built;
+
+  /// 로그인 서버의 앱 이름(client_id)이자 이용권 이름 — 「영어 올인원」은 en·toeic·toeic_speaking·opic·business 를 연다.
+  String get authId => this == AppFlavor.english ? 'en' : id;
+
+  /// 로그인 콜백 스킴(`<스킴>://auth`) — android/app/build.gradle.kts 의 authScheme 과 같아야 한다.
+  String get authScheme => this == AppFlavor.english ? 'talkverse.en' : 'talkverse.en.${id.replaceAll('_', '')}';
 
   /// 이 앱에서 건너갈 수 있는 나머지 앱들.
   static List<AppFlavor> get others => AppFlavor.values.where((f) => f != current).toList();

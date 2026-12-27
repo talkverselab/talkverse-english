@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
+import '../screens/paywall_screen.dart';
+import '../services/entitlement.dart';
 import '../screens/main_screen.dart' show NavRow, sectionTitle;
 import 'exam_data.dart';
 import 'exam_quiz_screen.dart';
@@ -80,7 +82,7 @@ class _ExamListScreenState extends State<ExamListScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: examBar(p == null ? b.mockTitle : '${p.name} · ${p.title}'),
-      body: ListView(padding: EdgeInsets.fromLTRB(16, 10, 16, 24 + MediaQuery.paddingOf(context).bottom), children: [
+      body: ListenableBuilder(listenable: Entitlement.changes, builder: (context, _) => ListView(padding: EdgeInsets.fromLTRB(16, 10, 16, 24 + MediaQuery.paddingOf(context).bottom), children: [
         Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(p == null ? b.mockSub : p.sub, style: examSmall)),
         for (var i = 0; i < list.length; i++)
           NavRow(
@@ -88,12 +90,14 @@ class _ExamListScreenState extends State<ExamListScreen> {
             sealColor: _done.containsKey(list[i]['id']) ? AppColors.matcha : AppColors.beni,
             title: list[i]['title'] as String,
             subtitle: _sub(list[i]),
+            trailing: Entitlement.examOpen(b, list[i]) ? null : const LockBadge(),
             onTap: () async {
+              if (!Entitlement.examOpen(b, list[i])) return PaywallScreen.show(context);
               await openFull(context, (_) => _screen(list[i]));
               await _load();
             },
           ),
-      ]),
+      ])),
     );
   }
 

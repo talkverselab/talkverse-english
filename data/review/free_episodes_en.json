@@ -12,7 +12,7 @@
   ]
  },
  "R1": {
-  "all": 81,
+  "all": 91,
   "free": [
    "l1_chat_01",
    "l1_chat_02",
@@ -54,7 +54,17 @@
    "r1_survival_s3",
    "r1_survival_s4",
    "r1_travel_a1",
-   "r1_work_a1"
+   "r1_work_a1",
+   "tv_01",
+   "tv_02",
+   "tv_03",
+   "tv_04",
+   "tv_05",
+   "tv_06",
+   "tv_07",
+   "tv_08",
+   "tv_09",
+   "tv_10"
   ]
  },
  "R2": {
@@ -81,6 +91,16 @@
   "all": 1,
   "free": [
    "r4_work_d1"
+  ]
+ },
+ "T1": {
+  "all": 18,
+  "free": [
+   "t1_office_g1",
+   "t1_office_g2",
+   "t1_office_g3",
+   "t1_office_g4",
+   "t1_office_g5"
   ]
  }
 }

@@ -9,20 +9,21 @@ import 'package:flutter_web_auth_2/flutter_web_auth_2.dart';
 import 'package:http/http.dart' as http;
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
+import '../core/app_flavor.dart';
 import '../core/embed_env.dart';
 import '../usage_log.dart';
 
 /// Talkverse ID — 언어앱·한자앱·talkverse.uk 공용 계정(auth.talkverse.uk). 일본어앱 `lib/services/account.dart` 를 옮김(2026-12-25).
-/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권(lang = 'en')을 서버에서 받는다.
+/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권을 서버에서 받는다(영어 'en', 토익 등은 [AppFlavor.authId]).
 /// 앱: 브라우저(ASWebAuthenticationSession/Custom Tabs)로 /oauth/<p>/start(PKCE) → talkverse.en://auth?code= → POST /token.
 /// iOS 의 Apple 로그인은 네이티브(심사 지침 4.8) → identityToken 을 POST /token grant apple_native.
 class Account {
   Account._();
   static const base = 'https://auth.talkverse.uk';
   /// 통합 앱 안에서는 공용 클라이언트(다른 언어 패키지와 같은 꼴 — uk 요청 2026-11-18).
-  static String get clientId => embedded ? 'talkverse' : 'en';
-  static const scheme = 'talkverse.en';
-  static const _redirect = '$scheme://auth';
+  static String get clientId => embedded ? 'talkverse' : AppFlavor.current.authId;
+  static String get scheme => AppFlavor.current.authScheme;
+  static String get _redirect => '$scheme://auth';
 
   static const _store = FlutterSecureStorage();
   static final user = ValueNotifier<Map<String, dynamic>?>(null);
@@ -183,7 +184,7 @@ class Account {
     }
   }
 
-  static String get _device => 'en ${kIsWeb ? 'web' : Platform.operatingSystem}';
+  static String get _device => '${AppFlavor.current.authId} ${kIsWeb ? 'web' : Platform.operatingSystem}';
   static String _random(int n) {
     final r = Random.secure();
     return base64Url.encode(List<int>.generate(n, (_) => r.nextInt(256))).replaceAll('=', '');

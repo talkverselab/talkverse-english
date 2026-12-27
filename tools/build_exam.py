@@ -29,6 +29,15 @@ def write(name, d):
     (OUT / name).write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
+def free(sets):
+    """유형마다 첫 세트는 이용권 없이 연다(앱은 이 표시만 본다 — lib/exam/exam_data.dart isFree)."""
+    seen = set()
+    for s in sets:
+        if s['part'] not in seen:
+            seen.add(s['part'])
+            s['free'] = True
+
+
 def toeic(parts):
     n = collections.Counter()
     pos = collections.Counter()
@@ -63,6 +72,7 @@ def toeic(parts):
             need(all(f'({i}) _____' in body or f'({i}) ' in body for i in range(1, 5)), f"{s['id']} 빈칸 번호")
         for t in s.get('turns', []):
             need(t['s'] in ('W', 'W2', 'M', 'M1', 'M2'), f"{s['id']} 화자 {t['s']}")
+    free(sets)
     write('toeic.json', {'sets': sets})
     print('토익', dict(n), '문항', sum(len(s['qs']) for s in sets), '정답 자리', dict(pos))
 
@@ -92,6 +102,7 @@ def speak(name, parts):
                     q.pop(k)
         if not s.get('slots'):
             s.pop('slots', None)
+    free(items)
     d = {'sets': items}
     if 'MOCK' in m:
         for k in m['MOCK']:

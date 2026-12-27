@@ -9,6 +9,7 @@ import 'package:in_app_purchase_android/billing_client_wrappers.dart' show Purch
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/app_flavor.dart';
 import '../core/prefs.dart';
 import 'account.dart';
 
@@ -16,14 +17,17 @@ import 'account.dart';
 class Plan {
   final String id;
   final int months; // 0 = 평생
-  final bool bundle;
-  const Plan(this.id, this.months, {this.bundle = false});
+  final bool bundle; // 종합(모든 언어)
+  final bool pack; // 영어 올인원(영어 + 토익 + 토익스피킹 + OPIc + 비즈니스)
+  const Plan(this.id, this.months, {this.bundle = false, this.pack = false});
   bool get lifetime => months == 0;
 }
 
 /// 앱 안 결제(이용권) — 결제는 스토어(iOS StoreKit · Android Play Billing), 결과는 기기에 저장(PAYWALL_SPEC §4).
 /// 일본어앱 lib/services/purchase.dart 를 옮김. 로그인했으면 영수증을 서버로 보내 계정에 붙인다(로그인 전이면 [pendingKey] 에 모아 둠).
 /// - 언어 상품 `lang_en_1m`·`_3m`·`_1y`(자동 갱신 구독)·`_life`(평생), 종합 `all_1y`·`all_life`.
+/// - 영어 올인원 `en_pack_1m`·`_1y`·`_life`(사용자 확정 2026-11-22, 앱 코드 2026-12-27) — 토익·토익스피킹·OPIc 앱은 이것만 판다.
+///   스토어 구매는 산 앱에만 남는다 — 묶음의 다른 앱은 같은 계정으로 로그인하면 서버 이용권으로 열린다.
 /// - 구독 기한(기기): iOS 는 거래마다 날짜가 새로 오므로 「거래 시각 + 기간 + 3일」. 안드로이드는 갱신돼도 첫 결제일이 그대로 와서
 ///   그 계산이면 첫 갱신 뒤 잠긴다 → 스토어가 「지금 가진 구독」으로 돌려주면(시작 때 조용한 복원·구매) 그때부터 3일 더 열어 두고,
 ///   시작할 때마다 다시 물어 늘린다(해지하면 스토어가 더는 돌려주지 않아 3일 뒤 닫힘, 외부 리뷰 12-13 — ja 6e1ee8d 와 같음).
@@ -32,14 +36,16 @@ class Purchase {
   Purchase._();
 
   static const lang = 'en';
-  static const plans = [
-    Plan('lang_en_1m', 1),
-    Plan('lang_en_3m', 3),
-    Plan('lang_en_1y', 12),
-    Plan('lang_en_life', 0),
-    Plan('all_1y', 12, bundle: true),
-    Plan('all_life', 0, bundle: true),
-  ];
+  static const _langPlans = [Plan('lang_en_1m', 1), Plan('lang_en_3m', 3), Plan('lang_en_1y', 12), Plan('lang_en_life', 0)];
+  static const _packPlans = [Plan('en_pack_1m', 1, pack: true), Plan('en_pack_1y', 12, pack: true), Plan('en_pack_life', 0, pack: true)];
+  static const _allPlans = [Plan('all_1y', 12, bundle: true), Plan('all_life', 0, bundle: true)];
+  static bool get _english => AppFlavor.current == AppFlavor.english;
+
+  /// 이 앱이 파는 상품(스토어에 없는 것은 결제 화면에 안 보인다).
+  static List<Plan> get plans => _english ? const [..._langPlans, ..._packPlans, ..._allPlans] : _packPlans;
+
+  /// 이 앱을 여는 상품인가.
+  static bool opens(String id) => id.startsWith('en_pack_') || (_english && (id.startsWith('lang_${lang}_') || id.startsWith('all_')));
   static const _key = 'entitlement_v1';
   static const pendingKey = 'iap_pending'; // 서버로 보낼 영수증
   static const allKey = 'all_entitlement_v1'; // 접두 없음 — 통합 앱의 모든 언어가 같이 본다
@@ -57,10 +63,10 @@ class Purchase {
   static bool ownStream = true;
   static bool _restoring = false, _restoredAny = false, _expiredAny = false;
 
-  /// 이 언어의 기간 구독 상품인가(평생·종합·다른 언어는 아님).
-  static bool isLangSub(String id) => RegExp('^lang_${lang}_\\d+[my]\$').hasMatch(id);
+  /// 영어의 기간 구독 상품인가 — 영어 또는 영어 올인원(평생·종합·다른 언어는 아님). 둘은 겹치므로 서로 바꿔 탄다.
+  static bool isLangSub(String id) => RegExp('^(lang_$lang|en_pack)_\\d+[my]\$').hasMatch(id);
 
-  /// [id] 를 살 때 대신 끝낼 옛 구독 — Play 가 준 살아 있는 구매 중 이 언어의 다른 기간 구독(가장 최근 것). 없으면 null.
+  /// [id] 를 살 때 대신 끝낼 옛 구독 — Play 가 준 살아 있는 구매 중 영어·올인원의 다른 기간 구독(가장 최근 것). 없으면 null.
   @visibleForTesting
   static GooglePlayPurchaseDetails? subToReplace(String id, List<GooglePlayPurchaseDetails> live) {
     if (!isLangSub(id)) return null;
@@ -73,10 +79,10 @@ class Purchase {
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 
-  /// 이 언어를 열 수 있는가 — `lang_en_*` 또는 `all_*` 중 기한이 남은 것이 있으면.
+  /// 이 앱을 열 수 있는가 — [opens] 상품 중 기한이 남은 것이 있으면.
   static bool get active {
     final now = DateTime.now().millisecondsSinceEpoch;
-    return owned.value.entries.any((e) => (e.key.startsWith('lang_${lang}_') || e.key.startsWith('all_')) && (e.value == 0 || e.value > now));
+    return owned.value.entries.any((e) => opens(e.key) && (e.value == 0 || e.value > now));
   }
 
   static Map<String, int> _read(String? raw) {
@@ -183,9 +189,9 @@ class Purchase {
     });
   }
 
-  static String? _known(String id) => id.startsWith('lang_${lang}_') || id.startsWith('all_') ? id : null;
+  static String? _known(String id) => opens(id) ? id : null;
 
-  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 이 언어 상품(lang_en_*·all_*)만 골라 부른다.
+  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 영어 상품(lang_en_*·en_pack_*·all_*)만 골라 부른다.
   static Future<void> onPurchaseUpdates(List<PurchaseDetails> list) async {
     for (final pd in list) {
       final id = _known(pd.productID);

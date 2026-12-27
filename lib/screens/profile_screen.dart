@@ -78,7 +78,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
             _SettingItem(
               icon: Icons.workspace_premium_outlined,
               title: tr('이용권'),
-              subtitle: Entitlement.owned ? tr('이용 중 — 모든 단계·회화가 열려 있어요') : tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 S6부터'),
+              subtitle: switch ((AppFlavor.current == AppFlavor.english, Entitlement.owned)) {
+                (true, true) => tr('이용 중 — 모든 단계·회화가 열려 있어요'),
+                (true, false) => tr('커리큘럼 2단계 이상 · 회화 L2~L4 · 언어감각 S6부터'),
+                (false, true) => tr('이용 중 — 모든 연습이 열려 있어요'),
+                (false, false) => tr('영어 올인원 — 모든 연습 세트 열기'),
+              },
               onTap: () => PaywallScreen.show(context),
             ),
             if (u != null && usage != null)
@@ -158,8 +163,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
         _SettingsGroup(items: [_SettingItem(icon: Icons.translate, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 언어 목록으로'), onTap: switchLanguage)]),
         const SizedBox(height: 18),
       ],
-      // 계정(Talkverse ID, 선택)과 이용권 입구(PAYWALL_SPEC §3) — 영어앱만(토익·토익스피킹·OPIc 는 잠금 없음)
-      if (Entitlement.sells) ...[_accountSection(), const SizedBox(height: 18)],
+      // 계정(Talkverse ID, 선택)과 이용권 입구(PAYWALL_SPEC §3)
+      _accountSection(),
+      const SizedBox(height: 18),
       _SectionTitle(tr('성과')),
       const SizedBox(height: 8),
       const AchievementDesk(),

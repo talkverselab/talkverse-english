@@ -24,6 +24,7 @@
 - iOS 는 `tools/select_app.sh` 가 `ios/Flutter/App.xcconfig` 를 바꾼다 — 커밋은 english 상태로(스크립트가 끝나면 되돌림). 아이콘 세트 `AppIcon-<id>` 는 uk 세션.
 - 토익 단어 데이터: 표제어 `data/toeic/headwords.txt` + 뜻 `tools/toeic_gloss.py` → `python3 tools/toeic_words.py`. **책 뜻·예문·이름은 넣지 않는다(사용자 결정 2026-11-08).**
 - **시험 연습(2026-12-25)**: 원고 `data/exam/*_src.py`(토익 정답은 늘 첫 보기, 섞기는 도구가) + 유형 구성표 `data/exam/formats.json` → `python3 tools/build_exam.py` → `assets/data/exam/` → `script_publish.py --publish`. 화면 `lib/exam/`. 유형 이름·시간·문항 수는 구성표에만 적는다(시험이 바뀌면 원고만 고침). 문제는 모두 새로 쓴 것 — 책·기출 문장·책 이름 금지. 새 세트는 원고 끝에만 더한다(틀린 문제 기록이 id 로 남음).
+- **이용권(2026-12-27)**: 세 시험 앱은 「영어 올인원」 `en_pack_*` 만 판다. 무료 = 자료의 `free`(시험 세트는 `build_exam.py`, 회화는 `free_mark.py` 가 붙임). `lib/services/purchase.dart` 는 비즈니스앱과 같은 파일 — 함께 고친다.
 - Zealot 앱이름: 「토익 유니버스」·「토익스피킹 유니버스」·「OPIc 유니버스」(app_flavor.dart zealotName).
 
 ## 2. 배포

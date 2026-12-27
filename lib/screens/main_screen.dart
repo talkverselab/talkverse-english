@@ -218,12 +218,14 @@ class NavRow extends StatelessWidget {
   final String title;
   final String subtitle;
   final VoidCallback? onTap;
+  final Widget? trailing; // 화살표 대신(자물쇠 등)
   const NavRow({super.key, 
     required this.seal,
     this.sealColor,
     required this.title,
     required this.subtitle,
     this.onTap,
+    this.trailing,
   });
 
   @override
@@ -275,7 +277,9 @@ class NavRow extends StatelessWidget {
                       ],
                     ),
                   ),
-                  if (onTap == null)
+                  if (trailing != null)
+                    trailing!
+                  else if (onTap == null)
                     Text(
                       tr('준비 중'),
                       style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppColors.muted),

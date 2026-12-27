@@ -4,10 +4,10 @@ import 'package:flutter/widgets.dart';
 import 'package:http/http.dart' as http;
 import 'package:package_info_plus/package_info_plus.dart';
 
+import '../core/app_flavor.dart';
 import '../core/l10n.dart';
 import '../usage_log.dart';
 import 'account.dart';
-import 'entitlement.dart';
 import 'l0_audio.dart';
 import 'tts_service.dart';
 
@@ -26,11 +26,12 @@ class Usage {
   /// 로그인한 사람의 이용 기록을 모으므로 함께 보이는 한 줄(USAGE_LOG §7, 사용자 확정 2026-11-28).
   static String get storeRecordLine => tr('환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');
 
+  static bool get records => AppFlavor.current == AppFlavor.english;
   static bool _on = false;
 
-  /// 앱 시작 때 한 번. 이용권을 파는 앱(영어)만 기록한다.
+  /// 앱 시작 때 한 번. 영어앱만 기록한다(토익 등은 화면 목록이 서버에 없다).
   static Future<void> init() async {
-    if (_on || !Entitlement.sells) return;
+    if (_on || !records) return;
     _on = true;
     WidgetsBinding.instance.addObserver(_Flush());
     int? build;
@@ -55,6 +56,7 @@ class UsageSummary {
   int get pct => total == 0 ? 0 : (viewed * 100 / total).floor();
 
   static Future<UsageSummary?> fetch({http.Client? client}) async {
+    if (!Usage.records) return null;
     try {
       final at = await Account.accessToken();
       if (at == null) return null;

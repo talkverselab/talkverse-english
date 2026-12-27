@@ -70,6 +70,14 @@ class ExamBook {
 
   ExamPart partOf(Json set) => parts.firstWhere((p) => p.id == set['part']);
   List<Json> setsOf(ExamPart p) => [for (final s in sets) if (s['part'] == p.id) s];
+  /// 이용권 없이 열리는 세트 — 자료의 `free`(tools/build_exam.py 가 유형마다 첫 세트에 붙임, 서버 원고로 바꿀 수 있다).
+  /// 표시가 하나도 없는 옛 자료면 유형마다 첫 세트. 이어 풀기 세트는 안의 세트가 모두 무료일 때.
+  bool isFree(Json s) {
+    if (s['items'] != null) return (s['items'] as List).every((id) => isFree(setById(id as String)));
+    if (sets.any((x) => x['free'] == true)) return s['free'] == true;
+    return sets.firstWhere((x) => x['part'] == s['part'])['id'] == s['id'];
+  }
+
   Json setById(String id) => sets.firstWhere((s) => s['id'] == id);
 }
 

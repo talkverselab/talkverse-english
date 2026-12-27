@@ -2,6 +2,7 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
 
+import '../core/app_flavor.dart';
 import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/theme.dart';
@@ -38,7 +39,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   static bool get _ios => Platform.isIOS || Platform.isMacOS;
 
-  String _title(Plan p) => switch ((p.bundle, p.months)) {
+  String _title(Plan p) => p.pack ? trf('영어 올인원 {0}', [_period(p)]) : _period(p);
+
+  String _period(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),
         (false, 3) => tr('3개월'),
         (false, 12) => tr('1년'),
@@ -84,10 +87,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     IconButton(key: const Key('paywall-close'), tooltip: tr('닫기'), icon: const Icon(Icons.close), onPressed: () => Navigator.maybePop(c)),
                   ]),
                   const SizedBox(height: 10),
-                  _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                  _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
-                  _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
-                  _row(Icons.check_circle_outline, tr('자주 쓰는 문장 전부·회화 L1 절반·L2~L4 다섯 편씩·단어·발음은 계속 무료'), muted: true),
+                  ..._benefits(),
                   const SizedBox(height: 10),
                   if (load == 'fail')
                     _failBox(c)
@@ -96,9 +96,18 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   else if (Purchase.plans.every((x) => Purchase.price(x.id) == null))
                     _failBox(c) // 불러왔지만 파는 상품이 없으면 빈 제목·구매 단추 대신 다시 시도(외부 리뷰 12-13)
                   else ...[
-                    Text(tr('영어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
-                    const SizedBox(height: 6),
-                    for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    if (_onSale((x) => !x.bundle && !x.pack) case final l when l.isNotEmpty) ...[
+                      Text(tr('영어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                      const SizedBox(height: 6),
+                      for (final p in l) _planTile(p, busy),
+                      const SizedBox(height: 8),
+                    ],
+                    if (_onSale((x) => x.pack) case final l when l.isNotEmpty) ...[
+                      Text(tr('영어 올인원 — 영어·토익·토익스피킹·OPIc·비즈니스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                      const SizedBox(height: 6),
+                      for (final p in l) _planTile(p, busy),
+                      Text(tr('묶음의 다른 앱은 같은 Talkverse 계정으로 로그인하면 열립니다.'), key: const Key('paywall-pack-note'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.4)),
+                    ],
                     if (Purchase.plans.any((x) => x.bundle && Purchase.price(x.id) != null)) ...[
                     const SizedBox(height: 8),
                     Text(tr('종합 패키지 — Talkverse 모든 언어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
@@ -169,7 +178,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4),
                   ),
-                  for (final line in [Usage.storeRefundLine, Usage.storeRecordLine])
+                  for (final line in [Usage.storeRefundLine, if (Usage.records) Usage.storeRecordLine])
                     Text(line, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4)),
                   const LegalLinks(),
                 ]),
@@ -180,6 +189,28 @@ class _PaywallScreenState extends State<PaywallScreen> {
       },
     );
   }
+
+  static List<Plan> _onSale(bool Function(Plan) f) => [for (final p in Purchase.plans) if (f(p) && Purchase.price(p.id) != null) p];
+
+  /// 이용권이 여는 것과 계속 무료인 것 — 앱마다 다르다(services/entitlement.dart 와 같은 범위).
+  List<Widget> _benefits() => switch (AppFlavor.current) {
+        AppFlavor.english => [
+            _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
+            _row(Icons.check_circle, tr('주제별 회화 L2~L4 전체')),
+            _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
+            _row(Icons.check_circle_outline, tr('자주 쓰는 문장 전부·회화 L1 절반·L2~L4 다섯 편씩·단어·발음은 계속 무료'), muted: true),
+          ],
+        AppFlavor.toeic => [
+            _row(Icons.check_circle, tr('유형별 연습 문제 전체')),
+            _row(Icons.check_circle, tr('비즈니스 회화 전체')),
+            _row(Icons.check_circle_outline, tr('유형마다 첫 세트·회화 다섯 편·단어·발음은 계속 무료'), muted: true),
+          ],
+        AppFlavor.toeicSpeaking || AppFlavor.opic => [
+            _row(Icons.check_circle, tr('유형별 말하기 연습 전체')),
+            _row(Icons.check_circle, tr('이어서 말하는 세트 전체')),
+            _row(Icons.check_circle_outline, tr('유형마다 첫 세트·단어·발음은 계속 무료'), muted: true),
+          ],
+      };
 
   static String? _msg(String? st) => switch (st) {
         'error' => tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'),

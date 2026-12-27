@@ -34,7 +34,7 @@
                 <data android:scheme="${appScheme}"/>
             </intent-filter>
         </activity>
-        <!-- Talkverse 로그인 콜백(flutter_web_auth_2) — 영어앱 = talkverse.en://auth (lib/services/account.dart), 로그인 없는 앱은 저마다 다른 스킴 -->
+        <!-- Talkverse 로그인 콜백(flutter_web_auth_2) — 앱마다 다른 스킴(lib/core/app_flavor.dart authScheme) -->
         <activity
             android:name="com.linusu.flutter_web_auth_2.CallbackActivity"
             android:exported="true"

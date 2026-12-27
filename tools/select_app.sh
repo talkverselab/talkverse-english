@@ -15,8 +15,8 @@ case "$APP" in
 esac
 # 아이콘: 앱별 세트(AppIcon-toeic 등)가 ios/Runner/Assets.xcassets 에 생기면 그걸 쓴다(uk 세션이 만든다)
 [ -d "$ROOT/ios/Runner/Assets.xcassets/AppIcon-$APP.appiconset" ] && ICON="AppIcon-$APP"
-# Apple 로그인 권한은 로그인이 있는 영어앱만
-ENT=""; [ "$APP" = english ] && ENT="Runner/Runner.entitlements"
+# Apple 로그인 권한 — 네 앱 모두 로그인이 있다(2026-12-27)
+ENT="Runner/Runner.entitlements"
 cat > "$ROOT/ios/Flutter/App.xcconfig" <<X
 // tools/select_app.sh 가 쓴다 — 손으로 고치지 말 것. 지금 앱: $APP
 APP_ID = $APP

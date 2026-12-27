@@ -21,7 +21,6 @@ import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
 import 'services/tts_service.dart';
 import 'services/curriculum_plan.dart';
-import 'services/entitlement.dart';
 import 'services/purchase.dart';
 import 'services/usage.dart';
 import 'toeic/toeic_home.dart';
@@ -63,13 +62,11 @@ Future<void> embedInit({bool standalone = false}) async {
   await safe('achievement', AchievementService.instance.load);
   AppPauseAudio.install();
   // 이용권(PAYWALL_SPEC): 기기 저장 읽기 + 스토어 상품·복원 조회는 뒤에서(시작을 막지 않음). 통합 앱은 공용 결제가 스트림을 듣는다.
-  if (Entitlement.sells) {
-    Purchase.ownStream = standalone;
-    Account.load().ignore(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
-    Purchase.configure();
-    Usage.init().ignore(); // 화면 열람 기록(USAGE_LOG) — 실패해도 앱에는 영향 없음
-    CurriculumPlan.instance.ensureLoaded(); // 잠금 값(단계 free·freeSenseLevels)
-  }
+  Purchase.ownStream = standalone;
+  Account.load().ignore(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
+  Purchase.configure();
+  Usage.init().ignore(); // 화면 열람 기록(USAGE_LOG, 영어앱만) — 실패해도 앱에는 영향 없음
+  if (AppFlavor.current == AppFlavor.english) CurriculumPlan.instance.ensureLoaded(); // 잠금 값(단계 free·freeSenseLevels)
   await safe('dataVersion', DataVersion.applyIfChanged); // 데이터 업데이트 번호(version.json db)가 바뀌면 기기 캐시 갱신
   // 화면 언어 — 기기에 있는 묶음으로 먼저 읽는다(서버 원고가 새로 오면 [_startupWork] 가 다시 읽음). 단독 앱은 처음 열 때 고르기 화면부터.
   await safe('uiLang', UiLang.init);
