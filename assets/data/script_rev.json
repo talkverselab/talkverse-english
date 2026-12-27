@@ -208,7 +208,7 @@
 "dialogues/R4/work/r4_work_d1.json": "08845afe486a",
 "exam/formats.json": "c280634a8faf",
 "exam/opic.json": "e34fa2624210",
-"exam/toeic.json": "0b3cde3b2b76",
+"exam/toeic.json": "68e36ab03889",
 "exam/toeic_speaking.json": "f90aa7078162",
 "grammar/sense_course.json": "c3caf3541abf",
 "i18n/de.json": "977eb6cf0163",
@@ -253,5 +253,5 @@
 "toeic/dialogues/T1/office/t1_office_g8.json": "112a4114b9b9",
 "toeic/dialogues/T1/office/t1_office_g9.json": "4e51e9ebdfa2"
 },
-"rev": 25
+"rev": 26
 }

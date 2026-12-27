@@ -123,7 +123,7 @@ void main() {
   });
 
   testWidgets('시험 목록 — 잠긴 세트는 자물쇠, 누르면 올인원만 있는 결제 화면, 사면 그 자리에서 열린다', (t) async {
-    t.view.physicalSize = const Size(320 * 3, 2400);
+    t.view.physicalSize = const Size(320 * 3, 9000);
     t.view.devicePixelRatio = 3;
     addTearDown(t.view.reset);
     AppFlavor.debugCurrent = AppFlavor.toeic;
